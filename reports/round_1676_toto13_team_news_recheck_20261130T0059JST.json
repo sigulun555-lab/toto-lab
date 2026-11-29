@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "team_news_recheck_and_official_fixture_crosscheck",
+  "checkedAt": "2026-11-30T00:59:57+09:00",
+  "retrievedAt": "2026-11-30T00:59:57+09:00",
+  "officialCard": {
+    "url": "https://store.toto-dream.com/dcs/subos/screen/pi01/spin000/PGSPIN00001DisptotoLotInfo.form?holdCntId=1676",
+    "displayedAt": "2026-11-30T00:48:00+09:00",
+    "networkDeadlines": {
+      "toto13": "2026-12-05T12:50:00+09:00",
+      "miniTotoA": "2026-12-05T12:50:00+09:00",
+      "miniTotoB": "2026-12-05T13:50:00+09:00",
+      "totoGOAL3": "2026-12-05T12:50:00+09:00"
+    },
+    "productMapping": {
+      "toto13": {
+        "matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "outcomes": [
+          "1",
+          "0",
+          "2"
+        ]
+      },
+      "miniTotoA": {
+        "productMatches": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "toto13Matches": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "outcomes": [
+          "1",
+          "0",
+          "2"
+        ]
+      },
+      "miniTotoB": {
+        "productMatches": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "toto13Matches": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "outcomes": [
+          "1",
+          "0",
+          "2"
+        ]
+      },
+      "totoGOAL3": {
+        "productMatches": [
+          1,
+          2,
+          3
+        ],
+        "toto13Matches": [
+          1,
+          4,
+          5
+        ],
+        "teamSideCount": 6,
+        "goalCategories": [
+          "0",
+          "1",
+          "2",
+          "3+"
+        ]
+      }
+    }
+  },
+  "officialLeagueScheduleCrossCheck": {
+    "j1": {
+      "url": "https://www.jleague.jp/j1/match/search-list/?all=true",
+      "matches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "result": "official J.LEAGUE schedule search result lists all nine 2026-12-05/06 fixtures and they match the official toto card"
+    },
+    "j2": {
+      "url": "https://www.jleague.jp/j2/match/search-list/?enddate=2026-12-06&period=custom&startdate=2026-12-05",
+      "matches": [
+        {
+          "toto13Match": 10,
+          "date": "2026-12-05",
+          "home": "北海道コンサドーレ札幌",
+          "away": "アルビレックス新潟",
+          "kickoff": "14:00"
+        },
+        {
+          "toto13Match": 11,
+          "date": "2026-12-05",
+          "home": "藤枝MYFC",
+          "away": "ブラウブリッツ秋田",
+          "kickoff": "14:00"
+        },
+        {
+          "toto13Match": 12,
+          "date": "2026-12-05",
+          "home": "徳島ヴォルティス",
+          "away": "ジュビロ磐田",
+          "kickoff": "14:00"
+        },
+        {
+          "toto13Match": 13,
+          "date": "2026-12-06",
+          "home": "ベガルタ仙台",
+          "away": "湘南ベルマーレ",
+          "kickoff": "14:00"
+        }
+      ],
+      "result": "official J.LEAGUE J2 schedule page confirms all four J2 fixtures; the previous schedule-manifest J2 cross-check gap is closed"
+    }
+  },
+  "officialTeamNewsFindings": [
+    {
+      "team": "東京ヴェルディ",
+      "officialSources": [
+        {
+          "player": "新井 悠太",
+          "type": "suspension",
+          "sourceUrl": "https://aboutj.jleague.jp/corporate//news/article/122",
+          "publishedAt": "2026-11-26",
+          "detail": "two-match J1 suspension covering 2026-11-29 and 2026-12-05; round-1676 toto13 match 3 vs Kyoto Sanga is affected"
+        },
+        {
+          "player": "宮原 和也",
+          "type": "injury",
+          "sourceUrl": "https://www.verdy.co.jp/news/15208",
+          "publishedAt": "2026-09-10",
+          "detail": "right ACL and meniscus injury; reported recovery estimate 8-10 months; current 2026-12-05 availability not separately updated"
+        },
+        {
+          "player": "森田 晃樹",
+          "type": "injury",
+          "sourceUrl": "https://www.verdy.co.jp/news/15208",
+          "publishedAt": "2026-09-10",
+          "detail": "left tibial stress fracture; reported recovery estimate 8-10 weeks; current availability not confirmed by a new official notice"
+        },
+        {
+          "player": "寺沼 星文",
+          "type": "injury",
+          "sourceUrl": "https://www.verdy.co.jp/news/15208",
+          "publishedAt": "2026-09-10",
+          "detail": "left lateral meniscus injury; reported recovery estimate 8-10 weeks; current availability not confirmed by a new official notice"
+        }
+      ],
+      "secondarySources": [
+        {
+          "sourceUrl": "https://dailyil.com/ja/team/j1-ver/",
+          "updatedAsOf": "2026-11-28",
+          "detail": "lists Morita Koki as questionable; secondary source only, not treated as an official club availability confirmation"
+        }
+      ]
+    },
+    {
+      "team": "京都サンガF.C.",
+      "officialSources": [
+        {
+          "player": "加藤 蓮",
+          "type": "injury",
+          "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+          "publishedAt": "2026-11-17",
+          "detail": "right ACL/MCL/lateral meniscus injury; surgery 2026-11-11; estimated recovery 6-8 months"
+        },
+        {
+          "player": "エンリケ・トレヴィザン",
+          "type": "injury",
+          "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+          "publishedAt": "2026-11-17",
+          "detail": "right tibial stress fracture; surgery 2026-11-05; estimated recovery 3 months"
+        },
+        {
+          "player": "ファンティーニ 燦",
+          "type": "injury",
+          "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+          "publishedAt": "2026-11-17",
+          "detail": "right medial meniscus injury; surgery 2026-10-21; estimated recovery 3-4 months"
+        }
+      ]
+    }
+  ],
+  "officialClubPagesChecked": [
+    {
+      "team": "サンフレッチェ広島",
+      "url": "https://sanfrecce.mopita.com/schedule",
+      "publishedAt": null,
+      "detail": "official schedule lists 2026-12-05 training as non-public and 2026-12-06 match vs Vissel Kobe; no injury/availability confirmation found on this page"
+    },
+    {
+      "team": "Ｖ・ファーレン長崎",
+      "url": "https://www.v-varen.com/game_information",
+      "publishedAt": "2026-10-14",
+      "detail": "official game-information listing for 2026-12-05 vs Shimizu; no injury/availability confirmation found on this page"
+    },
+    {
+      "team": "清水エスパルス",
+      "url": "https://www.s-pulse.co.jp/news/top_team",
+      "publishedAt": null,
+      "detail": "official top-team news index checked; no specific new round-1676 availability notice identified in returned results"
+    }
+  ],
+  "clubSearchCoverage": [
+    {
+      "team": "ジェフユナイテッド千葉",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "鹿島アントラーズ",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "浦和レッズ",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "名古屋グランパス",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "東京ヴェルディ",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": true,
+      "status": "official notices found; current selection/availability still requires confirmation"
+    },
+    {
+      "team": "京都サンガF.C.",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": true,
+      "status": "official notices found; current selection/availability still requires confirmation"
+    },
+    {
+      "team": "セレッソ大阪",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "水戸ホーリーホック",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "Ｖ・ファーレン長崎",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "清水エスパルス",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "サンフレッチェ広島",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ヴィッセル神戸",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ガンバ大阪",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "横浜Ｆ・マリノス",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "柏レイソル",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "アビスパ福岡",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ＦＣ町田ゼルビア",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ファジアーノ岡山",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "北海道コンサドーレ札幌",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "アルビレックス新潟",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "藤枝ＭＹＦＣ",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ブラウブリッツ秋田",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "徳島ヴォルティス",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ジュビロ磐田",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "ベガルタ仙台",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    },
+    {
+      "team": "湘南ベルマーレ",
+      "queryIssued": true,
+      "officialRound1676AvailabilityFound": false,
+      "status": "no relevant official injury/suspension notice returned in this search; availability is unconfirmed"
+    }
+  ],
+  "lineups": {
+    "officialStartingLineups": "not yet published in the official sources checked as of 2026-11-30 00:59 JST",
+    "predictedLineups": "not confirmed",
+    "note": "absence of a notice is not evidence of player availability"
+  },
+  "predictionHandling": {
+    "existingV1OriginalUnchanged": true,
+    "existingV1RevisionUnchanged": true,
+    "injuryOrSuspensionProbabilityAdjustmentApplied": false,
+    "reason": "the existing pinned Poisson predict(history, fixture) path has no verified injury-adjustment function, and the 26-club availability review remains incomplete",
+    "toto13V2Generated": false,
+    "miniTotoAorBGenerated": false,
+    "newGOAL3ForecastGenerated": false,
+    "noRetroactiveTimestamp": true
+  },
+  "limitations": [
+    "26 club-specific searches were issued, but only the listed official injury/suspension sources were identified; the remaining clubs are not certified available.",
+    "Official starting lineups are not published in the sources checked.",
+    "Official vote pages are stale relative to the 300-second V2 gate: toto13 page showed 2026-11-30 00:24 JST; totoGOAL3 page showed 2026-11-29 23:47 JST.",
+    "This report is a branch-only research/team-news addendum; it does not modify existing predictions or production data."
+  ]
+}

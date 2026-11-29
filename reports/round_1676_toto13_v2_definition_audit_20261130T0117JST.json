@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "checkedAt": "2026-11-30T01:17:45+09:00",
+  "existingV2Definition": {
+    "sourceTests": [
+      "tests/round-1670-toto13-market-blend.test.js",
+      "tests/round-1672-toto13-market-blend.test.js"
+    ],
+    "modelVersion": "GPT-shared-poisson-score-v2-market-blend-30-70",
+    "exactFormula": "outcomeProbabilities[c] = round8(0.3 * baseModelOutcomeProbabilities[c] + 0.7 * officialMarketVoteShare[c])",
+    "blendWeights": {
+      "poissonModel": 0.3,
+      "totoVoteShare": 0.7
+    },
+    "baseModel": "existing model.js predict(history, fixture) output",
+    "outputRequires": [
+      "baseModelOutcomeProbabilities",
+      "marketVoteShare",
+      "blendWeights",
+      "marketOfficialDisplayAt",
+      "marketRetrievedAt",
+      "source URL",
+      "model/history/alias SHAs"
+    ],
+    "priorArtifact": "predictions/round_1672_ChatGPT_shared_score_v2.jsonl"
+  },
+  "competingImplementation": {
+    "path": "scripts/claude_v2_logic.js",
+    "sha": "13b7292b8b0a4023e1b67b82afaa532e7154c070",
+    "behavior": "market-edge blend into expected goals, Dixon-Coles correction, and draw boost",
+    "importedByRound1670Or1672MarketBlendTests": false,
+    "conclusion": "This is a distinct alternate V2 logic and does not match the probability-level 30/70 snapshots tested for rounds 1670/1672; do not substitute it for round 1676."
+  },
+  "currentMarket": {
+    "toto13Snapshot": "reports/round_1676_toto13_official_market_snapshot_20261130T0104JST.json",
+    "totoGOAL3Snapshot": "reports/round_1676_totoGOAL3_official_market_snapshot_20261130T0104JST.json",
+    "pageDisplayAt": "2026-11-30T01:04:00+09:00",
+    "retrievedAt": "2026-11-30T01:17:45+09:00",
+    "ageSeconds": 825,
+    "stale": true,
+    "requiredMaxAgeSeconds": 300
+  },
+  "decision": {
+    "toto13V2Generated": false,
+    "reason": "the official vote page remained at 01:04 JST when re-opened at 01:17:45 JST; it is stale beyond the 300-second gate",
+    "v1OriginalAndRevisionUnchanged": true,
+    "miniTotoAorBGenerated": false,
+    "totoGOAL3ForecastGenerated": false,
+    "noMainWrite": true,
+    "noExistingPredictionLogMutation": true
+  }
+}

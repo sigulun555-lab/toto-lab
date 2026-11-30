@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 toto 投票状況",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T07:58:00+09:00",
+  "retrievedAt": "2026-12-01T08:22:23+09:00",
+  "displayAgeSeconds": 1463,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": true,
+  "eligibleForV2": false,
+  "summary": {
+    "matchCount": 13,
+    "votesPerMatch": 112510,
+    "totalVoteCounts": 1462630,
+    "salesYen": 11251000,
+    "ticketCount": 19286,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerMatchConsistent": true
+  },
+  "outcomeOrder": [
+    "1",
+    "X",
+    "2"
+  ],
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "kickoff": "13:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "votes": {
+        "home": 15627,
+        "draw": 16171,
+        "away": 80712
+      },
+      "voteSharePct": {
+        "home": 13.89,
+        "draw": 14.37,
+        "away": 71.74
+      }
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "浦和レッズ",
+      "away": "名古屋グランパス",
+      "votes": {
+        "home": 58754,
+        "draw": 27807,
+        "away": 25949
+      },
+      "voteSharePct": {
+        "home": 52.22,
+        "draw": 24.72,
+        "away": 23.06
+      }
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "東京ヴェルディ",
+      "away": "京都サンガF.C.",
+      "votes": {
+        "home": 21101,
+        "draw": 23710,
+        "away": 67699
+      },
+      "voteSharePct": {
+        "home": 18.76,
+        "draw": 21.07,
+        "away": 60.17
+      }
+    },
+    {
+      "matchNumber": 4,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "votes": {
+        "home": 63237,
+        "draw": 24822,
+        "away": 24451
+      },
+      "voteSharePct": {
+        "home": 56.21,
+        "draw": 22.06,
+        "away": 21.73
+      }
+    },
+    {
+      "matchNumber": 5,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "votes": {
+        "home": 34467,
+        "draw": 31390,
+        "away": 46653
+      },
+      "voteSharePct": {
+        "home": 30.63,
+        "draw": 27.9,
+        "away": 41.47
+      }
+    },
+    {
+      "matchNumber": 6,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "サンフレッチェ広島",
+      "away": "ヴィッセル神戸",
+      "votes": {
+        "home": 50740,
+        "draw": 29000,
+        "away": 32770
+      },
+      "voteSharePct": {
+        "home": 45.1,
+        "draw": 25.77,
+        "away": 29.13
+      }
+    },
+    {
+      "matchNumber": 7,
+      "date": "2026-12-06",
+      "kickoff": "15:00",
+      "home": "ガンバ大阪",
+      "away": "横浜Ｆ・マリノス",
+      "votes": {
+        "home": 24536,
+        "draw": 22340,
+        "away": 65634
+      },
+      "voteSharePct": {
+        "home": 21.81,
+        "draw": 19.85,
+        "away": 58.34
+      }
+    },
+    {
+      "matchNumber": 8,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "柏レイソル",
+      "away": "アビスパ福岡",
+      "votes": {
+        "home": 90886,
+        "draw": 11001,
+        "away": 10623
+      },
+      "voteSharePct": {
+        "home": 80.78,
+        "draw": 9.78,
+        "away": 9.44
+      }
+    },
+    {
+      "matchNumber": 9,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ファジアーノ岡山",
+      "votes": {
+        "home": 76557,
+        "draw": 21715,
+        "away": 14238
+      },
+      "voteSharePct": {
+        "home": 68.04,
+        "draw": 19.3,
+        "away": 12.66
+      }
+    },
+    {
+      "matchNumber": 10,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "北海道コンサドーレ札幌",
+      "away": "アルビレックス新潟",
+      "votes": {
+        "home": 30440,
+        "draw": 24190,
+        "away": 57880
+      },
+      "voteSharePct": {
+        "home": 27.06,
+        "draw": 21.5,
+        "away": 51.44
+      }
+    },
+    {
+      "matchNumber": 11,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "藤枝ＭＹＦＣ",
+      "away": "ブラウブリッツ秋田",
+      "votes": {
+        "home": 35990,
+        "draw": 34341,
+        "away": 42179
+      },
+      "voteSharePct": {
+        "home": 31.99,
+        "draw": 30.52,
+        "away": 37.49
+      }
+    },
+    {
+      "matchNumber": 12,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "徳島ヴォルティス",
+      "away": "ジュビロ磐田",
+      "votes": {
+        "home": 25358,
+        "draw": 23447,
+        "away": 63705
+      },
+      "voteSharePct": {
+        "home": 22.54,
+        "draw": 20.84,
+        "away": 56.62
+      }
+    },
+    {
+      "matchNumber": 13,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "ベガルタ仙台",
+      "away": "湘南ベルマーレ",
+      "votes": {
+        "home": 73661,
+        "draw": 20083,
+        "away": 18766
+      },
+      "voteSharePct": {
+        "home": 65.47,
+        "draw": 17.85,
+        "away": 16.68
+      }
+    }
+  ],
+  "predictionHandling": {
+    "v1Changed": false,
+    "v2Generated": false,
+    "marketBlendApplied": false,
+    "observationOnly": true
+  },
+  "limitations": [
+    "The official page still displays 2026-12-01 07:58 JST at the 08:22:23 JST retrieval, an age of 1,463 seconds.",
+    "The displayed timestamp is more than the 300-second V2 freshness limit.",
+    "This is an observation-only repeat retrieval; it does not update V1, create V2, or apply market blending."
+  ]
+}

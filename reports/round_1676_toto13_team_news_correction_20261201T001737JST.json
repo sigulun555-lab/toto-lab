@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "team_news_audit_correction",
+  "checkedAt": "2026-12-01T00:17:37+09:00",
+  "matchNumber": 4,
+  "fixture": {
+    "home": "セレッソ大阪",
+    "away": "水戸ホーリーホック",
+    "kickoff": "2026-12-05T15:00:00+09:00"
+  },
+  "team": "水戸ホーリーホック",
+  "findings": [
+    {
+      "player": "松原 修平",
+      "position": "GK",
+      "status": "confirmed_injury_notice",
+      "injury": "右アキレス腱断裂",
+      "injuryDate": "2026-11-20",
+      "sourcePublishedAt": "2026-11-21T17:30:00+09:00",
+      "sourceUrl": "https://www.jleague.jp/news/article/35409/",
+      "sourceTextSummary": "水戸ホーリーホックが11月20日のトレーニング中の負傷と右アキレス腱断裂の診断を発表。",
+      "matchdayAvailability": "source does not state a specific round-1676 availability or return date",
+      "predictedStarter": "not confirmed",
+      "officialStarter": "not published",
+      "appliedToV1": false,
+      "v1RevisionGenerated": false
+    }
+  ],
+  "correction": {
+    "previousAuditPath": "reports/round_1676_toto13_team_news_audit_20261128T1905JST.json",
+    "previousAuditStatus": "Mito injury status was recorded as not verified; the official 2026-11-21 notice was missed in that sweep.",
+    "handling": "Record as a confirmed injury notice, but do not claim a confirmed round-1676 absence or infer the starting goalkeeper. Preserve the existing V1 because no injury-adjustment function or new forecast revision is authorized by this notice."
+  },
+  "limitations": [
+    "This is a correction to source coverage, not a new injury announcement on 2026-12-01.",
+    "No return timeline or matchday availability was stated in the cited J.League notice.",
+    "No official starting lineup was available at the time of this audit.",
+    "Absence of other notices in the current search is not evidence of full availability for the remaining clubs."
+  ]
+}

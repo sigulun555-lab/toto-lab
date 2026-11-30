@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_team_news_single_club_addendum",
+  "checkedAt": "2026-11-30T18:11:19+09:00",
+  "retrievedAt": "2026-11-30T18:11:19+09:00",
+  "scope": "Single-club update only; not a new 26-club sweep.",
+  "source": {
+    "name": "Gamba Osaka official site",
+    "url": "https://www.gamba-osaka.net/news/index/no/21377/",
+    "publishedDate": "2026-11-30",
+    "publishedTimeJst": null
+  },
+  "fixture": {
+    "toto13MatchNumber": 7,
+    "date": "2026-12-06",
+    "kickoff": "15:00",
+    "home": "ガンバ大阪",
+    "away": "横浜Ｆ・マリノス"
+  },
+  "findings": [
+    {
+      "team": "ガンバ大阪",
+      "player": "三浦 弦太",
+      "position": "DF",
+      "injuryDate": "2026-11-21",
+      "injuryFixture": "ファジアーノ岡山戦",
+      "diagnosis": "左腓腹筋肉離れ",
+      "returnEstimate": null,
+      "matchdayAvailability": "未確認",
+      "status": "official_club_injury_notice; not a confirmed round-1676 absence"
+    }
+  ],
+  "predictionHandling": {
+    "existingV1Revision2GeneratedAt": "2026-11-30T09:38:19.456+09:00",
+    "officialNoticePublishedDate": "2026-11-30",
+    "probabilityAdjustmentApplied": false,
+    "newV1RevisionGenerated": false,
+    "reason": "The notice was published after V1 revision-2 generation, the pinned predict(history, fixture) implementation has no validated player-availability adjustment, and the official notice gives no return date. Record as context only."
+  },
+  "coverage": {
+    "previousFull26ClubAudit": "reports/round_1676_toto13_team_news_recheck_20261130T0059JST.json",
+    "full26ClubSweepRepeated": false,
+    "officialStartingLineups": "not published in the official sources checked at the previous 00:59 JST sweep; not re-confirmed for all 26 clubs in this single-club addendum"
+  },
+  "preservation": {
+    "existingV1OriginalUnchanged": true,
+    "existingV1Revision1Unchanged": true,
+    "existingV1Revision2Unchanged": true,
+    "existingPredictionLogsUnchanged": true,
+    "noMainWrite": true
+  }
+}

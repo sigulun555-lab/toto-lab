@@ -96,3 +96,22 @@ test('team-news, V2 freshness and product separation are explicit',()=>{
   assert.equal(manifest.productSeparation.totoGOAL3IndependentPredictionGenerated,false);
   assert.equal(manifest.productSeparation.totoGOAL3ResearchNotUsed,true);
 });
+
+test('latest official suspension recheck is linked without claiming a fresh 26-club sweep',()=>{
+  const manifest=JSON.parse(fs.readFileSync(path.join(artifactDir,'manifest.json'),'utf8'));
+  const recheck=manifest.teamNewsAudit.latestOfficialSuspensionRecheck;
+  assert.equal(recheck.checkedAt,'2026-11-30T09:27:18+09:00');
+  assert.equal(recheck.sourceUrl,'https://aboutj.jleague.jp/corporate//news/article/122');
+  assert.equal(recheck.confirmedSuspensions[0].suspensionMatches[1].toto13MatchNumber,3);
+  assert.equal(manifest.teamNewsAudit.fullClubSweepRecheckedAtRevisionGeneration,false);
+});
+
+test('revision workflow interpolates timestamps and revision filenames',()=>{
+  const workflow=fs.readFileSync(path.join(root,'.github/workflows/round-1676-toto13-v1-revision-20261130.yml'),'utf8');
+  assert.ok(workflow.includes('PREDICTION_GENERATED_AT: ${{ steps.timestamp.outputs.utc }}'));
+  assert.ok(workflow.includes('prediction_file="predictions/round_1676_ChatGPT_shared_score_v1_revision_${tag}.jsonl"'));
+  assert.ok(workflow.includes('manifest_file="reports/round_1676_toto13_v1_revision_manifest_${tag}.json"'));
+  assert.ok(workflow.includes('name: round-1676-toto13-v1-revision-2-${{ github.run_id }}'));
+  assert.equal(workflow.includes('\\${{'),false);
+  assert.equal(workflow.includes('\\${tag}'),false);
+});

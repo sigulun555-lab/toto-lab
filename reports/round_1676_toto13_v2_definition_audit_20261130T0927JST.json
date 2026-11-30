@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "checkedAt": "2026-11-30T09:27:18+09:00",
+  "existingV2Definition": {
+    "sourceTests": [
+      "tests/round-1670-toto13-market-blend.test.js",
+      "tests/round-1672-toto13-market-blend.test.js"
+    ],
+    "modelVersion": "GPT-shared-poisson-score-v2-market-blend-30-70",
+    "exactFormula": "outcomeProbabilities[c] = round8(0.3 * baseModelOutcomeProbabilities[c] + 0.7 * officialMarketVoteShare[c])",
+    "blendWeights": {
+      "poissonModel": 0.3,
+      "totoVoteShare": 0.7
+    },
+    "baseModel": "existing model.js predict(history, fixture) output",
+    "outputRequires": [
+      "baseModelOutcomeProbabilities",
+      "marketVoteShare",
+      "blendWeights",
+      "marketOfficialDisplayAt",
+      "marketRetrievedAt",
+      "source URL",
+      "model/history/alias SHAs"
+    ],
+    "priorArtifact": "predictions/round_1672_ChatGPT_shared_score_v2.jsonl"
+  },
+  "competingImplementation": {
+    "path": "scripts/claude_v2_logic.js",
+    "sha": "13b7292b8b0a4023e1b67b82afaa532e7154c070",
+    "behavior": "market-edge blend into expected goals, Dixon-Coles correction, and draw boost",
+    "importedByRound1670Or1672MarketBlendTests": false,
+    "conclusion": "Distinct alternate V2 logic; do not substitute for the tested probability-level 30/70 blend."
+  },
+  "currentMarket": {
+    "toto13Snapshot": "reports/round_1676_toto13_official_market_snapshot_20261130T0917JST.json",
+    "totoGOAL3Snapshot": "reports/round_1676_totoGOAL3_official_market_snapshot_20261130T0300JST.json",
+    "toto13PageDisplayAt": "2026-11-30T09:17:00+09:00",
+    "toto13RetrievedAt": "2026-11-30T09:27:18+09:00",
+    "toto13AgeSeconds": 618,
+    "toto13Stale": true,
+    "totoGOAL3PageDisplayAt": "2026-11-30T03:00:00+09:00",
+    "totoGOAL3RetrievedAt": "2026-11-30T09:27:18+09:00",
+    "totoGOAL3AgeSeconds": 23238,
+    "totoGOAL3Stale": true,
+    "requiredMaxAgeSeconds": 300
+  },
+  "decision": {
+    "toto13V2Generated": false,
+    "reason": "The directly opened official toto13 page displayed 09:17 JST and was retrieved at 09:27:18 JST (618 seconds old), exceeding the 300-second gate; no V2 generated.",
+    "v1OriginalAndPriorRevisionUnchanged": true,
+    "miniTotoAorBGenerated": false,
+    "miniReason": "No new Claude completion/artifact trigger was present for round 1676; no independent mini prediction was created.",
+    "totoGOAL3ForecastGenerated": false,
+    "totoGOAL3Reason": "No new Claude completion/artifact trigger was present; the official GOAL3 market page was stale at 23,238 seconds.",
+    "noMainWrite": true,
+    "noExistingPredictionLogMutation": true
+  }
+}

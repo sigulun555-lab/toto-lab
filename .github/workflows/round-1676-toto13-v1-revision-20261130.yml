@@ -47,7 +47,7 @@ jobs:
         run: echo "utc=$(date -u +'%Y-%m-%dT%H:%M:%S.%3NZ')" >> "$GITHUB_OUTPUT"
       - name: Generate revision using actual GPT predict(history, fixture)
         env:
-          PREDICTION_GENERATED_AT: \${{ steps.timestamp.outputs.utc }}
+          PREDICTION_GENERATED_AT: ${{ steps.timestamp.outputs.utc }}
         run: node scripts/repro/round-1676-toto13-v1-revision-20261130.js
       - name: Test refreshed revision and append-only invariants
         run: node --test tests/round-1676-toto13-v1-revision-20261130.test.js
@@ -59,8 +59,8 @@ jobs:
           test "$GITHUB_REPOSITORY" = "sigulun555-lab/toto-lab"
           test "$GITHUB_REF" = "refs/heads/$EXPECTED_BRANCH"
           tag="$(cat artifacts/round_1676_toto13_v1_revision_20261130/timestamp_tag.txt)"
-          prediction_file="predictions/round_1676_ChatGPT_shared_score_v1_revision_\${tag}.jsonl"
-          manifest_file="reports/round_1676_toto13_v1_revision_manifest_\${tag}.json"
+          prediction_file="predictions/round_1676_ChatGPT_shared_score_v1_revision_${tag}.jsonl"
+          manifest_file="reports/round_1676_toto13_v1_revision_manifest_${tag}.json"
           test ! -e "$prediction_file"
           test ! -e "$manifest_file"
           cp artifacts/round_1676_toto13_v1_revision_20261130/predictions.jsonl "$prediction_file"
@@ -76,7 +76,7 @@ jobs:
       - name: Upload revision provenance and predictions
         uses: actions/upload-artifact@v4
         with:
-          name: round-1676-toto13-v1-revision-2-\${{ github.run_id }}
+          name: round-1676-toto13-v1-revision-2-${{ github.run_id }}
           path: artifacts/round_1676_toto13_v1_revision_20261130/
           if-no-files-found: error
           retention-days: 14

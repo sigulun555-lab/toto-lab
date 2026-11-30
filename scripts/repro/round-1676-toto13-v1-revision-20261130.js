@@ -11,9 +11,10 @@ const gptPrior = path.join(root, 'gpt-prior');
 const schedulePath = path.join(root, 'data/schedule/round_1676.json');
 const scheduleManifestPath = path.join(root, 'reports/round_1676_schedule_manifest.json');
 const teamNewsPath = path.join(root, 'reports/round_1676_toto13_team_news_recheck_20261130T0059JST.json');
+const suspensionRecheckPath = path.join(root, 'reports/round_1676_toto13_official_suspension_recheck_20261130T0927JST.json');
 const scheduleCrosscheckPath = path.join(root, 'reports/round_1676_official_schedule_crosscheck_20261130T0059JST.json');
-const marketSnapshotPath = path.join(root, 'reports/round_1676_toto13_official_market_snapshot_20261130T0104JST.json');
-const v2AuditPath = path.join(root, 'reports/round_1676_toto13_v2_definition_audit_20261130T0117JST.json');
+const marketSnapshotPath = path.join(root, 'reports/round_1676_toto13_official_market_snapshot_20261130T0917JST.json');
+const v2AuditPath = path.join(root, 'reports/round_1676_toto13_v2_definition_audit_20261130T0927JST.json');
 const j2CrosscheckPath = path.join(root, 'reports/round_1676_official_j2_schedule_crosscheck_20261129T0704JST.json');
 const oldRowsPath = path.join(root, 'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261129071609JST.jsonl');
 const oldManifestPath = path.join(root, 'reports/round_1676_toto13_v1_revision_manifest_20261129071609JST.json');
@@ -33,10 +34,12 @@ const expected = Object.freeze({
   parserBlob: 'ef557e084cab802df7830d949bd1f52ddee5db7c',
   scheduleBlob: '10327e8e969d057e9a8c2d347a463b20dcb8c06b',
   scheduleManifestBlob: 'f3fe3f834dffea613af966dc0559642278d3716c',
-  teamNewsBlob: 'cc7a5be0f61aafb071a2160021c1d37323e98705',
+  teamNewsUpdateBlob: '33be73f2d244f868caf84057e81c309d2a55e80c',
+  teamNewsRecheckBlob: 'cc7a5be0f61aafb071a2160021c1d37323e98705',
+  suspensionRecheckBlob: '7d448b5061db7939133077b6b1d238d8666974ec',
   scheduleCrosscheckBlob: '1fc8426d7e80de58415435416278141b2926ec09',
-  marketBlob: '1e5971d48d10d172925cf6270d7c498669a48d57',
-  v2AuditBlob: 'b467a4969f71b904eb42848e576801ce22b8f788',
+  marketBlob: 'e894f10e183c4d8d11bc431ecc663f6829774527',
+  v2AuditBlob: 'db94cd3b373536d397dd52a44fa8eabc67397788',
   oldRowsBlob: '875445fb9611963df39800e1382896d606b3885b',
   oldManifestBlob: '35c9a79bdc3d70699cbf1ee7d9f51da36ab55e20',
   originalRowsBlob: 'a5839ef08ced555f9629b4f88db7b1292343f221',
@@ -57,7 +60,9 @@ assert.equal(hashObject(gptCurrent, 'scripts/auto_pipeline.js'), expected.parser
 assert.equal(hashObject(gptPrior, 'scripts/auto_pipeline.js'), expected.parserBlob, 'prior history parser blob');
 assert.equal(hashObject(root, 'data/schedule/round_1676.json'), expected.scheduleBlob, 'official schedule JSON blob');
 assert.equal(hashObject(root, 'reports/round_1676_schedule_manifest.json'), expected.scheduleManifestBlob, 'official schedule manifest blob');
-assert.equal(hashObject(root, 'reports/round_1676_toto13_team_news_update_20261129T0109JST.json'), expected.teamNewsBlob, 'official suspension addendum blob');
+assert.equal(hashObject(root, 'reports/round_1676_toto13_team_news_update_20261129T0109JST.json'), expected.teamNewsUpdateBlob, 'official suspension addendum blob');
+assert.equal(hashObject(root, teamNewsPath), expected.teamNewsRecheckBlob, 'full 26-club team-news recheck blob');
+assert.equal(hashObject(root, suspensionRecheckPath), expected.suspensionRecheckBlob, 'latest official suspension recheck blob');
 assert.equal(hashObject(root, oldRowsPath), expected.oldRowsBlob, 'previous V1 revision rows must remain byte-identical');
 assert.equal(hashObject(root, oldManifestPath), expected.oldManifestBlob, 'previous V1 revision manifest must remain byte-identical');
 assert.equal(hashObject(root, originalRowsPath), expected.originalRowsBlob, 'original V1 rows must remain byte-identical');
@@ -69,6 +74,7 @@ assert.equal(hashObject(root, v2AuditPath), expected.v2AuditBlob, 'V2 definition
 const schedule = JSON.parse(fs.readFileSync(schedulePath, 'utf8'));
 const scheduleManifest = JSON.parse(fs.readFileSync(scheduleManifestPath, 'utf8'));
 const teamNews = JSON.parse(fs.readFileSync(teamNewsPath, 'utf8'));
+const suspensionRecheck = JSON.parse(fs.readFileSync(suspensionRecheckPath, 'utf8'));
 const j2Crosscheck = JSON.parse(fs.readFileSync(j2CrosscheckPath, 'utf8'));
 const scheduleCrosscheck = JSON.parse(fs.readFileSync(scheduleCrosscheckPath, 'utf8'));
 const marketSnapshot = JSON.parse(fs.readFileSync(marketSnapshotPath, 'utf8'));
@@ -142,6 +148,10 @@ assert.equal(teamNews.predictionHandling.injuryOrSuspensionProbabilityAdjustment
 assert.equal(teamNews.predictionHandling.toto13V2Generated, false);
 assert.equal(teamNews.predictionHandling.miniTotoAorBGenerated, false);
 assert.equal(teamNews.predictionHandling.newGOAL3ForecastGenerated, false);
+assert.equal(suspensionRecheck.round, 1676);
+assert.equal(suspensionRecheck.source.url, 'https://aboutj.jleague.jp/corporate//news/article/122');
+assert.equal(suspensionRecheck.confirmedSuspensions[0].suspensionMatches[1].toto13MatchNumber, 3);
+assert.equal(suspensionRecheck.officialStartingLineupsPublished, false);
 assert.equal(j2Crosscheck.round, 1676);
 assert.deepEqual(j2Crosscheck.crossCheckedToto13MatchNumbers, [10,11,12,13]);
 assert.equal(j2Crosscheck.fixtures.length, 4);
@@ -321,8 +331,19 @@ const manifest = {
   },
   teamNewsAudit:{
     path:'reports/round_1676_toto13_team_news_recheck_20261130T0059JST.json',
-    blobSha:expected.teamNewsBlob,
+    blobSha:expected.teamNewsRecheckBlob,
     checkedAt:teamNews.checkedAt,
+    fullClubSweepAt:teamNews.checkedAt,
+    fullClubSweepRecheckedAtRevisionGeneration:false,
+    latestOfficialSuspensionRecheck:{
+      path:'reports/round_1676_toto13_official_suspension_recheck_20261130T0927JST.json',
+      blobSha:expected.suspensionRecheckBlob,
+      checkedAt:suspensionRecheck.checkedAt,
+      sourceUrl:suspensionRecheck.source.url,
+      publishedDate:suspensionRecheck.source.publishedDate,
+      confirmedSuspensions:suspensionRecheck.confirmedSuspensions,
+      scope:suspensionRecheck.recheckScope
+    },
     officialCardDisplayedAt:teamNews.officialCard.displayedAt,
     clubSearchCount:teamNews.clubSearchCoverage.length,
     all26ClubQueriesIssued:teamNews.clubSearchCoverage.length===26 && teamNews.clubSearchCoverage.every(x=>x.queryIssued===true),
@@ -334,7 +355,7 @@ const manifest = {
     limitations:teamNews.limitations
   },
   marketSnapshot:{
-    path:'reports/round_1676_toto13_official_market_snapshot_20261130T0104JST.json',
+    path:'reports/round_1676_toto13_official_market_snapshot_20261130T0917JST.json',
     blobSha:expected.marketBlob,
     officialDisplayAt:marketSnapshot.officialDisplayAt,
     retrievedAt:marketSnapshot.retrievedAt,
@@ -348,7 +369,7 @@ const manifest = {
     reason:marketSnapshot.reason
   },
   v2DefinitionAudit:{
-    path:'reports/round_1676_toto13_v2_definition_audit_20261130T0117JST.json',
+    path:'reports/round_1676_toto13_v2_definition_audit_20261130T0927JST.json',
     blobSha:expected.v2AuditBlob,
     modelVersion:v2Audit.existingV2Definition.modelVersion,
     exactFormula:v2Audit.existingV2Definition.exactFormula,
@@ -375,21 +396,14 @@ const manifest = {
     const row=rows.find(x=>x.matchNumber===f.matchNumber);
     return {matchNumber:f.matchNumber,homeTeam:f.homeTeam,awayTeam:f.awayTeam,homePriorMatches:row.historyHomeMatches,awayPriorMatches:row.historyAwayMatches,historyCutoffExclusive:f.date};
   }),
-  productSeparation:{
-    toto13MatchNumbers:Array.from({length:13},(_,i)=>i+1),
-    miniTotoAIndependentPredictionGenerated:false,
-    miniTotoBIndependentPredictionGenerated:false,
-    totoGOAL3IndependentPredictionGenerated:false,
-    totoGOAL3ResearchNotUsed:true
-  },
   limitations:[
     'history.json is a community mirror snapshot, not an official J.League publication-time feed.',
     'All 567 current history rows share one fetchedAt timestamp; first-known historical availability is not proven.',
     'The alias map is current at 2026-10-22; its historical as-of mapping is not proven for all earlier targets.',
-    'The 26-club search issued queries for all teams but did not verify availability for all 26; absence of a notice is not evidence of availability.',
+    'The full 26-club search was last issued at 2026-11-30 00:59 JST; only the official J.League suspension notice was reopened at 09:27 JST, so no fresh 26-club availability sweep is claimed.',
     'Official starting lineups were not published in the sources checked at 2026-11-30 00:59 JST.',
     'The confirmed Arai Yuta suspension and Kyoto injury notices are recorded but are not included in the baseline model.',
-    'No V2 was generated because the official vote-status timestamp exceeded the 300-second freshness gate; the official page could not be freshly retrieved in this run.',
+    'No V2 was generated because the official toto13 page displayed 09:17 JST and was retrieved at 09:27 JST, exceeding the 300-second freshness gate.',
     'Mini toto A/B and totoGOAL3 predictions were not generated; this file is toto13 only.',
     'GOAL3 research artifacts and k=6/k=10 research results were not used in this prediction.'
   ]

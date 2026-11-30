@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "partial_official_suspension_recheck",
+  "checkedAt": "2026-11-30T09:27:18+09:00",
+  "retrievedAt": "2026-11-30T09:27:18+09:00",
+  "source": {
+    "name": "J.LEAGUE official corporate news — disciplinary suspension notice",
+    "url": "https://aboutj.jleague.jp/corporate//news/article/122",
+    "publishedDate": "2026-11-26"
+  },
+  "recheckScope": "Only the official suspension notice was reopened at this retrieval time. This is not a new 26-club availability sweep; the previous full 26-club query audit remains reports/round_1676_toto13_team_news_recheck_20261130T0059JST.json (checked 00:59 JST).",
+  "confirmedSuspensions": [
+    {
+      "player": "新井 悠太",
+      "team": "東京ヴェルディ",
+      "competition": "2026/27 明治安田J1リーグ",
+      "suspensionMatches": [
+        {
+          "date": "2026-11-29",
+          "fixture": "FC町田ゼルビア vs 東京ヴェルディ"
+        },
+        {
+          "date": "2026-12-05",
+          "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+          "toto13MatchNumber": 3
+        }
+      ],
+      "status": "confirmed_by_official_J_LEAGUE_notice"
+    }
+  ],
+  "officialStartingLineupsPublished": false,
+  "predictionHandling": {
+    "probabilityAdjustmentApplied": false,
+    "reason": "The pinned shared-score V1 model has no validated availability adjustment; the suspension is recorded as context only."
+  }
+}

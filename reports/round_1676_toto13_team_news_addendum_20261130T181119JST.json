@@ -37,7 +37,8 @@
     "officialNoticePublishedDate": "2026-11-30",
     "probabilityAdjustmentApplied": false,
     "newV1RevisionGenerated": false,
-    "reason": "The notice was published after V1 revision-2 generation, the pinned predict(history, fixture) implementation has no validated player-availability adjustment, and the official notice gives no return date. Record as context only."
+    "reason": "The official club page shows publication date 2026-11-30 but no publication time. Its timing relative to V1 revision-2 generation at 09:38:19.456 JST therefore cannot be established from the official source. The pinned predict(history, fixture) implementation has no validated player-availability adjustment, and the official notice gives no return date; record as context only.",
+    "relativePublicationOrderToV1": "unknown: official publication time not shown"
   },
   "coverage": {
     "previousFull26ClubAudit": "reports/round_1676_toto13_team_news_recheck_20261130T0059JST.json",

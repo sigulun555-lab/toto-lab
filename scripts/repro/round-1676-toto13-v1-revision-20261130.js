@@ -36,7 +36,7 @@ const expected = Object.freeze({
   scheduleManifestBlob: 'f3fe3f834dffea613af966dc0559642278d3716c',
   teamNewsUpdateBlob: '33be73f2d244f868caf84057e81c309d2a55e80c',
   teamNewsRecheckBlob: 'cc7a5be0f61aafb071a2160021c1d37323e98705',
-  suspensionRecheckBlob: '7d448b5061db7939133077b6b1d238d8666974ec',
+  suspensionRecheckBlob: 'e9869fe89bd5afaae0163038b0e53fd52ea3048d',
   scheduleCrosscheckBlob: '1fc8426d7e80de58415435416278141b2926ec09',
   marketBlob: 'e894f10e183c4d8d11bc431ecc663f6829774527',
   v2AuditBlob: 'db94cd3b373536d397dd52a44fa8eabc67397788',

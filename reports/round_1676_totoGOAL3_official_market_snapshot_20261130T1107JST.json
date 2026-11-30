@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "marketType": "totoGOAL3",
+  "source": "スポーツくじ公式・第1676回 totoGOAL3 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "officialDisplayAt": "2026-11-30T11:07:00+09:00",
+  "retrievedAt": "2026-11-30T11:07:28+09:00",
+  "refreshNotice": "5分毎",
+  "displayAgeSeconds": 28,
+  "stale": false,
+  "stalenessGateSeconds": 300,
+  "totalVotes": 15793,
+  "goalCategories": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "fixtures": [
+    1,
+    4,
+    5
+  ],
+  "teamSideCount": 6,
+  "teams": [
+    {
+      "teamSideNumber": 1,
+      "toto13MatchNumber": 1,
+      "team": "千葉",
+      "voteCounts": {
+        "0": 5311,
+        "1": 5981,
+        "2": 2732,
+        "3+": 1769
+      },
+      "percentages": {
+        "0": 33.63,
+        "1": 37.87,
+        "2": 17.3,
+        "3+": 11.2
+      },
+      "totalVotes": 15793
+    },
+    {
+      "teamSideNumber": 2,
+      "toto13MatchNumber": 1,
+      "team": "鹿島",
+      "voteCounts": {
+        "0": 2076,
+        "1": 3709,
+        "2": 5652,
+        "3+": 4356
+      },
+      "percentages": {
+        "0": 13.14,
+        "1": 23.49,
+        "2": 35.79,
+        "3+": 27.58
+      },
+      "totalVotes": 15793
+    },
+    {
+      "teamSideNumber": 3,
+      "toto13MatchNumber": 4,
+      "team": "Ｃ大阪",
+      "voteCounts": {
+        "0": 2855,
+        "1": 5218,
+        "2": 4812,
+        "3+": 2908
+      },
+      "percentages": {
+        "0": 18.08,
+        "1": 33.04,
+        "2": 30.47,
+        "3+": 18.41
+      },
+      "totalVotes": 15793
+    },
+    {
+      "teamSideNumber": 4,
+      "toto13MatchNumber": 4,
+      "team": "水戸",
+      "voteCounts": {
+        "0": 4310,
+        "1": 6206,
+        "2": 3320,
+        "3+": 1957
+      },
+      "percentages": {
+        "0": 27.29,
+        "1": 39.3,
+        "2": 21.02,
+        "3+": 12.39
+      },
+      "totalVotes": 15793
+    },
+    {
+      "teamSideNumber": 5,
+      "toto13MatchNumber": 5,
+      "team": "長崎",
+      "voteCounts": {
+        "0": 3737,
+        "1": 5728,
+        "2": 3738,
+        "3+": 2590
+      },
+      "percentages": {
+        "0": 23.66,
+        "1": 36.27,
+        "2": 23.67,
+        "3+": 16.4
+      },
+      "totalVotes": 15793
+    },
+    {
+      "teamSideNumber": 6,
+      "toto13MatchNumber": 5,
+      "team": "清水",
+      "voteCounts": {
+        "0": 4350,
+        "1": 5737,
+        "2": 3616,
+        "3+": 2090
+      },
+      "percentages": {
+        "0": 27.54,
+        "1": 36.33,
+        "2": 22.9,
+        "3+": 13.23
+      },
+      "totalVotes": 15793
+    }
+  ],
+  "countConsistency": {
+    "allSixTeamSideTotalsEqualPageSummary": true
+  },
+  "useForForecast": false,
+  "reason": "Fresh official observation only. The current repository evidence does not establish a GOAL3 V2 implementation; do not borrow the toto13 30/70 formula or infer a forecast from this market snapshot."
+}

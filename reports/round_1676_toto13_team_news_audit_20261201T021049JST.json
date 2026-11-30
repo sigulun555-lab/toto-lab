@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "auditType": "team-news-and-suspension-source-audit",
+  "retrievedAt": "2026-12-01T02:10:49+09:00",
+  "fixturesCovered": 13,
+  "clubsCovered": 26,
+  "searchMethod": "13 targeted pair queries for official club/J.League injury, suspension, availability and lineup notices; opened the official J.League Mito injury notice and Kyoto Sanga injury notice; checked the official J.League suspension list published 2026-11-30.",
+  "officialRecords": [
+    {
+      "team": "東京ヴェルディ",
+      "player": "新井 悠太",
+      "status": "出場停止",
+      "publishedAt": "2026-11-30",
+      "details": "J1(b) two-match suspension; the official list explicitly includes the 2026-12-05 J1 round 18 match Tokyo Verdy vs Kyoto Sanga F.C.",
+      "sourceUrl": "https://www.jleague.jp/corporate/news/article/123",
+      "matchNumbers": [
+        3
+      ],
+      "matchdayAvailability": "出場停止確定"
+    },
+    {
+      "team": "ブラウブリッツ秋田",
+      "player": "長井 一真",
+      "status": "出場停止",
+      "publishedAt": "2026-11-30",
+      "details": "J2(a) one-match suspension; the official list assigns the 2026-12-05 J2 round 21 day 1 match.",
+      "sourceUrl": "https://www.jleague.jp/corporate/news/article/123",
+      "matchNumbers": [
+        11
+      ],
+      "matchdayAvailability": "出場停止確定"
+    },
+    {
+      "team": "水戸ホーリーホック",
+      "player": "松原 修平",
+      "status": "負傷",
+      "publishedAt": "2026-11-21T17:30:00+09:00",
+      "details": "Right Achilles tendon rupture after training injury on 2026-11-20. The notice gives no return timeline and does not explicitly state round-1676 availability.",
+      "sourceUrl": "https://www.jleague.jp/news/article/35409/",
+      "matchNumbers": [
+        4
+      ],
+      "matchdayAvailability": "確認した範囲で未確認（長期離脱の可能性は高いが、試合日可否を断定しない）"
+    },
+    {
+      "team": "京都サンガF.C.",
+      "players": [
+        {
+          "name": "加藤 蓮",
+          "diagnosis": "右膝前十字靭帯・内側側副靱帯・外側半月板損傷",
+          "returnWindow": "6〜8か月"
+        },
+        {
+          "name": "エンリケ・トレヴィザン",
+          "diagnosis": "右脛骨疲労骨折",
+          "returnWindow": "3か月"
+        },
+        {
+          "name": "ファンティーニ燦",
+          "diagnosis": "右膝内側半月板損傷",
+          "returnWindow": "3〜4か月"
+        }
+      ],
+      "status": "負傷・手術報告",
+      "publishedAt": "2026-11-17",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "matchNumbers": [
+        3
+      ],
+      "matchdayAvailability": "発表された全治期間から第1676回出場は見込み薄。ただし公式先発・当日登録は未確認"
+    }
+  ],
+  "clubsWithoutNewOfficialRecordInRetrievedResults": [
+    "ジェフユナイテッド千葉",
+    "鹿島アントラーズ",
+    "浦和レッズ",
+    "名古屋グランパス",
+    "セレッソ大阪",
+    "Ｖ・ファーレン長崎",
+    "清水エスパルス",
+    "サンフレッチェ広島",
+    "ヴィッセル神戸",
+    "ガンバ大阪",
+    "横浜Ｆ・マリノス",
+    "柏レイソル",
+    "アビスパ福岡",
+    "ＦＣ町田ゼルビア",
+    "ファジアーノ岡山",
+    "北海道コンサドーレ札幌",
+    "アルビレックス新潟",
+    "藤枝ＭＹＦＣ",
+    "徳島ヴォルティス",
+    "ジュビロ磐田",
+    "ベガルタ仙台",
+    "湘南ベルマーレ"
+  ],
+  "lineupStatus": "公式先発は未公表。予想先発も今回の取得範囲では確定できず。",
+  "coverageLimitations": [
+    "26クラブを13の対戦カード単位で検索したが、各クラブの全ニュースアーカイブを網羅した証明ではない。",
+    "検索結果に新しい公式記録がないことは、全選手の出場可能を意味しない。",
+    "負傷情報の公開時刻・復帰見込みがない場合は、試合日欠場を推定しない。"
+  ],
+  "predictionHandling": {
+    "v1Changed": false,
+    "v2Generated": false,
+    "manualAdjustmentApplied": false
+  },
+  "notes": [
+    "This is a source audit only; it does not alter the existing toto13 V1 or create a revision."
+  ]
+}

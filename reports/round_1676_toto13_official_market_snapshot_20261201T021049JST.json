@@ -6,7 +6,7 @@
   "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
   "officialDisplayAt": "2026-12-01T02:01:00+09:00",
   "retrievedAt": "2026-12-01T02:10:49+09:00",
-  "displayAgeSeconds": 529,
+  "displayAgeSeconds": 589,
   "freshnessGateSeconds": 300,
   "stale": true,
   "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
@@ -349,7 +349,7 @@
     "eachMatchTotalEquals107045": true,
     "allPercentagesSumTo100": true
   },
-  "freshnessDecision": "Official display timestamp is 02:01 JST; retrieved at 02:10:49 JST (529 seconds old), exceeding the 300-second gate. Observation-only; not eligible for V2.",
+  "freshnessDecision": "Official display timestamp is 02:01 JST; retrieved at 02:10:49 JST (589 seconds old), exceeding the 300-second gate. Observation-only; not eligible for V2.",
   "predictionHandling": {
     "existingV1AndRevisionsPreserved": true,
     "newV2Generated": false,

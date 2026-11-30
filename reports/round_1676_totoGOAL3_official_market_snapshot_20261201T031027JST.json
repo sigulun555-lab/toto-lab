@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "sourceType": "official_toto_goal3_vote_status",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T03:01:00+09:00",
+  "retrievedAt": "2026-12-01T03:10:27+09:00",
+  "ageSeconds": 567,
+  "pageRefreshNote": "Official page says it refreshes every five minutes.",
+  "deadlineAt": "2026-12-05T12:50:00+09:00",
+  "freshnessGate": {
+    "maxAgeSeconds": 300,
+    "stale": true,
+    "eligibleForV2": false,
+    "reason": "Displayed timestamp is 567 seconds older than retrieval; exceeds the 300-second gate."
+  },
+  "voteStatusUpdatedAt": null,
+  "categories": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "summary": {
+    "fixtureCount": 3,
+    "teamSideCount": 6,
+    "toto13MatchNumbers": [
+      1,
+      4,
+      5
+    ],
+    "votesPerTeamSide": 21917,
+    "salesYen": 2178400,
+    "ticketCount": 4927,
+    "percentageRowsReconcileTo100": true
+  },
+  "rows": [
+    {
+      "goal3MatchNumber": 1,
+      "toto13MatchNumber": 1,
+      "team": "ジェフユナイテッド千葉",
+      "opponent": "鹿島アントラーズ",
+      "isHome": true,
+      "votes": {
+        "0": 7216,
+        "1": 8681,
+        "2": 3713,
+        "3+": 2307
+      },
+      "voteSharePct": {
+        "0": 32.92,
+        "1": 39.61,
+        "2": 16.94,
+        "3+": 10.53
+      }
+    },
+    {
+      "goal3MatchNumber": 2,
+      "toto13MatchNumber": 1,
+      "team": "鹿島アントラーズ",
+      "opponent": "ジェフユナイテッド千葉",
+      "isHome": false,
+      "votes": {
+        "0": 2787,
+        "1": 5236,
+        "2": 7778,
+        "3+": 6116
+      },
+      "voteSharePct": {
+        "0": 12.72,
+        "1": 23.89,
+        "2": 35.49,
+        "3+": 27.9
+      }
+    },
+    {
+      "goal3MatchNumber": 3,
+      "toto13MatchNumber": 4,
+      "team": "セレッソ大阪",
+      "opponent": "水戸ホーリーホック",
+      "isHome": true,
+      "votes": {
+        "0": 4001,
+        "1": 7309,
+        "2": 6735,
+        "3+": 3872
+      },
+      "voteSharePct": {
+        "0": 18.25,
+        "1": 33.35,
+        "2": 30.73,
+        "3+": 17.67
+      }
+    },
+    {
+      "goal3MatchNumber": 4,
+      "toto13MatchNumber": 4,
+      "team": "水戸ホーリーホック",
+      "opponent": "セレッソ大阪",
+      "isHome": false,
+      "votes": {
+        "0": 6064,
+        "1": 8733,
+        "2": 4581,
+        "3+": 2539
+      },
+      "voteSharePct": {
+        "0": 27.67,
+        "1": 39.85,
+        "2": 20.9,
+        "3+": 11.58
+      }
+    },
+    {
+      "goal3MatchNumber": 5,
+      "toto13MatchNumber": 5,
+      "team": "Ｖ・ファーレン長崎",
+      "opponent": "清水エスパルス",
+      "isHome": true,
+      "votes": {
+        "0": 5581,
+        "1": 7842,
+        "2": 5215,
+        "3+": 3279
+      },
+      "voteSharePct": {
+        "0": 25.46,
+        "1": 35.78,
+        "2": 23.8,
+        "3+": 14.96
+      }
+    },
+    {
+      "goal3MatchNumber": 6,
+      "toto13MatchNumber": 5,
+      "team": "清水エスパルス",
+      "opponent": "Ｖ・ファーレン長崎",
+      "isHome": false,
+      "votes": {
+        "0": 5962,
+        "1": 8248,
+        "2": 4946,
+        "3+": 2761
+      },
+      "voteSharePct": {
+        "0": 27.2,
+        "1": 37.63,
+        "2": 22.57,
+        "3+": 12.6
+      }
+    }
+  ],
+  "predictionHandling": {
+    "forecastGenerated": false,
+    "v2Generated": false,
+    "marketBlendApplied": false,
+    "observationOnly": true
+  },
+  "limitations": [
+    "This is official market data, not a model forecast.",
+    "The displayed timestamp is older than the 300-second freshness gate.",
+    "No new Claude completion/artifact trigger was present; this report does not create an independent GOAL3 forecast."
+  ]
+}

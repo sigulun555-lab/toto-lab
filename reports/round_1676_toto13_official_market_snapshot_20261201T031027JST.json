@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "sourceType": "official_toto_vote_status",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T03:01:00+09:00",
+  "retrievedAt": "2026-12-01T03:10:27+09:00",
+  "ageSeconds": 567,
+  "pageRefreshNote": "Official page says it refreshes every five minutes.",
+  "deadlineAt": "2026-12-05T12:50:00+09:00",
+  "freshnessGate": {
+    "maxAgeSeconds": 300,
+    "stale": true,
+    "eligibleForV2": false,
+    "reason": "Displayed timestamp is 567 seconds older than retrieval; exceeds the 300-second gate."
+  },
+  "voteStatusUpdatedAt": null,
+  "summary": {
+    "matchCount": 13,
+    "votesPerMatch": 107835,
+    "salesYen": 10783500,
+    "ticketCount": 18637,
+    "percentageRowsReconcileTo100": true
+  },
+  "columns": {
+    "home": "1",
+    "draw": "X",
+    "away": "2"
+  },
+  "rows": [
+    {
+      "matchNumber": 1,
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "votes": {
+        "1": 15339,
+        "2": 76610,
+        "X": 15886
+      },
+      "voteSharePct": {
+        "1": 14.23,
+        "2": 71.04,
+        "X": 14.73
+      }
+    },
+    {
+      "matchNumber": 2,
+      "home": "浦和レッズ",
+      "away": "名古屋グランパス",
+      "votes": {
+        "1": 55994,
+        "2": 24987,
+        "X": 26854
+      },
+      "voteSharePct": {
+        "1": 51.93,
+        "2": 23.17,
+        "X": 24.9
+      }
+    },
+    {
+      "matchNumber": 3,
+      "home": "東京ヴェルディ",
+      "away": "京都サンガF.C.",
+      "votes": {
+        "1": 20532,
+        "2": 64422,
+        "X": 22881
+      },
+      "voteSharePct": {
+        "1": 19.04,
+        "2": 59.74,
+        "X": 21.22
+      }
+    },
+    {
+      "matchNumber": 4,
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "votes": {
+        "1": 60302,
+        "2": 23476,
+        "X": 24057
+      },
+      "voteSharePct": {
+        "1": 55.92,
+        "2": 21.77,
+        "X": 22.31
+      }
+    },
+    {
+      "matchNumber": 5,
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "votes": {
+        "1": 33210,
+        "2": 44650,
+        "X": 29975
+      },
+      "voteSharePct": {
+        "1": 30.8,
+        "2": 41.4,
+        "X": 27.8
+      }
+    },
+    {
+      "matchNumber": 6,
+      "home": "サンフレッチェ広島",
+      "away": "ヴィッセル神戸",
+      "votes": {
+        "1": 48575,
+        "2": 31499,
+        "X": 27761
+      },
+      "voteSharePct": {
+        "1": 45.05,
+        "2": 29.21,
+        "X": 25.74
+      }
+    },
+    {
+      "matchNumber": 7,
+      "home": "ガンバ大阪",
+      "away": "横浜Ｆ・マリノス",
+      "votes": {
+        "1": 23668,
+        "2": 62626,
+        "X": 21541
+      },
+      "voteSharePct": {
+        "1": 21.95,
+        "2": 58.07,
+        "X": 19.98
+      }
+    },
+    {
+      "matchNumber": 8,
+      "home": "柏レイソル",
+      "away": "アビスパ福岡",
+      "votes": {
+        "1": 86538,
+        "2": 10471,
+        "X": 10826
+      },
+      "voteSharePct": {
+        "1": 80.25,
+        "2": 9.71,
+        "X": 10.04
+      }
+    },
+    {
+      "matchNumber": 9,
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ファジアーノ岡山",
+      "votes": {
+        "1": 73150,
+        "2": 13797,
+        "X": 20888
+      },
+      "voteSharePct": {
+        "1": 67.84,
+        "2": 12.79,
+        "X": 19.37
+      }
+    },
+    {
+      "matchNumber": 10,
+      "home": "北海道コンサドーレ札幌",
+      "away": "アルビレックス新潟",
+      "votes": {
+        "1": 29194,
+        "2": 55130,
+        "X": 23511
+      },
+      "voteSharePct": {
+        "1": 27.07,
+        "2": 51.13,
+        "X": 21.8
+      }
+    },
+    {
+      "matchNumber": 11,
+      "home": "藤枝ＭＹＦＣ",
+      "away": "ブラウブリッツ秋田",
+      "votes": {
+        "1": 34561,
+        "2": 40140,
+        "X": 33134
+      },
+      "voteSharePct": {
+        "1": 32.05,
+        "2": 37.22,
+        "X": 30.73
+      }
+    },
+    {
+      "matchNumber": 12,
+      "home": "徳島ヴォルティス",
+      "away": "ジュビロ磐田",
+      "votes": {
+        "1": 24537,
+        "2": 60927,
+        "X": 22371
+      },
+      "voteSharePct": {
+        "1": 22.75,
+        "2": 56.5,
+        "X": 20.75
+      }
+    },
+    {
+      "matchNumber": 13,
+      "home": "ベガルタ仙台",
+      "away": "湘南ベルマーレ",
+      "votes": {
+        "1": 70149,
+        "2": 18333,
+        "X": 19353
+      },
+      "voteSharePct": {
+        "1": 65.05,
+        "2": 17,
+        "X": 17.95
+      }
+    }
+  ],
+  "predictionHandling": {
+    "v1Changed": false,
+    "v2Generated": false,
+    "marketBlendApplied": false,
+    "observationOnly": true
+  },
+  "limitations": [
+    "The page exposes its display timestamp, not a separate underlying vote-status update timestamp.",
+    "This observation is stale for the 300-second V2 gate and must not be used to create V2."
+  ]
+}

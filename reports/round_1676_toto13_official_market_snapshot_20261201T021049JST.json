@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "source": "スポーツくじ公式 投票状況ページ（直接取得）",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "officialDisplayAt": "2026-12-01T02:01:00+09:00",
+  "retrievedAt": "2026-12-01T02:10:49+09:00",
+  "displayAgeSeconds": 589,
+  "freshnessGateSeconds": 300,
+  "stale": true,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "voteStatusUpdatedAt": null,
+  "voteDataFreshnessVerified": false,
+  "useForV2": false,
+  "outcomeOrder": [
+    "1",
+    "0",
+    "2"
+  ],
+  "outcomeLabels": {
+    "0": "その他（引分）",
+    "1": "ホーム90分勝ち",
+    "2": "ホーム90分負け"
+  },
+  "pageSummary": {
+    "totalVotesPerMatch": 107045,
+    "amountYen": 10704500,
+    "ticketCount": 18528,
+    "multiVotes": 84068,
+    "singleVotes": 22977
+  },
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "kickoff": "13:00",
+      "homeTeam": "ジェフユナイテッド千葉",
+      "awayTeam": "鹿島アントラーズ",
+      "voteCounts": {
+        "home": 15305,
+        "draw": 15798,
+        "away": 75942
+      },
+      "displayedVoteSharePercent": {
+        "home": 14.3,
+        "draw": 14.76,
+        "away": 70.94
+      },
+      "marketVoteShare": {
+        "0": 0.14758279228361904,
+        "1": 0.1429772525573357,
+        "2": 0.7094399551590452
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "homeTeam": "浦和レッズ",
+      "awayTeam": "名古屋グランパス",
+      "voteCounts": {
+        "home": 55551,
+        "draw": 26595,
+        "away": 24899
+      },
+      "displayedVoteSharePercent": {
+        "home": 51.9,
+        "draw": 24.84,
+        "away": 23.26
+      },
+      "marketVoteShare": {
+        "0": 0.24844691484889533,
+        "1": 0.5189499743098697,
+        "2": 0.232603110841235
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "homeTeam": "東京ヴェルディ",
+      "awayTeam": "京都サンガF.C.",
+      "voteCounts": {
+        "home": 20490,
+        "draw": 22725,
+        "away": 63830
+      },
+      "displayedVoteSharePercent": {
+        "home": 19.14,
+        "draw": 21.23,
+        "away": 59.63
+      },
+      "marketVoteShare": {
+        "0": 0.21229389509084964,
+        "1": 0.19141482554066047,
+        "2": 0.5962912793684899
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 4,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "homeTeam": "セレッソ大阪",
+      "awayTeam": "水戸ホーリーホック",
+      "voteCounts": {
+        "home": 59764,
+        "draw": 23895,
+        "away": 23386
+      },
+      "displayedVoteSharePercent": {
+        "home": 55.83,
+        "draw": 22.32,
+        "away": 21.85
+      },
+      "marketVoteShare": {
+        "0": 0.22322387780839834,
+        "1": 0.5583072539586156,
+        "2": 0.21846886823298614
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 5,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "homeTeam": "Ｖ・ファーレン長崎",
+      "awayTeam": "清水エスパルス",
+      "voteCounts": {
+        "home": 32954,
+        "draw": 29818,
+        "away": 44273
+      },
+      "displayedVoteSharePercent": {
+        "home": 30.78,
+        "draw": 27.86,
+        "away": 41.36
+      },
+      "marketVoteShare": {
+        "0": 0.2785557475827923,
+        "1": 0.307851838012051,
+        "2": 0.4135924144051567
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 6,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "homeTeam": "サンフレッチェ広島",
+      "awayTeam": "ヴィッセル神戸",
+      "voteCounts": {
+        "home": 48256,
+        "draw": 27527,
+        "away": 31262
+      },
+      "displayedVoteSharePercent": {
+        "home": 45.08,
+        "draw": 25.72,
+        "away": 29.2
+      },
+      "marketVoteShare": {
+        "0": 0.25715353356065207,
+        "1": 0.450801064972675,
+        "2": 0.2920454014666729
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 7,
+      "date": "2026-12-06",
+      "kickoff": "15:00",
+      "homeTeam": "ガンバ大阪",
+      "awayTeam": "横浜Ｆ・マリノス",
+      "voteCounts": {
+        "home": 23430,
+        "draw": 21419,
+        "away": 62196
+      },
+      "displayedVoteSharePercent": {
+        "home": 21.89,
+        "draw": 20.01,
+        "away": 58.1
+      },
+      "marketVoteShare": {
+        "0": 0.20009341865570554,
+        "1": 0.2188799103180905,
+        "2": 0.581026671026204
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 8,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "homeTeam": "柏レイソル",
+      "awayTeam": "アビスパ福岡",
+      "voteCounts": {
+        "home": 85783,
+        "draw": 10805,
+        "away": 10457
+      },
+      "displayedVoteSharePercent": {
+        "home": 80.14,
+        "draw": 10.09,
+        "away": 9.77
+      },
+      "marketVoteShare": {
+        "0": 0.10093885748984072,
+        "1": 0.8013732542388715,
+        "2": 0.09768788827128777
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 9,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "homeTeam": "ＦＣ町田ゼルビア",
+      "awayTeam": "ファジアーノ岡山",
+      "voteCounts": {
+        "home": 72624,
+        "draw": 20711,
+        "away": 13710
+      },
+      "displayedVoteSharePercent": {
+        "home": 67.84,
+        "draw": 19.35,
+        "away": 12.81
+      },
+      "marketVoteShare": {
+        "0": 0.193479377831753,
+        "1": 0.6784436451959456,
+        "2": 0.12807697697230136
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 10,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "homeTeam": "北海道コンサドーレ札幌",
+      "awayTeam": "アルビレックス新潟",
+      "voteCounts": {
+        "home": 28968,
+        "draw": 23414,
+        "away": 54663
+      },
+      "displayedVoteSharePercent": {
+        "home": 27.06,
+        "draw": 21.87,
+        "away": 51.07
+      },
+      "marketVoteShare": {
+        "0": 0.21873044046896165,
+        "1": 0.27061516184782103,
+        "2": 0.5106543976832173
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 11,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "homeTeam": "藤枝ＭＹＦＣ",
+      "awayTeam": "ブラウブリッツ秋田",
+      "voteCounts": {
+        "home": 34241,
+        "draw": 32866,
+        "away": 39938
+      },
+      "displayedVoteSharePercent": {
+        "home": 31.99,
+        "draw": 30.7,
+        "away": 37.31
+      },
+      "marketVoteShare": {
+        "0": 0.3070297538418422,
+        "1": 0.31987481900135456,
+        "2": 0.3730954271568032
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 12,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "homeTeam": "徳島ヴォルティス",
+      "awayTeam": "ジュビロ磐田",
+      "voteCounts": {
+        "home": 24452,
+        "draw": 22146,
+        "away": 60447
+      },
+      "displayedVoteSharePercent": {
+        "home": 22.84,
+        "draw": 20.69,
+        "away": 56.47
+      },
+      "marketVoteShare": {
+        "0": 0.20688495492549863,
+        "1": 0.22842729693119715,
+        "2": 0.5646877481433042
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 13,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "homeTeam": "ベガルタ仙台",
+      "awayTeam": "湘南ベルマーレ",
+      "voteCounts": {
+        "home": 69480,
+        "draw": 19302,
+        "away": 18263
+      },
+      "displayedVoteSharePercent": {
+        "home": 64.91,
+        "draw": 18.03,
+        "away": 17.06
+      },
+      "marketVoteShare": {
+        "0": 0.1803166892428418,
+        "1": 0.6490728198421225,
+        "2": 0.17061049091503575
+      },
+      "totalVotes": 107045,
+      "percentageSum": 100
+    }
+  ],
+  "rowReconciliation": {
+    "all13RowsPresent": true,
+    "eachMatchTotalEquals107045": true,
+    "allPercentagesSumTo100": true
+  },
+  "freshnessDecision": "Official display timestamp is 02:01 JST; retrieved at 02:10:49 JST (589 seconds old), exceeding the 300-second gate. Observation-only; not eligible for V2.",
+  "predictionHandling": {
+    "existingV1AndRevisionsPreserved": true,
+    "newV2Generated": false,
+    "marketBlendApplied": false
+  },
+  "notes": [
+    "This file records an official toto13 market observation only.",
+    "No prediction rows were created or revised."
+  ]
+}

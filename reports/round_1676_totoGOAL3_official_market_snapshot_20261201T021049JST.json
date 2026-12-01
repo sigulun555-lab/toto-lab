@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "source": "スポーツくじ公式 totoGOAL3 投票状況ページ（直接取得）",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "officialDisplayAt": "2026-12-01T02:02:00+09:00",
+  "retrievedAt": "2026-12-01T02:10:49+09:00",
+  "displayAgeSeconds": 529,
+  "freshnessGateSeconds": 300,
+  "stale": true,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "voteStatusUpdatedAt": null,
+  "voteDataFreshnessVerified": false,
+  "outcomeOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "categoryLabels": [
+    "0点",
+    "1点",
+    "2点",
+    "3点以上"
+  ],
+  "pageSummary": {
+    "totalVotesPerTeam": 21740,
+    "amountYen": 2174000,
+    "ticketCount": 4914,
+    "multiVotes": 13962,
+    "singleVotes": 7778
+  },
+  "fixtures": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "venue": "フクアリ",
+      "homeTeam": "ジェフユナイテッド千葉",
+      "awayTeam": "鹿島アントラーズ"
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "venue": "ハナサカ",
+      "homeTeam": "セレッソ大阪",
+      "awayTeam": "水戸ホーリーホック"
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "venue": "ピースタ",
+      "homeTeam": "Ｖ・ファーレン長崎",
+      "awayTeam": "清水エスパルス"
+    }
+  ],
+  "teamRows": [
+    {
+      "matchNumber": 1,
+      "team": "ジェフユナイテッド千葉",
+      "isHome": true,
+      "voteCounts": {
+        "0": 7144,
+        "1": 8600,
+        "2": 3693,
+        "3+": 2303
+      },
+      "displayedVoteSharePercent": {
+        "0": 32.86,
+        "1": 39.56,
+        "2": 16.99,
+        "3+": 10.59
+      },
+      "totalVotes": 21740,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 1,
+      "team": "鹿島アントラーズ",
+      "isHome": false,
+      "voteCounts": {
+        "0": 2774,
+        "1": 5215,
+        "2": 7695,
+        "3+": 6056
+      },
+      "displayedVoteSharePercent": {
+        "0": 12.76,
+        "1": 23.99,
+        "2": 35.39,
+        "3+": 27.86
+      },
+      "totalVotes": 21740,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 2,
+      "team": "セレッソ大阪",
+      "isHome": true,
+      "voteCounts": {
+        "0": 3992,
+        "1": 7248,
+        "2": 6652,
+        "3+": 3848
+      },
+      "displayedVoteSharePercent": {
+        "0": 18.36,
+        "1": 33.34,
+        "2": 30.6,
+        "3+": 17.7
+      },
+      "totalVotes": 21740,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 2,
+      "team": "水戸ホーリーホック",
+      "isHome": false,
+      "voteCounts": {
+        "0": 6031,
+        "1": 8635,
+        "2": 4542,
+        "3+": 2532
+      },
+      "displayedVoteSharePercent": {
+        "0": 27.74,
+        "1": 39.72,
+        "2": 20.89,
+        "3+": 11.65
+      },
+      "totalVotes": 21740,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 3,
+      "team": "Ｖ・ファーレン長崎",
+      "isHome": true,
+      "voteCounts": {
+        "0": 5550,
+        "1": 7743,
+        "2": 5176,
+        "3+": 3271
+      },
+      "displayedVoteSharePercent": {
+        "0": 25.53,
+        "1": 35.62,
+        "2": 23.81,
+        "3+": 15.04
+      },
+      "totalVotes": 21740,
+      "percentageSum": 100
+    },
+    {
+      "matchNumber": 3,
+      "team": "清水エスパルス",
+      "isHome": false,
+      "voteCounts": {
+        "0": 5930,
+        "1": 8138,
+        "2": 4918,
+        "3+": 2754
+      },
+      "displayedVoteSharePercent": {
+        "0": 27.28,
+        "1": 37.43,
+        "2": 22.62,
+        "3+": 12.67
+      },
+      "totalVotes": 21740,
+      "percentageSum": 100
+    }
+  ],
+  "rowReconciliation": {
+    "sixTeamRowsPresent": true,
+    "eachTeamTotalEquals21740": true,
+    "allPercentagesSumTo100": true
+  },
+  "freshnessDecision": "Official display timestamp is 02:02 JST; retrieved at 02:10:49 JST (529 seconds old), exceeding the 300-second gate. Observation-only; not eligible for market use.",
+  "predictionHandling": {
+    "existingGOAL3BaselinePreserved": true,
+    "newForecastGenerated": false,
+    "marketBlendApplied": false
+  },
+  "notes": [
+    "totoGOAL3 is kept separate from toto13 and from GOAL3 k=6/k=10 research.",
+    "This is an official market observation, not a forecast."
+  ]
+}

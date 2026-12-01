@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "source": {
+    "name": "J.LEAGUE official J2 schedule",
+    "url": "https://www.jleague.jp/j2/match/search-list/?enddate=2026-12-06&period=custom&startdate=2026-12-05",
+    "retrievedAt": "2026-11-29T07:04:42+09:00",
+    "pageTitle": "明治安田Ｊ２リーグ 2026年12月5日〜2026年12月6日の日程・結果"
+  },
+  "crossCheckedToto13MatchNumbers": [10, 11, 12, 13],
+  "fixtures": [
+    {"matchNumber":10,"date":"2026-12-05","kickoff":"14:00","venue":"プレド大和ハウス プレミストドーム","homeTeam":"北海道コンサドーレ札幌","awayTeam":"アルビレックス新潟"},
+    {"matchNumber":11,"date":"2026-12-05","kickoff":"14:00","venue":"藤枝総合運動公園サッカー場","homeTeam":"藤枝ＭＹＦＣ","awayTeam":"ブラウブリッツ秋田"},
+    {"matchNumber":12,"date":"2026-12-05","kickoff":"14:00","venue":"鳴門・大塚スポーツパーク ポカリスエットスタジアム","homeTeam":"徳島ヴォルティス","awayTeam":"ジュビロ磐田"},
+    {"matchNumber":13,"date":"2026-12-06","kickoff":"14:00","venue":"ユアテックスタジアム仙台","homeTeam":"ベガルタ仙台","awayTeam":"湘南ベルマーレ"}
+  ],
+  "result": "J.LEAGUE official schedule confirms all four J2 fixtures (10-13) against the official toto card. Existing J1 cross-check for matches 1-9 remains in reports/round_1676_schedule_manifest.json.",
+  "knownScheduleDiscrepancy": {
+    "club": "セレッソ大阪",
+    "clubPageDate": "2026-12-04",
+    "officialTotoAndJLeagueDate": "2026-12-05",
+    "handling": "Use the official toto card and J.LEAGUE schedule (2026-12-05); retain the club-page discrepancy in the original schedule manifest."
+  },
+  "marketSnapshot": {
+    "product": "toto13",
+    "officialVoteRateUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+    "voteStatusDisplayedAt": "2026-11-29T03:39:00+09:00",
+    "retrievedAt": "2026-11-29T07:04:42+09:00",
+    "displayAgeSeconds": 12342,
+    "freshnessGateSeconds": 300,
+    "eligibleForV2": false,
+    "reason": "Official vote-status timestamp is 12,342 seconds old, exceeding the 300-second freshness gate. The sales page's 07:02 timestamp is not a vote-share timestamp and is not substituted."
+  },
+  "scope": {
+    "toto13Matches": 13,
+    "miniTotoA": "not generated; no Claude completion trigger in this run",
+    "miniTotoB": "not generated; no Claude completion trigger in this run",
+    "totoGOAL3": "not generated; no Claude completion trigger in this run",
+    "GOAL3Research": "separate research-only cohort; not used as toto13 prediction input"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_team_availability_recheck",
+  "retrievedAt": "2026-12-01T10:27:15+09:00",
+  "scope": {
+    "scheduledFixtures": 13,
+    "clubs": 26,
+    "clubPairSearchesIssued": 13,
+    "officialLineupsPublished": false,
+    "officialLineupStatus": "not yet published at retrieval",
+    "predictedLineups": "not verified from official sources in this pass",
+    "remainingClubAvailability": "not confirmed; absence of a report is not treated as player availability"
+  },
+  "confirmedSuspensions": [
+    {
+      "player": "新井 悠太",
+      "club": "東京ヴェルディ",
+      "competition": "J1",
+      "suspensionType": "two-match",
+      "relevantToto13Match": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "matchDate": "2026-12-05",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceUrl": "https://aboutj.jleague.jp/corporate/news/article/123",
+      "sourceType": "Jリーグ公式・規律裁定",
+      "note": "11/29の町田戦と12/5の京都戦が出場停止対象"
+    },
+    {
+      "player": "長井 一真",
+      "club": "ブラウブリッツ秋田",
+      "competition": "J2",
+      "suspensionType": "one-match",
+      "relevantToto13Match": 11,
+      "fixture": "藤枝MYFC vs ブラウブリッツ秋田",
+      "matchDate": "2026-12-05",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceUrl": "https://aboutj.jleague.jp/corporate/news/article/123",
+      "sourceType": "Jリーグ公式・規律裁定",
+      "note": "12/5のJ2第21節第1日が出場停止対象"
+    }
+  ],
+  "confirmedInjuries": [
+    {
+      "player": "三浦 弦太",
+      "club": "ガンバ大阪",
+      "relevantToto13Match": 7,
+      "fixture": "ガンバ大阪 vs 横浜F・マリノス",
+      "injuryDate": "2026-11-21",
+      "diagnosis": "左腓腹筋肉離れ",
+      "returnEstimate": "not announced",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceUrl": "https://www.gamba-osaka.net/news/index/no/21377/c/0/year/2026/month/11/",
+      "sourceType": "ガンバ大阪公式",
+      "note": "12/6の横浜FM戦に向けた復帰可否は公式発表なし"
+    },
+    {
+      "player": "加藤 蓮",
+      "club": "京都サンガF.C.",
+      "relevantToto13Match": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "injuryDate": "2026-11-11",
+      "diagnosis": "右膝前十字靭帯・内側側副靱帯・外側半月板損傷",
+      "returnEstimate": "6〜8か月",
+      "sourcePublishedAt": "2026-11-17",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "sourceType": "京都サンガ公式"
+    },
+    {
+      "player": "エンリケ・トレヴィザン",
+      "club": "京都サンガF.C.",
+      "relevantToto13Match": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "injuryDate": "2026-11-05",
+      "diagnosis": "右脛骨疲労骨折",
+      "returnEstimate": "3か月",
+      "sourcePublishedAt": "2026-11-17",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "sourceType": "京都サンガ公式"
+    },
+    {
+      "player": "ファンティーニ燦",
+      "club": "京都サンガF.C.",
+      "relevantToto13Match": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "injuryDate": "2026-10-21",
+      "diagnosis": "右膝内側半月板損傷",
+      "returnEstimate": "3〜4か月",
+      "sourcePublishedAt": "2026-11-17",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "sourceType": "京都サンガ公式"
+    }
+  ],
+  "otherSuspensionRowsFromSameJLeagueNotice": [
+    "イ・ドンヒ（山形）",
+    "深港壮一郎（いわき）",
+    "眞鍋旭輝（宮崎）",
+    "東廉太（栃木SC）",
+    "高麗稜太（松本）"
+  ],
+  "predictionHandling": {
+    "v1Changed": false,
+    "v1RevisionCreated": false,
+    "v2Generated": false,
+    "injuryAdjustmentApplied": false,
+    "suspensionAdjustmentApplied": false,
+    "reason": "The saved shared-score V1 has no verified player-availability adjustment hook; no manual probability edit was made."
+  },
+  "limitations": [
+    "Only the two suspensions listed above are on the round 1676 toto13 card.",
+    "Official lineups are not yet published; predicted lineups were not treated as confirmed.",
+    "Availability for the other clubs remains unconfirmed rather than assumed available.",
+    "No official 1/X/2 vote snapshot was retrieved in this pass; the prior toto13 market observation remains stale."
+  ]
+}

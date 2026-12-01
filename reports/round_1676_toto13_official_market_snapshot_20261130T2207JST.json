@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_vote_share_observation_only",
+  "source": "Sports Lottery official toto vote status page",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "pageDisplayedAt": "2026-11-30T21:59:00+09:00",
+  "observations": [
+    {
+      "retrievedAt": "2026-11-30T22:00:40+09:00",
+      "displayAgeSeconds": 100,
+      "interpretation": "The page-display-to-retrieval interval was under 300 seconds; this does not establish the underlying vote-data update time."
+    },
+    {
+      "retrievedAt": "2026-11-30T22:07:12+09:00",
+      "displayAgeSeconds": 492,
+      "interpretation": "The same page timestamp remained visible; the display-to-retrieval interval exceeded 300 seconds."
+    }
+  ],
+  "retrievedAt": "2026-11-30T22:07:12+09:00",
+  "displayAgeSeconds": 492,
+  "pageRefreshStatement": "The page states that updated information is displayed every five minutes.",
+  "stale": true,
+  "voteStatusUpdatedAt": null,
+  "voteDataFreshnessVerified": false,
+  "useForV2": false,
+  "freshnessGateSeconds": 300,
+  "freshnessDecision": "Observation only. No separate official voteStatusUpdatedAt was exposed. The latest page-display-to-retrieval interval is 492 seconds; even the earlier 100-second interval does not prove the vote data itself was updated within 300 seconds. The pinned V2 generator requires voteStatusUpdatedAt, so no V2 revision was generated.",
+  "outcomeOrder": [
+    "1",
+    "0",
+    "2"
+  ],
+  "pageSummary": {
+    "votesPerMatch": 97465,
+    "amountYen": 9746500,
+    "ticketCount": 17211
+  },
+  "rowReconciliation": {
+    "matchCount": 13,
+    "allVoteCountsEqualPageSummary": true,
+    "allDisplayedPercentagesSumTo100": true
+  },
+  "matches": [
+    {
+      "matchNumber": 1,
+      "homeTeam": "ジェフユナイテッド千葉",
+      "awayTeam": "鹿島アントラーズ",
+      "voteCounts": {
+        "0": 14667,
+        "1": 14284,
+        "2": 68514
+      },
+      "displayedPercent": {
+        "0": 15.05,
+        "1": 14.65,
+        "2": 70.3
+      }
+    },
+    {
+      "matchNumber": 2,
+      "homeTeam": "浦和レッズ",
+      "awayTeam": "名古屋グランパス",
+      "voteCounts": {
+        "0": 24157,
+        "1": 50629,
+        "2": 22679
+      },
+      "displayedPercent": {
+        "0": 24.78,
+        "1": 51.95,
+        "2": 23.27
+      }
+    },
+    {
+      "matchNumber": 3,
+      "homeTeam": "東京ヴェルディ",
+      "awayTeam": "京都サンガF.C.",
+      "voteCounts": {
+        "0": 20968,
+        "1": 18713,
+        "2": 57784
+      },
+      "displayedPercent": {
+        "0": 21.51,
+        "1": 19.2,
+        "2": 59.29
+      }
+    },
+    {
+      "matchNumber": 4,
+      "homeTeam": "セレッソ大阪",
+      "awayTeam": "水戸ホーリーホック",
+      "voteCounts": {
+        "0": 21464,
+        "1": 54692,
+        "2": 21309
+      },
+      "displayedPercent": {
+        "0": 22.02,
+        "1": 56.12,
+        "2": 21.86
+      }
+    },
+    {
+      "matchNumber": 5,
+      "homeTeam": "Ｖ・ファーレン長崎",
+      "awayTeam": "清水エスパルス",
+      "voteCounts": {
+        "0": 27200,
+        "1": 30552,
+        "2": 39713
+      },
+      "displayedPercent": {
+        "0": 27.91,
+        "1": 31.35,
+        "2": 40.74
+      }
+    },
+    {
+      "matchNumber": 6,
+      "homeTeam": "サンフレッチェ広島",
+      "awayTeam": "ヴィッセル神戸",
+      "voteCounts": {
+        "0": 24885,
+        "1": 44173,
+        "2": 28407
+      },
+      "displayedPercent": {
+        "0": 25.53,
+        "1": 45.32,
+        "2": 29.15
+      }
+    },
+    {
+      "matchNumber": 7,
+      "homeTeam": "ガンバ大阪",
+      "awayTeam": "横浜Ｆ・マリノス",
+      "voteCounts": {
+        "0": 19611,
+        "1": 21133,
+        "2": 56721
+      },
+      "displayedPercent": {
+        "0": 20.12,
+        "1": 21.68,
+        "2": 58.2
+      }
+    },
+    {
+      "matchNumber": 8,
+      "homeTeam": "柏レイソル",
+      "awayTeam": "アビスパ福岡",
+      "voteCounts": {
+        "0": 10126,
+        "1": 77646,
+        "2": 9693
+      },
+      "displayedPercent": {
+        "0": 10.39,
+        "1": 79.67,
+        "2": 9.94
+      }
+    },
+    {
+      "matchNumber": 9,
+      "homeTeam": "ＦＣ町田ゼルビア",
+      "awayTeam": "ファジアーノ岡山",
+      "voteCounts": {
+        "0": 18751,
+        "1": 65735,
+        "2": 12979
+      },
+      "displayedPercent": {
+        "0": 19.24,
+        "1": 67.44,
+        "2": 13.32
+      }
+    },
+    {
+      "matchNumber": 10,
+      "homeTeam": "北海道コンサドーレ札幌",
+      "awayTeam": "アルビレックス新潟",
+      "voteCounts": {
+        "0": 21620,
+        "1": 26601,
+        "2": 49244
+      },
+      "displayedPercent": {
+        "0": 22.18,
+        "1": 27.29,
+        "2": 50.53
+      }
+    },
+    {
+      "matchNumber": 11,
+      "homeTeam": "藤枝ＭＹＦＣ",
+      "awayTeam": "ブラウブリッツ秋田",
+      "voteCounts": {
+        "0": 29948,
+        "1": 31360,
+        "2": 36157
+      },
+      "displayedPercent": {
+        "0": 30.73,
+        "1": 32.17,
+        "2": 37.1
+      }
+    },
+    {
+      "matchNumber": 12,
+      "homeTeam": "徳島ヴォルティス",
+      "awayTeam": "ジュビロ磐田",
+      "voteCounts": {
+        "0": 20396,
+        "1": 22593,
+        "2": 54476
+      },
+      "displayedPercent": {
+        "0": 20.93,
+        "1": 23.18,
+        "2": 55.89
+      }
+    },
+    {
+      "matchNumber": 13,
+      "homeTeam": "ベガルタ仙台",
+      "awayTeam": "湘南ベルマーレ",
+      "voteCounts": {
+        "0": 17837,
+        "1": 62448,
+        "2": 17180
+      },
+      "displayedPercent": {
+        "0": 18.3,
+        "1": 64.07,
+        "2": 17.63
+      }
+    }
+  ],
+  "predictionHandling": {
+    "existingV1Revision2Preserved": true,
+    "newV1RevisionGenerated": false,
+    "v2Generated": false,
+    "marketBlendApplied": false
+  }
+}

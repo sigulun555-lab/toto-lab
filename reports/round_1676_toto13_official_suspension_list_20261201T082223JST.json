@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_jleague_suspension_list_recheck",
+  "retrievedAt": "2026-12-01T08:22:23+09:00",
+  "sourceUrl": "https://aboutj.jleague.jp/corporate//news/article/123",
+  "sourcePublishedAt": "2026-11-30",
+  "sourceDescription": "Jリーグ公式「出場停止選手のお知らせ（2026/11/30）」",
+  "relevantToRound1676": [
+    {
+      "player": "新井 悠太",
+      "team": "東京ヴェルディ",
+      "competition": "J1",
+      "suspensionType": "two-match red-card suspension",
+      "matchDate": "2026-12-05",
+      "fixtureMatchNumber": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "status": "in_card"
+    },
+    {
+      "player": "長井 一真",
+      "team": "ブラウブリッツ秋田",
+      "competition": "J2",
+      "suspensionType": "one-match red-card suspension",
+      "matchDate": "2026-12-05",
+      "fixtureMatchNumber": 11,
+      "fixture": "藤枝ＭＹＦＣ vs ブラウブリッツ秋田",
+      "status": "in_card"
+    }
+  ],
+  "otherOfficialSuspensionsNotInThisToto13Card": [
+    {
+      "player": "イ ドンヒ",
+      "team": "モンテディオ山形",
+      "competition": "J2",
+      "matchDate": "2026-12-06"
+    },
+    {
+      "player": "深港 壮一郎",
+      "team": "いわきFC",
+      "competition": "J2",
+      "matchDate": "2026-12-06"
+    },
+    {
+      "player": "眞鍋 旭輝",
+      "team": "テゲバジャーロ宮崎",
+      "competition": "J2",
+      "matchDate": "2026-12-05"
+    },
+    {
+      "player": "東 廉太",
+      "team": "栃木SC",
+      "competition": "J3",
+      "matchDate": "2026-12-05"
+    },
+    {
+      "player": "高麗 稜太",
+      "team": "松本山雅FC",
+      "competition": "J3",
+      "matchDate": "2026-12-05"
+    }
+  ],
+  "checks": {
+    "listedSuspensions": 7,
+    "relevantCardSuspensions": 2,
+    "outOfCardSuspensions": 5,
+    "officialStartingLineupsPublished": false,
+    "all26ClubAvailabilityFullyVerified": false,
+    "injuryStatusesBeyondSuspensionList": "not fully verified"
+  },
+  "predictionHandling": {
+    "existingV1Unchanged": true,
+    "newV1RevisionGenerated": false,
+    "marketBlendApplied": false,
+    "reason": "The model's pinned predict() function has no verified player-availability adjustment interface; official absences are recorded separately without manual probability changes."
+  },
+  "limitations": [
+    "This is a disciplinary-list cross-check, not a complete medical/injury availability audit.",
+    "Absence from the suspension list does not prove a player is fit or available.",
+    "Official starting lineups are not published in the checked source."
+  ]
+}

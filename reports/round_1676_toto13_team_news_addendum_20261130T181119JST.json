@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_team_news_single_club_addendum",
+  "checkedAt": "2026-11-30T18:11:19+09:00",
+  "retrievedAt": "2026-11-30T18:11:19+09:00",
+  "scope": "Official J.League round-1676 suspension confirmation plus one official club injury notice; not a full 26-club injury sweep.",
+  "source": {
+    "name": "Gamba Osaka official site",
+    "url": "https://www.gamba-osaka.net/news/index/no/21377/",
+    "publishedDate": "2026-11-30",
+    "publishedTimeJst": null
+  },
+  "fixture": {
+    "toto13MatchNumber": 7,
+    "date": "2026-12-06",
+    "kickoff": "15:00",
+    "home": "ガンバ大阪",
+    "away": "横浜Ｆ・マリノス"
+  },
+  "findings": [
+    {
+      "team": "東京ヴェルディ",
+      "player": "新井 悠太",
+      "position": null,
+      "availability": "confirmed suspended",
+      "suspension": {
+        "competition": "2026/27 明治安田J1リーグ",
+        "round": "第18節第2日",
+        "matchDate": "2026-12-05",
+        "sanction": "J1(b), two-match suspension",
+        "applicableToRound1676": true
+      },
+      "source": {
+        "name": "J.League official suspension notice",
+        "url": "https://www.jleague.jp/news/article/35474/",
+        "publishedAt": "2026-11-26T17:00:00+09:00"
+      },
+      "toto13MatchNumber": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "status": "officially confirmed unavailable for the 2026-12-05 league match"
+    },
+    {
+      "team": "ガンバ大阪",
+      "player": "三浦 弦太",
+      "position": "DF",
+      "injuryDate": "2026-11-21",
+      "injuryFixture": "ファジアーノ岡山戦",
+      "diagnosis": "左腓腹筋肉離れ",
+      "returnEstimate": null,
+      "matchdayAvailability": "未確認",
+      "source": {
+        "name": "Gamba Osaka official site",
+        "url": "https://www.gamba-osaka.net/news/index/no/21377/",
+        "publishedDate": "2026-11-30",
+        "publishedTimeJst": null
+      },
+      "toto13MatchNumber": 7,
+      "fixture": "ガンバ大阪 vs 横浜Ｆ・マリノス",
+      "status": "official club injury notice; not a confirmed round-1676 absence"
+    }
+  ],
+  "predictionHandling": {
+    "existingV1Revision2GeneratedAt": "2026-11-30T09:38:19.456+09:00",
+    "newV1RevisionGenerated": false,
+    "probabilityAdjustmentApplied": false,
+    "decisions": [
+      {
+        "finding": "Arai Yuta suspension",
+        "knownBeforeV1Revision2": true,
+        "appliedToModel": false,
+        "reason": "The pinned predict(history, fixture) function has no validated player-availability input; the suspension is recorded as official context only."
+      },
+      {
+        "finding": "Gamba Osaka Miura Genta injury",
+        "officialPublicationDate": "2026-11-30",
+        "officialPublicationTime": null,
+        "relativePublicationOrderToV1": "unknown",
+        "appliedToModel": false,
+        "reason": "The official club page gives a date but no publication time or return date; the pinned model has no validated injury adjustment."
+      }
+    ]
+  },
+  "coverage": {
+    "previousFull26ClubAudit": "reports/round_1676_toto13_team_news_recheck_20261130T0059JST.json",
+    "full26ClubSweepRepeated": false,
+    "officialStartingLineups": "not yet available in the official sources checked; not a full 26-club lineup recheck in this addendum",
+    "notes": "The J.League notice was checked directly. Other suspensions listed on that notice were for 11/28 or 11/29 matches and were not treated as round-1676 suspensions unless the official notice explicitly listed 12/05."
+  },
+  "preservation": {
+    "existingV1OriginalUnchanged": true,
+    "existingV1Revision1Unchanged": true,
+    "existingV1Revision2Unchanged": true,
+    "existingPredictionLogsUnchanged": true,
+    "noMainWrite": true
+  }
+}

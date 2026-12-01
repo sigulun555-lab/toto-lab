@@ -1,0 +1,90 @@
+name: Round 1676 toto13 V1 revision from refreshed history
+on:
+  push:
+    branches:
+      - gpt/toto13-round-1676-v1-20261128T1905JST
+    paths:
+      - '.github/workflows/round-1676-toto13-v1-revision.yml'
+      - 'scripts/repro/round-1676-toto13-v1-revision.js'
+      - 'tests/round-1676-toto13-v1-revision.test.js'
+      - 'reports/round_1676_official_j2_schedule_crosscheck_20261129T0704JST.json'
+      - 'reports/round_1676_toto13_v1_revision_plan_20261129T0704JST.md'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: round-1676-toto13-v1-revision
+  cancel-in-progress: false
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout dedicated toto-lab prediction branch
+        uses: actions/checkout@v4
+      - name: Checkout original pinned GPT input
+        uses: actions/checkout@v4
+        with:
+          repository: sigulun555-lab/gpt
+          ref: 38d03bcf8e42b22b26ec16de9886848a00f95fb7
+          path: gpt-input
+          persist-credentials: false
+      - name: Checkout refreshed GPT main input
+        uses: actions/checkout@v4
+        with:
+          repository: sigulun555-lab/gpt
+          ref: ac1a7dcceb57f927158f9ca52227fad1566cfcdd
+          path: gpt-current
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run repository regression tests
+        run: npm test
+      - name: Check canonical team dictionary
+        run: npm run check:teams
+      - name: Reproduce original V1 without changing it
+        run: node scripts/repro/round-1676-toto13-v1-repro.js
+      - name: Generate revision with actual GPT predict(history, fixture)
+        env:
+          PREDICTION_GENERATED_AT: ${{ steps.timestamp.outputs.utc }}
+        run: |
+          echo "utc=$(date -u +'%Y-%m-%dT%H:%M:%S.%3NZ')" >> "$GITHUB_OUTPUT"
+        id: timestamp
+      - name: Generate and test the refreshed V1 revision
+        env:
+          PREDICTION_GENERATED_AT: ${{ steps.timestamp.outputs.utc }}
+        run: |
+          set -euo pipefail
+          node scripts/repro/round-1676-toto13-v1-revision.js
+          node --test tests/round-1676-toto13-v1-revision.test.js
+      - name: Save revision files to the dedicated branch only
+        env:
+          EXPECTED_BRANCH: gpt/toto13-round-1676-v1-20261128T1905JST
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "sigulun555-lab/toto-lab"
+          test "$GITHUB_REF" = "refs/heads/$EXPECTED_BRANCH"
+          tag="$(cat artifacts/round_1676_toto13_v1_revision/timestamp_tag.txt)"
+          prediction_file="predictions/round_1676_ChatGPT_shared_score_v1_revision_${tag}.jsonl"
+          manifest_file="reports/round_1676_toto13_v1_revision_manifest_${tag}.json"
+          test ! -e "$prediction_file"
+          test ! -e "$manifest_file"
+          cp artifacts/round_1676_toto13_v1_revision/predictions.jsonl "$prediction_file"
+          cp artifacts/round_1676_toto13_v1_revision/manifest.json "$manifest_file"
+          git add "$prediction_file" "$manifest_file"
+          changed="$(git diff --cached --name-only | sort | tr '\n' ' ')"
+          expected="$(printf '%s %s ' "$manifest_file" "$prediction_file" | tr ' ' '\n' | sort | tr '\n' ' ')"
+          test "$changed" = "$expected"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "predictions: append round 1676 toto13 V1 revision"
+          git push origin "HEAD:refs/heads/$EXPECTED_BRANCH"
+      - name: Upload revision provenance and predictions
+        uses: actions/upload-artifact@v4
+        with:
+          name: round-1676-toto13-v1-revision-${{ github.run_id }}
+          path: artifacts/round_1676_toto13_v1_revision/
+          if-no-files-found: error
+          retention-days: 14

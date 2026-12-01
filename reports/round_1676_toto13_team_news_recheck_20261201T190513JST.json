@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_team_news_recheck",
+  "retrievedAt": "2026-12-01T19:05:13+09:00",
+  "officialSchedule": {
+    "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi01/spin000/PGSPIN00001DisptotoLotInfo.form?holdCntId=1676",
+    "pageDisplayAt": "2026-12-01T18:55:00+09:00",
+    "retrievedAt": "2026-12-01T19:05:13+09:00",
+    "round": 1676,
+    "toto13Fixtures": 13,
+    "toto13Deadline": "2026-12-05T12:50:00+09:00",
+    "miniADeadline": "2026-12-05T12:50:00+09:00",
+    "miniBDeadline": "2026-12-05T13:50:00+09:00",
+    "goal3Fixtures": 3,
+    "goal3TeamSides": 6,
+    "productSeparation": "toto13 is 13 matches / 1-X-2; mini A maps matches 1-5; mini B maps matches 6-10; GOAL3 maps toto13 matches 1,4,5 and uses 6 team-side / 0,1,2,3+."
+  },
+  "searchCoverage": {
+    "fixturesSearched": 13,
+    "clubsSearched": 26,
+    "pairQueries": 13,
+    "recencyDays": 7,
+    "searchedFixtures": [
+      [
+        "ジェフユナイテッド千葉",
+        "鹿島アントラーズ"
+      ],
+      [
+        "浦和レッズ",
+        "名古屋グランパス"
+      ],
+      [
+        "東京ヴェルディ",
+        "京都サンガF.C."
+      ],
+      [
+        "セレッソ大阪",
+        "水戸ホーリーホック"
+      ],
+      [
+        "Ｖ・ファーレン長崎",
+        "清水エスパルス"
+      ],
+      [
+        "サンフレッチェ広島",
+        "ヴィッセル神戸"
+      ],
+      [
+        "ガンバ大阪",
+        "横浜Ｆ・マリノス"
+      ],
+      [
+        "柏レイソル",
+        "アビスパ福岡"
+      ],
+      [
+        "ＦＣ町田ゼルビア",
+        "ファジアーノ岡山"
+      ],
+      [
+        "北海道コンサドーレ札幌",
+        "アルビレックス新潟"
+      ],
+      [
+        "藤枝ＭＹＦＣ",
+        "ブラウブリッツ秋田"
+      ],
+      [
+        "徳島ヴォルティス",
+        "ジュビロ磐田"
+      ],
+      [
+        "ベガルタ仙台",
+        "湘南ベルマーレ"
+      ]
+    ],
+    "coverageComplete": false,
+    "note": "Search results are not proof that an unmentioned player is available. Official starting lineups were not published/found at retrieval time."
+  },
+  "officialSuspensions": {
+    "sourceUrl": "https://www.jleague.jp/news/article/35504/?navicode=j1",
+    "publishedAt": "2026-11-30T18:30:00+09:00",
+    "retrievedAt": "2026-12-01T19:05:13+09:00",
+    "entries": [
+      {
+        "player": "新井 悠太",
+        "team": "東京ヴェルディ",
+        "matchNumber": 3,
+        "opponent": "京都サンガF.C.",
+        "competition": "J1",
+        "code": "J1(b)",
+        "suspensionMatches": 2,
+        "appliesToRound1676": true
+      },
+      {
+        "player": "長井 一真",
+        "team": "ブラウブリッツ秋田",
+        "matchNumber": 11,
+        "opponent": "藤枝ＭＹＦＣ",
+        "competition": "J2",
+        "code": "J2(a)",
+        "suspensionMatches": 1,
+        "appliesToRound1676": true
+      }
+    ],
+    "outOfCardEntries": [
+      {
+        "player": "イ ドンヒ",
+        "team": "山形",
+        "reason": "12/06 fixture; not in round-1676 toto13 card"
+      },
+      {
+        "player": "深港 壮一郎",
+        "team": "いわき",
+        "reason": "12/06 fixture; not in round-1676 toto13 card"
+      },
+      {
+        "player": "眞鍋 旭輝",
+        "team": "宮崎",
+        "reason": "12/05 fixture; not in round-1676 toto13 card"
+      },
+      {
+        "player": "東 廉太",
+        "team": "栃木SC",
+        "reason": "12/05 fixture; not in round-1676 toto13 card"
+      },
+      {
+        "player": "高麗 稜太",
+        "team": "松本",
+        "reason": "12/05 fixture; not in round-1676 toto13 card"
+      }
+    ]
+  },
+  "officialInjuries": [
+    {
+      "player": "三浦 弦太",
+      "team": "ガンバ大阪",
+      "matchNumber": 7,
+      "opponent": "横浜Ｆ・マリノス",
+      "sourceUrl": "https://www.gamba-osaka.net/news/index/no/21377/c/0/year/2026/month/11/",
+      "publishedDate": "2026-11-30",
+      "injuryDate": "2026-11-21",
+      "diagnosis": "左腓腹筋肉離れ",
+      "currentAvailability": "unconfirmed",
+      "returnDate": "not stated",
+      "retrievedAt": "2026-12-01T19:05:13+09:00"
+    }
+  ],
+  "lineups": {
+    "officialStartingLineupsPublished": false,
+    "predictedStartingLineupsVerified": false,
+    "asOf": "2026-12-01T19:05:13+09:00"
+  },
+  "predictionHandling": {
+    "v1Changed": false,
+    "v1RevisionCreated": false,
+    "v2Generated": false,
+    "injuryOrSuspensionAdjustmentsApplied": false,
+    "reason": "The pinned GPT predict(history, fixture) V1 implementation has no verified injury/suspension adjustment interface. The new official suspension/injury evidence is recorded only; no unsupported probability adjustment was applied."
+  },
+  "limitations": [
+    "Only official items directly confirmed in this recheck are listed; the remaining 24 clubs are not certified available.",
+    "The Gamba injury notice does not state a return date or round-1676 availability.",
+    "Official starting lineups were not published/found at retrieval time.",
+    "The community-mirror history remains separate from official team-news evidence."
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "marketType": "toto13",
+  "source": "スポーツくじ公式・第1676回 toto 投票状況",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "officialDisplayAt": "2026-11-30T10:57:00+09:00",
+  "retrievedAt": "2026-11-30T11:07:28+09:00",
+  "refreshNotice": "5分毎",
+  "displayAgeSeconds": 628,
+  "stale": true,
+  "stalenessGateSeconds": 300,
+  "overallVotes": 68038,
+  "outcomeOrder": [
+    "1",
+    "0",
+    "2"
+  ],
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "kickoff": "13:00",
+      "home": "千葉",
+      "away": "鹿島",
+      "voteCounts": {
+        "0": 10507,
+        "1": 10811,
+        "2": 46720
+      },
+      "percentages": {
+        "0": 15.44,
+        "1": 15.89,
+        "2": 68.67
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "浦和",
+      "away": "名古屋",
+      "voteCounts": {
+        "0": 17478,
+        "1": 35465,
+        "2": 15095
+      },
+      "percentages": {
+        "0": 25.69,
+        "1": 52.12,
+        "2": 22.19
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "東京Ｖ",
+      "away": "京都",
+      "voteCounts": {
+        "0": 15344,
+        "1": 14389,
+        "2": 38305
+      },
+      "percentages": {
+        "0": 22.55,
+        "1": 21.15,
+        "2": 56.3
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 4,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "Ｃ大阪",
+      "away": "水戸",
+      "voteCounts": {
+        "0": 15473,
+        "1": 38146,
+        "2": 14419
+      },
+      "percentages": {
+        "0": 22.74,
+        "1": 56.07,
+        "2": 21.19
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 5,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "長崎",
+      "away": "清水",
+      "voteCounts": {
+        "0": 19257,
+        "1": 22292,
+        "2": 26489
+      },
+      "percentages": {
+        "0": 28.3,
+        "1": 32.77,
+        "2": 38.93
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 6,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "広島",
+      "away": "神戸",
+      "voteCounts": {
+        "0": 17824,
+        "1": 30522,
+        "2": 19692
+      },
+      "percentages": {
+        "0": 26.2,
+        "1": 44.86,
+        "2": 28.94
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 7,
+      "date": "2026-12-06",
+      "kickoff": "15:00",
+      "home": "Ｇ大阪",
+      "away": "横浜FM",
+      "voteCounts": {
+        "0": 14297,
+        "1": 15069,
+        "2": 38672
+      },
+      "percentages": {
+        "0": 21.01,
+        "1": 22.15,
+        "2": 56.84
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 8,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "柏",
+      "away": "福岡",
+      "voteCounts": {
+        "0": 8616,
+        "1": 51440,
+        "2": 7982
+      },
+      "percentages": {
+        "0": 12.66,
+        "1": 75.61,
+        "2": 11.73
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 9,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "町田",
+      "away": "岡山",
+      "voteCounts": {
+        "0": 13284,
+        "1": 44476,
+        "2": 10278
+      },
+      "percentages": {
+        "0": 19.52,
+        "1": 65.37,
+        "2": 15.11
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 10,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "札幌",
+      "away": "新潟",
+      "voteCounts": {
+        "0": 16159,
+        "1": 19844,
+        "2": 32035
+      },
+      "percentages": {
+        "0": 23.75,
+        "1": 29.17,
+        "2": 47.08
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 11,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "藤枝",
+      "away": "秋田",
+      "voteCounts": {
+        "0": 21442,
+        "1": 21826,
+        "2": 24770
+      },
+      "percentages": {
+        "0": 31.51,
+        "1": 32.08,
+        "2": 36.41
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 12,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "徳島",
+      "away": "磐田",
+      "voteCounts": {
+        "0": 14448,
+        "1": 16308,
+        "2": 37282
+      },
+      "percentages": {
+        "0": 21.23,
+        "1": 23.97,
+        "2": 54.8
+      },
+      "totalVotes": 68038
+    },
+    {
+      "matchNumber": 13,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "仙台",
+      "away": "湘南",
+      "voteCounts": {
+        "0": 13311,
+        "1": 40851,
+        "2": 13876
+      },
+      "percentages": {
+        "0": 19.56,
+        "1": 60.04,
+        "2": 20.4
+      },
+      "totalVotes": 68038
+    }
+  ],
+  "countConsistency": {
+    "all13MatchTotalsEqualPageSummary": true
+  },
+  "useForV2": false,
+  "reason": "Official page displayed 10:57 JST and was retrieved at 11:07:28 JST (628 seconds old), exceeding the 300-second freshness gate. Observation only; not used for V2."
+}

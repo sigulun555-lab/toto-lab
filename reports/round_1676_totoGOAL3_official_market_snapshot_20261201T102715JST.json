@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 totoGOAL3 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T10:05:00+09:00",
+  "retrievedAt": "2026-12-01T10:27:15+09:00",
+  "displayAgeSeconds": 1335,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": true,
+  "eligibleForV2": false,
+  "summary": {
+    "fixtureCount": 3,
+    "teamSideCount": 6,
+    "votesPerTeamSide": 24676,
+    "totalVotes": 148056,
+    "salesYen": 2467600,
+    "voteUnits": 24676,
+    "ticketCount": 5262,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerTeamSideConsistent": true
+  },
+  "categoryOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "fixtures": [
+    {
+      "goal3MatchNumber": 1,
+      "toto13MatchNumber": 1,
+      "date": "2026-12-05",
+      "venue": "フクアリ",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "teamSides": [
+        {
+          "team": "ジェフユナイテッド千葉",
+          "votes": [
+            8233,
+            9833,
+            4110,
+            2500
+          ],
+          "voteSharePct": [
+            33.36,
+            39.85,
+            16.66,
+            10.13
+          ]
+        },
+        {
+          "team": "鹿島アントラーズ",
+          "votes": [
+            2933,
+            5776,
+            8957,
+            7010
+          ],
+          "voteSharePct": [
+            11.88,
+            23.41,
+            36.3,
+            28.41
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 2,
+      "toto13MatchNumber": 4,
+      "date": "2026-12-05",
+      "venue": "ハナサカ",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "teamSides": [
+        {
+          "team": "セレッソ大阪",
+          "votes": [
+            4336,
+            8193,
+            7726,
+            4421
+          ],
+          "voteSharePct": [
+            17.57,
+            33.2,
+            31.31,
+            17.92
+          ]
+        },
+        {
+          "team": "水戸ホーリーホック",
+          "votes": [
+            6933,
+            9631,
+            5207,
+            2905
+          ],
+          "voteSharePct": [
+            28.1,
+            39.03,
+            21.1,
+            11.77
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 3,
+      "toto13MatchNumber": 5,
+      "date": "2026-12-05",
+      "venue": "ピースタ",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "teamSides": [
+        {
+          "team": "Ｖ・ファーレン長崎",
+          "votes": [
+            6277,
+            8900,
+            5769,
+            3730
+          ],
+          "voteSharePct": [
+            25.44,
+            36.07,
+            23.38,
+            15.11
+          ]
+        },
+        {
+          "team": "清水エスパルス",
+          "votes": [
+            6608,
+            9219,
+            5672,
+            3177
+          ],
+          "voteSharePct": [
+            26.78,
+            37.36,
+            22.99,
+            12.87
+          ]
+        }
+      ]
+    }
+  ],
+  "predictionHandling": {
+    "v1Changed": false,
+    "v2Generated": false,
+    "marketBlendApplied": false,
+    "observationOnly": true
+  },
+  "limitations": [
+    "The official page displayed 2026-12-01 10:05 JST at the 10:27:15 JST recheck; display age is 1,335 seconds.",
+    "The displayed timestamp exceeds the 300-second V2 freshness limit.",
+    "This is a GOAL3-only official market observation; it is not a toto13 1/X/2 share and is not a new prediction.",
+    "The observation does not alter GPT main baseline, any prediction log, or any existing shadow artifact."
+  ]
+}

@@ -10,7 +10,7 @@ const CONFIG = Object.freeze({
     'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261129071609JST.jsonl',
     'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261130093819JST.jsonl'
   ],
-  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261201T190513JST.json',
+  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261201T191534JST.json',
   outputPath: 'predictions/round_1676_ChatGPT_shared_score_v2.jsonl',
   product: 'toto13',
   marketType: 'toto13',

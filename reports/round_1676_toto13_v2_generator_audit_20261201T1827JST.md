@@ -73,3 +73,38 @@ New report:
 The snapshot is stale by the 300-second generation gate. No V2 row was generated; no V1 row was revised. The default V2 input path now points to this latest report, so the generator must reject it as stale rather than silently falling back to the older, malformed-URL observation.
 
 The prior run #1016 and V1 reproduction #54 were successful on the pre-correction head `c38a48475b8cb69b9e6fcb3db75eb0c587dfb8c3`. The URL-correction commit requires fresh latest-head CI; its result is pending until inspected. No local Node test result is claimed for the corrected head.
+
+
+## Latest-head verification and team-news recheck — 2026-12-01 19:12 JST
+
+### URL correction CI outcome
+
+The first URL-correction validation run #1019 (head `e0013c4a9813b7052a82ad544723a4d86208da42`) failed because the newly inserted test contained literal backslash-n sequences and therefore produced a JavaScript `SyntaxError`. This was a test-file formatting defect, not a generator runtime failure. It was fixed in commit `307bb48c0c18fb1e3fa6fc9dcd5f947dda255955`.
+
+On that corrected head:
+- Validate run #1020 / ID `46623589757`: SUCCESS; `npm test` and `npm run check:teams` both succeeded.
+- V1 reproduction run #59 / ID `46623578216`: SUCCESS; the original 13-row V1 was reproduced from the pinned GPT model and 540-row input, with `savedV1Verified=true`; no new V1 commit was needed.
+- Revision-2 workflow run #3 / ID `46330065013`: SUCCESS; artifact ZIP SHA-256 `994f9e445f016f4a181f982039cb52e1f6346b93441b3f7b16e8c530e7316524`; its prediction JSONL SHA-256 `ab9b109c384f74cbfca8cd7dd2633a7f97008ab6495d3941fbefa41158ecc452` matches the revision-2 manifest.
+- The current branch contains 39 V1 rows (13 matches x 3 snapshots), 39 unique predictionIds, 0 missing revisionOf links, and all home/away/toto13 probability vectors sum to 1 within 1e-8.
+
+The latest V1 revision-2 input has 567 history matches (latest result date 2026-11-29). GPT main's current 567-row history has the same match content when `fetchedAt` is ignored, and `model.js` is byte-identical (blob `20cde0fc85016db3ef7abac7d2bb485510ba4e22`). No new V1 revision is justified by history changes.
+
+### Current official observations (observation-only)
+
+- Official round-1676 card page: display 2026-12-01 18:55 JST, retrieved 19:05:13 JST. It confirms 13 toto13 fixtures, toto13/mini-A/GOAL3 network deadline 2026-12-05 12:50 JST, mini-B deadline 13:50 JST, and GOAL3's separate 3 fixtures / 6 team-side mapping.
+- Official toto13 vote page: display 18:30 JST, retrieved 19:05:13 JST, age 2,113 seconds; above the 300-second V2 gate. The corrected observation is stored at `reports/round_1676_toto13_official_market_snapshot_20261201T190513JST.json`; no V2 was generated.
+- Official GOAL3 vote page: display 18:59 JST, retrieved 19:05:13 JST, age 373 seconds; above the same 300-second gate. This is a separate 6-target / four-category GOAL3 market observation, not a toto13 1/X/2 input. No GOAL3 market blend or shadow was generated.
+
+### Official team-news addendum
+
+New report: `reports/round_1676_toto13_team_news_recheck_20261201T190513JST.json` (commit `88f9408c3616f8bf86879e385008a923d8dcdca7`).
+
+The 13 fixture-pair searches covered all 26 clubs. Official J.League notice (published 2026-11-30 18:30 JST) confirms:
+- 新井悠太 / 東京ヴェルディ: J1(b), two-match suspension including 12/05 vs 京都 (match 3).
+- 長井一真 / ブラウブリッツ秋田: J2(a), one-match suspension including 12/05 vs 藤枝 (match 11).
+
+Gamba Osaka's official 2026-11-30 injury notice reports 三浦弦太 with a left gastrocnemius strain (injury date 11/21); return date and round-1676 availability are not stated. Official lineups were not published/found at retrieval. The other 24 clubs are not certified available. No injury/suspension adjustment was applied to V1 and no V1 revision was created.
+
+### Current branch and pending verification
+
+The team-news addendum was appended after run #1020 / #59. The branch head is now `88f9408c3616f8bf86879e385008a923d8dcdca7`; fresh latest-head Validate and V1 reproduction results must be checked before this newer head is called CI-verified. No V2 output file exists.

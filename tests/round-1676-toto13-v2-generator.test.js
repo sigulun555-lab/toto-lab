@@ -49,6 +49,16 @@ test('official market freshness is checked at generation time, not only at captu
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,generationMs+300000),/stale at generation time/);
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,Date.parse('2026-12-01T18:27:42+09:00')),/stale at generation time/);
 });
+test('latest saved official observation is the default input and is rejected when older than the 300-second V2 gate',()=>{
+  const marketPath='reports/round_1676_toto13_official_market_snapshot_20261202T010847JST_observation.json';
+  assert.equal(CONFIG.defaultMarketPath,marketPath);
+  const latest=JSON.parse(fs.readFileSync(path.join(__dirname,'..',marketPath),'utf8'));
+  assert.equal(latest.product,'toto13');
+  assert.equal(latest.round,1676);
+  assert.equal(latest.stale,true);
+  assert.equal(latest.eligibleForV2,false);
+  assert.throws(()=>validateMarketSnapshot(latest,CONFIG,Date.parse('2026-12-02T01:08:48+09:00')),/stale at generation time/);
+});
 test('market source URL must match the exact live official toto13 endpoint',()=>{
   const wrong=structuredClone(market); wrong.sourceUrl='https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';
   assert.throws(()=>validateMarketSnapshot(wrong,CONFIG,generationMs),/exact official toto vote page/);

@@ -1,4 +1,4 @@
-# Round 1676 toto13 V2 generator preparation — 2026-12-01 18:27 JST
+# Round 1676 toto13 V2 generator preparation — corrected 2026-12-01 18:49 JST (filename retains initial 18:27 tag)
 
 ## Scope and safety
 
@@ -17,7 +17,7 @@ The earlier PR #146 audit said no reusable V2 generator existed. That statement 
 - Source helper: scripts/round_1674_toto13_v2_blend.js
 - Source helper blob: 01e0f2ee7207deb85910af56db7994670cac6571
 - Source generator blob: 981984402f442682bcb0eb581a5c53f35f6cab0e
-- Source PR Validate run #908: https://github.com/sigulun555-lab/toto-lab/actions/runs/46007152319 (SUCCESS; source PR remains draft/unmerged)
+- Source PR Validate run #908: https://github.com/sigulun555-lab/toto-lab/actions/runs/45539306249 (SUCCESS; source PR remains draft/unmerged)
 
 The round-1676 helper is copied byte-for-byte from the PR #136 helper. The new round-specific wrapper uses that exact 30% V1 / 70% official displayed vote-share formula; it does not use scripts/claude_v2_logic.js.
 
@@ -29,11 +29,11 @@ The three V1 files on the PR #146 branch contain 39 rows: 13 rows each, three re
 
 Saved official snapshot:
 - File: reports/round_1676_toto13_official_market_snapshot_20261201T155722JST.json
-- Blob: 9abce498dba
+- Blob: 9abce498f9e0a26c95505a3ee6746176c02a21d0
 - Page display time: 2026-12-01 15:56:00 JST
 - Retrieval time: 2026-12-01 15:57:22 JST
 - Capture age at retrieval: 82 seconds
-- At 2026-12-01 18:27:42 JST, page-display age was 9,102 seconds and retrieval age was 9,000 seconds, both beyond the 300-second generation gate.
+- At 2026-12-01 18:49:57 JST, page-display age was 10,437 seconds and retrieval age was 10,355 seconds, both beyond the 300-second generation gate.
 
 A direct open of the official page did not return a live page (cache miss). Search snippets did not expose a trustworthy current display timestamp. Therefore no fresh official snapshot is available and no V2 prediction is generated.
 

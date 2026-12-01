@@ -49,7 +49,11 @@ test('official market freshness is checked at generation time, not only at captu
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,generationMs+300000),/stale at generation time/);
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,Date.parse('2026-12-01T18:27:42+09:00')),/stale at generation time/);
 });
-test('market source URL must match the exact live official toto13 endpoint',()=>{\n  const wrong=structuredClone(market); wrong.sourceUrl='https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';\n  assert.throws(()=>validateMarketSnapshot(wrong,CONFIG,generationMs),/exact official toto vote page/);\n});\ntest('official market rows require 13 matches, vote-count and displayed-percentage reconciliation',()=>{
+test('market source URL must match the exact live official toto13 endpoint',()=>{
+  const wrong=structuredClone(market); wrong.sourceUrl='https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';
+  assert.throws(()=>validateMarketSnapshot(wrong,CONFIG,generationMs),/exact official toto vote page/);
+});
+test('official market rows require 13 matches, vote-count and displayed-percentage reconciliation',()=>{
   const bad=structuredClone(market); bad.matches[0].votes.away-=1;
   assert.throws(()=>validateMarketSnapshot(bad,CONFIG,generationMs),/vote counts do not reconcile/);
   const badPct=structuredClone(market); badPct.matches[0].voteSharePct.draw=13.46;

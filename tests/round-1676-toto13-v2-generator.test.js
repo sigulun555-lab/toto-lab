@@ -23,7 +23,7 @@ function makeMarket() {
   return {
     schemaVersion:1,product:'toto13',round:1676,reportType:'official_market_observation',
     source:'スポーツくじ公式・第1676回 toto 投票状況',
-    sourceUrl:'https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSIN00301InitVoteRate.form?commodityId=01&holdCntId=1676',
+    sourceUrl:'https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676',
     pageDisplayAt:'2026-12-01T15:56:00+09:00',retrievedAt:'2026-12-01T15:57:22+09:00',displayAgeSeconds:82,
     freshnessGateSeconds:300,stale:false,eligibleForV2:true,
     summary:{matchCount:13,votesPerMatch:10000,totalVoteCounts:130000,percentageRowsReconcileTo100:true,voteCountsPerMatchConsistent:true},
@@ -49,7 +49,7 @@ test('official market freshness is checked at generation time, not only at captu
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,generationMs+300000),/stale at generation time/);
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,Date.parse('2026-12-01T18:27:42+09:00')),/stale at generation time/);
 });
-test('official market rows require 13 matches, vote-count and displayed-percentage reconciliation',()=>{
+test('market source URL must match the exact live official toto13 endpoint',()=>{\n  const wrong=structuredClone(market); wrong.sourceUrl='https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';\n  assert.throws(()=>validateMarketSnapshot(wrong,CONFIG,generationMs),/exact official toto vote page/);\n});\ntest('official market rows require 13 matches, vote-count and displayed-percentage reconciliation',()=>{
   const bad=structuredClone(market); bad.matches[0].votes.away-=1;
   assert.throws(()=>validateMarketSnapshot(bad,CONFIG,generationMs),/vote counts do not reconcile/);
   const badPct=structuredClone(market); badPct.matches[0].voteSharePct.draw=13.46;

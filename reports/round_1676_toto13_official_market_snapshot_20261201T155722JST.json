@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 toto 投票状況",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T15:56:00+09:00",
+  "retrievedAt": "2026-12-01T15:57:22+09:00",
+  "displayAgeSeconds": 82,
+  "pageRefreshStatement": "※５分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": false,
+  "eligibleForV2": true,
+  "summary": {
+    "matchCount": 13,
+    "votesPerMatch": 147859,
+    "totalVoteCounts": 1922167,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerMatchConsistent": true
+  },
+  "outcomeOrder": [
+    "1",
+    "X",
+    "2"
+  ],
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "kickoff": "13:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "votes": {
+        "home": 19279,
+        "draw": 19877,
+        "away": 108703
+      },
+      "voteSharePct": {
+        "home": 13.04,
+        "draw": 13.44,
+        "away": 73.52
+      }
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "浦和レッズ",
+      "away": "名古屋グランパス",
+      "votes": {
+        "home": 77914,
+        "draw": 35880,
+        "away": 34065
+      },
+      "voteSharePct": {
+        "home": 52.69,
+        "draw": 24.27,
+        "away": 23.04
+      }
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "東京ヴェルディ",
+      "away": "京都サンガF.C.",
+      "votes": {
+        "home": 26329,
+        "draw": 31327,
+        "away": 90203
+      },
+      "voteSharePct": {
+        "home": 17.81,
+        "draw": 21.19,
+        "away": 61
+      }
+    },
+    {
+      "matchNumber": 4,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "votes": {
+        "home": 82533,
+        "draw": 32689,
+        "away": 32637
+      },
+      "voteSharePct": {
+        "home": 55.82,
+        "draw": 22.11,
+        "away": 22.07
+      }
+    },
+    {
+      "matchNumber": 5,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "votes": {
+        "home": 47899,
+        "draw": 39740,
+        "away": 60220
+      },
+      "voteSharePct": {
+        "home": 32.39,
+        "draw": 26.88,
+        "away": 40.73
+      }
+    },
+    {
+      "matchNumber": 6,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "サンフレッチェ広島",
+      "away": "ヴィッセル神戸",
+      "votes": {
+        "home": 65697,
+        "draw": 37550,
+        "away": 44612
+      },
+      "voteSharePct": {
+        "home": 44.43,
+        "draw": 25.4,
+        "away": 30.17
+      }
+    },
+    {
+      "matchNumber": 7,
+      "date": "2026-12-06",
+      "kickoff": "15:00",
+      "home": "ガンバ大阪",
+      "away": "横浜Ｆ・マリノス",
+      "votes": {
+        "home": 31050,
+        "draw": 29387,
+        "away": 87422
+      },
+      "voteSharePct": {
+        "home": 21,
+        "draw": 19.87,
+        "away": 59.13
+      }
+    },
+    {
+      "matchNumber": 8,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "柏レイソル",
+      "away": "アビスパ福岡",
+      "votes": {
+        "home": 122733,
+        "draw": 12868,
+        "away": 12258
+      },
+      "voteSharePct": {
+        "home": 83.01,
+        "draw": 8.7,
+        "away": 8.29
+      }
+    },
+    {
+      "matchNumber": 9,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ファジアーノ岡山",
+      "votes": {
+        "home": 103404,
+        "draw": 28099,
+        "away": 16356
+      },
+      "voteSharePct": {
+        "home": 69.94,
+        "draw": 19,
+        "away": 11.06
+      }
+    },
+    {
+      "matchNumber": 10,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "北海道コンサドーレ札幌",
+      "away": "アルビレックス新潟",
+      "votes": {
+        "home": 40166,
+        "draw": 29981,
+        "away": 77712
+      },
+      "voteSharePct": {
+        "home": 27.16,
+        "draw": 20.28,
+        "away": 52.56
+      }
+    },
+    {
+      "matchNumber": 11,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "藤枝ＭＹＦＣ",
+      "away": "ブラウブリッツ秋田",
+      "votes": {
+        "home": 44892,
+        "draw": 45322,
+        "away": 57645
+      },
+      "voteSharePct": {
+        "home": 30.36,
+        "draw": 30.65,
+        "away": 38.99
+      }
+    },
+    {
+      "matchNumber": 12,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "徳島ヴォルティス",
+      "away": "ジュビロ磐田",
+      "votes": {
+        "home": 34393,
+        "draw": 29764,
+        "away": 83702
+      },
+      "voteSharePct": {
+        "home": 23.26,
+        "draw": 20.13,
+        "away": 56.61
+      }
+    },
+    {
+      "matchNumber": 13,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "ベガルタ仙台",
+      "away": "湘南ベルマーレ",
+      "votes": {
+        "home": 98174,
+        "draw": 26909,
+        "away": 22776
+      },
+      "voteSharePct": {
+        "home": 66.4,
+        "draw": 18.2,
+        "away": 15.4
+      }
+    }
+  ],
+  "predictionHandling": {
+    "v1Changed": false,
+    "v1RevisionCreated": false,
+    "v2Generated": false,
+    "marketBlendApplied": false,
+    "reason": "The official market snapshot passes the 300-second freshness gate, but repository inspection found no reusable V2 generation function for round 1676. The 1670/1672 tests define the frozen 30/70 probability-level formula, while scripts/claude_v2_logic.js is a distinct expected-goals/Dixon-Coles implementation and was not substituted."
+  },
+  "limitations": [
+    "This is a report-only official market observation for ordinary toto13; it is not a prediction or V2 output.",
+    "Vote shares are market selections, not calibrated true outcome probabilities.",
+    "The exact V2 formula is covered by historical round-1670/1672 tests and artifacts, but no reusable generation function was found in the repository scripts.",
+    "No market blend, manual injury adjustment, or change to existing prediction rows was applied."
+  ],
+  "sameDisplayedSnapshotAsPrevious": false
+}

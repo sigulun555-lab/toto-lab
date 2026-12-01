@@ -19,8 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Checkout research branch
+      - name: Checkout research branch with parent commit for push-path detection
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -31,8 +33,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          MARKET_PATH="$(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA" | grep -E '^reports/round_1676_toto13_official_market_snapshot_.*_v2_eligible\.json$' | head -n 1)"
-          test -n "$MARKET_PATH"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          MARKET_PATH="$(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA^" "$GITHUB_SHA" | grep -E '^reports/round_1676_toto13_official_market_snapshot_.*_v2_eligible\.json$' | head -n 1)"
+          if [ -z "$MARKET_PATH" ]; then
+            echo "No matching V2-eligible snapshot found in the pushed commit." >&2
+            git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA^" "$GITHUB_SHA" >&2
+            exit 1
+          fi
           echo "MARKET_PATH=$MARKET_PATH" >> "$GITHUB_ENV"
           node scripts/round_1676_toto13_v2_generator.js "$MARKET_PATH" predictions/round_1676_ChatGPT_shared_score_v2.jsonl
 

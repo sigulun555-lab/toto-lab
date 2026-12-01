@@ -3,14 +3,14 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { blendOutcomeProbabilities, WEIGHTS } = require('./round_1676_toto13_v2_blend');
 const ROOT = path.join(__dirname, '..');
-const OFFICIAL_URL = 'https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';
+const OFFICIAL_URL = 'https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';
 const CONFIG = Object.freeze({
   v1Paths: [
     'predictions/round_1676_ChatGPT_shared_score_v1.jsonl',
     'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261129071609JST.jsonl',
     'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261130093819JST.jsonl'
   ],
-  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261201T155722JST.json',
+  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261201T190513JST.json',
   outputPath: 'predictions/round_1676_ChatGPT_shared_score_v2.jsonl',
   product: 'toto13',
   marketType: 'toto13',

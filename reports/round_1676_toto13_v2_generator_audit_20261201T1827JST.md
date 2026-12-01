@@ -1,0 +1,53 @@
+# Round 1676 toto13 V2 generator preparation — 2026-12-01 18:27 JST
+
+## Scope and safety
+
+- Product: ordinary toto13 only; round 1676; 13 matches; outcomes 1/X/2.
+- This change adds a guarded V2 generator and tests only.
+- No V2 prediction rows were generated or written. The V2 output file remains absent.
+- No mini toto A/B or totoGOAL3 prediction was generated; Claude's latest Issue #147 response says no round-1676 prediction files were supplied.
+- No main, production model, market weight, existing prediction log, or shadow artifact was changed. PR #146 remains open and draft.
+
+## Correction to the prior V2 availability audit
+
+The earlier PR #146 audit said no reusable V2 generator existed. That statement was too broad: PR #136 contains a round-1674 V2 generator and a reusable probability-level blend helper on its unmerged draft branch.
+
+- Source PR: https://github.com/sigulun555-lab/toto-lab/pull/136
+- Source commit: f7df672459d585cee4b0aaf3073f654224e7c5ca
+- Source helper: scripts/round_1674_toto13_v2_blend.js
+- Source helper blob: 01e0f2ee7207deb85910af56db7994670cac6571
+- Source generator blob: 981984402f442682bcb0eb581a5c53f35f6cab0e
+- Source PR Validate run #908: https://github.com/sigulun555-lab/toto-lab/actions/runs/46007152319 (SUCCESS; source PR remains draft/unmerged)
+
+The round-1676 helper is copied byte-for-byte from the PR #136 helper. The new round-specific wrapper uses that exact 30% V1 / 70% official displayed vote-share formula; it does not use scripts/claude_v2_logic.js.
+
+## Round 1676 V1 integrity
+
+The three V1 files on the PR #146 branch contain 39 rows: 13 rows each, three revisions per match. Prediction IDs are unique; all 13 revision chains are continuous; latest rows are the 2026-11-30 09:38:19 JST revision. All 13 match/team pairs align with the official market snapshot.
+
+## Official market snapshot and why V2 is not generated
+
+Saved official snapshot:
+- File: reports/round_1676_toto13_official_market_snapshot_20261201T155722JST.json
+- Blob: 9abce498dba
+- Page display time: 2026-12-01 15:56:00 JST
+- Retrieval time: 2026-12-01 15:57:22 JST
+- Capture age at retrieval: 82 seconds
+- At 2026-12-01 18:27:42 JST, page-display age was 9,102 seconds and retrieval age was 9,000 seconds, both beyond the 300-second generation gate.
+
+A direct open of the official page did not return a live page (cache miss). Search snippets did not expose a trustworthy current display timestamp. Therefore no fresh official snapshot is available and no V2 prediction is generated.
+
+The saved snapshot has 13 matches, 147,859 votes per match, vote counts consistent across all rows, and displayed percentages summing to 100.00 for all 13 rows. Five rows differ by 0.01 percentage point from a recomputation over integer vote counts (match 3 away, match 5 home, match 7 draw, match 9 home, match 10 home). The generator therefore preserves the official displayed percentages exactly rather than recalculating them from counts.
+
+## Generator safeguards
+
+- Requires exact official toto13 round-1676 URL, product, round, 13 match rows, 1/X/2 outcome order, 13/13 team alignment, count reconciliation, and displayed percentages summing to 100.
+- Checks page display time and retrieval time against the 300-second gate at actual generation time, not only at capture time.
+- Selects the latest V1 revision per match and validates the complete revision chain.
+- Creates 13 new V2 rows with actual generation time and revisionOf pointing to the latest V1 row.
+- Writes to a separate V2 JSONL path with exclusive-create semantics; it refuses to overwrite an existing output.
+- No injury/lineup adjustment is inferred.
+
+## Tests
+
+Local Node test run: 7/7 passing. GitHub Actions validation is triggered by this branch update and remains pending until the run is inspected.

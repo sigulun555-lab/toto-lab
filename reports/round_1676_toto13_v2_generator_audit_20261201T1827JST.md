@@ -1,4 +1,4 @@
-# Round 1676 toto13 V2 generator preparation — corrected 2026-12-01 18:49 JST (filename retains initial 18:27 tag)
+# Round 1676 toto13 V2 generator preparation — updated 2026-12-01 19:05 JST; 18:49 note superseded by URL correction (filename retains initial 18:27 tag)
 
 ## Scope and safety
 
@@ -51,3 +51,25 @@ The saved snapshot has 13 matches, 147,859 votes per match, vote counts consiste
 ## Tests
 
 Local Node test run: 7/7 passing. GitHub Actions validation is triggered by this branch update and remains pending until the run is inspected.
+
+
+## URL provenance correction — 2026-12-01 19:05 JST
+
+A live open of the official toto13 vote page confirmed the exact endpoint is:
+
+`https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676`
+
+The prior round-1676 wrapper constant and older report strings contained malformed `PGSSIN/PGSSPIN` variants. That would reject the actual official endpoint (or fail to prove the exact source). The wrapper constant and test fixture now use the exact `PGSPIN00301` path, and a new regression test rejects the malformed `PGSSPIN00301` path. The earlier market observation file is retained unchanged; a new observation file is appended.
+
+New report:
+- `reports/round_1676_toto13_official_market_snapshot_20261201T190513JST.json`
+- commit: `84fc38c326a9d661cd1d9e7bf939006544761def`
+- exact official URL above
+- page display: 2026-12-01 18:30:00 JST
+- retrieved: 2026-12-01 19:05:13 JST
+- age: 2,113 seconds; the page says it refreshes every five minutes
+- 13/13 rows have 155,770 votes each; total 2,025,010; all displayed 1/X/2 percentages sum to 100.00
+
+The snapshot is stale by the 300-second generation gate. No V2 row was generated; no V1 row was revised. The default V2 input path now points to this latest report, so the generator must reject it as stale rather than silently falling back to the older, malformed-URL observation.
+
+The prior run #1016 and V1 reproduction #54 were successful on the pre-correction head `c38a48475b8cb69b9e6fcb3db75eb0c587dfb8c3`. The URL-correction commit requires fresh latest-head CI; its result is pending until inspected. No local Node test result is claimed for the corrected head.

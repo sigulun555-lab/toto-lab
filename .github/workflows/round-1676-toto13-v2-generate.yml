@@ -1,0 +1,107 @@
+name: Round 1676 toto13 V2 generation (research only)
+
+on:
+  push:
+    branches:
+      - gpt/toto13-round-1676-v1-20261128T1905JST
+    paths:
+      - reports/round_1676_toto13_official_market_snapshot_*_v2_eligible.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: round-1676-toto13-v2-generation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout research branch
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run the pinned guarded V2 generator
+        shell: bash
+        run: |
+          set -euo pipefail
+          MARKET_PATH="$(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA" | grep -E '^reports/round_1676_toto13_official_market_snapshot_.*_v2_eligible\.json$' | head -n 1)"
+          test -n "$MARKET_PATH"
+          echo "MARKET_PATH=$MARKET_PATH" >> "$GITHUB_ENV"
+          node scripts/round_1676_toto13_v2_generator.js "$MARKET_PATH" predictions/round_1676_ChatGPT_shared_score_v2.jsonl
+
+      - name: Validate rows and create provenance manifest
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const crypto = require('node:crypto');
+          const rows = fs.readFileSync('predictions/round_1676_ChatGPT_shared_score_v2.jsonl', 'utf8').trim().split(/\r?\n/).map(JSON.parse);
+          const marketPath = process.env.MARKET_PATH;
+          const market = JSON.parse(fs.readFileSync(marketPath, 'utf8'));
+          const v1Paths = [
+            'predictions/round_1676_ChatGPT_shared_score_v1.jsonl',
+            'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261129071609JST.jsonl',
+            'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261130093819JST.jsonl'
+          ];
+          const sha256 = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+          if (rows.length !== 13) throw new Error('expected exactly 13 V2 rows');
+          if (new Set(rows.map(r => r.predictionId)).size !== 13) throw new Error('duplicate V2 predictionId');
+          for (let i = 0; i < 13; i++) {
+            const r = rows[i];
+            if (r.product !== 'toto13' || r.round !== 1676 || r.matchNumber !== i + 1) throw new Error('product/round/match mismatch');
+            if (!r.revisionOf || !r.marketSnapshotPath || r.marketSnapshotPath !== marketPath) throw new Error('missing revision/source linkage');
+            if (Math.abs(Object.values(r.outcomeProbabilities).reduce((a,b)=>a+b,0)-1) > 2e-8) throw new Error('probability vector not normalized');
+            if (r.blendWeights.poissonModel !== 0.3 || r.blendWeights.totoVoteShare !== 0.7) throw new Error('unexpected V2 weights');
+          }
+          const manifest = {
+            schemaVersion: 1,
+            product: 'toto13',
+            round: 1676,
+            predictionVersion: 'V2',
+            generatedAt: rows[0].predictionConfirmedAt,
+            generatedAtJst: new Date(Date.parse(rows[0].predictionConfirmedAt) + 9*60*60*1000).toISOString().replace('Z', '+09:00'),
+            modelVersion: rows[0].modelVersion,
+            formula: 'round8(0.3 * latest V1 1/X/2 probability + 0.7 * official displayed toto13 vote share)',
+            blendWeights: rows[0].blendWeights,
+            marketSnapshot: {
+              path: marketPath,
+              sha256: sha256(marketPath),
+              sourceUrl: market.sourceUrl,
+              pageDisplayAt: market.pageDisplayAt,
+              retrievedAt: market.retrievedAt,
+              displayAgeSeconds: market.displayAgeSeconds,
+              freshnessGateSeconds: market.freshnessGateSeconds
+            },
+            v1Inputs: v1Paths.map(path => ({path, sha256: sha256(path)})),
+            output: {
+              path: 'predictions/round_1676_ChatGPT_shared_score_v2.jsonl',
+              rows: rows.length,
+              sha256: sha256('predictions/round_1676_ChatGPT_shared_score_v2.jsonl'),
+              revisionOf: rows.map(r => ({matchNumber:r.matchNumber, predictionId:r.predictionId, revisionOf:r.revisionOf}))
+            },
+            decision: 'research-only; no production model, market weight, main branch, V1 row, or existing shadow artifact is changed',
+            limitations: [
+              'Official vote shares are market choices, not calibrated true outcome probabilities.',
+              'No injury, suspension, availability, or lineup adjustment is applied.',
+              'The V2 rows are append-only revisions of the latest V1 rows.'
+            ]
+          };
+          fs.writeFileSync('reports/round_1676_toto13_v2_manifest.generated.json', JSON.stringify(manifest, null, 2) + '\n', {flag:'wx'});
+          NODE
+
+      - name: Upload generated V2 and manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: round-1676-toto13-v2-generated
+          path: |
+            predictions/round_1676_ChatGPT_shared_score_v2.jsonl
+            reports/round_1676_toto13_v2_manifest.generated.json
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 totoGOAL3 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T23:00:00+09:00",
+  "retrievedAt": "2026-12-01T23:07:35+09:00",
+  "displayAgeSeconds": 455,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": true,
+  "eligibleForResearchMarketObservation": false,
+  "categoryOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "summary": {
+    "fixtureCount": 3,
+    "teamSideCount": 6,
+    "votesPerTeamSide": 36247,
+    "totalVoteCounts": 217482,
+    "salesYen": 3624700,
+    "voteUnits": 36247,
+    "ticketCount": 7037,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerTeamSideConsistent": true
+  },
+  "fixtures": [
+    {
+      "goal3MatchNumber": 1,
+      "toto13MatchNumber": 1,
+      "date": "2026-12-05",
+      "venue": "フクアリ",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "teamSides": [
+        {
+          "team": "ジェフユナイテッド千葉",
+          "side": "home",
+          "votes": [
+            12264,
+            14773,
+            5875,
+            3335
+          ],
+          "voteSharePct": [
+            33.83,
+            40.76,
+            16.21,
+            9.2
+          ]
+        },
+        {
+          "team": "鹿島アントラーズ",
+          "side": "away",
+          "votes": [
+            4155,
+            8501,
+            13339,
+            10252
+          ],
+          "voteSharePct": [
+            11.46,
+            23.45,
+            36.8,
+            28.29
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 2,
+      "toto13MatchNumber": 4,
+      "date": "2026-12-05",
+      "venue": "ハナサカ",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "teamSides": [
+        {
+          "team": "セレッソ大阪",
+          "side": "home",
+          "votes": [
+            6105,
+            12485,
+            11277,
+            6380
+          ],
+          "voteSharePct": [
+            16.84,
+            34.45,
+            31.11,
+            17.6
+          ]
+        },
+        {
+          "team": "水戸ホーリーホック",
+          "side": "away",
+          "votes": [
+            10074,
+            14306,
+            7904,
+            3963
+          ],
+          "voteSharePct": [
+            27.79,
+            39.47,
+            21.81,
+            10.93
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 3,
+      "toto13MatchNumber": 5,
+      "date": "2026-12-05",
+      "venue": "ピースタ",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "teamSides": [
+        {
+          "team": "Ｖ・ファーレン長崎",
+          "side": "home",
+          "votes": [
+            9400,
+            13647,
+            8395,
+            4805
+          ],
+          "voteSharePct": [
+            25.93,
+            37.65,
+            23.16,
+            13.26
+          ]
+        },
+        {
+          "team": "清水エスパルス",
+          "side": "away",
+          "votes": [
+            9634,
+            13994,
+            8309,
+            4310
+          ],
+          "voteSharePct": [
+            26.58,
+            38.61,
+            22.92,
+            11.89
+          ]
+        }
+      ]
+    }
+  ],
+  "predictionHandling": {
+    "independentForecastGenerated": false,
+    "shadowGenerated": false,
+    "marketBlendApplied": false,
+    "reason": "The official GOAL3 page was directly retrieved at 2026-12-01 23:07:35 JST, but its displayed timestamp was 23:00 JST (455 seconds old), exceeding the 300-second observation freshness gate. Observation only; no independent forecast, market blend, or prospective shadow was generated."
+  },
+  "limitations": [
+    "This is a GOAL3 3-fixture / 6-team-side / four-category market observation, not toto13 1/X/2.",
+    "Official vote shares are market choices, not calibrated true outcome probabilities.",
+    "Display age exceeded the 300-second gate.",
+    "No Claude round-1676 GOAL3 prediction artifact or completion trigger was present; retrospective k=6/k=10 results were not converted into a prospective forecast."
+  ]
+}

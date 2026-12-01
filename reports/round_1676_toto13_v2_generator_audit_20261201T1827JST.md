@@ -108,3 +108,23 @@ Gamba Osaka's official 2026-11-30 injury notice reports 三浦弦太 with a left
 ### Current branch and pending verification
 
 The team-news addendum was appended after run #1020 / #59. The branch head is now `88f9408c3616f8bf86879e385008a923d8dcdca7`; fresh latest-head Validate and V1 reproduction results must be checked before this newer head is called CI-verified. No V2 output file exists.
+
+
+## Later official market recheck — 2026-12-01 19:15:34 JST
+
+A second direct open of the corrected official toto13 endpoint returned a newer display:
+- exact official URL: `https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676`
+- page display: 2026-12-01 19:03 JST
+- retrieval: 2026-12-01 19:15:34 JST
+- age: 754 seconds, exceeding the 300-second V2 gate
+- 13/13 matches each show 158,330 votes; total 2,058,290; all 13 displayed 1/X/2 percentage rows sum to 100.00.
+
+The new append-only observation is:
+`reports/round_1676_toto13_official_market_snapshot_20261201T191534JST.json`
+(commit `f3a965f086f0cb814aa8cca0ddbc9fb2728f652c`).
+
+The V2 wrapper default input now points to this latest report. It remains stale, so a run must reject it; no V2 was generated and no V1 revision was created. The earlier 19:05 observation is retained unchanged.
+
+The GOAL3 page was also re-opened at 19:15:34 JST; it still displayed 18:59 JST (394 seconds old), also beyond the 300-second gate. It remains a separate 6-target / four-category observation, with no GOAL3 market blend or shadow.
+
+The 19:15:34 observation and wrapper-path change were appended after latest-head CI #1022 / V1 reproduction #61. A new latest-head Validate and V1 reproduction run must complete before this newer head is called CI-verified.

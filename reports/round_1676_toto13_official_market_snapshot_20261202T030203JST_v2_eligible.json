@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 toto 投票状況",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+  "pageDisplayAt": "2026-12-02T02:58:00+09:00",
+  "retrievedAt": "2026-12-02T03:02:03+09:00",
+  "displayAgeSeconds": 243,
+  "freshnessGateSeconds": 300,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "stale": false,
+  "eligibleForV2": true,
+  "summary": {
+    "matchCount": 13,
+    "votesPerMatch": 181431,
+    "totalVoteCounts": 2358603,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerMatchConsistent": true
+  },
+  "outcomeOrder": [
+    "1",
+    "X",
+    "2"
+  ],
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "kickoff": "13:00",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "votes": {
+        "home": 22833,
+        "draw": 24630,
+        "away": 133968
+      },
+      "voteSharePct": {
+        "home": 12.58,
+        "draw": 13.58,
+        "away": 73.84
+      }
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "浦和レッズ",
+      "away": "名古屋グランパス",
+      "votes": {
+        "home": 95713,
+        "draw": 43720,
+        "away": 41998
+      },
+      "voteSharePct": {
+        "home": 52.75,
+        "draw": 24.1,
+        "away": 23.15
+      }
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "東京ヴェルディ",
+      "away": "京都サンガF.C.",
+      "votes": {
+        "home": 30960,
+        "draw": 37385,
+        "away": 113086
+      },
+      "voteSharePct": {
+        "home": 17.06,
+        "draw": 20.61,
+        "away": 62.33
+      }
+    },
+    {
+      "matchNumber": 4,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "votes": {
+        "home": 100370,
+        "draw": 39896,
+        "away": 41165
+      },
+      "voteSharePct": {
+        "home": 55.32,
+        "draw": 21.99,
+        "away": 22.69
+      }
+    },
+    {
+      "matchNumber": 5,
+      "date": "2026-12-05",
+      "kickoff": "15:00",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "votes": {
+        "home": 58358,
+        "draw": 48868,
+        "away": 74205
+      },
+      "voteSharePct": {
+        "home": 32.17,
+        "draw": 26.93,
+        "away": 40.9
+      }
+    },
+    {
+      "matchNumber": 6,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "サンフレッチェ広島",
+      "away": "ヴィッセル神戸",
+      "votes": {
+        "home": 81265,
+        "draw": 46856,
+        "away": 53310
+      },
+      "voteSharePct": {
+        "home": 44.79,
+        "draw": 25.83,
+        "away": 29.38
+      }
+    },
+    {
+      "matchNumber": 7,
+      "date": "2026-12-06",
+      "kickoff": "15:00",
+      "home": "ガンバ大阪",
+      "away": "横浜Ｆ・マリノス",
+      "votes": {
+        "home": 38251,
+        "draw": 35669,
+        "away": 107511
+      },
+      "voteSharePct": {
+        "home": 21.08,
+        "draw": 19.66,
+        "away": 59.26
+      }
+    },
+    {
+      "matchNumber": 8,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "柏レイソル",
+      "away": "アビスパ福岡",
+      "votes": {
+        "home": 152640,
+        "draw": 14670,
+        "away": 14121
+      },
+      "voteSharePct": {
+        "home": 84.13,
+        "draw": 8.09,
+        "away": 7.78
+      }
+    },
+    {
+      "matchNumber": 9,
+      "date": "2026-12-06",
+      "kickoff": "16:00",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ファジアーノ岡山",
+      "votes": {
+        "home": 128517,
+        "draw": 33823,
+        "away": 19091
+      },
+      "voteSharePct": {
+        "home": 70.84,
+        "draw": 18.64,
+        "away": 10.52
+      }
+    },
+    {
+      "matchNumber": 10,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "北海道コンサドーレ札幌",
+      "away": "アルビレックス新潟",
+      "votes": {
+        "home": 48097,
+        "draw": 36473,
+        "away": 96861
+      },
+      "voteSharePct": {
+        "home": 26.51,
+        "draw": 20.1,
+        "away": 53.39
+      }
+    },
+    {
+      "matchNumber": 11,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "藤枝ＭＹＦＣ",
+      "away": "ブラウブリッツ秋田",
+      "votes": {
+        "home": 54350,
+        "draw": 55923,
+        "away": 71158
+      },
+      "voteSharePct": {
+        "home": 29.96,
+        "draw": 30.82,
+        "away": 39.22
+      }
+    },
+    {
+      "matchNumber": 12,
+      "date": "2026-12-05",
+      "kickoff": "14:00",
+      "home": "徳島ヴォルティス",
+      "away": "ジュビロ磐田",
+      "votes": {
+        "home": 41895,
+        "draw": 36439,
+        "away": 103097
+      },
+      "voteSharePct": {
+        "home": 23.09,
+        "draw": 20.08,
+        "away": 56.83
+      }
+    },
+    {
+      "matchNumber": 13,
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "ベガルタ仙台",
+      "away": "湘南ベルマーレ",
+      "votes": {
+        "home": 121518,
+        "draw": 32093,
+        "away": 27820
+      },
+      "voteSharePct": {
+        "home": 66.98,
+        "draw": 17.69,
+        "away": 15.33
+      }
+    }
+  ],
+  "observationHandling": {
+    "v1Changed": false,
+    "v2Generated": false,
+    "marketBlendApplied": false,
+    "officialPageDisplayAt": "2026-12-02T02:58:00+09:00",
+    "captureEligibleForV2": true
+  },
+  "productSeparation": {
+    "product": "toto13",
+    "fixtures": 13,
+    "outcomes": [
+      "1",
+      "X",
+      "2"
+    ],
+    "miniTotoAIncluded": false,
+    "miniTotoBIncluded": false,
+    "totoGOAL3Included": false
+  },
+  "limitations": [
+    "Official vote shares are market choices, not calibrated true outcome probabilities.",
+    "No injury, suspension, availability or lineup adjustment is included in this observation.",
+    "V2 generation remains contingent on the pinned 300-second freshness check at actual execution time."
+  ]
+}

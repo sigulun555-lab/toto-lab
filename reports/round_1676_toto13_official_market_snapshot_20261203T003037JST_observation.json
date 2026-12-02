@@ -27,7 +27,6 @@
       "matchNumber": 1,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "フクダ電子アリーナ",
       "homeTeam": "ジェフユナイテッド千葉",
       "awayTeam": "鹿島アントラーズ",
       "voteCounts": [
@@ -45,7 +44,6 @@
       "matchNumber": 2,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "埼玉スタジアム２００２",
       "homeTeam": "浦和レッズ",
       "awayTeam": "名古屋グランパス",
       "voteCounts": [
@@ -63,7 +61,6 @@
       "matchNumber": 3,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "味の素スタジアム",
       "homeTeam": "東京ヴェルディ",
       "awayTeam": "京都サンガF.C.",
       "voteCounts": [
@@ -81,7 +78,6 @@
       "matchNumber": 4,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "ヨドコウ桜スタジアム",
       "homeTeam": "セレッソ大阪",
       "awayTeam": "水戸ホーリーホック",
       "voteCounts": [
@@ -99,7 +95,6 @@
       "matchNumber": 5,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "PEACE STADIUM Connected by SoftBank",
       "homeTeam": "Ｖ・ファーレン長崎",
       "awayTeam": "清水エスパルス",
       "voteCounts": [
@@ -117,7 +112,6 @@
       "matchNumber": 6,
       "matchDate": "2026-12-06",
       "kickoffJST": "14:00",
-      "venue": "エディオンピースウイング広島",
       "homeTeam": "サンフレッチェ広島",
       "awayTeam": "ヴィッセル神戸",
       "voteCounts": [
@@ -135,7 +129,6 @@
       "matchNumber": 7,
       "matchDate": "2026-12-06",
       "kickoffJST": "14:00",
-      "venue": "パナソニック スタジアム 吹田",
       "homeTeam": "ガンバ大阪",
       "awayTeam": "横浜Ｆ・マリノス",
       "voteCounts": [
@@ -153,7 +146,6 @@
       "matchNumber": 8,
       "matchDate": "2026-12-06",
       "kickoffJST": "14:00",
-      "venue": "三協フロンテア柏スタジアム",
       "homeTeam": "柏レイソル",
       "awayTeam": "アビスパ福岡",
       "voteCounts": [
@@ -171,7 +163,6 @@
       "matchNumber": 9,
       "matchDate": "2026-12-06",
       "kickoffJST": "14:00",
-      "venue": "町田ＧＩＯＮスタジアム",
       "homeTeam": "ＦＣ町田ゼルビア",
       "awayTeam": "ファジアーノ岡山",
       "voteCounts": [
@@ -189,7 +180,6 @@
       "matchNumber": 10,
       "matchDate": "2026-12-06",
       "kickoffJST": "14:00",
-      "venue": "日産スタジアム",
       "homeTeam": "横浜Ｆ・マリノス",
       "awayTeam": "川崎フロンターレ",
       "voteCounts": [
@@ -207,7 +197,6 @@
       "matchNumber": 11,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "藤枝総合運動公園サッカー場",
       "homeTeam": "藤枝ＭＹＦＣ",
       "awayTeam": "ブラウブリッツ秋田",
       "voteCounts": [
@@ -225,7 +214,6 @@
       "matchNumber": 12,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
       "homeTeam": "徳島ヴォルティス",
       "awayTeam": "ジュビロ磐田",
       "voteCounts": [
@@ -243,7 +231,6 @@
       "matchNumber": 13,
       "matchDate": "2026-12-05",
       "kickoffJST": "14:00",
-      "venue": "ユアテックスタジアム仙台",
       "homeTeam": "ベガルタ仙台",
       "awayTeam": "湘南ベルマーレ",
       "voteCounts": [

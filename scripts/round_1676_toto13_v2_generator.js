@@ -14,7 +14,7 @@ const CONFIG = Object.freeze({
     'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261130093819JST.jsonl'
   ],
   // Latest observation is intentionally stale; never fall back to an older capture.
-  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261202T151317JST_observation.json',
+  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261202T151448JST_observation.json',
   outputPath: 'predictions/round_1676_ChatGPT_shared_score_v2.jsonl',
   product: 'toto13',
   marketType: 'toto13',

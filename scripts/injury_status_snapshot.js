@@ -67,6 +67,7 @@ function validateSnapshot(snapshot, schedule) {
     if (c.sourceAt !== undefined && c.sourceAt !== null && timeMs(c.sourceAt, 'teamCheck sourceAt') > retrieved) throw new Error('teamCheck sourceAt is later than retrievedAt');
     if ((c.checkResult === 'no_notice' || c.checkResult === 'fetch_failed') && c.availability !== 'unknown') throw new Error(c.checkResult + ' must remain unknown');
     if ((c.availability === 'confirmed_out' || c.availability === 'confirmed_available') && c.checkResult !== 'notice_found') throw new Error('confirmed availability requires notice_found');
+    if ((c.availability === 'confirmed_out' || c.availability === 'confirmed_available') && c.sourceAt == null) throw new Error('confirmed availability requires sourceAt');
   }
   if (seen.size !== 26) throw new Error('teamChecks do not cover all official teams');
   if (latestCheck > retrieved) throw new Error('retrievedAt precedes a team check');
@@ -79,6 +80,7 @@ function validateSnapshot(snapshot, schedule) {
     if (!['injury','injury_surgery','suspension','return','squad_change','other'].includes(f.type)) throw new Error('invalid finding type');
     https(f.sourceUrl, 'finding sourceUrl');
     const source = f.sourceAt === null ? null : timeMs(f.sourceAt, 'finding sourceAt');
+    if ((f.status === 'confirmed_out' || f.status === 'confirmed_available') && source === null) throw new Error('confirmed finding requires sourceAt');
     const recorded = timeMs(f.recordedAt, 'finding recordedAt');
     if (recorded > retrieved) throw new Error('finding recordedAt is later than retrievedAt');
     if (source !== null && (source > retrieved || recorded < source)) throw new Error('finding sourceAt/recordedAt chronology is invalid');
@@ -90,6 +92,7 @@ function validateSnapshot(snapshot, schedule) {
     onlyKeys(item, LINEUP, name);
     if (timeMs(item.checkedAt, name + '.checkedAt') > retrieved) throw new Error(name + '.checkedAt is later than retrievedAt');
     if (item.sourceUrl !== undefined) https(item.sourceUrl, name + '.sourceUrl');
+    if (item.status === 'published' && item.sourceUrl === undefined) throw new Error(name + ' published status requires sourceUrl');
   }
   const changes = snapshot.recentMemberChanges;
   if (!changes || !['complete','partial','not_checked'].includes(changes.status)) throw new Error('recentMemberChanges.status is invalid');

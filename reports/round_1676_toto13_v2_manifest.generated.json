@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "predictionVersion": "V2",
+  "generatedAt": "2026-12-02T16:01:34.046Z",
+  "generatedAtJst": "2026-12-03T01:01:34.046+09:00",
+  "modelVersion": "GPT-shared-poisson-score-v2-market-blend-30-70-2026-12-01",
+  "formula": "round8(0.3 * latest V1 1/X/2 probability + 0.7 * official displayed toto13 vote share)",
+  "blendWeights": {
+    "poissonModel": 0.3,
+    "totoVoteShare": 0.7
+  },
+  "marketSnapshot": {
+    "path": "reports/round_1676_toto13_official_market_snapshot_20261203T010054JST_v2_eligible.json",
+    "sha256": "bed77e92f29fd95fa220005fc695ade512372e2494a9b1f575a6ffdedd4226d2",
+    "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676",
+    "pageDisplayAt": "2026-12-03T00:57:00+09:00",
+    "retrievedAt": "2026-12-03T01:00:54+09:00",
+    "displayAgeSeconds": 234,
+    "freshnessGateSeconds": 300
+  },
+  "v1Inputs": [
+    {
+      "path": "predictions/round_1676_ChatGPT_shared_score_v1.jsonl",
+      "sha256": "e8301daa76c06f5ba336f02e848187ae5af5663bfbd011cc5942678f0e00b866"
+    },
+    {
+      "path": "predictions/round_1676_ChatGPT_shared_score_v1_revision_20261129071609JST.jsonl",
+      "sha256": "e0e68379b0d7517313e213a1cf89d4aba1f4e7860ba8c9a46f6edbb6ea3be7f4"
+    },
+    {
+      "path": "predictions/round_1676_ChatGPT_shared_score_v1_revision_20261130093819JST.jsonl",
+      "sha256": "ab9b109c384f74cbfca8cd7dd2633a7f97008ab6495d3941fbefa41158ecc452"
+    }
+  ],
+  "output": {
+    "path": "predictions/round_1676_ChatGPT_shared_score_v2.jsonl",
+    "rows": 13,
+    "sha256": "ffb6ccb9fbf710f472db3a27203cd91ca6cb865c210d6acc36b8534b26c5993c",
+    "revisionOf": [
+      {
+        "matchNumber": 1,
+        "predictionId": "toto-1676-chatgpt-score-shared-01-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-01-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 2,
+        "predictionId": "toto-1676-chatgpt-score-shared-02-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-02-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 3,
+        "predictionId": "toto-1676-chatgpt-score-shared-03-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-03-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 4,
+        "predictionId": "toto-1676-chatgpt-score-shared-04-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-04-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 5,
+        "predictionId": "toto-1676-chatgpt-score-shared-05-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-05-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 6,
+        "predictionId": "toto-1676-chatgpt-score-shared-06-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-06-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 7,
+        "predictionId": "toto-1676-chatgpt-score-shared-07-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-07-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 8,
+        "predictionId": "toto-1676-chatgpt-score-shared-08-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-08-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 9,
+        "predictionId": "toto-1676-chatgpt-score-shared-09-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-09-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 10,
+        "predictionId": "toto-1676-chatgpt-score-shared-10-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-10-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 11,
+        "predictionId": "toto-1676-chatgpt-score-shared-11-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-11-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 12,
+        "predictionId": "toto-1676-chatgpt-score-shared-12-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-12-v1-rev-20261130093819JST"
+      },
+      {
+        "matchNumber": 13,
+        "predictionId": "toto-1676-chatgpt-score-shared-13-v2-market-20261203T010134JST",
+        "revisionOf": "toto-1676-chatgpt-score-shared-13-v1-rev-20261130093819JST"
+      }
+    ]
+  },
+  "decision": "research-only; no production model, market weight, main branch, V1 row, or existing shadow artifact is changed",
+  "limitations": [
+    "Official vote shares are market choices, not calibrated true outcome probabilities.",
+    "No injury, suspension, availability, or lineup adjustment is applied.",
+    "The V2 rows are append-only revisions of the latest V1 rows."
+  ]
+}

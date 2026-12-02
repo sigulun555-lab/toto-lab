@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_team_news_addendum",
+  "checkedAt": "2026-12-02T17:19:25+09:00",
+  "retrievalTimePrecision": "Upper-bound checkpoint after the cited official pages were opened; all retrievals occurred after the 17:17:49 JST checkpoint and no later than 17:19:25 JST.",
+  "fixtureCount": 13,
+  "teamCount": 26,
+  "teams": [
+    "ジェフユナイテッド千葉",
+    "鹿島アントラーズ",
+    "浦和レッズ",
+    "名古屋グランパス",
+    "東京ヴェルディ",
+    "京都サンガF.C.",
+    "セレッソ大阪",
+    "水戸ホーリーホック",
+    "Ｖ・ファーレン長崎",
+    "清水エスパルス",
+    "サンフレッチェ広島",
+    "ヴィッセル神戸",
+    "ガンバ大阪",
+    "横浜Ｆ・マリノス",
+    "柏レイソル",
+    "アビスパ福岡",
+    "ＦＣ町田ゼルビア",
+    "ファジアーノ岡山",
+    "北海道コンサドーレ札幌",
+    "アルビレックス新潟",
+    "藤枝ＭＹＦＣ",
+    "ブラウブリッツ秋田",
+    "徳島ヴォルティス",
+    "ジュビロ磐田",
+    "ベガルタ仙台",
+    "湘南ベルマーレ"
+  ],
+  "officialSourcesCheckedForTeams": [
+    "東京ヴェルディ",
+    "京都サンガF.C.",
+    "ブラウブリッツ秋田",
+    "ガンバ大阪",
+    "湘南ベルマーレ"
+  ],
+  "coverageComplete": false,
+  "teamsNotFullyAudited": [
+    "ジェフユナイテッド千葉",
+    "鹿島アントラーズ",
+    "浦和レッズ",
+    "名古屋グランパス",
+    "セレッソ大阪",
+    "水戸ホーリーホック",
+    "Ｖ・ファーレン長崎",
+    "清水エスパルス",
+    "サンフレッチェ広島",
+    "ヴィッセル神戸",
+    "横浜Ｆ・マリノス",
+    "柏レイソル",
+    "アビスパ福岡",
+    "ＦＣ町田ゼルビア",
+    "ファジアーノ岡山",
+    "北海道コンサドーレ札幌",
+    "アルビレックス新潟",
+    "藤枝ＭＹＦＣ",
+    "徳島ヴォルティス",
+    "ジュビロ磐田",
+    "ベガルタ仙台"
+  ],
+  "findings": [
+    {
+      "matchNumber": 3,
+      "team": "東京ヴェルディ",
+      "player": "新井 悠太",
+      "type": "suspension",
+      "status": "confirmed_unavailable",
+      "publishedAt": "2026-11-26",
+      "sourceType": "J.League corporate disciplinary release",
+      "sourceUrl": "https://aboutj.jleague.jp/corporate//news/article/122",
+      "details": "2試合出場停止。2026-12-05 東京ヴェルディ vs 京都サンガF.C. が対象試合。"
+    },
+    {
+      "matchNumber": 11,
+      "team": "ブラウブリッツ秋田",
+      "player": "長井 一真",
+      "type": "suspension",
+      "status": "confirmed_unavailable",
+      "publishedAt": "2026-11-30T18:30:00+09:00",
+      "sourceType": "J.League official suspension list",
+      "sourceUrl": "https://www.jleague.jp/news/article/35504/?navicode=j2",
+      "details": "1試合出場停止。2026-12-05のJ2第21節第1日が対象。toto13 match 11 藤枝MYFC vs 秋田に該当。"
+    },
+    {
+      "matchNumber": 7,
+      "team": "ガンバ大阪",
+      "player": "三浦 弦太",
+      "type": "injury",
+      "status": "availability_unconfirmed",
+      "publishedAt": "2026-11-30",
+      "injuryDate": "2026-11-21",
+      "sourceType": "Gamba Osaka official team news",
+      "sourceUrl": "https://www.gamba-osaka.net/news/index/no/21377/c/1/year/2026/month/12/",
+      "details": "左腓腹筋肉離れ。復帰時期・12/6横浜FM戦の出場可否は発表本文から確認できず。"
+    },
+    {
+      "matchNumber": 13,
+      "team": "湘南ベルマーレ",
+      "player": "石井 久継",
+      "type": "injury",
+      "status": "availability_unconfirmed",
+      "publishedAt": "2026-11-30",
+      "injuryDate": "2026-11-25",
+      "sourceType": "Shonan Bellmare official team news",
+      "sourceUrl": "https://www.bellmare.co.jp/408716",
+      "details": "右大腿直筋肉離れ。復帰時期・12/6仙台戦の出場可否は発表本文から確認できず。"
+    },
+    {
+      "matchNumber": 3,
+      "team": "京都サンガF.C.",
+      "player": "加藤 蓮",
+      "type": "injury_surgery",
+      "status": "expected_unavailable_from_recovery_window",
+      "publishedAt": "2026-11-17",
+      "injuryDate": "2026-11-11",
+      "sourceType": "Kyoto Sanga official team news",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "details": "右膝前十字靭帯・内側側副靱帯・外側半月板損傷、全治6〜8か月。12/5時点で復帰期間内。"
+    },
+    {
+      "matchNumber": 3,
+      "team": "京都サンガF.C.",
+      "player": "エンリケ・トレヴィザン",
+      "type": "injury_surgery",
+      "status": "expected_unavailable_from_recovery_window",
+      "publishedAt": "2026-11-17",
+      "injuryDate": "2026-11-05",
+      "sourceType": "Kyoto Sanga official team news",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "details": "右脛骨疲労骨折、全治3か月。12/5時点で復帰期間内。"
+    },
+    {
+      "matchNumber": 3,
+      "team": "京都サンガF.C.",
+      "player": "ファンティーニ 燦",
+      "type": "injury_surgery",
+      "status": "expected_unavailable_from_recovery_window",
+      "publishedAt": "2026-11-17",
+      "injuryDate": "2026-10-21",
+      "sourceType": "Kyoto Sanga official team news",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "details": "右膝内側半月板損傷、全治3〜4か月。12/5時点で復帰期間内。"
+    }
+  ],
+  "officialStartingLineups": {
+    "published": false,
+    "status": "not_found_in_reviewed_official_sources",
+    "note": "Kickoff is 2026-12-05/06; no official starting lineup was identified in this audit."
+  },
+  "predictedStartingLineups": {
+    "status": "not_verified"
+  },
+  "recentMemberChanges": {
+    "status": "not_exhaustively_checked_for_all_26_teams"
+  },
+  "appliedToV1": false,
+  "appliedToV2": false,
+  "notes": [
+    "Absence of a found notice is not evidence of full availability.",
+    "Suspensions for Arai Yuta and Nagai Kazuma are confirmed for the relevant 2026-12-05 fixtures.",
+    "Gamba Osaka and Shonan Bellmare injury notices do not state a return date or confirm matchday availability.",
+    "Kyoto Sanga published recovery periods that extend beyond 2026-12-05 for the three named players.",
+    "No injury or lineup adjustment is applied to the saved V1 or experimental V2 formula."
+  ]
+}

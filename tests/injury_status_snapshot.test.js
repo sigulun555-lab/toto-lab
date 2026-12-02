@@ -49,7 +49,7 @@ test('no_notice and fetch_failed cannot be converted to confirmed availability',
   assert.throws(()=>validateSnapshot(a,schedule()),/must remain unknown/);
   const b=snapshot(); b.teamChecks[0].checkResult='fetch_failed'; b.teamChecks[0].availability='confirmed_out';
   assert.throws(()=>validateSnapshot(b,schedule()),/must remain unknown/);
-  const c=snapshot(); c.teamChecks[0].checkResult='notice_found'; c.teamChecks[0].availability='confirmed_out';
+  const c=snapshot(); c.teamChecks[0].checkResult='notice_found'; c.teamChecks[0].availability='confirmed_out'; c.teamChecks[0].sourceAt='2026-12-03T02:00:30.000Z';
   assert.equal(validateSnapshot(c,schedule()),true);
 });
 test('HTTPS provenance and timestamps are required; chronology cannot be backdated',()=>{
@@ -57,7 +57,7 @@ test('HTTPS provenance and timestamps are required; chronology cannot be backdat
   assert.throws(()=>validateSnapshot(badUrl,schedule()),/HTTPS/);
   const badTime=snapshot(); badTime.teamChecks[0].checkedAt='2026-12-03T02:02:00.000Z';
   assert.throws(()=>validateSnapshot(badTime,schedule()),/precedes a team check/);
-  const badFinding=snapshot(); badFinding.teamChecks[0].checkResult='notice_found'; badFinding.teamChecks[0].availability='confirmed_out';
+  const badFinding=snapshot(); badFinding.teamChecks[0].checkResult='notice_found'; badFinding.teamChecks[0].availability='confirmed_out'; badFinding.teamChecks[0].sourceAt='2026-12-03T02:00:30.000Z';
   badFinding.findings.push({matchNumber:1,team:'Home 1',player:'Player 1',type:'injury',status:'confirmed_out',sourceType:'official_club',sourceUrl:'https://club.example/news',sourceAt:'2026-12-03T02:02:00.000Z',recordedAt:'2026-12-03T02:03:00.000Z',details:'fixture'});
   assert.throws(()=>validateSnapshot(badFinding,schedule()),/later than retrievedAt/);
 });
@@ -71,6 +71,7 @@ test('confirmed availability requires source time and published lineups require 
   const finding=snapshot();
   finding.teamChecks[0].checkResult='notice_found';
   finding.teamChecks[0].availability='confirmed_out';
+  finding.teamChecks[0].sourceAt='2026-12-03T02:00:30.000Z';
   finding.findings.push({matchNumber:1,team:'Home 1',player:'Player 1',type:'injury',status:'confirmed_out',sourceType:'official_club',sourceUrl:'https://club.example/news',sourceAt:null,recordedAt:'2026-12-03T02:00:30.000Z',details:'confirmed injury'});
   assert.throws(()=>validateSnapshot(finding,schedule()),/confirmed finding requires sourceAt/);
 

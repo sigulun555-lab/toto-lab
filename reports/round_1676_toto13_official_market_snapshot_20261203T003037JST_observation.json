@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "sourceType": "sports-lottery-official-vote-status",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=01&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-02T23:45:00+09:00",
+  "pageDisplayPrecision": "minute",
+  "retrievedAtUpperBound": "2026-12-03T00:30:37+09:00",
+  "retrievalTimePrecision": "Time checkpoint obtained after opening the official page; exact HTTP fetch instant is not exposed.",
+  "displayAgeSecondsRange": [
+    2678,
+    2737
+  ],
+  "pageRefreshStatement": "The official page states that vote status is refreshed every five minutes.",
+  "freshnessGateSeconds": 300,
+  "freshness": "stale",
+  "eligibleForV2": false,
+  "marketOrder": [
+    "1",
+    "0",
+    "2"
+  ],
+  "fixtures": [
+    {
+      "matchNumber": 1,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "フクダ電子アリーナ",
+      "homeTeam": "ジェフユナイテッド千葉",
+      "awayTeam": "鹿島アントラーズ",
+      "voteCounts": [
+        28724,
+        31949,
+        176971
+      ],
+      "voteSharePct": [
+        12.09,
+        13.44,
+        74.47
+      ]
+    },
+    {
+      "matchNumber": 2,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "埼玉スタジアム２００２",
+      "homeTeam": "浦和レッズ",
+      "awayTeam": "名古屋グランパス",
+      "voteCounts": [
+        124777,
+        57320,
+        55547
+      ],
+      "voteSharePct": [
+        52.51,
+        24.12,
+        23.37
+      ]
+    },
+    {
+      "matchNumber": 3,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "味の素スタジアム",
+      "homeTeam": "東京ヴェルディ",
+      "awayTeam": "京都サンガF.C.",
+      "voteCounts": [
+        40206,
+        47162,
+        150276
+      ],
+      "voteSharePct": [
+        16.92,
+        19.84,
+        63.24
+      ]
+    },
+    {
+      "matchNumber": 4,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "ヨドコウ桜スタジアム",
+      "homeTeam": "セレッソ大阪",
+      "awayTeam": "水戸ホーリーホック",
+      "voteCounts": [
+        132107,
+        51398,
+        54139
+      ],
+      "voteSharePct": [
+        55.59,
+        21.63,
+        22.78
+      ]
+    },
+    {
+      "matchNumber": 5,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "PEACE STADIUM Connected by SoftBank",
+      "homeTeam": "Ｖ・ファーレン長崎",
+      "awayTeam": "清水エスパルス",
+      "voteCounts": [
+        75470,
+        65143,
+        97031
+      ],
+      "voteSharePct": [
+        31.76,
+        27.41,
+        40.83
+      ]
+    },
+    {
+      "matchNumber": 6,
+      "matchDate": "2026-12-06",
+      "kickoffJST": "14:00",
+      "venue": "エディオンピースウイング広島",
+      "homeTeam": "サンフレッチェ広島",
+      "awayTeam": "ヴィッセル神戸",
+      "voteCounts": [
+        107342,
+        62162,
+        68140
+      ],
+      "voteSharePct": [
+        45.17,
+        26.16,
+        28.67
+      ]
+    },
+    {
+      "matchNumber": 7,
+      "matchDate": "2026-12-06",
+      "kickoffJST": "14:00",
+      "venue": "パナソニック スタジアム 吹田",
+      "homeTeam": "ガンバ大阪",
+      "awayTeam": "横浜Ｆ・マリノス",
+      "voteCounts": [
+        48599,
+        46184,
+        142861
+      ],
+      "voteSharePct": [
+        20.45,
+        19.43,
+        60.12
+      ]
+    },
+    {
+      "matchNumber": 8,
+      "matchDate": "2026-12-06",
+      "kickoffJST": "14:00",
+      "venue": "三協フロンテア柏スタジアム",
+      "homeTeam": "柏レイソル",
+      "awayTeam": "アビスパ福岡",
+      "voteCounts": [
+        202329,
+        18286,
+        17029
+      ],
+      "voteSharePct": [
+        85.14,
+        7.69,
+        7.17
+      ]
+    },
+    {
+      "matchNumber": 9,
+      "matchDate": "2026-12-06",
+      "kickoffJST": "14:00",
+      "venue": "町田ＧＩＯＮスタジアム",
+      "homeTeam": "ＦＣ町田ゼルビア",
+      "awayTeam": "ファジアーノ岡山",
+      "voteCounts": [
+        168842,
+        45000,
+        23802
+      ],
+      "voteSharePct": [
+        71.05,
+        18.94,
+        10.01
+      ]
+    },
+    {
+      "matchNumber": 10,
+      "matchDate": "2026-12-06",
+      "kickoffJST": "14:00",
+      "venue": "日産スタジアム",
+      "homeTeam": "横浜Ｆ・マリノス",
+      "awayTeam": "川崎フロンターレ",
+      "voteCounts": [
+        59907,
+        47154,
+        130583
+      ],
+      "voteSharePct": [
+        25.21,
+        19.84,
+        54.95
+      ]
+    },
+    {
+      "matchNumber": 11,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "藤枝総合運動公園サッカー場",
+      "homeTeam": "藤枝ＭＹＦＣ",
+      "awayTeam": "ブラウブリッツ秋田",
+      "voteCounts": [
+        70434,
+        73073,
+        94137
+      ],
+      "voteSharePct": [
+        29.64,
+        30.75,
+        39.61
+      ]
+    },
+    {
+      "matchNumber": 12,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム",
+      "homeTeam": "徳島ヴォルティス",
+      "awayTeam": "ジュビロ磐田",
+      "voteCounts": [
+        54778,
+        47701,
+        135165
+      ],
+      "voteSharePct": [
+        23.05,
+        20.07,
+        56.88
+      ]
+    },
+    {
+      "matchNumber": 13,
+      "matchDate": "2026-12-05",
+      "kickoffJST": "14:00",
+      "venue": "ユアテックスタジアム仙台",
+      "homeTeam": "ベガルタ仙台",
+      "awayTeam": "湘南ベルマーレ",
+      "voteCounts": [
+        162709,
+        40819,
+        34116
+      ],
+      "voteSharePct": [
+        68.47,
+        17.18,
+        14.35
+      ]
+    }
+  ],
+  "totals": {
+    "voteUnits": 237644,
+    "salesYen": 23764400,
+    "ticketCount": 35412,
+    "displayedVoteCountPerFixture": 237644,
+    "sumOfDisplayedVoteCountsAcross13Fixtures": 3089372
+  },
+  "handling": {
+    "marketObservationOnly": true,
+    "forecastGenerated": false,
+    "v2Generated": false,
+    "v1Changed": false,
+    "marketWeightChanged": false,
+    "existingPredictionLogsChanged": false,
+    "reason": "The displayed official timestamp is at least 2,678 seconds older than the 300-second V2 freshness gate. Preserve as stale observation only; do not generate or revise V2."
+  }
+}

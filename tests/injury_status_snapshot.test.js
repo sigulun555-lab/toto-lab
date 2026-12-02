@@ -61,6 +61,23 @@ test('HTTPS provenance and timestamps are required; chronology cannot be backdat
   badFinding.findings.push({matchNumber:1,team:'Home 1',player:'Player 1',type:'injury',status:'confirmed_out',sourceType:'official_club',sourceUrl:'https://club.example/news',sourceAt:'2026-12-03T02:02:00.000Z',recordedAt:'2026-12-03T02:03:00.000Z',details:'fixture'});
   assert.throws(()=>validateSnapshot(badFinding,schedule()),/later than retrievedAt/);
 });
+test('confirmed availability requires source time and published lineups require source URL',()=>{
+  const team=snapshot();
+  team.teamChecks[0].checkResult='notice_found';
+  team.teamChecks[0].availability='confirmed_out';
+  team.teamChecks[0].sourceAt=null;
+  assert.throws(()=>validateSnapshot(team,schedule()),/confirmed availability requires sourceAt/);
+
+  const finding=snapshot();
+  finding.teamChecks[0].checkResult='notice_found';
+  finding.teamChecks[0].availability='confirmed_out';
+  finding.findings.push({matchNumber:1,team:'Home 1',player:'Player 1',type:'injury',status:'confirmed_out',sourceType:'official_club',sourceUrl:'https://club.example/news',sourceAt:null,recordedAt:'2026-12-03T02:00:30.000Z',details:'confirmed injury'});
+  assert.throws(()=>validateSnapshot(finding,schedule()),/confirmed finding requires sourceAt/);
+
+  const lineup=snapshot();
+  lineup.officialStartingLineups={status:'published',checkedAt};
+  assert.throws(()=>validateSnapshot(lineup,schedule()),/published status requires sourceUrl/);
+});
 test('prediction and xG fields are prohibited in factual records',()=>{
   const a=snapshot(); a.xgDelta=-0.08;
   assert.throws(()=>validateSnapshot(a,schedule()),/unexpected snapshot field/);

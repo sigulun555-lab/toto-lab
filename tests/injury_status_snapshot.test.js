@@ -73,6 +73,8 @@ test('UTC path and exclusive creation preserve the original snapshot',()=>{
   const s=snapshot(); const rel=writeSnapshotExclusive(s,schedule(),root);
   assert.equal(rel,'data/injury_status/round_1676/20261203T020100Z.json');
   const absolute=path.join(root,rel); const before=fs.readFileSync(absolute,'utf8');
+  assert.deepEqual(JSON.parse(before),s);
+  assert.ok(before.endsWith('\n'));
   assert.throws(()=>writeSnapshotExclusive(s,schedule(),root),{code:'EEXIST'});
   assert.equal(fs.readFileSync(absolute,'utf8'),before);
 });

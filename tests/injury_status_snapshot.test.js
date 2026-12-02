@@ -96,3 +96,32 @@ test('UTC path and exclusive creation preserve the original snapshot',()=>{
   assert.throws(()=>writeSnapshotExclusive(s,schedule(),root),{code:'EEXIST'});
   assert.equal(fs.readFileSync(absolute,'utf8'),before);
 });
+
+
+function round1676OfficialSchedule() {
+  return {round:1676,matches:[
+    {matchNumber:1,homeTeam:'ジェフユナイテッド千葉',awayTeam:'鹿島アントラーズ'},
+    {matchNumber:2,homeTeam:'浦和レッズ',awayTeam:'名古屋グランパス'},
+    {matchNumber:3,homeTeam:'東京ヴェルディ',awayTeam:'京都サンガF.C.'},
+    {matchNumber:4,homeTeam:'セレッソ大阪',awayTeam:'水戸ホーリーホック'},
+    {matchNumber:5,homeTeam:'Ｖ・ファーレン長崎',awayTeam:'清水エスパルス'},
+    {matchNumber:6,homeTeam:'サンフレッチェ広島',awayTeam:'ヴィッセル神戸'},
+    {matchNumber:7,homeTeam:'ガンバ大阪',awayTeam:'横浜Ｆ・マリノス'},
+    {matchNumber:8,homeTeam:'柏レイソル',awayTeam:'アビスパ福岡'},
+    {matchNumber:9,homeTeam:'ＦＣ町田ゼルビア',awayTeam:'ファジアーノ岡山'},
+    {matchNumber:10,homeTeam:'北海道コンサドーレ札幌',awayTeam:'アルビレックス新潟'},
+    {matchNumber:11,homeTeam:'藤枝ＭＹＦＣ',awayTeam:'ブラウブリッツ秋田'},
+    {matchNumber:12,homeTeam:'徳島ヴォルティス',awayTeam:'ジュビロ磐田'},
+    {matchNumber:13,homeTeam:'ベガルタ仙台',awayTeam:'湘南ベルマーレ'}
+  ]};
+}
+test('saved round 1676 factual snapshot validates against the official 13-match card',()=>{
+  const snapshotPath=path.join(__dirname,'../data/injury_status/round_1676/20261202T210903Z.json');
+  const actual=JSON.parse(fs.readFileSync(snapshotPath,'utf8'));
+  assert.equal(validateSnapshot(actual,round1676OfficialSchedule()),true);
+  assert.equal(actual.teamChecks.length,26);
+  assert.equal(actual.findings.length,17);
+  assert.equal(actual.findings.filter(x=>x.status==='confirmed_out').length,2);
+  assert.equal(actual.teamChecks.filter(x=>x.checkResult==='fetch_failed').length,2);
+  assert.ok(actual.teamChecks.filter(x=>x.checkResult==='no_notice'||x.checkResult==='fetch_failed').every(x=>x.availability==='unknown'));
+});

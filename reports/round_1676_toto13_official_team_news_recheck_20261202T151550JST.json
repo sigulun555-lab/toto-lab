@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "checkedAt": "2026-12-02T15:15:50+09:00",
+  "scope": "Official J.League and club announcements relevant to the 13-match card. This is a targeted recheck, not a complete 26-club availability certification.",
+  "fixturesAffected": [
+    {
+      "matchNumber": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "club": "東京ヴェルディ",
+      "player": "新井 悠太",
+      "status": "suspended",
+      "sourcePublishedAt": "2026-11-30T18:30:00+09:00",
+      "sourceUrl": "https://www.jleague.jp/en/news/article/35504/?navicode=j3",
+      "details": "J.League 30 Nov suspension notice lists Yuta Arai under J1(b), with Matchweek 18 Day 2 (12/05) as a suspended match. This is the second listed match of the two-match suspension."
+    },
+    {
+      "matchNumber": 11,
+      "fixture": "藤枝ＭＹＦＣ vs ブラウブリッツ秋田",
+      "club": "ブラウブリッツ秋田",
+      "player": "長井 一真",
+      "status": "suspended",
+      "sourcePublishedAt": "2026-11-30T18:30:00+09:00",
+      "sourceUrl": "https://www.jleague.jp/en/news/article/35504/?navicode=j3",
+      "details": "J.League 30 Nov suspension notice lists Kazuma Nagai under J2(a), with Matchweek 21 Day 1 (12/05) as the suspended match."
+    },
+    {
+      "matchNumber": 7,
+      "fixture": "ガンバ大阪 vs 横浜Ｆ・マリノス",
+      "club": "ガンバ大阪",
+      "player": "三浦 弦太",
+      "status": "injured_availability_unconfirmed",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceUrl": "https://www.gamba-osaka.net/news/index/c/1/no/21377/",
+      "details": "Official club notice says injury occurred on 11/21 vs Okayama; diagnosis is left gastrocnemius strain. No return date or 12/06 matchday availability is stated."
+    },
+    {
+      "matchNumber": 13,
+      "fixture": "ベガルタ仙台 vs 湘南ベルマーレ",
+      "club": "湘南ベルマーレ",
+      "player": "石井 久継",
+      "status": "injured_availability_unconfirmed",
+      "sourcePublishedAt": "2026-11-30",
+      "sourceUrl": "https://www.bellmare.co.jp/408716/",
+      "details": "Official club notice says injury occurred on 11/25 vs Kofu; diagnosis is right rectus femoris strain. No return date or 12/06 matchday availability is stated."
+    },
+    {
+      "matchNumber": 3,
+      "fixture": "東京ヴェルディ vs 京都サンガF.C.",
+      "club": "京都サンガF.C.",
+      "players": [
+        {
+          "name": "加藤 蓮",
+          "diagnosis": "右膝前十字靭帯・内側側副靭帯・外側半月板損傷",
+          "estimatedRecovery": "6〜8か月"
+        },
+        {
+          "name": "エンリケ・トレヴィザン",
+          "diagnosis": "右脛骨疲労骨折",
+          "estimatedRecovery": "約3か月"
+        },
+        {
+          "name": "ファンティーニ燦",
+          "diagnosis": "右膝内側半月板損傷",
+          "estimatedRecovery": "3〜4か月"
+        }
+      ],
+      "status": "long_term_injuries_matchday_status_unconfirmed",
+      "sourcePublishedAt": "2026-11-17",
+      "sourceUrl": "https://www.sanga-fc.jp/news/detail/22137",
+      "details": "Official club notice reports surgeries and estimated recovery periods. These periods indicate likely unavailability for 12/05, but no matchday squad or lineup announcement was found."
+    }
+  ],
+  "lineupCheck": {
+    "checkedAt": "2026-12-02T15:15:50+09:00",
+    "officialStartingLineupsPublished": false,
+    "note": "The official schedule page lists fixtures and kickoff times but no starting XI. Starting-lineup status is therefore 'not published in checked official pages', not a claim that all players are available."
+  },
+  "coverage": {
+    "cardClubCount": 26,
+    "clubsWithRelevantOfficialNoticesInThisRecheck": 5,
+    "remainingClubAvailabilityComprehensivelyVerified": false,
+    "remainingClubsNotCertified": 21
+  },
+  "handling": {
+    "v1Changed": false,
+    "v1RevisionCreated": false,
+    "manualPlayerAdjustmentApplied": false,
+    "reason": "The official notices identify suspensions and injuries, but the V1 model does not apply manual player adjustments. No official starting lineup or new reproducible model input justifies a new V1 revision."
+  },
+  "limitations": [
+    "This is a targeted official-source recheck, not complete injury/availability coverage for all 26 clubs.",
+    "Injured-player return dates are not stated in the Gamba Osaka and Shonan notices.",
+    "Official starting lineups were not present in the checked pages at the checkpoint.",
+    "No secondary-source availability claim is promoted to official confirmation."
+  ]
+}

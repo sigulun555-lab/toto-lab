@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_team_news_addendum",
+  "checkedAt": "2026-12-02T21:24:06+09:00",
+  "retrievalTimePrecision": "Upper-bound checkpoint after the cited official club pages were opened; exact browser fetch time is not exposed.",
+  "fixtureCount": 13,
+  "teamCount": 26,
+  "previouslyAuditedTeams": [
+    "東京ヴェルディ",
+    "京都サンガF.C.",
+    "ブラウブリッツ秋田",
+    "ガンバ大阪",
+    "湘南ベルマーレ"
+  ],
+  "newlyCheckedOfficialClubSources": [
+    {
+      "team": "鹿島アントラーズ",
+      "sourceUrl": "https://www.antlers.co.jp/ja-world/blogs/news/26111216vj03",
+      "publishedAt": "2026-11-12"
+    },
+    {
+      "team": "横浜Ｆ・マリノス",
+      "sourceUrl": "https://www.f-marinos.com/news/team/10877",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "team": "サンフレッチェ広島",
+      "sourceUrl": "https://www.sanfrecce.co.jp/news/team/13024",
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "team": "ファジアーノ岡山",
+      "sourceUrl": "https://www.fagiano-okayama.com/news/202610171600/",
+      "publishedAt": "2026-10-17"
+    },
+    {
+      "team": "アビスパ福岡",
+      "sourceUrl": "https://www.avispa.co.jp/news/post-86833",
+      "publishedAt": "2026-05-28"
+    }
+  ],
+  "officialSourcesCheckedForTeams": [
+    "東京ヴェルディ",
+    "京都サンガF.C.",
+    "ブラウブリッツ秋田",
+    "ガンバ大阪",
+    "湘南ベルマーレ",
+    "鹿島アントラーズ",
+    "横浜Ｆ・マリノス",
+    "サンフレッチェ広島",
+    "ファジアーノ岡山",
+    "アビスパ福岡"
+  ],
+  "coverageComplete": false,
+  "teamsNotFullyAudited": [
+    "ジェフユナイテッド千葉",
+    "浦和レッズ",
+    "名古屋グランパス",
+    "セレッソ大阪",
+    "水戸ホーリーホック",
+    "Ｖ・ファーレン長崎",
+    "清水エスパルス",
+    "ヴィッセル神戸",
+    "柏レイソル",
+    "ＦＣ町田ゼルビア",
+    "北海道コンサドーレ札幌",
+    "アルビレックス新潟",
+    "藤枝ＭＹＦＣ",
+    "徳島ヴォルティス",
+    "ジュビロ磐田",
+    "ベガルタ仙台"
+  ],
+  "findings": [
+    {
+      "matchNumber": 1,
+      "fixture": "ジェフユナイテッド千葉 vs 鹿島アントラーズ",
+      "team": "鹿島アントラーズ",
+      "player": "樋口 雄太",
+      "type": "injury",
+      "status": "availability_unconfirmed",
+      "publishedAt": "2026-11-12",
+      "injuryDate": "2026-11-07",
+      "diagnosis": "右腓骨骨折",
+      "returnEstimate": null,
+      "sourceType": "Kashima Antlers official team news",
+      "sourceUrl": "https://www.antlers.co.jp/ja-world/blogs/news/26111216vj03",
+      "sourceCheckedAt": "2026-12-02T21:24:06+09:00",
+      "details": "治療期間は非公表。12/5鹿島戦の出場可否は確認できない。"
+    },
+    {
+      "matchNumber": 6,
+      "fixture": "サンフレッチェ広島 vs ヴィッセル神戸",
+      "team": "サンフレッチェ広島",
+      "player": "川村 拓夢",
+      "type": "injury",
+      "status": "availability_unconfirmed",
+      "publishedAt": "2026-11-01",
+      "injuryDate": "2026-10-24",
+      "diagnosis": "右膝内側側副靱帯損傷",
+      "returnEstimate": null,
+      "sourceType": "Sanfrecce Hiroshima official team news",
+      "sourceUrl": "https://www.sanfrecce.co.jp/news/team/13024",
+      "sourceCheckedAt": "2026-12-02T21:24:06+09:00",
+      "details": "復帰時期の記載なし。12/6神戸戦の出場可否は未確認。"
+    },
+    {
+      "matchNumber": 7,
+      "fixture": "ガンバ大阪 vs 横浜Ｆ・マリノス",
+      "team": "横浜Ｆ・マリノス",
+      "player": "ジョルディ クルークス",
+      "type": "injury",
+      "status": "availability_unconfirmed",
+      "publishedAt": "2026-11-05",
+      "injuryDate": "2026-11-01",
+      "diagnosis": "左ハムストリング肉離れ",
+      "returnEstimate": "今後の経過を見ながら慎重に判断",
+      "sourceType": "Yokohama F. Marinos official team news",
+      "sourceUrl": "https://www.f-marinos.com/news/team/10877",
+      "sourceCheckedAt": "2026-12-02T21:24:06+09:00",
+      "details": "公式発表に復帰時期の確定なし。12/6G大阪戦の出場可否は未確認。"
+    },
+    {
+      "matchNumber": 9,
+      "fixture": "ＦＣ町田ゼルビア vs ファジアーノ岡山",
+      "team": "ファジアーノ岡山",
+      "player": "田上 大地",
+      "type": "injury",
+      "status": "availability_unconfirmed",
+      "publishedAt": "2026-10-17",
+      "injuryDate": "2026-10-07",
+      "diagnosis": "前十字靭帯損傷・外側半月板損傷・内側側副靱帯損傷",
+      "returnEstimate": null,
+      "sourceType": "Fagiano Okayama official team news",
+      "sourceUrl": "https://www.fagiano-okayama.com/news/202610171600/",
+      "sourceCheckedAt": "2026-12-02T21:24:06+09:00",
+      "details": "復帰時期・12/6町田戦の出場可否は公式発表から確認できない。"
+    },
+    {
+      "matchNumber": 8,
+      "fixture": "柏レイソル vs アビスパ福岡",
+      "team": "アビスパ福岡",
+      "player": "福島 和毅",
+      "type": "injury_surgery",
+      "status": "availability_unknown_after_recovery_window",
+      "publishedAt": "2026-05-28",
+      "injuryDate": "2026-05-17",
+      "diagnosis": "右膝外側半月板損傷、鏡視下外側半月板縫合術",
+      "returnEstimate": "全治6か月",
+      "sourceType": "Avispa Fukuoka official team news",
+      "sourceUrl": "https://www.avispa.co.jp/news/post-86833",
+      "sourceCheckedAt": "2026-12-02T21:24:06+09:00",
+      "details": "公表された全治目安は2026-11-17頃に到来する計算だが、復帰発表をこのページでは確認できず。12/6の出場可否は未確認。"
+    }
+  ],
+  "suspensionSourceRecheck": {
+    "sourceUrl": "https://www.jleague.jp/news/article/35504/",
+    "publishedAt": "2026-11-30T18:30:00+09:00",
+    "checkedAt": "2026-12-02T21:24:06+09:00",
+    "findingsUnchanged": [
+      {
+        "matchNumber": 3,
+        "team": "東京ヴェルディ",
+        "player": "新井 悠太",
+        "status": "confirmed_unavailable",
+        "suspension": "2試合"
+      },
+      {
+        "matchNumber": 11,
+        "team": "ブラウブリッツ秋田",
+        "player": "長井 一真",
+        "status": "confirmed_unavailable",
+        "suspension": "1試合"
+      }
+    ],
+    "note": "既存addendum記録の再確認。新しい停止対象は追加していない。"
+  },
+  "officialStartingLineups": {
+    "status": "not_rechecked_in_this_addendum",
+    "previousCheckpoint": "2026-12-02T17:19:25+09:00",
+    "note": "この追補では公式先発の再確認をしていない。前回チェック時点では未公表。"
+  },
+  "predictedStartingLineups": {
+    "status": "not_verified"
+  },
+  "recentMemberChanges": {
+    "status": "not_exhaustively_checked_for_all_26_teams"
+  },
+  "handling": {
+    "v1Changed": false,
+    "v1RevisionCreated": false,
+    "manualPlayerAdjustmentApplied": false,
+    "v2Generated": false,
+    "reason": "新規の負傷情報は復帰時期・試合当日の出場可否が確定していない。V1/V2へ手動補正せず、追記の事実記録に限定。"
+  },
+  "limitations": [
+    "10/26クラブの公式情報を確認したが、残る16クラブは未監査。未確認をno_noticeや出場可能と扱わない。",
+    "負傷公表は試合当日の欠場確定を意味しない。復帰発表・メンバー変更の継続確認が必要。",
+    "公式先発はこの追補では再確認していない。",
+    "community mirrorの予測入力・market blend・研究shadowとは別の情報監査。"
+  ]
+}

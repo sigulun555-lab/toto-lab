@@ -12,7 +12,7 @@ const AVAILABILITY = new Set(['confirmed_out','confirmed_available','unknown']);
 const SOURCES = new Set(['official_club','official_league','official_match','other_primary']);
 
 function timeMs(value, label) {
-  if (typeof value !== 'string' || !/(Z|[+-]\\d{2}:\\d{2})$/.test(value)) throw new Error(label + ' must include an ISO-8601 timezone');
+  if (typeof value !== 'string' || !/(Z|[+-]\d{2}:\d{2})$/.test(value)) throw new Error(label + ' must include an ISO-8601 timezone');
   const ms = Date.parse(value);
   if (!Number.isFinite(ms)) throw new Error(label + ' is invalid');
   return ms;
@@ -109,7 +109,7 @@ function writeSnapshotExclusive(snapshot, schedule, repoRoot) {
   const absolute = path.join(repoRoot || path.resolve(__dirname,'..'), rel);
   fs.mkdirSync(path.dirname(absolute), {recursive:true});
   const fd = fs.openSync(absolute, 'wx');
-  try { fs.writeFileSync(fd, JSON.stringify(snapshot,null,2) + '\\n', 'utf8'); }
+  try { fs.writeFileSync(fd, JSON.stringify(snapshot,null,2) + '\n', 'utf8'); }
   finally { fs.closeSync(fd); }
   return rel.split(path.sep).join('/');
 }

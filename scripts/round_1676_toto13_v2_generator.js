@@ -3,7 +3,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { blendOutcomeProbabilities, WEIGHTS } = require('./round_1676_toto13_v2_blend');
 const ROOT = path.join(__dirname, '..');
-const OFFICIAL_URL = 'https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';
+const OFFICIAL_URLS = new Set([
+  'https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676',
+  'https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=01&fromId=SSIN026&gameAssortment=1&holdCntId=1676'
+]);
 const CONFIG = Object.freeze({
   v1Paths: [
     'predictions/round_1676_ChatGPT_shared_score_v1.jsonl',
@@ -11,7 +14,7 @@ const CONFIG = Object.freeze({
     'predictions/round_1676_ChatGPT_shared_score_v1_revision_20261130093819JST.jsonl'
   ],
   // Latest observation is intentionally stale; never fall back to an older capture.
-  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261202T010847JST_observation.json',
+  defaultMarketPath: 'reports/round_1676_toto13_official_market_snapshot_20261202T100210JST_observation.json',
   outputPath: 'predictions/round_1676_ChatGPT_shared_score_v2.jsonl',
   product: 'toto13',
   marketType: 'toto13',
@@ -59,7 +62,7 @@ function latestV1Rows(v1Rows, options = CONFIG) {
 }
 function validateMarketSnapshot(snapshot, options = CONFIG, nowMs = Date.now()) {
   if (!snapshot || snapshot.product !== options.product || snapshot.round !== options.round || snapshot.reportType !== 'official_market_observation') throw new Error('official toto13 round 1676 market snapshot required');
-  if (snapshot.sourceUrl !== OFFICIAL_URL || !String(snapshot.source || '').includes('公式')) throw new Error('market source is not the exact official toto vote page');
+  if (!OFFICIAL_URLS.has(snapshot.sourceUrl) || !String(snapshot.source || '').includes('公式')) throw new Error('market source is not the exact official toto vote page');
   const displayMs = Date.parse(snapshot.pageDisplayAt);
   const retrievedMs = Date.parse(snapshot.retrievedAt);
   if (!Number.isFinite(displayMs) || !Number.isFinite(retrievedMs)) throw new Error('official market display/retrieval timestamps are required');

@@ -59,8 +59,11 @@ test('latest saved official observation is the default input and is rejected whe
   assert.equal(latest.eligibleForV2,false);
   assert.throws(()=>validateMarketSnapshot(latest,CONFIG,Date.parse(latest.retrievedAt) + 1000),/stale at generation time/);
 });
-test('market source URL must match the exact live official toto13 endpoint',()=>{
-  const wrong=structuredClone(market); wrong.sourceUrl='https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1676';
+test('official desktop and mobile toto13 vote pages are accepted, while untrusted URLs are rejected',()=>{
+  const mobile=structuredClone(market);
+  mobile.sourceUrl='https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=01&fromId=SSIN026&gameAssortment=1&holdCntId=1676';
+  assert.doesNotThrow(()=>validateMarketSnapshot(mobile,CONFIG,generationMs));
+  const wrong=structuredClone(market); wrong.sourceUrl='https://example.invalid/toto-vote';
   assert.throws(()=>validateMarketSnapshot(wrong,CONFIG,generationMs),/exact official toto vote page/);
 });
 test('official market rows require 13 matches, vote-count and displayed-percentage reconciliation',()=>{

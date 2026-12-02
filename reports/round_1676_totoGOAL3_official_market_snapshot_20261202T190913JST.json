@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 totoGOAL3 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-02T19:06:00+09:00",
+  "retrievedAt": "2026-12-02T19:09:29+09:00",
+  "retrievalTimePrecision": "Upper-bound checkpoint after reopening the official page. The page was reopened after the 19:09:13 JST time checkpoint and before the 19:09:29 JST checkpoint; exact browser fetch time is not exposed. Official display timestamp has minute precision.",
+  "displayAgeSeconds": 209,
+  "displayAgeSecondsRange": [
+    193,
+    209
+  ],
+  "freshnessGateSeconds": 300,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "stale": false,
+  "eligibleForResearchMarketObservation": true,
+  "categoryOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "summary": {
+    "fixtureCount": 3,
+    "teamSideCount": 6,
+    "votesPerTeamSide": 46111,
+    "totalVoteCounts": 276666,
+    "salesYen": 4611100,
+    "voteUnits": 46111,
+    "ticketCount": 8922,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerTeamSideConsistent": true
+  },
+  "fixtures": [
+    {
+      "goal3MatchNumber": 1,
+      "toto13MatchNumber": 1,
+      "date": "2026-12-05",
+      "venue": "フクアリ",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "teamSides": [
+        {
+          "team": "ジェフユナイテッド千葉",
+          "side": "home",
+          "votes": [
+            15714,
+            18844,
+            7527,
+            4026
+          ],
+          "voteSharePct": [
+            34.08,
+            40.87,
+            16.32,
+            8.73
+          ]
+        },
+        {
+          "team": "鹿島アントラーズ",
+          "side": "away",
+          "votes": [
+            5234,
+            10802,
+            17111,
+            12964
+          ],
+          "voteSharePct": [
+            11.35,
+            23.43,
+            37.11,
+            28.11
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 2,
+      "toto13MatchNumber": 4,
+      "date": "2026-12-05",
+      "venue": "ハナサカ",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "teamSides": [
+        {
+          "team": "セレッソ大阪",
+          "side": "home",
+          "votes": [
+            7809,
+            15845,
+            14471,
+            7986
+          ],
+          "voteSharePct": [
+            16.94,
+            34.36,
+            31.38,
+            17.32
+          ]
+        },
+        {
+          "team": "水戸ホーリーホック",
+          "side": "away",
+          "votes": [
+            13024,
+            18208,
+            10016,
+            4863
+          ],
+          "voteSharePct": [
+            28.24,
+            39.49,
+            21.72,
+            10.55
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 3,
+      "toto13MatchNumber": 5,
+      "date": "2026-12-05",
+      "venue": "ピースタ",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "teamSides": [
+        {
+          "team": "Ｖ・ファーレン長崎",
+          "side": "home",
+          "votes": [
+            11474,
+            17591,
+            10994,
+            6052
+          ],
+          "voteSharePct": [
+            24.88,
+            38.15,
+            23.84,
+            13.13
+          ]
+        },
+        {
+          "team": "清水エスパルス",
+          "side": "away",
+          "votes": [
+            12425,
+            17871,
+            10491,
+            5324
+          ],
+          "voteSharePct": [
+            26.94,
+            38.76,
+            22.75,
+            11.55
+          ]
+        }
+      ]
+    }
+  ],
+  "observationHandling": {
+    "forecastGenerated": false,
+    "probabilityModelChanged": false,
+    "existingShadowChanged": false,
+    "officialVotesRecordedOnly": true,
+    "stale": false,
+    "eligibleForResearchMarketObservation": true,
+    "reason": "The official page displayed 19:06 JST. At the 19:09:29 JST upper-bound checkpoint its age was 193–209 seconds, within the 300-second observation window. This is a fresh official market observation only; no forecast or shadow was generated."
+  },
+  "productSeparation": {
+    "product": "totoGOAL3",
+    "round": 1676,
+    "fixtures": 3,
+    "teamSides": 6,
+    "categories": [
+      "0",
+      "1",
+      "2",
+      "3+"
+    ],
+    "toto13PredictionsIncluded": false,
+    "miniTotoAIncluded": false,
+    "miniTotoBIncluded": false,
+    "goal3KResearchShadowIncluded": false
+  },
+  "limitations": [
+    "Official vote shares are buyer selections, not calibrated true goal-count probabilities.",
+    "No GPT or Claude independent forecast was generated because Claude's round-1676 completion signal is absent.",
+    "This is not a prospective k=6/k=10 research shadow and does not update any existing shadow artifact."
+  ]
+}

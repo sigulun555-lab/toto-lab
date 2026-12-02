@@ -50,7 +50,7 @@ test('official market freshness is checked at generation time, not only at captu
   assert.throws(()=>validateMarketSnapshot(market,CONFIG,Date.parse('2026-12-01T18:27:42+09:00')),/stale at generation time/);
 });
 test('latest saved official observation is the default input and is rejected when older than the 300-second V2 gate',()=>{
-  const marketPath='reports/round_1676_toto13_official_market_snapshot_20261202T171319JST_observation.json';
+  const marketPath='reports/round_1676_toto13_official_market_snapshot_20261202T210815JST_observation.json';
   assert.equal(CONFIG.defaultMarketPath,marketPath);
   const latest=JSON.parse(fs.readFileSync(path.join(__dirname,'..',marketPath),'utf8'));
   assert.equal(latest.product,'toto13');

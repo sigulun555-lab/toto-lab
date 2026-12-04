@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Toto13 append-only injury status snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "product",
+    "round",
+    "retrievedAt",
+    "deadlineAt",
+    "teamChecks",
+    "findings",
+    "officialStartingLineups",
+    "predictedStartingLineups",
+    "recentMemberChanges",
+    "limitations"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "product": {
+      "const": "toto13"
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "retrievedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "deadlineAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "teamChecks": {
+      "type": "array",
+      "minItems": 26,
+      "maxItems": 26,
+      "items": {
+        "$ref": "#/$defs/teamCheck"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "officialStartingLineups": {
+      "$ref": "#/$defs/lineupStatus"
+    },
+    "predictedStartingLineups": {
+      "$ref": "#/$defs/lineupStatus"
+    },
+    "recentMemberChanges": {
+      "$ref": "#/$defs/memberChangeStatus"
+    },
+    "limitations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "$defs": {
+    "sourceType": {
+      "type": "string",
+      "enum": [
+        "official_club",
+        "official_league",
+        "official_match",
+        "other_primary"
+      ]
+    },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "nullableDateTime": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "teamCheck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "matchNumber",
+        "team",
+        "checkResult",
+        "availability",
+        "sourceType",
+        "sourceUrl",
+        "checkedAt"
+      ],
+      "properties": {
+        "matchNumber": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 13
+        },
+        "team": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checkResult": {
+          "type": "string",
+          "enum": [
+            "notice_found",
+            "no_notice",
+            "fetch_failed"
+          ]
+        },
+        "availability": {
+          "type": "string",
+          "enum": [
+            "confirmed_out",
+            "confirmed_available",
+            "unknown"
+          ]
+        },
+        "sourceType": {
+          "$ref": "#/$defs/sourceType"
+        },
+        "sourceUrl": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "sourceAt": {
+          "$ref": "#/$defs/nullableDateTime"
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "details": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "checkResult": {
+                "enum": [
+                  "no_notice",
+                  "fetch_failed"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "availability": {
+                "const": "unknown"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "availability": {
+                "enum": [
+                  "confirmed_out",
+                  "confirmed_available"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "checkResult": {
+                "const": "notice_found"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "availability": {
+                "enum": [
+                  "confirmed_out",
+                  "confirmed_available"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sourceAt"
+            ],
+            "properties": {
+              "sourceAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "matchNumber",
+        "team",
+        "player",
+        "type",
+        "status",
+        "sourceType",
+        "sourceUrl",
+        "sourceAt",
+        "recordedAt",
+        "details"
+      ],
+      "properties": {
+        "matchNumber": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 13
+        },
+        "team": {
+          "type": "string",
+          "minLength": 1
+        },
+        "player": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "injury",
+            "injury_surgery",
+            "suspension",
+            "return",
+            "squad_change",
+            "other"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "confirmed_out",
+            "confirmed_available",
+            "unknown"
+          ]
+        },
+        "sourceType": {
+          "$ref": "#/$defs/sourceType"
+        },
+        "sourceUrl": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "sourceAt": {
+          "$ref": "#/$defs/nullableDateTime"
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "returnEstimate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "details": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "confirmed_out",
+                  "confirmed_available"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sourceAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "lineupStatus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "checkedAt"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "published",
+            "not_published",
+            "not_checked"
+          ]
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sourceUrl": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "details": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sourceUrl"
+            ]
+          }
+        }
+      ]
+    },
+    "memberChangeStatus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "checkedAt",
+        "details"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "not_checked"
+          ]
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "details": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

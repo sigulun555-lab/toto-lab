@@ -8,7 +8,7 @@
   "pageDisplayAt": "2026-12-04T19:26:00+09:00",
   "pageDisplayPrecision": "minute",
   "retrievedAtUpperBound": "2026-12-04T20:02:28+09:00",
-  "retrievalTimePrecision": "Official page opened and read at the 20:02:28 JST automation checkpoint; exact browser fetch instant is not exposed.",
+  "retrievalTimePrecision": "Official page opened and read at the 20:02:28 JST automation checkpoint; page display timestamp has minute precision, so age is conservatively represented by the lower bound.",
   "displayAgeSecondsRange": [
     2188,
     2247
@@ -264,5 +264,7 @@
     "通常toto13の13試合・1/X/2専用。mini toto A/BおよびtotoGOAL3の0/1/2/3+とは別商品。",
     "投票シェアは購入者の選択割合であり、真の勝敗確率・校正済みモデル確率ではない。",
     "公式表示は5分ごとの更新案内だが、今回の表示時刻は取得時点で300秒を超過しているためV2入力として不適格。"
-  ]
+  ],
+  "retrievedAt": "2026-12-04T20:02:28+09:00",
+  "displayAgeSeconds": 2188
 }

@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "product": "toto13",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 toto 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=01&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-04T19:26:00+09:00",
+  "pageDisplayPrecision": "minute",
+  "retrievedAtUpperBound": "2026-12-04T20:02:28+09:00",
+  "retrievalTimePrecision": "Official page opened and read at the 20:02:28 JST automation checkpoint; exact browser fetch instant is not exposed.",
+  "displayAgeSecondsRange": [
+    2188,
+    2247
+  ],
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": true,
+  "eligibleForV2": false,
+  "outcomeOrder": [
+    "1",
+    "X",
+    "2"
+  ],
+  "summary": {
+    "matchCount": 13,
+    "voteUnitsPerMatch": 540271,
+    "totalVoteUnitsAcross13Matches": 7023523,
+    "salesYen": 54027100,
+    "ticketCount": 82683
+  },
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "2026-12-05",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "votes": {
+        "home": 74736,
+        "draw": 88006,
+        "away": 377529
+      },
+      "voteSharePct": {
+        "home": 13.83,
+        "draw": 16.29,
+        "away": 69.88
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 2,
+      "date": "2026-12-05",
+      "home": "浦和レッズ",
+      "away": "名古屋グランパス",
+      "votes": {
+        "home": 279090,
+        "draw": 133432,
+        "away": 127749
+      },
+      "voteSharePct": {
+        "home": 51.66,
+        "draw": 24.7,
+        "away": 23.64
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 3,
+      "date": "2026-12-05",
+      "home": "東京ヴェルディ",
+      "away": "京都サンガF.C.",
+      "votes": {
+        "home": 96560,
+        "draw": 107434,
+        "away": 336277
+      },
+      "voteSharePct": {
+        "home": 17.87,
+        "draw": 19.89,
+        "away": 62.24
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 4,
+      "date": "2026-12-05",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "votes": {
+        "home": 274732,
+        "draw": 125190,
+        "away": 140349
+      },
+      "voteSharePct": {
+        "home": 50.85,
+        "draw": 23.17,
+        "away": 25.98
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 5,
+      "date": "2026-12-05",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "votes": {
+        "home": 166681,
+        "draw": 155180,
+        "away": 218410
+      },
+      "voteSharePct": {
+        "home": 30.85,
+        "draw": 28.72,
+        "away": 40.43
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 6,
+      "date": "2026-12-06",
+      "home": "サンフレッチェ広島",
+      "away": "ヴィッセル神戸",
+      "votes": {
+        "home": 244180,
+        "draw": 142698,
+        "away": 153393
+      },
+      "voteSharePct": {
+        "home": 45.2,
+        "draw": 26.41,
+        "away": 28.39
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 7,
+      "date": "2026-12-06",
+      "home": "ガンバ大阪",
+      "away": "横浜Ｆ・マリノス",
+      "votes": {
+        "home": 114481,
+        "draw": 114857,
+        "away": 310933
+      },
+      "voteSharePct": {
+        "home": 21.19,
+        "draw": 21.26,
+        "away": 57.55
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 8,
+      "date": "2026-12-06",
+      "home": "柏レイソル",
+      "away": "アビスパ福岡",
+      "votes": {
+        "home": 443947,
+        "draw": 52010,
+        "away": 44314
+      },
+      "voteSharePct": {
+        "home": 82.17,
+        "draw": 9.63,
+        "away": 8.2
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 9,
+      "date": "2026-12-06",
+      "home": "ＦＣ町田ゼルビア",
+      "away": "ファジアーノ岡山",
+      "votes": {
+        "home": 367506,
+        "draw": 113143,
+        "away": 59622
+      },
+      "voteSharePct": {
+        "home": 68.02,
+        "draw": 20.94,
+        "away": 11.04
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 10,
+      "date": "2026-12-05",
+      "home": "北海道コンサドーレ札幌",
+      "away": "アルビレックス新潟",
+      "votes": {
+        "home": 138671,
+        "draw": 106373,
+        "away": 295227
+      },
+      "voteSharePct": {
+        "home": 25.67,
+        "draw": 19.69,
+        "away": 54.64
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 11,
+      "date": "2026-12-05",
+      "home": "藤枝ＭＹＦＣ",
+      "away": "ブラウブリッツ秋田",
+      "votes": {
+        "home": 159979,
+        "draw": 170392,
+        "away": 209900
+      },
+      "voteSharePct": {
+        "home": 29.61,
+        "draw": 31.54,
+        "away": 38.85
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 12,
+      "date": "2026-12-05",
+      "home": "徳島ヴォルティス",
+      "away": "ジュビロ磐田",
+      "votes": {
+        "home": 127512,
+        "draw": 116563,
+        "away": 296196
+      },
+      "voteSharePct": {
+        "home": 23.6,
+        "draw": 21.58,
+        "away": 54.82
+      },
+      "totalVotes": 540271
+    },
+    {
+      "matchNumber": 13,
+      "date": "2026-12-06",
+      "home": "ベガルタ仙台",
+      "away": "湘南ベルマーレ",
+      "votes": {
+        "home": 365170,
+        "draw": 99047,
+        "away": 76054
+      },
+      "voteSharePct": {
+        "home": 67.59,
+        "draw": 18.33,
+        "away": 14.08
+      },
+      "totalVotes": 540271
+    }
+  ],
+  "handling": {
+    "marketObservationOnly": true,
+    "v2Generated": false,
+    "existingV1Changed": false,
+    "existingV2Changed": false,
+    "marketWeightChanged": false,
+    "reason": "公式表示19:26 JST、取得上限20:02:28 JST。分単位表示からの経過時間は2,188〜2,247秒で、300秒freshness gateを超過。公式観測のみ保存し、古い市場値によるV2生成・revisionは行わない。"
+  },
+  "limitations": [
+    "通常toto13の13試合・1/X/2専用。mini toto A/BおよびtotoGOAL3の0/1/2/3+とは別商品。",
+    "投票シェアは購入者の選択割合であり、真の勝敗確率・校正済みモデル確率ではない。",
+    "公式表示は5分ごとの更新案内だが、今回の表示時刻は取得時点で300秒を超過しているためV2入力として不適格。"
+  ]
+}

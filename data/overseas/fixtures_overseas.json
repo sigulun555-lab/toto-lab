@@ -1,0 +1,467 @@
+{
+  "updatedAt": "2026-12-05T03:21Z",
+  "source": "https://toto.rakuten.co.jp/toto/schedule/<round>/",
+  "note": "対象試合（海外チームを含む回のみ）。日付はJST表示の月/日。同一回で表が複数あるため、重複を除いた一覧。",
+  "fixtures": [
+    {
+      "round": 1678,
+      "matchNumber": 1,
+      "date": "12/09",
+      "home_jp": "バイエルン ミュンヘン",
+      "away_jp": "スラヴィアプラハ",
+      "home_en": "Bayern Munich",
+      "away_en": "Slavia Prague",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 2,
+      "date": "12/09",
+      "home_jp": "アストン ヴィラ",
+      "away_jp": "パリ サンジェルマン",
+      "home_en": "Aston Villa",
+      "away_en": "Paris Saint-Germain",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 3,
+      "date": "12/10",
+      "home_jp": "リヴァプール",
+      "away_jp": "ポルト",
+      "home_en": "Liverpool",
+      "away_en": "FC Porto",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 4,
+      "date": "12/10",
+      "home_jp": "PSVアイントホーフェン",
+      "away_jp": "アトレティコ マドリード",
+      "home_en": "PSV Eindhoven",
+      "away_en": "Atlético Madrid",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 5,
+      "date": "12/10",
+      "home_jp": "シュツットガルト",
+      "away_jp": "リール",
+      "home_en": "VfB Stuttgart",
+      "away_en": "LOSC Lille",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 6,
+      "date": "12/09",
+      "home_jp": "バイキングFK",
+      "away_jp": "フェイエノールト",
+      "home_en": "Viking FK",
+      "away_en": "Feyenoord",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 7,
+      "date": "12/09",
+      "home_jp": "バルセロナ",
+      "away_jp": "マンチェスター シティ",
+      "home_en": "FC Barcelona",
+      "away_en": "Manchester City",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 8,
+      "date": "12/10",
+      "home_jp": "アーセナル",
+      "away_jp": "レアル マドリード",
+      "home_en": "Arsenal",
+      "away_en": "Real Madrid",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 9,
+      "date": "12/10",
+      "home_jp": "ボルシア ドルトムント",
+      "away_jp": "インテル ミラノ",
+      "home_en": "Borussia Dortmund",
+      "away_en": "Inter Milan",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 10,
+      "date": "12/09",
+      "home_jp": "マンチェスター ユナイテッド",
+      "away_jp": "ＲＢライプツィヒ",
+      "home_en": "Manchester United",
+      "away_en": "RB Leipzig",
+      "competition": "mixed"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 11,
+      "date": "12/09",
+      "home_jp": "ローマ",
+      "away_jp": "スポルティングCP",
+      "home_en": "AS Roma",
+      "away_en": "Sporting CP",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 12,
+      "date": "12/10",
+      "home_jp": "ベティス",
+      "away_jp": "コモ",
+      "home_en": "Real Betis",
+      "away_en": "Como 1907",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "round": 1678,
+      "matchNumber": 13,
+      "date": "12/09",
+      "home_jp": "ナポリ",
+      "away_jp": "クルブ ブルッヘ",
+      "home_en": "SSC Napoli",
+      "away_en": "Club Brugge",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 1,
+      "date": "12/19",
+      "home_jp": "バイヤー レヴァークーゼン",
+      "away_jp": "アイントラハト フランクフルト",
+      "home_en": "Bayer 04 Leverkusen",
+      "away_en": "Eintracht Frankfurt",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 2,
+      "date": "12/19",
+      "home_jp": "ＦＳＶマインツ０５",
+      "away_jp": "１．ＦＣケルン",
+      "home_en": "1. FSV Mainz 05",
+      "away_en": "1. FC Köln",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 3,
+      "date": "12/20",
+      "home_jp": "ＳＣフライブルク",
+      "away_jp": "シュツットガルト",
+      "home_en": "SC Freiburg",
+      "away_en": "VfB Stuttgart",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 4,
+      "date": "12/21",
+      "home_jp": "ウニオン ベルリン",
+      "away_jp": "ホッフェンハイム",
+      "home_en": "1. FC Union Berlin",
+      "away_en": "TSG Hoffenheim",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 5,
+      "date": "12/21",
+      "home_jp": "シャルケ０４",
+      "away_jp": "ボルシア メンヘングラードバッ",
+      "home_en": "FC Schalke 04",
+      "away_en": "Borussia Mönchengladbach",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 6,
+      "date": "12/19",
+      "home_jp": "ＦＣアウグスブルク",
+      "away_jp": "ＳＣパーダーボルン",
+      "home_en": "FC Augsburg",
+      "away_en": "SC Paderborn 07",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 7,
+      "date": "12/19",
+      "home_jp": "エルフェアスベルク",
+      "away_jp": "ハンブルガー",
+      "home_en": "SV Elversberg",
+      "away_en": "Hamburger SV",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 8,
+      "date": "12/20",
+      "home_jp": "ＲＢライプツィヒ",
+      "away_jp": "ボルシア ドルトムント",
+      "home_en": "RB Leipzig",
+      "away_en": "Borussia Dortmund",
+      "competition": "Bundesliga"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 9,
+      "date": "12/20",
+      "home_jp": "ブライトンアンドホーヴアルビオ",
+      "away_jp": "イプスウィッチ タウン",
+      "home_en": "Brighton & Hove Albion",
+      "away_en": "Ipswich Town",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 10,
+      "date": "12/20",
+      "home_jp": "マンチェスター シティ",
+      "away_jp": "ハル シティ",
+      "home_en": "Manchester City",
+      "away_en": "Hull City",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 11,
+      "date": "12/20",
+      "home_jp": "リヴァプール",
+      "away_jp": "トテナム ホットスパー",
+      "home_en": "Liverpool",
+      "away_en": "Tottenham Hotspur",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 12,
+      "date": "12/20",
+      "home_jp": "リーズ ユナイテッド",
+      "away_jp": "フラム",
+      "home_en": "Leeds United",
+      "away_en": "Fulham",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 13,
+      "date": "12/20",
+      "home_jp": "ＡＦＣボーンマウス",
+      "away_jp": "コヴェントリー シティ",
+      "home_en": "AFC Bournemouth",
+      "away_en": "Coventry City",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 1,
+      "date": "12/26",
+      "home_jp": "アストン ヴィラ",
+      "away_jp": "リーズ ユナイテッド",
+      "home_en": "Aston Villa",
+      "away_en": "Leeds United",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 2,
+      "date": "12/27",
+      "home_jp": "フラム",
+      "away_jp": "ブライトンアンドホーヴアルビオ",
+      "home_en": "Fulham",
+      "away_en": "Brighton & Hove Albion",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 3,
+      "date": "12/27",
+      "home_jp": "イプスウィッチ タウン",
+      "away_jp": "ブレントフォード",
+      "home_en": "Ipswich Town",
+      "away_en": "Brentford",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 4,
+      "date": "12/27",
+      "home_jp": "ハル シティ",
+      "away_jp": "リヴァプール",
+      "home_en": "Hull City",
+      "away_en": "Liverpool",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 5,
+      "date": "12/27",
+      "home_jp": "コヴェントリー シティ",
+      "away_jp": "チェルシー",
+      "home_en": "Coventry City",
+      "away_en": "Chelsea",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 1,
+      "date": "12/27",
+      "home_jp": "エヴァートン",
+      "away_jp": "サンダーランド",
+      "home_en": "Everton",
+      "away_en": "Sunderland",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 2,
+      "date": "12/27",
+      "home_jp": "トテナム ホットスパー",
+      "away_jp": "ＡＦＣボーンマウス",
+      "home_en": "Tottenham Hotspur",
+      "away_en": "AFC Bournemouth",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 3,
+      "date": "12/27",
+      "home_jp": "ニューカッスル ユナイテッド",
+      "away_jp": "マンチェスター シティ",
+      "home_en": "Newcastle United",
+      "away_en": "Manchester City",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 4,
+      "date": "12/28",
+      "home_jp": "クリスタル パレス",
+      "away_jp": "アーセナル",
+      "home_en": "Crystal Palace",
+      "away_en": "Arsenal",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 5,
+      "date": "12/28",
+      "home_jp": "マンチェスター ユナイテッド",
+      "away_jp": "ノッティンガム フォレスト",
+      "home_en": "Manchester United",
+      "away_en": "Nottingham Forest",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 1,
+      "date": "12/30",
+      "home_jp": "ハル シティ",
+      "away_jp": "リーズ ユナイテッド",
+      "home_en": "Hull City",
+      "away_en": "Leeds United",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 2,
+      "date": "12/30",
+      "home_jp": "トテナム ホットスパー",
+      "away_jp": "ブライトンアンドホーヴアルビオ",
+      "home_en": "Tottenham Hotspur",
+      "away_en": "Brighton & Hove Albion",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 3,
+      "date": "12/31",
+      "home_jp": "コヴェントリー シティ",
+      "away_jp": "ブレントフォード",
+      "home_en": "Coventry City",
+      "away_en": "Brentford",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 4,
+      "date": "12/31",
+      "home_jp": "アストン ヴィラ",
+      "away_jp": "リヴァプール",
+      "home_en": "Aston Villa",
+      "away_en": "Liverpool",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 5,
+      "date": "12/31",
+      "home_jp": "イプスウィッチ タウン",
+      "away_jp": "チェルシー",
+      "home_en": "Ipswich Town",
+      "away_en": "Chelsea",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 1,
+      "date": "12/30",
+      "home_jp": "エヴァートン",
+      "away_jp": "マンチェスター シティ",
+      "home_en": "Everton",
+      "away_en": "Manchester City",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 2,
+      "date": "12/31",
+      "home_jp": "クリスタル パレス",
+      "away_jp": "ＡＦＣボーンマウス",
+      "home_en": "Crystal Palace",
+      "away_en": "AFC Bournemouth",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 3,
+      "date": "12/31",
+      "home_jp": "フラム",
+      "away_jp": "アーセナル",
+      "home_en": "Fulham",
+      "away_en": "Arsenal",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 4,
+      "date": "12/31",
+      "home_jp": "ニューカッスル ユナイテッド",
+      "away_jp": "ノッティンガム フォレスト",
+      "home_en": "Newcastle United",
+      "away_en": "Nottingham Forest",
+      "competition": "Premier League"
+    },
+    {
+      "round": 1685,
+      "matchNumber": 5,
+      "date": "12/31",
+      "home_jp": "マンチェスター ユナイテッド",
+      "away_jp": "サンダーランド",
+      "home_en": "Manchester United",
+      "away_en": "Sunderland",
+      "competition": "Premier League"
+    }
+  ]
+}

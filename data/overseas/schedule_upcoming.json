@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2026-12-05T03:21Z",
+  "source": "https://toto.rakuten.co.jp/toto/schedule/",
+  "note": "販売期間・結果発表確定日は楽天totoの表示そのまま。",
+  "rounds": [
+    {
+      "round": 1676,
+      "products": [
+        "toto",
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年11月28日(土)～2026年12月05日(土)",
+      "result_date": "12月07日(月)",
+      "status": "販売中"
+    },
+    {
+      "round": 1677,
+      "products": [
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月02日(水)～2026年12月09日(水)",
+      "result_date": "12月10日(木)",
+      "status": "販売中"
+    },
+    {
+      "round": 1678,
+      "products": [
+        "toto",
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月05日(土)～2026年12月08日(火)",
+      "result_date": "12月11日(金)",
+      "status": "販売中"
+    },
+    {
+      "round": 1679,
+      "products": [
+        "toto",
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月08日(火)～2026年12月12日(土)",
+      "result_date": "12月14日(月)",
+      "status": "販売前"
+    },
+    {
+      "round": 1680,
+      "products": [
+        "toto"
+      ],
+      "sales_period": "2026年12月09日(水)～2026年12月16日(水)",
+      "result_date": "12月17日(木)",
+      "status": "販売前"
+    },
+    {
+      "round": 1681,
+      "products": [
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月13日(日)～2026年12月19日(土)",
+      "result_date": "12月21日(月)",
+      "status": "販売前"
+    },
+    {
+      "round": 1682,
+      "products": [
+        "toto",
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月12日(土)～2026年12月19日(土)",
+      "result_date": "12月22日(火)",
+      "status": "販売前"
+    },
+    {
+      "round": 1684,
+      "products": [
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月19日(土)～2026年12月26日(土)",
+      "result_date": "12月29日(火)",
+      "status": "販売前"
+    },
+    {
+      "round": 1685,
+      "products": [
+        "mini toto",
+        "totoGOAL3"
+      ],
+      "sales_period": "2026年12月26日(土)～2026年12月29日(火)",
+      "result_date": "01月01日(金)",
+      "status": "販売前"
+    }
+  ]
+}

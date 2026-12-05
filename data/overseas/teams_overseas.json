@@ -1,0 +1,705 @@
+{
+  "updatedAt": "2026-12-05T03:21Z",
+  "sources": [
+    "https://toto.rakuten.co.jp/toto/schedule/ (販売スケジュール)",
+    "https://toto.rakuten.co.jp/toto/schedule/<round>/ (指定試合情報)"
+  ],
+  "note": "チーム名は楽天toto表示のJP名。英語名・リーグ・国は公式サイト未照合の一般的表記。Japanese toto names and English names are mapped by hand; verify before use.",
+  "count": 54,
+  "clubs": [
+    {
+      "canonical_en": "1. FC Köln",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "１．ＦＣケルン",
+      "aliases_jp": [
+        "1.FCケルン",
+        "１．ＦＣケルン"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "1. FC Union Berlin",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ウニオン ベルリン",
+      "aliases_jp": [
+        "ウニオン ベルリン"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "1. FSV Mainz 05",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ＦＳＶマインツ０５",
+      "aliases_jp": [
+        "FSVマインツ05",
+        "ＦＳＶマインツ０５"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "Bayer 04 Leverkusen",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "バイヤー レヴァークーゼン",
+      "aliases_jp": [
+        "バイヤー レヴァークーゼン"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "Borussia Dortmund",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ボルシア ドルトムント",
+      "aliases_jp": [
+        "ボルシア ドルトムント"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1682
+      ]
+    },
+    {
+      "canonical_en": "Borussia Mönchengladbach",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ボルシア メンヘングラードバッ",
+      "aliases_jp": [
+        "ボルシア メンヘングラードバッ"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "Eintracht Frankfurt",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "アイントラハト フランクフルト",
+      "aliases_jp": [
+        "アイントラハト フランクフルト"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "FC Augsburg",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ＦＣアウグスブルク",
+      "aliases_jp": [
+        "FCアウグスブルク",
+        "ＦＣアウグスブルク"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "FC Schalke 04",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "シャルケ０４",
+      "aliases_jp": [
+        "シャルケ04",
+        "シャルケ０４"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "Hamburger SV",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ハンブルガー",
+      "aliases_jp": [
+        "ハンブルガー"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "RB Leipzig",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ＲＢライプツィヒ",
+      "aliases_jp": [
+        "RBライプツィヒ",
+        "ＲＢライプツィヒ"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1682
+      ]
+    },
+    {
+      "canonical_en": "SC Freiburg",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ＳＣフライブルク",
+      "aliases_jp": [
+        "SCフライブルク",
+        "ＳＣフライブルク"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "SC Paderborn 07",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ＳＣパーダーボルン",
+      "aliases_jp": [
+        "SCパーダーボルン",
+        "ＳＣパーダーボルン"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "SV Elversberg",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "エルフェアスベルク",
+      "aliases_jp": [
+        "エルフェアスベルク"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "TSG Hoffenheim",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "ホッフェンハイム",
+      "aliases_jp": [
+        "ホッフェンハイム"
+      ],
+      "appears_in_rounds": [
+        1682
+      ]
+    },
+    {
+      "canonical_en": "VfB Stuttgart",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "シュツットガルト",
+      "aliases_jp": [
+        "シュツットガルト"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1682
+      ]
+    },
+    {
+      "canonical_en": "AFC Bournemouth",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "ＡＦＣボーンマウス",
+      "aliases_jp": [
+        "AFCボーンマウス",
+        "ＡＦＣボーンマウス"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Arsenal",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "アーセナル",
+      "aliases_jp": [
+        "アーセナル"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Aston Villa",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "アストン ヴィラ",
+      "aliases_jp": [
+        "アストン ヴィラ"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Brentford",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "ブレントフォード",
+      "aliases_jp": [
+        "ブレントフォード"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "ブライトンアンドホーヴアルビオ",
+      "aliases_jp": [
+        "ブライトンアンドホーヴアルビオ"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Chelsea",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "チェルシー",
+      "aliases_jp": [
+        "チェルシー"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Coventry City",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "コヴェントリー シティ",
+      "aliases_jp": [
+        "コヴェントリー シティ"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Crystal Palace",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "クリスタル パレス",
+      "aliases_jp": [
+        "クリスタル パレス"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Everton",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "エヴァートン",
+      "aliases_jp": [
+        "エヴァートン"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Fulham",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "フラム",
+      "aliases_jp": [
+        "フラム"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Hull City",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "ハル シティ",
+      "aliases_jp": [
+        "ハル シティ"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Ipswich Town",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "イプスウィッチ タウン",
+      "aliases_jp": [
+        "イプスウィッチ タウン"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Leeds United",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "リーズ ユナイテッド",
+      "aliases_jp": [
+        "リーズ ユナイテッド"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Liverpool",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "リヴァプール",
+      "aliases_jp": [
+        "リヴァプール"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Manchester City",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "マンチェスター シティ",
+      "aliases_jp": [
+        "マンチェスター シティ"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Manchester United",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "マンチェスター ユナイテッド",
+      "aliases_jp": [
+        "マンチェスター ユナイテッド"
+      ],
+      "appears_in_rounds": [
+        1678,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Newcastle United",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "ニューカッスル ユナイテッド",
+      "aliases_jp": [
+        "ニューカッスル ユナイテッド"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Nottingham Forest",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "ノッティンガム フォレスト",
+      "aliases_jp": [
+        "ノッティンガム フォレスト"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Sunderland",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "サンダーランド",
+      "aliases_jp": [
+        "サンダーランド"
+      ],
+      "appears_in_rounds": [
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "Tottenham Hotspur",
+      "league": "Premier League",
+      "country": "England",
+      "canonical_jp_as_shown_on_toto": "トテナム ホットスパー",
+      "aliases_jp": [
+        "トテナム ホットスパー"
+      ],
+      "appears_in_rounds": [
+        1682,
+        1684,
+        1685
+      ]
+    },
+    {
+      "canonical_en": "AS Roma",
+      "league": "UEFA Champions League",
+      "country": "Italy",
+      "canonical_jp_as_shown_on_toto": "ローマ",
+      "aliases_jp": [
+        "ローマ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Atlético Madrid",
+      "league": "UEFA Champions League",
+      "country": "Spain",
+      "canonical_jp_as_shown_on_toto": "アトレティコ マドリード",
+      "aliases_jp": [
+        "アトレティコ マドリード"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Bayern Munich",
+      "league": "UEFA Champions League",
+      "country": "Germany",
+      "canonical_jp_as_shown_on_toto": "バイエルン ミュンヘン",
+      "aliases_jp": [
+        "バイエルン ミュンヘン"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Club Brugge",
+      "league": "UEFA Champions League",
+      "country": "Belgium",
+      "canonical_jp_as_shown_on_toto": "クルブ ブルッヘ",
+      "aliases_jp": [
+        "クルブ ブルッヘ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Como 1907",
+      "league": "UEFA Champions League",
+      "country": "Italy",
+      "canonical_jp_as_shown_on_toto": "コモ",
+      "aliases_jp": [
+        "コモ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "FC Barcelona",
+      "league": "UEFA Champions League",
+      "country": "Spain",
+      "canonical_jp_as_shown_on_toto": "バルセロナ",
+      "aliases_jp": [
+        "バルセロナ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "FC Porto",
+      "league": "UEFA Champions League",
+      "country": "Portugal",
+      "canonical_jp_as_shown_on_toto": "ポルト",
+      "aliases_jp": [
+        "ポルト"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Feyenoord",
+      "league": "UEFA Champions League",
+      "country": "Netherlands",
+      "canonical_jp_as_shown_on_toto": "フェイエノールト",
+      "aliases_jp": [
+        "フェイエノールト"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Inter Milan",
+      "league": "UEFA Champions League",
+      "country": "Italy",
+      "canonical_jp_as_shown_on_toto": "インテル ミラノ",
+      "aliases_jp": [
+        "インテル ミラノ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "LOSC Lille",
+      "league": "UEFA Champions League",
+      "country": "France",
+      "canonical_jp_as_shown_on_toto": "リール",
+      "aliases_jp": [
+        "リール"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "PSV Eindhoven",
+      "league": "UEFA Champions League",
+      "country": "Netherlands",
+      "canonical_jp_as_shown_on_toto": "PSVアイントホーフェン",
+      "aliases_jp": [
+        "PSVアイントホーフェン"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Paris Saint-Germain",
+      "league": "UEFA Champions League",
+      "country": "France",
+      "canonical_jp_as_shown_on_toto": "パリ サンジェルマン",
+      "aliases_jp": [
+        "パリ サンジェルマン"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Real Betis",
+      "league": "UEFA Champions League",
+      "country": "Spain",
+      "canonical_jp_as_shown_on_toto": "ベティス",
+      "aliases_jp": [
+        "ベティス"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Real Madrid",
+      "league": "UEFA Champions League",
+      "country": "Spain",
+      "canonical_jp_as_shown_on_toto": "レアル マドリード",
+      "aliases_jp": [
+        "レアル マドリード"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "SSC Napoli",
+      "league": "UEFA Champions League",
+      "country": "Italy",
+      "canonical_jp_as_shown_on_toto": "ナポリ",
+      "aliases_jp": [
+        "ナポリ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Slavia Prague",
+      "league": "UEFA Champions League",
+      "country": "Czech Republic",
+      "canonical_jp_as_shown_on_toto": "スラヴィアプラハ",
+      "aliases_jp": [
+        "スラヴィアプラハ"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Sporting CP",
+      "league": "UEFA Champions League",
+      "country": "Portugal",
+      "canonical_jp_as_shown_on_toto": "スポルティングCP",
+      "aliases_jp": [
+        "スポルティングCP"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    },
+    {
+      "canonical_en": "Viking FK",
+      "league": "UEFA Champions League",
+      "country": "Norway",
+      "canonical_jp_as_shown_on_toto": "バイキングFK",
+      "aliases_jp": [
+        "バイキングFK"
+      ],
+      "appears_in_rounds": [
+        1678
+      ]
+    }
+  ]
+}

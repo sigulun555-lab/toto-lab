@@ -1,0 +1,3808 @@
+{
+ "source": "https://api.openligadb.de/getmatchdata/pl/2026",
+ "competition": "Premier League 2026/2027",
+ "season": "2026",
+ "retrieved_note": "OpenLigaDB 取得。結果は90分（After90Minutes）の点数。延長・PKは含まない。",
+ "matches": [
+  {
+   "matchID": 86528,
+   "kickoffUTC": "2026-08-21T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86529,
+   "kickoffUTC": "2026-08-22T11:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Hull City",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86530,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Everton FC",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86531,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86532,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86533,
+   "kickoffUTC": "2026-08-22T16:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Tottenham Hotspur FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86534,
+   "kickoffUTC": "2026-08-23T13:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86535,
+   "kickoffUTC": "2026-08-23T13:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Manchester City",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86536,
+   "kickoffUTC": "2026-08-23T15:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86537,
+   "kickoffUTC": "2026-08-24T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Fulham FC",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86538,
+   "kickoffUTC": "2026-08-28T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 86539,
+   "kickoffUTC": "2026-08-29T11:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86540,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86541,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Coventry City",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86542,
+   "kickoffUTC": "2026-08-29T16:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86543,
+   "kickoffUTC": "2026-08-30T13:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86544,
+   "kickoffUTC": "2026-08-30T13:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Leeds United",
+   "away": "Brentford F.C.",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86545,
+   "kickoffUTC": "2026-08-30T13:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Sunderland",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86546,
+   "kickoffUTC": "2026-08-30T15:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86547,
+   "kickoffUTC": "2026-08-31T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Aston Villa",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86548,
+   "kickoffUTC": "2026-09-04T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Ipswich Town",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86549,
+   "kickoffUTC": "2026-09-05T11:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86550,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86551,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86552,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Fulham FC",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86553,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Manchester City",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86554,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Tottenham Hotspur FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86555,
+   "kickoffUTC": "2026-09-05T16:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Hull City",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86556,
+   "kickoffUTC": "2026-09-06T13:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Everton FC",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86557,
+   "kickoffUTC": "2026-09-06T15:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86558,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Brentford F.C.",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86559,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Aston Villa",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86560,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86561,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86562,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86563,
+   "kickoffUTC": "2026-09-12T16:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86564,
+   "kickoffUTC": "2026-09-12T19:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Sunderland",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86565,
+   "kickoffUTC": "2026-09-13T13:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Coventry City",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 86566,
+   "kickoffUTC": "2026-09-13T15:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86567,
+   "kickoffUTC": "2026-09-14T19:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Leeds United",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86568,
+   "kickoffUTC": "2026-09-18T19:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86569,
+   "kickoffUTC": "2026-09-19T11:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86570,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86571,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Everton FC",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86574,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86575,
+   "kickoffUTC": "2026-09-19T16:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86572,
+   "kickoffUTC": "2026-09-20T13:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Leeds United",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86573,
+   "kickoffUTC": "2026-09-20T13:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Manchester City",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86576,
+   "kickoffUTC": "2026-09-20T13:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86577,
+   "kickoffUTC": "2026-09-20T15:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Fulham FC",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86578,
+   "kickoffUTC": "2026-10-10T11:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86579,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Aston Villa",
+   "away": "Brentford F.C.",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86580,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Chelsea FC",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86581,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86582,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Sunderland",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86583,
+   "kickoffUTC": "2026-10-10T16:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Tottenham Hotspur FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86584,
+   "kickoffUTC": "2026-10-11T13:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86585,
+   "kickoffUTC": "2026-10-11T13:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Hull City",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86586,
+   "kickoffUTC": "2026-10-11T15:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86587,
+   "kickoffUTC": "2026-10-12T19:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Coventry City",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86588,
+   "kickoffUTC": "2026-10-17T11:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Everton FC",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86589,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86590,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Fulham FC",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86591,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Manchester City",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86592,
+   "kickoffUTC": "2026-10-17T16:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86593,
+   "kickoffUTC": "2026-10-18T13:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86594,
+   "kickoffUTC": "2026-10-18T13:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86595,
+   "kickoffUTC": "2026-10-18T13:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Leeds United",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86596,
+   "kickoffUTC": "2026-10-18T15:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86597,
+   "kickoffUTC": "2026-10-19T19:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86598,
+   "kickoffUTC": "2026-10-23T19:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86599,
+   "kickoffUTC": "2026-10-24T11:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Aston Villa",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86600,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86601,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Coventry City",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86603,
+   "kickoffUTC": "2026-10-24T16:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Tottenham Hotspur FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86602,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86604,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86605,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Hull City",
+   "away": "Brentford F.C.",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86606,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Manchester United FC",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86607,
+   "kickoffUTC": "2026-10-25T16:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Sunderland",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86608,
+   "kickoffUTC": "2026-10-31T12:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86609,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86610,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86611,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Coventry City",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86612,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Hull City",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86613,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Manchester City",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86614,
+   "kickoffUTC": "2026-10-31T17:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86615,
+   "kickoffUTC": "2026-10-31T20:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Aston Villa",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86616,
+   "kickoffUTC": "2026-11-01T16:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "FC Liverpool",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86617,
+   "kickoffUTC": "2026-11-02T20:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86621,
+   "kickoffUTC": "2026-11-06T20:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Everton FC",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86624,
+   "kickoffUTC": "2026-11-07T12:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Leeds United",
+   "away": "Tottenham Hotspur FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86618,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86622,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Fulham FC",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86626,
+   "kickoffUTC": "2026-11-07T17:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86619,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Brentford F.C.",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86620,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86623,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Ipswich Town",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86627,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Sunderland",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86625,
+   "kickoffUTC": "2026-11-08T16:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 86635,
+   "kickoffUTC": "2026-11-21T12:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Manchester City",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86628,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86629,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Aston Villa",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86631,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 86632,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Coventry City",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86637,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86636,
+   "kickoffUTC": "2026-11-21T17:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86633,
+   "kickoffUTC": "2026-11-22T14:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Hull City",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86634,
+   "kickoffUTC": "2026-11-22T16:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86630,
+   "kickoffUTC": "2026-11-23T20:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86647,
+   "kickoffUTC": "2026-11-27T20:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86645,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Leeds United",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86646,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Brentford F.C.",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 86644,
+   "kickoffUTC": "2026-11-28T17:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86642,
+   "kickoffUTC": "2026-11-29T12:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Everton FC",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86640,
+   "kickoffUTC": "2026-11-29T14:05:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86641,
+   "kickoffUTC": "2026-11-29T14:05:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 86643,
+   "kickoffUTC": "2026-11-29T14:05:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Fulham FC",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86648,
+   "kickoffUTC": "2026-11-29T14:05:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Sunderland",
+   "away": "Tottenham Hotspur FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86639,
+   "kickoffUTC": "2026-11-29T16:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 86653,
+   "kickoffUTC": "2026-12-01T20:00:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Coventry City",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86652,
+   "kickoffUTC": "2026-12-02T19:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Crystal Palace FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86654,
+   "kickoffUTC": "2026-12-02T19:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Hull City",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86655,
+   "kickoffUTC": "2026-12-02T19:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86656,
+   "kickoffUTC": "2026-12-02T19:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Manchester City",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86649,
+   "kickoffUTC": "2026-12-02T20:15:00Z",
+   "matchday": "13. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 86650,
+   "kickoffUTC": "2026-12-02T20:15:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Aston Villa",
+   "away": "Everton FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86651,
+   "kickoffUTC": "2026-12-02T20:15:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86657,
+   "kickoffUTC": "2026-12-02T20:15:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Manchester United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86658,
+   "kickoffUTC": "2026-12-03T20:00:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Fulham FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 86662,
+   "kickoffUTC": "2026-12-05T12:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Chelsea FC",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86659,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86660,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Aston Villa",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86664,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Leeds United",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86665,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86667,
+   "kickoffUTC": "2026-12-05T17:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86661,
+   "kickoffUTC": "2026-12-05T20:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86663,
+   "kickoffUTC": "2026-12-06T14:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Everton FC",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86666,
+   "kickoffUTC": "2026-12-06T14:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86668,
+   "kickoffUTC": "2026-12-06T16:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86673,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Fulham FC",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86675,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86676,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86677,
+   "kickoffUTC": "2026-12-12T17:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Manchester City",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86669,
+   "kickoffUTC": "2026-12-13T14:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "FC Arsenal",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86670,
+   "kickoffUTC": "2026-12-13T14:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86678,
+   "kickoffUTC": "2026-12-13T14:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Sunderland",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86671,
+   "kickoffUTC": "2026-12-13T16:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86672,
+   "kickoffUTC": "2026-12-13T19:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86674,
+   "kickoffUTC": "2026-12-14T20:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Hull City",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86681,
+   "kickoffUTC": "2026-12-19T12:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86679,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86684,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Leeds United",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86686,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86685,
+   "kickoffUTC": "2026-12-19T17:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86682,
+   "kickoffUTC": "2026-12-20T14:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86687,
+   "kickoffUTC": "2026-12-20T14:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86688,
+   "kickoffUTC": "2026-12-20T14:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Sunderland",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86680,
+   "kickoffUTC": "2026-12-20T16:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86683,
+   "kickoffUTC": "2026-12-21T20:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86689,
+   "kickoffUTC": "2026-12-26T12:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86692,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Everton FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86693,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Fulham FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86695,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86698,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86694,
+   "kickoffUTC": "2026-12-26T17:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Hull City",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86697,
+   "kickoffUTC": "2026-12-26T20:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86690,
+   "kickoffUTC": "2026-12-27T14:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Coventry City",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86696,
+   "kickoffUTC": "2026-12-27T16:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86691,
+   "kickoffUTC": "2026-12-27T19:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86704,
+   "kickoffUTC": "2026-12-29T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86708,
+   "kickoffUTC": "2026-12-29T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86702,
+   "kickoffUTC": "2026-12-29T20:15:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Everton FC",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86700,
+   "kickoffUTC": "2026-12-30T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Coventry City",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86701,
+   "kickoffUTC": "2026-12-30T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86703,
+   "kickoffUTC": "2026-12-30T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Fulham FC",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86706,
+   "kickoffUTC": "2026-12-30T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86707,
+   "kickoffUTC": "2026-12-30T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86699,
+   "kickoffUTC": "2026-12-30T20:15:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Aston Villa",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86705,
+   "kickoffUTC": "2026-12-30T20:15:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86714,
+   "kickoffUTC": "2027-01-01T20:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Leeds United",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86712,
+   "kickoffUTC": "2027-01-02T12:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86710,
+   "kickoffUTC": "2027-01-02T15:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86711,
+   "kickoffUTC": "2027-01-02T15:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86715,
+   "kickoffUTC": "2027-01-02T15:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86717,
+   "kickoffUTC": "2027-01-02T15:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86718,
+   "kickoffUTC": "2027-01-02T15:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Sunderland",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86709,
+   "kickoffUTC": "2027-01-02T17:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86713,
+   "kickoffUTC": "2027-01-03T14:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86716,
+   "kickoffUTC": "2027-01-03T16:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86719,
+   "kickoffUTC": "2027-01-05T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86720,
+   "kickoffUTC": "2027-01-05T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86722,
+   "kickoffUTC": "2027-01-05T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Everton FC",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86727,
+   "kickoffUTC": "2027-01-05T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86728,
+   "kickoffUTC": "2027-01-05T20:15:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Sunderland",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86721,
+   "kickoffUTC": "2027-01-06T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86723,
+   "kickoffUTC": "2027-01-06T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Fulham FC",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86724,
+   "kickoffUTC": "2027-01-06T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86725,
+   "kickoffUTC": "2027-01-06T20:15:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Leeds United",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86726,
+   "kickoffUTC": "2027-01-07T20:00:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86733,
+   "kickoffUTC": "2027-01-16T12:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Coventry City",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86732,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86734,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Hull City",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86735,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86736,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Manchester City",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86737,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86730,
+   "kickoffUTC": "2027-01-16T17:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Aston Villa",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86729,
+   "kickoffUTC": "2027-01-17T14:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86738,
+   "kickoffUTC": "2027-01-17T16:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86731,
+   "kickoffUTC": "2027-01-18T20:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86744,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Fulham FC",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86745,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86739,
+   "kickoffUTC": "2027-01-23T17:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86740,
+   "kickoffUTC": "2027-01-23T20:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86741,
+   "kickoffUTC": "2027-01-24T14:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86743,
+   "kickoffUTC": "2027-01-24T14:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Everton FC",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86748,
+   "kickoffUTC": "2027-01-24T14:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86749,
+   "kickoffUTC": "2027-01-24T14:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Sunderland",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86747,
+   "kickoffUTC": "2027-01-24T16:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Manchester United FC",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86746,
+   "kickoffUTC": "2027-01-25T20:00:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Leeds United",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86756,
+   "kickoffUTC": "2027-01-30T12:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86751,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Aston Villa",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86758,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86753,
+   "kickoffUTC": "2027-01-30T17:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86750,
+   "kickoffUTC": "2027-01-31T14:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86754,
+   "kickoffUTC": "2027-01-31T14:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Coventry City",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86755,
+   "kickoffUTC": "2027-01-31T14:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Hull City",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86759,
+   "kickoffUTC": "2027-01-31T14:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86757,
+   "kickoffUTC": "2027-01-31T16:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Manchester City",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86752,
+   "kickoffUTC": "2027-02-01T20:00:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86760,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "FC Arsenal",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86761,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86762,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86763,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Everton FC",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86764,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Fulham FC",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86765,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86766,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Leeds United",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86767,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86768,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86769,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Sunderland",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86770,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Aston Villa",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86771,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Coventry City",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86772,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86773,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Everton FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86774,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Fulham FC",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86775,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Hull City",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86776,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Ipswich Town",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86777,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86778,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86779,
+   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86780,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86781,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86782,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86783,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86784,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86785,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Leeds United",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86786,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86787,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Manchester City",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86788,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86789,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Sunderland",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86790,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Aston Villa",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86791,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Coventry City",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86792,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86793,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Everton FC",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86794,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Fulham FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86795,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Hull City",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86796,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86797,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Manchester United FC",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86798,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86799,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86800,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86801,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86802,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86803,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86804,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86805,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Leeds United",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86806,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86807,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Manchester City",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86808,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86809,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Sunderland",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86810,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86811,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Aston Villa",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86812,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Chelsea FC",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86813,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Coventry City",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86814,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86815,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Leeds United",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86816,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86817,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86818,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Sunderland",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86819,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86820,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86821,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86822,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86823,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Everton FC",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86824,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Fulham FC",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86825,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Hull City",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86826,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86827,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Manchester City",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86828,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86829,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86830,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86831,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Aston Villa",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86832,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86833,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Coventry City",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86834,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86835,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Leeds United",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86836,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86837,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86838,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Sunderland",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86839,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86840,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86841,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86842,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86843,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Everton FC",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86844,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Fulham FC",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86845,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Hull City",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86846,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86847,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Manchester City",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86848,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86849,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86850,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86851,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Aston Villa",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86852,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86853,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86854,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Everton FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86855,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Leeds United",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86856,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86857,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86858,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86859,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86860,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86861,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86862,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Coventry City",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86863,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86864,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Fulham FC",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86865,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Hull City",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86866,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86867,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86868,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Manchester City",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86869,
+   "kickoffUTC": "2027-05-01T14:00:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Sunderland",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86874,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86875,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86876,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86877,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Everton FC",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86878,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Fulham FC",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86879,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Leeds United",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86880,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Manchester City",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86881,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86882,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86883,
+   "kickoffUTC": "2027-05-08T14:00:00Z",
+   "matchday": "35. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86884,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86885,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Aston Villa",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86886,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86887,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Coventry City",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86888,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86889,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Hull City",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86890,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86891,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86892,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86893,
+   "kickoffUTC": "2027-05-15T14:00:00Z",
+   "matchday": "36. Spieltag",
+   "home": "Sunderland",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86894,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "AFC Bournemouth",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86895,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Brentford F.C.",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86896,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86897,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Everton FC",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86898,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Fulham FC",
+   "away": "Coventry City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86899,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Leeds United",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86900,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Manchester City",
+   "away": "Aston Villa",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86901,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "Crystal Palace FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86902,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Ipswich Town",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86903,
+   "kickoffUTC": "2027-05-23T14:00:00Z",
+   "matchday": "37. Spieltag",
+   "home": "Tottenham Hotspur FC",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86904,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86905,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Aston Villa",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86906,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Brentford F.C.",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86907,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Coventry City",
+   "away": "Nottingham Forest",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86908,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Crystal Palace FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86909,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Hull City",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86910,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Everton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86911,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "FC Liverpool",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86912,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Fulham FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86913,
+   "kickoffUTC": "2027-05-30T15:00:00Z",
+   "matchday": "38. Spieltag",
+   "home": "Sunderland",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

@@ -1,0 +1,3068 @@
+{
+ "source": "https://api.openligadb.de/getmatchdata/bl1/2025",
+ "competition": "1. Fußball-Bundesliga 2025/2026",
+ "season": "2025",
+ "retrieved_note": "OpenLigaDB 取得。結果は90分（After90Minutes）の点数。延長・PKは含まない。",
+ "matches": [
+  {
+   "matchID": 77256,
+   "kickoffUTC": "2025-08-22T18:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Bayern München",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77257,
+   "kickoffUTC": "2025-08-23T13:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77258,
+   "kickoffUTC": "2025-08-23T13:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77259,
+   "kickoffUTC": "2025-08-23T13:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "SC Freiburg",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77262,
+   "kickoffUTC": "2025-08-23T13:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77264,
+   "kickoffUTC": "2025-08-23T13:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77263,
+   "kickoffUTC": "2025-08-23T16:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77260,
+   "kickoffUTC": "2025-08-24T13:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77261,
+   "kickoffUTC": "2025-08-24T15:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77273,
+   "kickoffUTC": "2025-08-29T18:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Hamburger SV",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77266,
+   "kickoffUTC": "2025-08-30T13:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "RB Leipzig",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77267,
+   "kickoffUTC": "2025-08-30T13:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77268,
+   "kickoffUTC": "2025-08-30T13:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77271,
+   "kickoffUTC": "2025-08-30T13:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77270,
+   "kickoffUTC": "2025-08-30T16:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Augsburg",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77269,
+   "kickoffUTC": "2025-08-31T13:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77265,
+   "kickoffUTC": "2025-08-31T15:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77272,
+   "kickoffUTC": "2025-08-31T17:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "1. FC Köln",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77275,
+   "kickoffUTC": "2025-09-12T18:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77276,
+   "kickoffUTC": "2025-09-13T13:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "SC Freiburg",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77277,
+   "kickoffUTC": "2025-09-13T13:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77279,
+   "kickoffUTC": "2025-09-13T13:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77280,
+   "kickoffUTC": "2025-09-13T13:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77282,
+   "kickoffUTC": "2025-09-13T13:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77274,
+   "kickoffUTC": "2025-09-13T16:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77281,
+   "kickoffUTC": "2025-09-14T13:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77278,
+   "kickoffUTC": "2025-09-14T15:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77288,
+   "kickoffUTC": "2025-09-19T18:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77287,
+   "kickoffUTC": "2025-09-20T13:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77289,
+   "kickoffUTC": "2025-09-20T13:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FC Augsburg",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77290,
+   "kickoffUTC": "2025-09-20T13:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77291,
+   "kickoffUTC": "2025-09-20T13:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Hamburger SV",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77286,
+   "kickoffUTC": "2025-09-20T16:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "RB Leipzig",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77284,
+   "kickoffUTC": "2025-09-21T13:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77283,
+   "kickoffUTC": "2025-09-21T15:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77285,
+   "kickoffUTC": "2025-09-21T17:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77292,
+   "kickoffUTC": "2025-09-26T18:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC Bayern München",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77294,
+   "kickoffUTC": "2025-09-27T13:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77296,
+   "kickoffUTC": "2025-09-27T13:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77298,
+   "kickoffUTC": "2025-09-27T13:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77299,
+   "kickoffUTC": "2025-09-27T13:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77295,
+   "kickoffUTC": "2025-09-27T16:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 77293,
+   "kickoffUTC": "2025-09-28T13:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "SC Freiburg",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77300,
+   "kickoffUTC": "2025-09-28T15:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "1. FC Köln",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77297,
+   "kickoffUTC": "2025-09-28T17:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77308,
+   "kickoffUTC": "2025-10-03T18:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77301,
+   "kickoffUTC": "2025-10-04T13:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77303,
+   "kickoffUTC": "2025-10-04T13:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77304,
+   "kickoffUTC": "2025-10-04T13:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77307,
+   "kickoffUTC": "2025-10-04T13:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Augsburg",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77302,
+   "kickoffUTC": "2025-10-04T16:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77305,
+   "kickoffUTC": "2025-10-05T13:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77309,
+   "kickoffUTC": "2025-10-05T15:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Hamburger SV",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77306,
+   "kickoffUTC": "2025-10-05T17:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77315,
+   "kickoffUTC": "2025-10-17T18:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77312,
+   "kickoffUTC": "2025-10-18T13:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77313,
+   "kickoffUTC": "2025-10-18T13:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "RB Leipzig",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77314,
+   "kickoffUTC": "2025-10-18T13:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77317,
+   "kickoffUTC": "2025-10-18T13:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77318,
+   "kickoffUTC": "2025-10-18T13:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "1. FC Köln",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77310,
+   "kickoffUTC": "2025-10-18T16:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77311,
+   "kickoffUTC": "2025-10-19T13:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "SC Freiburg",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77316,
+   "kickoffUTC": "2025-10-19T15:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77322,
+   "kickoffUTC": "2025-10-24T18:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77320,
+   "kickoffUTC": "2025-10-25T13:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77324,
+   "kickoffUTC": "2025-10-25T13:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77325,
+   "kickoffUTC": "2025-10-25T13:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Augsburg",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 77326,
+   "kickoffUTC": "2025-10-25T13:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77327,
+   "kickoffUTC": "2025-10-25T13:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Hamburger SV",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77321,
+   "kickoffUTC": "2025-10-25T16:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77319,
+   "kickoffUTC": "2025-10-26T14:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77323,
+   "kickoffUTC": "2025-10-26T16:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77332,
+   "kickoffUTC": "2025-10-31T19:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "FC Augsburg",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77329,
+   "kickoffUTC": "2025-11-01T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77330,
+   "kickoffUTC": "2025-11-01T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "RB Leipzig",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77333,
+   "kickoffUTC": "2025-11-01T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77334,
+   "kickoffUTC": "2025-11-01T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77335,
+   "kickoffUTC": "2025-11-01T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77328,
+   "kickoffUTC": "2025-11-01T17:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77336,
+   "kickoffUTC": "2025-11-02T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "1. FC Köln",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77331,
+   "kickoffUTC": "2025-11-02T16:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77340,
+   "kickoffUTC": "2025-11-07T19:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77337,
+   "kickoffUTC": "2025-11-08T14:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77343,
+   "kickoffUTC": "2025-11-08T14:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77344,
+   "kickoffUTC": "2025-11-08T14:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77345,
+   "kickoffUTC": "2025-11-08T14:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Hamburger SV",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77342,
+   "kickoffUTC": "2025-11-08T17:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77339,
+   "kickoffUTC": "2025-11-09T14:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "SC Freiburg",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77341,
+   "kickoffUTC": "2025-11-09T16:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77338,
+   "kickoffUTC": "2025-11-09T18:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77348,
+   "kickoffUTC": "2025-11-21T19:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77346,
+   "kickoffUTC": "2025-11-22T14:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "FC Bayern München",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77347,
+   "kickoffUTC": "2025-11-22T14:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77350,
+   "kickoffUTC": "2025-11-22T14:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77351,
+   "kickoffUTC": "2025-11-22T14:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "FC Augsburg",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77353,
+   "kickoffUTC": "2025-11-22T14:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77354,
+   "kickoffUTC": "2025-11-22T17:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "1. FC Köln",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77349,
+   "kickoffUTC": "2025-11-23T14:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "RB Leipzig",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77352,
+   "kickoffUTC": "2025-11-23T16:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77360,
+   "kickoffUTC": "2025-11-28T19:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77355,
+   "kickoffUTC": "2025-11-29T14:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "FC Bayern München",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77359,
+   "kickoffUTC": "2025-11-29T14:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77361,
+   "kickoffUTC": "2025-11-29T14:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77362,
+   "kickoffUTC": "2025-11-29T14:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77356,
+   "kickoffUTC": "2025-11-29T17:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77363,
+   "kickoffUTC": "2025-11-30T14:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Hamburger SV",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77357,
+   "kickoffUTC": "2025-11-30T16:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77358,
+   "kickoffUTC": "2025-11-30T18:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "SC Freiburg",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77365,
+   "kickoffUTC": "2025-12-05T19:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77367,
+   "kickoffUTC": "2025-12-06T14:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 77368,
+   "kickoffUTC": "2025-12-06T14:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77369,
+   "kickoffUTC": "2025-12-06T14:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "FC Augsburg",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77370,
+   "kickoffUTC": "2025-12-06T14:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77371,
+   "kickoffUTC": "2025-12-06T14:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "1. FC Köln",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77366,
+   "kickoffUTC": "2025-12-06T17:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "RB Leipzig",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77372,
+   "kickoffUTC": "2025-12-07T14:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Hamburger SV",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77364,
+   "kickoffUTC": "2025-12-07T16:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77379,
+   "kickoffUTC": "2025-12-12T19:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77375,
+   "kickoffUTC": "2025-12-13T14:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77378,
+   "kickoffUTC": "2025-12-13T14:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77380,
+   "kickoffUTC": "2025-12-13T14:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77381,
+   "kickoffUTC": "2025-12-13T14:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77374,
+   "kickoffUTC": "2025-12-13T17:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77376,
+   "kickoffUTC": "2025-12-14T14:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "SC Freiburg",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77373,
+   "kickoffUTC": "2025-12-14T16:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "FC Bayern München",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77377,
+   "kickoffUTC": "2025-12-14T18:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77382,
+   "kickoffUTC": "2025-12-19T19:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77385,
+   "kickoffUTC": "2025-12-20T14:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77386,
+   "kickoffUTC": "2025-12-20T14:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77387,
+   "kickoffUTC": "2025-12-20T14:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "FC Augsburg",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77389,
+   "kickoffUTC": "2025-12-20T14:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "1. FC Köln",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77390,
+   "kickoffUTC": "2025-12-20T14:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Hamburger SV",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77384,
+   "kickoffUTC": "2025-12-20T17:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "RB Leipzig",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77383,
+   "kickoffUTC": "2025-12-21T14:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77388,
+   "kickoffUTC": "2025-12-21T16:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77393,
+   "kickoffUTC": "2026-01-09T19:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77394,
+   "kickoffUTC": "2026-01-10T14:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "SC Freiburg",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77398,
+   "kickoffUTC": "2026-01-10T14:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77400,
+   "kickoffUTC": "2026-01-10T14:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77392,
+   "kickoffUTC": "2026-01-10T17:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77397,
+   "kickoffUTC": "2026-01-11T14:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77391,
+   "kickoffUTC": "2026-01-11T16:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC Bayern München",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 8,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77404,
+   "kickoffUTC": "2026-01-13T17:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77401,
+   "kickoffUTC": "2026-01-13T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77402,
+   "kickoffUTC": "2026-01-13T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77405,
+   "kickoffUTC": "2026-01-14T17:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77403,
+   "kickoffUTC": "2026-01-14T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "RB Leipzig",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77407,
+   "kickoffUTC": "2026-01-14T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77408,
+   "kickoffUTC": "2026-01-14T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "1. FC Köln",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77406,
+   "kickoffUTC": "2026-01-15T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "FC Augsburg",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77412,
+   "kickoffUTC": "2026-01-16T19:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77410,
+   "kickoffUTC": "2026-01-17T14:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77414,
+   "kickoffUTC": "2026-01-17T14:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77416,
+   "kickoffUTC": "2026-01-17T14:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77417,
+   "kickoffUTC": "2026-01-17T14:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "1. FC Köln",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77418,
+   "kickoffUTC": "2026-01-17T14:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Hamburger SV",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77411,
+   "kickoffUTC": "2026-01-17T17:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "RB Leipzig",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 77413,
+   "kickoffUTC": "2026-01-18T14:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77415,
+   "kickoffUTC": "2026-01-18T16:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "FC Augsburg",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77426,
+   "kickoffUTC": "2026-01-23T19:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77419,
+   "kickoffUTC": "2026-01-24T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "FC Bayern München",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77420,
+   "kickoffUTC": "2026-01-24T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77421,
+   "kickoffUTC": "2026-01-24T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77423,
+   "kickoffUTC": "2026-01-24T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77427,
+   "kickoffUTC": "2026-01-24T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77425,
+   "kickoffUTC": "2026-01-24T17:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77424,
+   "kickoffUTC": "2026-01-25T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77422,
+   "kickoffUTC": "2026-01-25T16:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "SC Freiburg",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77395,
+   "kickoffUTC": "2026-01-27T19:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77399,
+   "kickoffUTC": "2026-01-27T19:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77435,
+   "kickoffUTC": "2026-01-30T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "1. FC Köln",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77428,
+   "kickoffUTC": "2026-01-31T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77430,
+   "kickoffUTC": "2026-01-31T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "RB Leipzig",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77431,
+   "kickoffUTC": "2026-01-31T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77433,
+   "kickoffUTC": "2026-01-31T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "FC Augsburg",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77434,
+   "kickoffUTC": "2026-01-31T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77436,
+   "kickoffUTC": "2026-01-31T17:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Hamburger SV",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77432,
+   "kickoffUTC": "2026-02-01T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77429,
+   "kickoffUTC": "2026-02-01T16:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77442,
+   "kickoffUTC": "2026-02-06T19:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77438,
+   "kickoffUTC": "2026-02-07T14:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "SC Freiburg",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77439,
+   "kickoffUTC": "2026-02-07T14:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77441,
+   "kickoffUTC": "2026-02-07T14:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77443,
+   "kickoffUTC": "2026-02-07T14:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77444,
+   "kickoffUTC": "2026-02-07T14:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77440,
+   "kickoffUTC": "2026-02-07T17:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77445,
+   "kickoffUTC": "2026-02-08T14:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "1. FC Köln",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77437,
+   "kickoffUTC": "2026-02-08T16:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "FC Bayern München",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77448,
+   "kickoffUTC": "2026-02-13T19:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77446,
+   "kickoffUTC": "2026-02-14T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77447,
+   "kickoffUTC": "2026-02-14T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77450,
+   "kickoffUTC": "2026-02-14T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77453,
+   "kickoffUTC": "2026-02-14T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77454,
+   "kickoffUTC": "2026-02-14T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Hamburger SV",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77451,
+   "kickoffUTC": "2026-02-14T17:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77452,
+   "kickoffUTC": "2026-02-15T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "FC Augsburg",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77449,
+   "kickoffUTC": "2026-02-15T16:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "RB Leipzig",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77457,
+   "kickoffUTC": "2026-02-20T19:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77455,
+   "kickoffUTC": "2026-02-21T14:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77459,
+   "kickoffUTC": "2026-02-21T14:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77460,
+   "kickoffUTC": "2026-02-21T14:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77463,
+   "kickoffUTC": "2026-02-21T14:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "1. FC Köln",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77458,
+   "kickoffUTC": "2026-02-21T17:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77456,
+   "kickoffUTC": "2026-02-22T14:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "SC Freiburg",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77461,
+   "kickoffUTC": "2026-02-22T16:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77462,
+   "kickoffUTC": "2026-02-22T18:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77470,
+   "kickoffUTC": "2026-02-27T19:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "FC Augsburg",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77464,
+   "kickoffUTC": "2026-02-28T14:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77467,
+   "kickoffUTC": "2026-02-28T14:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77469,
+   "kickoffUTC": "2026-02-28T14:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77471,
+   "kickoffUTC": "2026-02-28T14:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77466,
+   "kickoffUTC": "2026-02-28T17:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77468,
+   "kickoffUTC": "2026-03-01T14:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77465,
+   "kickoffUTC": "2026-03-01T16:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77472,
+   "kickoffUTC": "2026-03-01T18:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Hamburger SV",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77409,
+   "kickoffUTC": "2026-03-04T19:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Hamburger SV",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77473,
+   "kickoffUTC": "2026-03-06T19:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77474,
+   "kickoffUTC": "2026-03-07T14:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "SC Freiburg",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77475,
+   "kickoffUTC": "2026-03-07T14:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77476,
+   "kickoffUTC": "2026-03-07T14:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "RB Leipzig",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77477,
+   "kickoffUTC": "2026-03-07T14:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77480,
+   "kickoffUTC": "2026-03-07T14:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77481,
+   "kickoffUTC": "2026-03-07T17:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "1. FC Köln",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77479,
+   "kickoffUTC": "2026-03-08T14:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77478,
+   "kickoffUTC": "2026-03-08T16:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77488,
+   "kickoffUTC": "2026-03-13T19:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77482,
+   "kickoffUTC": "2026-03-14T14:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77483,
+   "kickoffUTC": "2026-03-14T14:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77484,
+   "kickoffUTC": "2026-03-14T14:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77489,
+   "kickoffUTC": "2026-03-14T14:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77490,
+   "kickoffUTC": "2026-03-14T17:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Hamburger SV",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77486,
+   "kickoffUTC": "2026-03-15T14:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77485,
+   "kickoffUTC": "2026-03-15T16:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "SC Freiburg",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77487,
+   "kickoffUTC": "2026-03-15T18:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77494,
+   "kickoffUTC": "2026-03-20T19:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "RB Leipzig",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77491,
+   "kickoffUTC": "2026-03-21T14:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "FC Bayern München",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77495,
+   "kickoffUTC": "2026-03-21T14:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77498,
+   "kickoffUTC": "2026-03-21T14:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77499,
+   "kickoffUTC": "2026-03-21T14:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "1. FC Köln",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77492,
+   "kickoffUTC": "2026-03-21T17:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77493,
+   "kickoffUTC": "2026-03-22T14:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77497,
+   "kickoffUTC": "2026-03-22T16:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77496,
+   "kickoffUTC": "2026-03-22T18:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "FC Augsburg",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 77500,
+   "kickoffUTC": "2026-04-04T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77502,
+   "kickoffUTC": "2026-04-04T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "SC Freiburg",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77503,
+   "kickoffUTC": "2026-04-04T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77505,
+   "kickoffUTC": "2026-04-04T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77507,
+   "kickoffUTC": "2026-04-04T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77508,
+   "kickoffUTC": "2026-04-04T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Hamburger SV",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77504,
+   "kickoffUTC": "2026-04-04T16:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77506,
+   "kickoffUTC": "2026-04-05T13:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77501,
+   "kickoffUTC": "2026-04-05T15:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77514,
+   "kickoffUTC": "2026-04-10T18:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "FC Augsburg",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77509,
+   "kickoffUTC": "2026-04-11T13:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77511,
+   "kickoffUTC": "2026-04-11T13:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "RB Leipzig",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77513,
+   "kickoffUTC": "2026-04-11T13:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77516,
+   "kickoffUTC": "2026-04-11T13:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77515,
+   "kickoffUTC": "2026-04-11T16:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 77517,
+   "kickoffUTC": "2026-04-12T13:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "1. FC Köln",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77512,
+   "kickoffUTC": "2026-04-12T15:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77510,
+   "kickoffUTC": "2026-04-12T17:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77525,
+   "kickoffUTC": "2026-04-17T18:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77519,
+   "kickoffUTC": "2026-04-18T13:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77522,
+   "kickoffUTC": "2026-04-18T13:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77524,
+   "kickoffUTC": "2026-04-18T13:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77526,
+   "kickoffUTC": "2026-04-18T13:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77520,
+   "kickoffUTC": "2026-04-18T16:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77521,
+   "kickoffUTC": "2026-04-19T13:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "SC Freiburg",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77518,
+   "kickoffUTC": "2026-04-19T15:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "FC Bayern München",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77523,
+   "kickoffUTC": "2026-04-19T17:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77529,
+   "kickoffUTC": "2026-04-24T18:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "RB Leipzig",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77528,
+   "kickoffUTC": "2026-04-25T13:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 77531,
+   "kickoffUTC": "2026-04-25T13:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77532,
+   "kickoffUTC": "2026-04-25T13:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "FC Augsburg",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77533,
+   "kickoffUTC": "2026-04-25T13:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77534,
+   "kickoffUTC": "2026-04-25T13:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "1. FC Köln",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77535,
+   "kickoffUTC": "2026-04-25T16:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Hamburger SV",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77530,
+   "kickoffUTC": "2026-04-26T13:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77527,
+   "kickoffUTC": "2026-04-26T15:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77536,
+   "kickoffUTC": "2026-05-02T13:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "FC Bayern München",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77538,
+   "kickoffUTC": "2026-05-02T13:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77540,
+   "kickoffUTC": "2026-05-02T13:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77542,
+   "kickoffUTC": "2026-05-02T13:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77544,
+   "kickoffUTC": "2026-05-02T13:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77537,
+   "kickoffUTC": "2026-05-02T16:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77543,
+   "kickoffUTC": "2026-05-03T13:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77541,
+   "kickoffUTC": "2026-05-03T15:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77539,
+   "kickoffUTC": "2026-05-03T17:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "SC Freiburg",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77545,
+   "kickoffUTC": "2026-05-08T18:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77547,
+   "kickoffUTC": "2026-05-09T13:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "RB Leipzig",
+   "away": "FC St. Pauli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77548,
+   "kickoffUTC": "2026-05-09T13:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "VfB Stuttgart",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77550,
+   "kickoffUTC": "2026-05-09T13:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "FC Augsburg",
+   "away": "Borussia Mönchengladbach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77551,
+   "kickoffUTC": "2026-05-09T13:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "TSG Hoffenheim",
+   "away": "SV Werder Bremen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77549,
+   "kickoffUTC": "2026-05-09T16:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "VfL Wolfsburg",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77553,
+   "kickoffUTC": "2026-05-10T13:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Hamburger SV",
+   "away": "SC Freiburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77552,
+   "kickoffUTC": "2026-05-10T15:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "1. FC Köln",
+   "away": "1. FC Heidenheim 1846",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77546,
+   "kickoffUTC": "2026-05-10T17:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "1. FSV Mainz 05",
+   "away": "1. FC Union Berlin",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77554,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "FC Bayern München",
+   "away": "1. FC Köln",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77555,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Hamburger SV",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77556,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "VfB Stuttgart",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77557,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "SC Freiburg",
+   "away": "RB Leipzig",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 77558,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 77559,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "TSG Hoffenheim",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77560,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "FC Augsburg",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 77561,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "FC St. Pauli",
+   "away": "VfL Wolfsburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 77562,
+   "kickoffUTC": "2026-05-16T13:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "1. FC Heidenheim 1846",
+   "away": "1. FSV Mainz 05",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  }
+ ]
+}

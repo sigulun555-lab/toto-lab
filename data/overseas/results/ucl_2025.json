@@ -1,0 +1,1898 @@
+{
+ "source": "https://api.openligadb.de/getmatchdata/ucl/2025",
+ "competition": "Champions League 2025/2026",
+ "season": "2025",
+ "retrieved_note": "OpenLigaDB 取得。結果は90分（After90Minutes）の点数。延長・PKは含まない。",
+ "matches": [
+  {
+   "matchID": 79391,
+   "kickoffUTC": "2025-09-16T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "AFC Ajax",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79392,
+   "kickoffUTC": "2025-09-16T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Union Saint-Gilloise",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79393,
+   "kickoffUTC": "2025-09-16T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Real Madrid",
+   "away": "Olympique Marseille",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79394,
+   "kickoffUTC": "2025-09-16T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Juventus Turin",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79395,
+   "kickoffUTC": "2025-09-16T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "SL Benfica",
+   "away": "Qarabag FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79396,
+   "kickoffUTC": "2025-09-16T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Tottenham Hotspur",
+   "away": "FC Villareal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79397,
+   "kickoffUTC": "2025-09-17T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Slavia Prag",
+   "away": "FK Bodö/Glimt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79398,
+   "kickoffUTC": "2025-09-17T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Olympiakos Piräus",
+   "away": "Paphos FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79399,
+   "kickoffUTC": "2025-09-17T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79400,
+   "kickoffUTC": "2025-09-17T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Ajax Amsterdam",
+   "away": "Inter Mailand",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79401,
+   "kickoffUTC": "2025-09-17T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79402,
+   "kickoffUTC": "2025-09-17T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Paris Saint-Germain",
+   "away": "Atalanta Bergamo",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79403,
+   "kickoffUTC": "2025-09-18T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Kopenhagen",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79404,
+   "kickoffUTC": "2025-09-18T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Brügge",
+   "away": "AS Monaco",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79405,
+   "kickoffUTC": "2025-09-18T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "FC Barcelona",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79406,
+   "kickoffUTC": "2025-09-18T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Manchester City",
+   "away": "SSC Neapel",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79407,
+   "kickoffUTC": "2025-09-18T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Galatasaray Istanbul",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79408,
+   "kickoffUTC": "2025-09-18T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Sporting CP",
+   "away": "FK Kairat",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79409,
+   "kickoffUTC": "2025-09-30T16:45:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FK Kairat",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 79410,
+   "kickoffUTC": "2025-09-30T16:45:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Atalanta Bergamo",
+   "away": "FC Brügge",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79411,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Paphos FC",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 79412,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Chelsea FC",
+   "away": "SL Benfica",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79413,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Inter Mailand",
+   "away": "Slavia Prag",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79414,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Galatasaray Istanbul",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79415,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Atletico Madrid",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79416,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Olympique Marseille",
+   "away": "Ajax Amsterdam",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79417,
+   "kickoffUTC": "2025-09-30T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FK Bodö/Glimt",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79418,
+   "kickoffUTC": "2025-10-01T16:45:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Qarabag FK",
+   "away": "FC Kopenhagen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79419,
+   "kickoffUTC": "2025-10-01T16:45:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Union Saint-Gilloise",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79420,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79421,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Barcelona",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79422,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "AS Monaco",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79423,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79424,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Olympiakos Piräus",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79425,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Villareal",
+   "away": "Juventus Turin",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79426,
+   "kickoffUTC": "2025-10-01T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "SSC Neapel",
+   "away": "Sporting CP",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79427,
+   "kickoffUTC": "2025-10-21T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Barcelona",
+   "away": "Olympiakos Piräus",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79428,
+   "kickoffUTC": "2025-10-21T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FK Kairat",
+   "away": "Paphos FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79429,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Union Saint-Gilloise",
+   "away": "Inter Mailand",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79430,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Kopenhagen",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79431,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 7
+  },
+  {
+   "matchID": 79432,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Villareal",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79433,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79434,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "SL Benfica",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79435,
+   "kickoffUTC": "2025-10-21T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "SSC Neapel",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79436,
+   "kickoffUTC": "2025-10-22T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Galatasaray Istanbul",
+   "away": "FK Bodö/Glimt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79437,
+   "kickoffUTC": "2025-10-22T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Qarabag FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79438,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Bayern München",
+   "away": "FC Brügge",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79439,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Ajax Amsterdam",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79440,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Real Madrid",
+   "away": "Juventus Turin",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79441,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 79442,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Atalanta Bergamo",
+   "away": "Slavia Prag",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79443,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Sporting CP",
+   "away": "Olympique Marseille",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79444,
+   "kickoffUTC": "2025-10-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "AS Monaco",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79445,
+   "kickoffUTC": "2025-11-04T17:45:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Slavia Prag",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79446,
+   "kickoffUTC": "2025-11-04T17:45:00Z",
+   "matchday": "4. Spieltag",
+   "home": "SSC Neapel",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79447,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Paris Saint-Germain",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79448,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79449,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Juventus Turin",
+   "away": "Sporting CP",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79450,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Atletico Madrid",
+   "away": "Union Saint-Gilloise",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79451,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Tottenham Hotspur",
+   "away": "FC Kopenhagen",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79452,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FK Bodö/Glimt",
+   "away": "AS Monaco",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79453,
+   "kickoffUTC": "2025-11-04T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Olympiakos Piräus",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79454,
+   "kickoffUTC": "2025-11-05T17:45:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Qarabag FK",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79455,
+   "kickoffUTC": "2025-11-05T17:45:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Paphos FC",
+   "away": "FC Villareal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79456,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Inter Mailand",
+   "away": "FK Kairat",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79457,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Manchester City",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79458,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FC Brügge",
+   "away": "FC Barcelona",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79459,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "SL Benfica",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79460,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Olympique Marseille",
+   "away": "Atalanta Bergamo",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79461,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Ajax Amsterdam",
+   "away": "Galatasaray Istanbul",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79462,
+   "kickoffUTC": "2025-11-05T20:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79463,
+   "kickoffUTC": "2025-11-25T17:45:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Ajax Amsterdam",
+   "away": "SL Benfica",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79464,
+   "kickoffUTC": "2025-11-25T17:45:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Galatasaray Istanbul",
+   "away": "Union Saint-Gilloise",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79465,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Chelsea FC",
+   "away": "FC Barcelona",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79466,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "FC Villareal",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79467,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Manchester City",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79468,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FK Bodö/Glimt",
+   "away": "Juventus Turin",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79469,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Olympique Marseille",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79470,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Slavia Prag",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79471,
+   "kickoffUTC": "2025-11-25T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "SSC Neapel",
+   "away": "Qarabag FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79472,
+   "kickoffUTC": "2025-11-26T17:45:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Paphos FC",
+   "away": "AS Monaco",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79473,
+   "kickoffUTC": "2025-11-26T17:45:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC Kopenhagen",
+   "away": "FK Kairat",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79474,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC Arsenal",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79475,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Olympiakos Piräus",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79476,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Atletico Madrid",
+   "away": "Inter Mailand",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79477,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC Liverpool",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79478,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Paris Saint-Germain",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79479,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Atalanta Bergamo",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79480,
+   "kickoffUTC": "2025-11-26T20:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Sporting CP",
+   "away": "FC Brügge",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79481,
+   "kickoffUTC": "2025-12-09T15:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FK Kairat",
+   "away": "Olympiakos Piräus",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79482,
+   "kickoffUTC": "2025-12-09T17:45:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Sporting CP",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79483,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Atalanta Bergamo",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79484,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Inter Mailand",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79485,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Barcelona",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79486,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79487,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Union Saint-Gilloise",
+   "away": "Olympique Marseille",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79488,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Tottenham Hotspur",
+   "away": "Slavia Prag",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79489,
+   "kickoffUTC": "2025-12-09T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "AS Monaco",
+   "away": "Galatasaray Istanbul",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79490,
+   "kickoffUTC": "2025-12-10T17:45:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Villareal",
+   "away": "FC Kopenhagen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79491,
+   "kickoffUTC": "2025-12-10T17:45:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Qarabag FK",
+   "away": "Ajax Amsterdam",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79492,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Real Madrid",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79493,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "FK Bodö/Glimt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79494,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79495,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79496,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Brügge",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79497,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "SL Benfica",
+   "away": "SSC Neapel",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79498,
+   "kickoffUTC": "2025-12-10T20:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Juventus Turin",
+   "away": "Paphos FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79499,
+   "kickoffUTC": "2026-01-20T15:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FK Kairat",
+   "away": "FC Brügge",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79500,
+   "kickoffUTC": "2026-01-20T17:45:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FK Bodö/Glimt",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79501,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Real Madrid",
+   "away": "AS Monaco",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79502,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Inter Mailand",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79503,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Tottenham Hotspur",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79504,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Sporting CP",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79505,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Olympiakos Piräus",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79506,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC Villareal",
+   "away": "Ajax Amsterdam",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79507,
+   "kickoffUTC": "2026-01-20T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC Kopenhagen",
+   "away": "SSC Neapel",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79508,
+   "kickoffUTC": "2026-01-21T17:45:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Qarabag FK",
+   "away": "Eintracht Frankfurt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79509,
+   "kickoffUTC": "2026-01-21T17:45:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Galatasaray Istanbul",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79510,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC Bayern München",
+   "away": "Union Saint-Gilloise",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79511,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Chelsea FC",
+   "away": "Paphos FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79512,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Olympique Marseille",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79513,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Slavia Prag",
+   "away": "FC Barcelona",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 79514,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Atalanta Bergamo",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79515,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Juventus Turin",
+   "away": "SL Benfica",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79516,
+   "kickoffUTC": "2026-01-21T20:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Newcastle United FC",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79517,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79518,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "SSC Neapel",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79519,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "SL Benfica",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79520,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "Inter Mailand",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79521,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Qarabag FK",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79522,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Barcelona",
+   "away": "FC Kopenhagen",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79523,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Manchester City",
+   "away": "Galatasaray Istanbul",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79524,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "FC Villareal",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79525,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Arsenal",
+   "away": "FK Kairat",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79526,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Union Saint-Gilloise",
+   "away": "Atalanta Bergamo",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79527,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Brügge",
+   "away": "Olympique Marseille",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79528,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79529,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "AS Monaco",
+   "away": "Juventus Turin",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 79530,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Atletico Madrid",
+   "away": "FK Bodö/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79531,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Sporting CP",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 79532,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Ajax Amsterdam",
+   "away": "Olympiakos Piräus",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 79533,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Paris Saint-Germain",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 79534,
+   "kickoffUTC": "2026-01-28T20:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Paphos FC",
+   "away": "Slavia Prag",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 80988,
+   "kickoffUTC": "2026-02-17T17:45:00Z",
+   "matchday": "Playoffs",
+   "home": "Galatasaray Istanbul",
+   "away": "Juventus Turin",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 80987,
+   "kickoffUTC": "2026-02-17T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "AS Monaco",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 80989,
+   "kickoffUTC": "2026-02-17T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "SL Benfica",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 80990,
+   "kickoffUTC": "2026-02-17T20:15:00Z",
+   "matchday": "Playoffs",
+   "home": "Borussia Dortmund",
+   "away": "Atalanta Bergamo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 80991,
+   "kickoffUTC": "2026-02-18T17:45:00Z",
+   "matchday": "Playoffs",
+   "home": "Qarabag FK",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 80992,
+   "kickoffUTC": "2026-02-18T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "FC Brügge",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 80993,
+   "kickoffUTC": "2026-02-18T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "FK Bodö/Glimt",
+   "away": "Inter Mailand",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 80994,
+   "kickoffUTC": "2026-02-18T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Olympiakos Piräus",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81008,
+   "kickoffUTC": "2026-02-24T17:45:00Z",
+   "matchday": "Playoffs",
+   "home": "Atletico Madrid",
+   "away": "FC Brügge",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81007,
+   "kickoffUTC": "2026-02-24T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Newcastle United FC",
+   "away": "Qarabag FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81009,
+   "kickoffUTC": "2026-02-24T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Inter Mailand",
+   "away": "FK Bodö/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81010,
+   "kickoffUTC": "2026-02-24T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Olympiakos Piräus",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81005,
+   "kickoffUTC": "2026-02-25T17:45:00Z",
+   "matchday": "Playoffs",
+   "home": "Atalanta Bergamo",
+   "away": "Borussia Dortmund",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 80999,
+   "kickoffUTC": "2026-02-25T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Paris Saint-Germain",
+   "away": "AS Monaco",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81002,
+   "kickoffUTC": "2026-02-25T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Juventus Turin",
+   "away": "Galatasaray Istanbul",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81003,
+   "kickoffUTC": "2026-02-25T20:00:00Z",
+   "matchday": "Playoffs",
+   "home": "Real Madrid",
+   "away": "SL Benfica",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81134,
+   "kickoffUTC": "2026-03-10T17:45:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Galatasaray Istanbul",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81135,
+   "kickoffUTC": "2026-03-10T20:00:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Atalanta Bergamo",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 81136,
+   "kickoffUTC": "2026-03-10T20:00:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Newcastle United FC",
+   "away": "FC Barcelona",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81137,
+   "kickoffUTC": "2026-03-10T20:00:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Atletico Madrid",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81138,
+   "kickoffUTC": "2026-03-11T17:45:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Bayer 04 Leverkusen",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81139,
+   "kickoffUTC": "2026-03-11T20:00:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Paris Saint-Germain",
+   "away": "Chelsea FC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81140,
+   "kickoffUTC": "2026-03-11T20:00:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "Real Madrid",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81141,
+   "kickoffUTC": "2026-03-11T20:00:00Z",
+   "matchday": "Achtelfinale Hinspiele",
+   "home": "FK Bodö/Glimt",
+   "away": "Sporting CP",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81142,
+   "kickoffUTC": "2026-03-17T17:45:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "Sporting CP",
+   "away": "FK Bodö/Glimt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81143,
+   "kickoffUTC": "2026-03-17T20:00:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "Chelsea FC",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 81144,
+   "kickoffUTC": "2026-03-17T20:00:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "Manchester City",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81145,
+   "kickoffUTC": "2026-03-17T20:00:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "FC Arsenal",
+   "away": "Bayer 04 Leverkusen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81146,
+   "kickoffUTC": "2026-03-18T17:45:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "FC Barcelona",
+   "away": "Newcastle United FC",
+   "finished": true,
+   "homeGoals": 7,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81147,
+   "kickoffUTC": "2026-03-18T20:00:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "FC Liverpool",
+   "away": "Galatasaray Istanbul",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81148,
+   "kickoffUTC": "2026-03-18T20:00:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "FC Bayern München",
+   "away": "Atalanta Bergamo",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81149,
+   "kickoffUTC": "2026-03-18T20:00:00Z",
+   "matchday": "Achtelfinale Rückspiele",
+   "home": "Tottenham Hotspur",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81264,
+   "kickoffUTC": "2026-04-07T19:00:00Z",
+   "matchday": "Viertelfinale Hinspiele",
+   "home": "Real Madrid",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81265,
+   "kickoffUTC": "2026-04-07T19:00:00Z",
+   "matchday": "Viertelfinale Hinspiele",
+   "home": "Sporting CP",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81266,
+   "kickoffUTC": "2026-04-08T19:00:00Z",
+   "matchday": "Viertelfinale Hinspiele",
+   "home": "Paris Saint-Germain",
+   "away": "FC Liverpool",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81267,
+   "kickoffUTC": "2026-04-08T19:00:00Z",
+   "matchday": "Viertelfinale Hinspiele",
+   "home": "FC Barcelona",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81328,
+   "kickoffUTC": "2026-04-14T19:00:00Z",
+   "matchday": "Viertelfinale Rückspiele",
+   "home": "FC Liverpool",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81329,
+   "kickoffUTC": "2026-04-14T19:00:00Z",
+   "matchday": "Viertelfinale Rückspiele",
+   "home": "Atletico Madrid",
+   "away": "FC Barcelona",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 81330,
+   "kickoffUTC": "2026-04-15T19:00:00Z",
+   "matchday": "Viertelfinale Rückspiele",
+   "home": "FC Bayern München",
+   "away": "Real Madrid",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 81331,
+   "kickoffUTC": "2026-04-15T19:00:00Z",
+   "matchday": "Viertelfinale Rückspiele",
+   "home": "FC Arsenal",
+   "away": "Sporting CP",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81431,
+   "kickoffUTC": "2026-04-28T19:00:00Z",
+   "matchday": "Halbfinale Hinspiele",
+   "home": "Paris Saint-Germain",
+   "away": "FC Bayern München",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 81432,
+   "kickoffUTC": "2026-04-29T19:00:00Z",
+   "matchday": "Halbfinale Hinspiele",
+   "home": "Atletico Madrid",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81434,
+   "kickoffUTC": "2026-05-05T19:00:00Z",
+   "matchday": "Halbfinale Rückspiele",
+   "home": "FC Arsenal",
+   "away": "Atletico Madrid",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 81435,
+   "kickoffUTC": "2026-05-06T19:00:00Z",
+   "matchday": "Halbfinale Rückspiele",
+   "home": "FC Bayern München",
+   "away": "Paris Saint-Germain",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 81589,
+   "kickoffUTC": "2026-05-30T16:00:00Z",
+   "matchday": "Finale",
+   "home": "Paris Saint-Germain",
+   "away": "FC Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  }
+ ]
+}

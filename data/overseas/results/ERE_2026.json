@@ -1,0 +1,3068 @@
+{
+ "source": "https://api.openligadb.de/getmatchdata/ERE/2026",
+ "competition": "Eredivisie",
+ "season": "2026",
+ "retrieved_note": "OpenLigaDB 取得。結果は90分（After90Minutes）の点数。延長・PKは含まない。",
+ "matches": [
+  {
+   "matchID": 89303,
+   "kickoffUTC": "2026-08-07T18:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "SC Cambuur",
+   "away": "Excelsior Rotterdam",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 88808,
+   "kickoffUTC": "2026-08-08T14:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "SC Telstar",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88809,
+   "kickoffUTC": "2026-08-08T16:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "Willem II",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88810,
+   "kickoffUTC": "2026-08-08T18:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Fortuna Sittard",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88811,
+   "kickoffUTC": "2026-08-08T19:00:00Z",
+   "matchday": "1. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "ADO Den Haag",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 88812,
+   "kickoffUTC": "2026-08-09T10:15:00Z",
+   "matchday": "1. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "Feyenoord Rotterdam",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88813,
+   "kickoffUTC": "2026-08-09T12:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "FC Groningen",
+   "away": "FC Utrecht",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88814,
+   "kickoffUTC": "2026-08-09T12:30:00Z",
+   "matchday": "1. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88815,
+   "kickoffUTC": "2026-08-09T14:45:00Z",
+   "matchday": "1. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "FC Twente Enschede",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 88816,
+   "kickoffUTC": "2026-08-14T18:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "SC Telstar",
+   "away": "Sparta Rotterdam",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88817,
+   "kickoffUTC": "2026-08-15T14:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Willem II",
+   "away": "NEC Nijmegen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 88818,
+   "kickoffUTC": "2026-08-15T16:45:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Utrecht",
+   "away": "AZ Alkmaar",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 89304,
+   "kickoffUTC": "2026-08-15T18:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88820,
+   "kickoffUTC": "2026-08-15T19:00:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "SC Cambuur",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88821,
+   "kickoffUTC": "2026-08-16T10:15:00Z",
+   "matchday": "2. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "FC Groningen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 88822,
+   "kickoffUTC": "2026-08-16T12:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "Go Ahead Eagles",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88823,
+   "kickoffUTC": "2026-08-16T12:30:00Z",
+   "matchday": "2. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "PEC Zwolle",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88824,
+   "kickoffUTC": "2026-08-16T14:45:00Z",
+   "matchday": "2. Spieltag",
+   "home": "AFC Ajax",
+   "away": "SC Heerenveen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88825,
+   "kickoffUTC": "2026-08-22T14:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "AZ Alkmaar",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88826,
+   "kickoffUTC": "2026-08-22T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "FC Utrecht",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88827,
+   "kickoffUTC": "2026-08-22T19:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "PEC Zwolle",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88828,
+   "kickoffUTC": "2026-08-23T10:15:00Z",
+   "matchday": "3. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "ADO Den Haag",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88829,
+   "kickoffUTC": "2026-08-23T12:30:00Z",
+   "matchday": "3. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "FC Groningen",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88830,
+   "kickoffUTC": "2026-08-23T14:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "SC Cambuur",
+   "away": "Feyenoord Rotterdam",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 88834,
+   "kickoffUTC": "2026-08-28T18:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FC Groningen",
+   "away": "Fortuna Sittard",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 89306,
+   "kickoffUTC": "2026-08-29T14:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88836,
+   "kickoffUTC": "2026-08-29T16:45:00Z",
+   "matchday": "4. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "Go Ahead Eagles",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88837,
+   "kickoffUTC": "2026-08-29T19:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "NEC Nijmegen",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88838,
+   "kickoffUTC": "2026-08-30T10:15:00Z",
+   "matchday": "4. Spieltag",
+   "home": "FC Utrecht",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 88839,
+   "kickoffUTC": "2026-08-30T12:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Willem II",
+   "away": "SC Heerenveen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88840,
+   "kickoffUTC": "2026-08-30T12:30:00Z",
+   "matchday": "4. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "ADO Den Haag",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88841,
+   "kickoffUTC": "2026-08-30T14:45:00Z",
+   "matchday": "4. Spieltag",
+   "home": "SC Telstar",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 88842,
+   "kickoffUTC": "2026-08-30T18:00:00Z",
+   "matchday": "4. Spieltag",
+   "home": "SC Cambuur",
+   "away": "FC Twente Enschede",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 88843,
+   "kickoffUTC": "2026-09-04T18:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "PEC Zwolle",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88844,
+   "kickoffUTC": "2026-09-05T14:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "Feyenoord Rotterdam",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88845,
+   "kickoffUTC": "2026-09-05T18:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "AFC Ajax",
+   "away": "PSV Eindhoven",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 89307,
+   "kickoffUTC": "2026-09-05T19:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "Willem II",
+   "away": "Excelsior Rotterdam",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88847,
+   "kickoffUTC": "2026-09-06T10:15:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC Groningen",
+   "away": "FC Twente Enschede",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88848,
+   "kickoffUTC": "2026-09-06T12:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "AZ Alkmaar",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88849,
+   "kickoffUTC": "2026-09-06T12:30:00Z",
+   "matchday": "5. Spieltag",
+   "home": "SC Telstar",
+   "away": "SC Cambuur",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88850,
+   "kickoffUTC": "2026-09-06T14:45:00Z",
+   "matchday": "5. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Fortuna Sittard",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 88851,
+   "kickoffUTC": "2026-09-08T12:00:00Z",
+   "matchday": "5. Spieltag",
+   "home": "FC Utrecht",
+   "away": "Go Ahead Eagles",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 89305,
+   "kickoffUTC": "2026-09-08T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "Excelsior Rotterdam",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88832,
+   "kickoffUTC": "2026-09-09T16:45:00Z",
+   "matchday": "3. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "SC Telstar",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 88852,
+   "kickoffUTC": "2026-09-11T18:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "Willem II",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88853,
+   "kickoffUTC": "2026-09-12T14:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "ADO Den Haag",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 88854,
+   "kickoffUTC": "2026-09-12T16:45:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88855,
+   "kickoffUTC": "2026-09-12T18:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "AFC Ajax",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 88856,
+   "kickoffUTC": "2026-09-12T19:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "SC Cambuur",
+   "away": "NEC Nijmegen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 89308,
+   "kickoffUTC": "2026-09-13T10:15:00Z",
+   "matchday": "6. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "FC Utrecht",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 88858,
+   "kickoffUTC": "2026-09-13T12:30:00Z",
+   "matchday": "6. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "SC Telstar",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 88859,
+   "kickoffUTC": "2026-09-13T14:45:00Z",
+   "matchday": "6. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "Feyenoord Rotterdam",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 7
+  },
+  {
+   "matchID": 88860,
+   "kickoffUTC": "2026-09-13T18:00:00Z",
+   "matchday": "6. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Sparta Rotterdam",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88833,
+   "kickoffUTC": "2026-09-15T18:00:00Z",
+   "matchday": "3. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Willem II",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 88861,
+   "kickoffUTC": "2026-09-18T18:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC Groningen",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88862,
+   "kickoffUTC": "2026-09-19T14:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88864,
+   "kickoffUTC": "2026-09-19T16:45:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89309,
+   "kickoffUTC": "2026-09-19T18:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88866,
+   "kickoffUTC": "2026-09-19T19:00:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Willem II",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88867,
+   "kickoffUTC": "2026-09-20T10:15:00Z",
+   "matchday": "7. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88868,
+   "kickoffUTC": "2026-09-20T12:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88869,
+   "kickoffUTC": "2026-09-20T12:30:00Z",
+   "matchday": "7. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88870,
+   "kickoffUTC": "2026-09-20T14:45:00Z",
+   "matchday": "7. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88871,
+   "kickoffUTC": "2026-10-09T18:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88872,
+   "kickoffUTC": "2026-10-10T14:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88873,
+   "kickoffUTC": "2026-10-10T16:45:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88874,
+   "kickoffUTC": "2026-10-10T18:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88875,
+   "kickoffUTC": "2026-10-10T19:00:00Z",
+   "matchday": "8. Spieltag",
+   "home": "AFC Ajax",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88876,
+   "kickoffUTC": "2026-10-11T10:15:00Z",
+   "matchday": "8. Spieltag",
+   "home": "FC Utrecht",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88877,
+   "kickoffUTC": "2026-10-11T12:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88878,
+   "kickoffUTC": "2026-10-11T12:30:00Z",
+   "matchday": "8. Spieltag",
+   "home": "SC Telstar",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89310,
+   "kickoffUTC": "2026-10-11T14:45:00Z",
+   "matchday": "8. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89311,
+   "kickoffUTC": "2026-10-16T18:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88881,
+   "kickoffUTC": "2026-10-17T14:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88882,
+   "kickoffUTC": "2026-10-17T18:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "SC Telstar",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88883,
+   "kickoffUTC": "2026-10-17T19:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88884,
+   "kickoffUTC": "2026-10-18T10:15:00Z",
+   "matchday": "9. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88885,
+   "kickoffUTC": "2026-10-18T12:30:00Z",
+   "matchday": "9. Spieltag",
+   "home": "SC Cambuur",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88886,
+   "kickoffUTC": "2026-10-18T14:45:00Z",
+   "matchday": "9. Spieltag",
+   "home": "FC Groningen",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88887,
+   "kickoffUTC": "2026-10-18T18:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88888,
+   "kickoffUTC": "2026-10-18T18:00:00Z",
+   "matchday": "9. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88889,
+   "kickoffUTC": "2026-10-23T18:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88890,
+   "kickoffUTC": "2026-10-24T14:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "FC Utrecht",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88891,
+   "kickoffUTC": "2026-10-24T16:45:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Willem II",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88892,
+   "kickoffUTC": "2026-10-24T19:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89312,
+   "kickoffUTC": "2026-10-25T11:15:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88894,
+   "kickoffUTC": "2026-10-25T13:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88895,
+   "kickoffUTC": "2026-10-25T13:30:00Z",
+   "matchday": "10. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88896,
+   "kickoffUTC": "2026-10-25T15:45:00Z",
+   "matchday": "10. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88897,
+   "kickoffUTC": "2026-10-25T19:00:00Z",
+   "matchday": "10. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88898,
+   "kickoffUTC": "2026-10-31T15:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88899,
+   "kickoffUTC": "2026-10-31T17:45:00Z",
+   "matchday": "11. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88900,
+   "kickoffUTC": "2026-10-31T17:45:00Z",
+   "matchday": "11. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88901,
+   "kickoffUTC": "2026-10-31T20:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "AFC Ajax",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88902,
+   "kickoffUTC": "2026-10-31T20:00:00Z",
+   "matchday": "11. Spieltag",
+   "home": "SC Cambuur",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88903,
+   "kickoffUTC": "2026-11-01T11:15:00Z",
+   "matchday": "11. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88905,
+   "kickoffUTC": "2026-11-01T13:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "SC Telstar",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89313,
+   "kickoffUTC": "2026-11-01T13:30:00Z",
+   "matchday": "11. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88906,
+   "kickoffUTC": "2026-11-01T15:45:00Z",
+   "matchday": "11. Spieltag",
+   "home": "FC Groningen",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88907,
+   "kickoffUTC": "2026-11-06T19:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Willem II",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88908,
+   "kickoffUTC": "2026-11-07T15:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88909,
+   "kickoffUTC": "2026-11-07T17:45:00Z",
+   "matchday": "12. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89314,
+   "kickoffUTC": "2026-11-07T20:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88911,
+   "kickoffUTC": "2026-11-08T11:15:00Z",
+   "matchday": "12. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88912,
+   "kickoffUTC": "2026-11-08T13:30:00Z",
+   "matchday": "12. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88913,
+   "kickoffUTC": "2026-11-08T15:45:00Z",
+   "matchday": "12. Spieltag",
+   "home": "SC Cambuur",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88914,
+   "kickoffUTC": "2026-11-08T15:45:00Z",
+   "matchday": "12. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88915,
+   "kickoffUTC": "2026-11-08T19:00:00Z",
+   "matchday": "12. Spieltag",
+   "home": "FC Utrecht",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88916,
+   "kickoffUTC": "2026-11-21T15:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88917,
+   "kickoffUTC": "2026-11-21T17:45:00Z",
+   "matchday": "13. Spieltag",
+   "home": "FC Utrecht",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89315,
+   "kickoffUTC": "2026-11-21T17:45:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88919,
+   "kickoffUTC": "2026-11-21T20:00:00Z",
+   "matchday": "13. Spieltag",
+   "home": "FC Groningen",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88920,
+   "kickoffUTC": "2026-11-21T20:00:00Z",
+   "matchday": "13. Spieltag",
+   "home": "SC Telstar",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88921,
+   "kickoffUTC": "2026-11-22T11:15:00Z",
+   "matchday": "13. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88922,
+   "kickoffUTC": "2026-11-22T13:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "AFC Ajax",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88923,
+   "kickoffUTC": "2026-11-22T13:30:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88924,
+   "kickoffUTC": "2026-11-22T15:45:00Z",
+   "matchday": "13. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88925,
+   "kickoffUTC": "2026-11-27T19:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "FC Groningen",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88927,
+   "kickoffUTC": "2026-11-28T17:45:00Z",
+   "matchday": "14. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88928,
+   "kickoffUTC": "2026-11-28T20:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "SC Cambuur",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88929,
+   "kickoffUTC": "2026-11-29T11:15:00Z",
+   "matchday": "14. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88930,
+   "kickoffUTC": "2026-11-29T13:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88931,
+   "kickoffUTC": "2026-11-29T13:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88932,
+   "kickoffUTC": "2026-11-29T15:45:00Z",
+   "matchday": "14. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88933,
+   "kickoffUTC": "2026-11-29T19:00:00Z",
+   "matchday": "14. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88943,
+   "kickoffUTC": "2026-12-04T19:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "SC Telstar",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89316,
+   "kickoffUTC": "2026-12-05T14:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88944,
+   "kickoffUTC": "2026-12-05T15:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Willem II",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88945,
+   "kickoffUTC": "2026-12-05T17:45:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88946,
+   "kickoffUTC": "2026-12-05T19:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88947,
+   "kickoffUTC": "2026-12-05T20:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88948,
+   "kickoffUTC": "2026-12-06T11:15:00Z",
+   "matchday": "15. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88949,
+   "kickoffUTC": "2026-12-06T13:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "AFC Ajax",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88950,
+   "kickoffUTC": "2026-12-06T13:30:00Z",
+   "matchday": "15. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89317,
+   "kickoffUTC": "2026-12-06T15:45:00Z",
+   "matchday": "15. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88952,
+   "kickoffUTC": "2026-12-12T15:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC Utrecht",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88953,
+   "kickoffUTC": "2026-12-12T17:45:00Z",
+   "matchday": "16. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89318,
+   "kickoffUTC": "2026-12-12T20:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88955,
+   "kickoffUTC": "2026-12-13T11:15:00Z",
+   "matchday": "16. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88956,
+   "kickoffUTC": "2026-12-13T13:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC Groningen",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88957,
+   "kickoffUTC": "2026-12-13T13:30:00Z",
+   "matchday": "16. Spieltag",
+   "home": "Willem II",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88958,
+   "kickoffUTC": "2026-12-13T15:45:00Z",
+   "matchday": "16. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88959,
+   "kickoffUTC": "2026-12-13T19:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "AFC Ajax",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88961,
+   "kickoffUTC": "2026-12-18T19:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "SC Telstar",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89319,
+   "kickoffUTC": "2026-12-19T15:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88963,
+   "kickoffUTC": "2026-12-19T17:45:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88964,
+   "kickoffUTC": "2026-12-19T20:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "FC Utrecht",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88965,
+   "kickoffUTC": "2026-12-20T11:15:00Z",
+   "matchday": "17. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88966,
+   "kickoffUTC": "2026-12-20T13:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88967,
+   "kickoffUTC": "2026-12-20T13:30:00Z",
+   "matchday": "17. Spieltag",
+   "home": "SC Cambuur",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88968,
+   "kickoffUTC": "2026-12-20T15:45:00Z",
+   "matchday": "17. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88969,
+   "kickoffUTC": "2026-12-20T19:00:00Z",
+   "matchday": "17. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88970,
+   "kickoffUTC": "2027-01-08T19:00:00Z",
+   "matchday": "18. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89320,
+   "kickoffUTC": "2027-01-09T15:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88972,
+   "kickoffUTC": "2027-01-09T17:45:00Z",
+   "matchday": "18. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88973,
+   "kickoffUTC": "2027-01-09T19:00:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Willem II",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88974,
+   "kickoffUTC": "2027-01-09T20:00:00Z",
+   "matchday": "18. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88975,
+   "kickoffUTC": "2027-01-10T11:15:00Z",
+   "matchday": "18. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88976,
+   "kickoffUTC": "2027-01-10T13:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88977,
+   "kickoffUTC": "2027-01-10T13:30:00Z",
+   "matchday": "18. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88978,
+   "kickoffUTC": "2027-01-10T15:45:00Z",
+   "matchday": "18. Spieltag",
+   "home": "FC Groningen",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88979,
+   "kickoffUTC": "2027-01-15T19:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88980,
+   "kickoffUTC": "2027-01-16T15:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "SC Telstar",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89321,
+   "kickoffUTC": "2027-01-16T17:45:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88982,
+   "kickoffUTC": "2027-01-16T19:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88983,
+   "kickoffUTC": "2027-01-16T20:00:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88984,
+   "kickoffUTC": "2027-01-17T11:15:00Z",
+   "matchday": "19. Spieltag",
+   "home": "FC Utrecht",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88985,
+   "kickoffUTC": "2027-01-17T13:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "AFC Ajax",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88986,
+   "kickoffUTC": "2027-01-17T13:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88987,
+   "kickoffUTC": "2027-01-17T15:45:00Z",
+   "matchday": "19. Spieltag",
+   "home": "SC Cambuur",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89322,
+   "kickoffUTC": "2027-01-22T19:00:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88989,
+   "kickoffUTC": "2027-01-23T15:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "AFC Ajax",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88990,
+   "kickoffUTC": "2027-01-23T17:45:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88991,
+   "kickoffUTC": "2027-01-23T19:00:00Z",
+   "matchday": "20. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88992,
+   "kickoffUTC": "2027-01-23T20:00:00Z",
+   "matchday": "20. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88993,
+   "kickoffUTC": "2027-01-24T11:15:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88994,
+   "kickoffUTC": "2027-01-24T13:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88995,
+   "kickoffUTC": "2027-01-24T13:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88996,
+   "kickoffUTC": "2027-01-24T15:45:00Z",
+   "matchday": "20. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89323,
+   "kickoffUTC": "2027-01-29T19:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "FC Utrecht",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88998,
+   "kickoffUTC": "2027-01-30T15:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88999,
+   "kickoffUTC": "2027-01-30T17:45:00Z",
+   "matchday": "21. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89000,
+   "kickoffUTC": "2027-01-30T19:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "Willem II",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89001,
+   "kickoffUTC": "2027-01-30T20:00:00Z",
+   "matchday": "21. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89002,
+   "kickoffUTC": "2027-01-31T11:15:00Z",
+   "matchday": "21. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89003,
+   "kickoffUTC": "2027-01-31T13:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89004,
+   "kickoffUTC": "2027-01-31T13:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89005,
+   "kickoffUTC": "2027-01-31T15:45:00Z",
+   "matchday": "21. Spieltag",
+   "home": "FC Groningen",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 88960,
+   "kickoffUTC": "2027-02-06T19:00:00Z",
+   "matchday": "16. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89007,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "FC Groningen",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89008,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89009,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89010,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89011,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89012,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "SC Cambuur",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89013,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "SC Telstar",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89014,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Willem II",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89324,
+   "kickoffUTC": "2027-02-13T13:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89015,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89016,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89018,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "FC Utrecht",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89019,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89020,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89021,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89022,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89023,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89325,
+   "kickoffUTC": "2027-02-20T13:30:00Z",
+   "matchday": "23. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89024,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89025,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89027,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89028,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89029,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "SC Cambuur",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89030,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89031,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "SC Telstar",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89032,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Willem II",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89326,
+   "kickoffUTC": "2027-02-27T13:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89033,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89034,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "FC Groningen",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89035,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89036,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89037,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89039,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89040,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89041,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89327,
+   "kickoffUTC": "2027-03-06T13:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89042,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "AFC Ajax",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89043,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89045,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "FC Utrecht",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89046,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89047,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "SC Cambuur",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89048,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89049,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "SC Telstar",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89050,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Willem II",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89328,
+   "kickoffUTC": "2027-03-13T13:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89051,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89053,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "FC Groningen",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89054,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "FC Utrecht",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89055,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89056,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89057,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89058,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "SC Telstar",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89059,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89329,
+   "kickoffUTC": "2027-03-20T13:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89060,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "AFC Ajax",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89062,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89063,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89064,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89065,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "SC Cambuur",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89066,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89067,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89068,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Willem II",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89330,
+   "kickoffUTC": "2027-04-03T12:30:00Z",
+   "matchday": "28. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89069,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89071,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "FC Utrecht",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89072,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89073,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89074,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "SC Cambuur",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89075,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89076,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "SC Telstar",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89077,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "Willem II",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89331,
+   "kickoffUTC": "2027-04-10T12:30:00Z",
+   "matchday": "29. Spieltag",
+   "home": "FC Groningen",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89078,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89080,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89081,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89082,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89083,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89084,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89085,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89086,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89332,
+   "kickoffUTC": "2027-04-24T12:30:00Z",
+   "matchday": "30. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89087,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89089,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "FC Groningen",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89090,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89091,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89092,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89093,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89094,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89095,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "SC Telstar",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89333,
+   "kickoffUTC": "2027-05-01T12:30:00Z",
+   "matchday": "31. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89096,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89097,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89098,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "FC Utrecht",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89099,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89100,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89102,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "SC Cambuur",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89103,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89104,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "Willem II",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89334,
+   "kickoffUTC": "2027-05-08T12:30:00Z",
+   "matchday": "32. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89105,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "AFC Ajax",
+   "away": "Sparta Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89106,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "AZ Alkmaar",
+   "away": "PEC Zwolle",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89108,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "FC Groningen",
+   "away": "SC Cambuur",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89109,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "FC Utrecht",
+   "away": "SC Telstar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89110,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Fortuna Sittard",
+   "away": "Willem II",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89111,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Go Ahead Eagles",
+   "away": "SC Heerenveen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89112,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "PSV Eindhoven",
+   "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89113,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "FC Twente Enschede",
+   "away": "Feyenoord Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89335,
+   "kickoffUTC": "2027-05-16T12:30:00Z",
+   "matchday": "33. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "ADO Den Haag",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89114,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "AZ Alkmaar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89115,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Feyenoord Rotterdam",
+   "away": "FC Groningen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89116,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "NEC Nijmegen",
+   "away": "FC Utrecht",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89117,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "PEC Zwolle",
+   "away": "FC Twente Enschede",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89118,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "SC Cambuur",
+   "away": "AFC Ajax",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89119,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "SC Heerenveen",
+   "away": "PSV Eindhoven",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89120,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Sparta Rotterdam",
+   "away": "Fortuna Sittard",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89122,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "Willem II",
+   "away": "Go Ahead Eagles",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89336,
+   "kickoffUTC": "2027-05-23T12:30:00Z",
+   "matchday": "34. Spieltag",
+   "home": "SC Telstar",
+   "away": "Excelsior Rotterdam",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

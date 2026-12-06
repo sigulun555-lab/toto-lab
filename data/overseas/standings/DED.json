@@ -1,0 +1,205 @@
+{
+ "source": "https://api.football-data.org/v4/competitions/DED/standings",
+ "competition": "Eredivisie",
+ "season": "2026-08-07",
+ "table": [
+  {
+   "position": 1,
+   "team": "PSV",
+   "played": 15,
+   "won": 11,
+   "draw": 2,
+   "lost": 2,
+   "goalsFor": 50,
+   "goalsAgainst": 17,
+   "points": 35
+  },
+  {
+   "position": 2,
+   "team": "FC Twente '65",
+   "played": 15,
+   "won": 9,
+   "draw": 4,
+   "lost": 2,
+   "goalsFor": 33,
+   "goalsAgainst": 13,
+   "points": 31
+  },
+  {
+   "position": 3,
+   "team": "AFC Ajax",
+   "played": 15,
+   "won": 8,
+   "draw": 6,
+   "lost": 1,
+   "goalsFor": 36,
+   "goalsAgainst": 16,
+   "points": 30
+  },
+  {
+   "position": 4,
+   "team": "SC Heerenveen",
+   "played": 15,
+   "won": 9,
+   "draw": 3,
+   "lost": 3,
+   "goalsFor": 31,
+   "goalsAgainst": 19,
+   "points": 30
+  },
+  {
+   "position": 5,
+   "team": "AZ",
+   "played": 15,
+   "won": 8,
+   "draw": 3,
+   "lost": 4,
+   "goalsFor": 31,
+   "goalsAgainst": 20,
+   "points": 27
+  },
+  {
+   "position": 6,
+   "team": "Feyenoord Rotterdam",
+   "played": 15,
+   "won": 7,
+   "draw": 5,
+   "lost": 3,
+   "goalsFor": 39,
+   "goalsAgainst": 22,
+   "points": 26
+  },
+  {
+   "position": 7,
+   "team": "Fortuna Sittard",
+   "played": 15,
+   "won": 6,
+   "draw": 6,
+   "lost": 3,
+   "goalsFor": 22,
+   "goalsAgainst": 22,
+   "points": 24
+  },
+  {
+   "position": 8,
+   "team": "SC Cambuur-Leeuwarden",
+   "played": 15,
+   "won": 5,
+   "draw": 4,
+   "lost": 6,
+   "goalsFor": 31,
+   "goalsAgainst": 33,
+   "points": 19
+  },
+  {
+   "position": 9,
+   "team": "Go Ahead Eagles",
+   "played": 15,
+   "won": 4,
+   "draw": 6,
+   "lost": 5,
+   "goalsFor": 24,
+   "goalsAgainst": 32,
+   "points": 18
+  },
+  {
+   "position": 10,
+   "team": "FC Groningen",
+   "played": 15,
+   "won": 4,
+   "draw": 5,
+   "lost": 6,
+   "goalsFor": 32,
+   "goalsAgainst": 33,
+   "points": 17
+  },
+  {
+   "position": 11,
+   "team": "NEC",
+   "played": 15,
+   "won": 4,
+   "draw": 5,
+   "lost": 6,
+   "goalsFor": 24,
+   "goalsAgainst": 26,
+   "points": 17
+  },
+  {
+   "position": 12,
+   "team": "PEC Zwolle",
+   "played": 15,
+   "won": 4,
+   "draw": 5,
+   "lost": 6,
+   "goalsFor": 17,
+   "goalsAgainst": 26,
+   "points": 17
+  },
+  {
+   "position": 13,
+   "team": "SBV Excelsior",
+   "played": 14,
+   "won": 5,
+   "draw": 2,
+   "lost": 7,
+   "goalsFor": 20,
+   "goalsAgainst": 31,
+   "points": 17
+  },
+  {
+   "position": 14,
+   "team": "FC Utrecht",
+   "played": 15,
+   "won": 4,
+   "draw": 4,
+   "lost": 7,
+   "goalsFor": 27,
+   "goalsAgainst": 40,
+   "points": 16
+  },
+  {
+   "position": 15,
+   "team": "Sparta Rotterdam",
+   "played": 15,
+   "won": 3,
+   "draw": 4,
+   "lost": 8,
+   "goalsFor": 24,
+   "goalsAgainst": 39,
+   "points": 13
+  },
+  {
+   "position": 16,
+   "team": "Telstar 1963",
+   "played": 15,
+   "won": 2,
+   "draw": 5,
+   "lost": 8,
+   "goalsFor": 20,
+   "goalsAgainst": 30,
+   "points": 11
+  },
+  {
+   "position": 17,
+   "team": "ADO Den Haag",
+   "played": 14,
+   "won": 2,
+   "draw": 3,
+   "lost": 9,
+   "goalsFor": 19,
+   "goalsAgainst": 32,
+   "points": 9
+  },
+  {
+   "position": 18,
+   "team": "Willem II Tilburg",
+   "played": 15,
+   "won": 1,
+   "draw": 4,
+   "lost": 10,
+   "goalsFor": 14,
+   "goalsAgainst": 43,
+   "points": 7
+  }
+ ]
+}

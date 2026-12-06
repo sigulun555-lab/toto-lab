@@ -1,0 +1,206 @@
+{
+ "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
+ "retrievedAtUTC": "2026-12-06T14:40:37+00:00",
+ "scope": "プレミアの5クラブのみ（アストン・ヴィラ、リヴァプール、マンチェスター・シティ、アーセナル、マンチェスター・ユナイテッド）。退団・レンタル中の選手（status=u）は除外。",
+ "note": "Fantasy Premier League の公開データ（公式の非公式API）。状態は更新されるため、v1・v2の時刻に取り直す。他リーグの負傷は未取得。",
+ "players": [
+  {
+   "team": "Arsenal",
+   "player": "Saka",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Thigh injury - Expected back 20 Dec",
+   "news_added": "2026-10-21T20:30:09.540957Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Arsenal",
+   "player": "Zubimendi",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 13 Dec",
+   "news_added": "2026-11-16T19:00:05.154377Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Aston Villa",
+   "player": "Mings",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Hamstring injury - 75% chance of playing",
+   "news_added": "2026-12-06T10:00:05.141137Z",
+   "status_label": "出場が微妙"
+  },
+  {
+   "team": "Aston Villa",
+   "player": "Onana",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Knee injury - Unknown return date",
+   "news_added": "2026-07-23T12:01:23.352497Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Aston Villa",
+   "player": "Ruggeri",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 13 Dec",
+   "news_added": "2026-10-10T18:00:10.750593Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Frimpong",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Illness - 75% chance of playing",
+   "news_added": "2026-12-05T12:30:05.588486Z",
+   "status_label": "出場が微妙"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Bradley",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Knee injury - Expected back 12 Dec",
+   "news_added": "2026-07-23T12:01:23.565711Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Ekitiké",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Achilles injury - Unknown return date",
+   "news_added": "2026-07-23T12:01:23.643771Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Gakpo",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Calf injury - Expected back 12 Dec",
+   "news_added": "2026-11-22T16:30:05.520808Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Gravenberch",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Foot injury - Unknown return date",
+   "news_added": "2026-11-03T17:00:09.626695Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Jaros",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Knee injury - Unknown return date",
+   "news_added": "2026-07-29T18:00:10.351066Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Leoni",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Knee injury - Expected back 12 Dec",
+   "news_added": "2026-07-23T12:01:23.596909Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Barcola",
+   "status": "s",
+   "chance_next_round": 0,
+   "news": "Suspended until 19 Dec",
+   "news_added": "2026-12-05T14:00:06.817305Z",
+   "status_label": "出場停止"
+  },
+  {
+   "team": "Liverpool",
+   "player": "Mac Allister",
+   "status": "s",
+   "chance_next_round": 0,
+   "news": "Suspended until 19 Dec",
+   "news_added": "2026-12-05T14:00:06.577452Z",
+   "status_label": "出場停止"
+  },
+  {
+   "team": "Man City",
+   "player": "Kovačić",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "news_added": "2026-12-05T21:30:05.970410Z",
+   "status_label": "出場が微妙"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Maguire",
+   "status": "d",
+   "chance_next_round": 50,
+   "news": "Unspecified injury - 50% chance of playing",
+   "news_added": "2026-12-05T19:00:06.023910Z",
+   "status_label": "出場が微妙"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Shaw",
+   "status": "d",
+   "chance_next_round": 50,
+   "news": "Unspecified injury - 50% chance of playing",
+   "news_added": "2026-12-05T22:30:06.051830Z",
+   "status_label": "出場が微妙"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Yoro",
+   "status": "d",
+   "chance_next_round": 50,
+   "news": "Hamstring injury - 50% chance of playing",
+   "news_added": "2026-12-05T17:00:06.700257Z",
+   "status_label": "出場が微妙"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Baleba",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 1 Feb",
+   "news_added": "2026-11-03T22:00:07.995956Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Rashford",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hip injury - Unknown return date",
+   "news_added": "2026-10-20T20:00:09.925594Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Ugarte",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Knee injury - Unknown return date",
+   "news_added": "2026-07-23T12:01:23.706702Z",
+   "status_label": "負傷（出られない）"
+  },
+  {
+   "team": "Man Utd",
+   "player": "Šeško",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Shin injury - Unknown return date",
+   "news_added": "2026-09-20T19:30:08.505755Z",
+   "status_label": "負傷（出られない）"
+  }
+ ]
+}

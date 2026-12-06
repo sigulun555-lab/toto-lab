@@ -1,0 +1,125 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/teams/570/schedule",
+ "competition": "Belgian Pro League",
+ "team": "Club Brugge",
+ "note": "ESPN公開データ（キー不要）。チーム単位の日程。得点は試合終了時のスコア（延長・PK含む場合あり）。",
+ "matches": [
+  {
+   "eventID": "401878927",
+   "kickoffUTC": "2026-11-29T17:30Z",
+   "home": "Standard Liege",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878935",
+   "kickoffUTC": "2026-11-21T19:45Z",
+   "home": "KV Mechelen",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878946",
+   "kickoffUTC": "2026-11-08T12:30Z",
+   "home": "Club Brugge",
+   "away": "Anderlecht",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878956",
+   "kickoffUTC": "2026-10-30T19:45Z",
+   "home": "Zulte-Waregem",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878964",
+   "kickoffUTC": "2026-10-25T15:00Z",
+   "home": "Club Brugge",
+   "away": "Sint-Truidense",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878978",
+   "kickoffUTC": "2026-10-10T16:15Z",
+   "home": "RAAL La Louvière",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878980",
+   "kickoffUTC": "2026-09-20T16:30Z",
+   "home": "Club Brugge",
+   "away": "Racing Genk",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401878991",
+   "kickoffUTC": "2026-09-13T11:30Z",
+   "home": "Club Brugge",
+   "away": "Antwerp",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401879005",
+   "kickoffUTC": "2026-09-04T18:45Z",
+   "home": "Lommel SK",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401879010",
+   "kickoffUTC": "2026-08-30T11:30Z",
+   "home": "KAA Gent",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401879016",
+   "kickoffUTC": "2026-08-23T16:30Z",
+   "home": "Club Brugge",
+   "away": "Cercle Brugge KSV",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401879029",
+   "kickoffUTC": "2026-08-15T18:45Z",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401879041",
+   "kickoffUTC": "2026-08-07T18:45Z",
+   "home": "Club Brugge",
+   "away": "KV Kortrijk",
+   "finished": true,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

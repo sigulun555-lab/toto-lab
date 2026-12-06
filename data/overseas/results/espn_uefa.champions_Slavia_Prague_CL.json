@@ -1,0 +1,53 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/494/schedule",
+ "competition": "UEFA Champions League",
+ "team": "Slavia Prague",
+ "note": "チェコ国内リーグは未取得（ESPNでは取得できず）。CLの試合のみ。",
+ "matches": [
+  {
+   "eventID": "401915293",
+   "kickoffUTC": "2026-11-25T17:45Z",
+   "home": "Slavia Prague",
+   "away": "Villarreal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401915381",
+   "kickoffUTC": "2026-11-04T20:00Z",
+   "home": "Slavia Prague",
+   "away": "Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401915403",
+   "kickoffUTC": "2026-10-20T16:45Z",
+   "home": "Fenerbahce",
+   "away": "Slavia Prague",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401915436",
+   "kickoffUTC": "2026-10-13T16:45Z",
+   "home": "Sabah FK",
+   "away": "Slavia Prague",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401915440",
+   "kickoffUTC": "2026-09-10T19:00Z",
+   "home": "Slavia Prague",
+   "away": "Lens",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  }
+ ]
+}

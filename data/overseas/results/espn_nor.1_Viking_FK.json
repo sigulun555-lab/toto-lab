@@ -10,8 +10,8 @@
    "home": "Molde",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 5
   },
   {
    "eventID": "401843493",
@@ -19,8 +19,8 @@
    "home": "Viking FK",
    "away": "Vålerenga",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 7,
+   "awayGoals": 2
   },
   {
    "eventID": "401843483",
@@ -28,8 +28,8 @@
    "home": "Tromso",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "eventID": "401843482",
@@ -37,8 +37,8 @@
    "home": "Viking FK",
    "away": "KFUM Oslo",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 5,
+   "awayGoals": 1
   },
   {
    "eventID": "401843468",
@@ -46,8 +46,8 @@
    "home": "Bodo/Glimt",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "eventID": "401843373",
@@ -55,8 +55,8 @@
    "home": "Viking FK",
    "away": "Tromso",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "eventID": "401843459",
@@ -64,8 +64,8 @@
    "home": "Viking FK",
    "away": "Fredrikstad",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "eventID": "401843455",
@@ -73,8 +73,8 @@
    "home": "SK Brann",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "eventID": "401843444",
@@ -82,8 +82,8 @@
    "home": "Viking FK",
    "away": "Lillestrom",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "eventID": "401843437",
@@ -91,8 +91,8 @@
    "home": "Viking FK",
    "away": "Kristiansund BK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 8,
+   "awayGoals": 1
   },
   {
    "eventID": "401873920",
@@ -100,8 +100,8 @@
    "home": "Sandefjord",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "eventID": "401873919",
@@ -109,8 +109,8 @@
    "home": "Viking FK",
    "away": "Aalesund",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "eventID": "401873930",
@@ -118,8 +118,8 @@
    "home": "Rosenborg",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "eventID": "401873929",
@@ -127,8 +127,8 @@
    "home": "Viking FK",
    "away": "Sarpsborg FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "eventID": "401873931",
@@ -136,8 +136,8 @@
    "home": "IK Start",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "eventID": "401843395",
@@ -145,8 +145,8 @@
    "home": "Aalesund",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "eventID": "401843362",
@@ -154,8 +154,8 @@
    "home": "Lillestrom",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "eventID": "401843385",
@@ -163,8 +163,8 @@
    "home": "Viking FK",
    "away": "Sandefjord",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "eventID": "401843374",
@@ -172,8 +172,8 @@
    "home": "Sarpsborg FK",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "eventID": "401843351",
@@ -181,8 +181,8 @@
    "home": "Kristiansund BK",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "eventID": "401843344",
@@ -190,8 +190,8 @@
    "home": "Viking FK",
    "away": "IK Start",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 6,
+   "awayGoals": 3
   },
   {
    "eventID": "401843337",
@@ -199,8 +199,8 @@
    "home": "KFUM Oslo",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "eventID": "401843326",
@@ -208,8 +208,8 @@
    "home": "Viking FK",
    "away": "Rosenborg",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "eventID": "401843316",
@@ -217,8 +217,8 @@
    "home": "Fredrikstad",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "eventID": "401843310",
@@ -226,8 +226,8 @@
    "home": "Viking FK",
    "away": "SK Brann",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "eventID": "401843301",
@@ -235,8 +235,8 @@
    "home": "Viking FK",
    "away": "Bodo/Glimt",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 5,
+   "awayGoals": 0
   },
   {
    "eventID": "401843291",
@@ -244,8 +244,8 @@
    "home": "Vålerenga",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "eventID": "401843284",
@@ -253,8 +253,8 @@
    "home": "Viking FK",
    "away": "Molde",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "eventID": "401843275",
@@ -262,8 +262,8 @@
    "home": "Hamarkameratene",
    "away": "Viking FK",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 1
   }
  ]
 }

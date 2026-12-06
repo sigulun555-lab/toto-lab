@@ -10,8 +10,8 @@
    "home": "Standard Liege",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "eventID": "401878935",
@@ -19,8 +19,8 @@
    "home": "KV Mechelen",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 5
   },
   {
    "eventID": "401878946",
@@ -28,8 +28,8 @@
    "home": "Club Brugge",
    "away": "Anderlecht",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "eventID": "401878956",
@@ -37,8 +37,8 @@
    "home": "Zulte-Waregem",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 4
   },
   {
    "eventID": "401878964",
@@ -46,8 +46,8 @@
    "home": "Club Brugge",
    "away": "Sint-Truidense",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "eventID": "401878978",
@@ -55,8 +55,8 @@
    "home": "RAAL La Louvière",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 4
   },
   {
    "eventID": "401878980",
@@ -64,8 +64,8 @@
    "home": "Club Brugge",
    "away": "Racing Genk",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "eventID": "401878991",
@@ -73,8 +73,8 @@
    "home": "Club Brugge",
    "away": "Antwerp",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "eventID": "401879005",
@@ -82,8 +82,8 @@
    "home": "Lommel SK",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "eventID": "401879010",
@@ -91,8 +91,8 @@
    "home": "KAA Gent",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "eventID": "401879016",
@@ -100,8 +100,8 @@
    "home": "Club Brugge",
    "away": "Cercle Brugge KSV",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "eventID": "401879029",
@@ -109,8 +109,8 @@
    "home": "Oud-Heverlee Leuven",
    "away": "Club Brugge",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "eventID": "401879041",
@@ -118,8 +118,8 @@
    "home": "Club Brugge",
    "away": "KV Kortrijk",
    "finished": true,
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 3,
+   "awayGoals": 0
   }
  ]
 }

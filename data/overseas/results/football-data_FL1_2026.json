@@ -1,0 +1,3068 @@
+{
+ "source": "https://api.football-data.org/v4/competitions/FL1/matches?season=2026",
+ "competition": "Ligue 1",
+ "season": "2026",
+ "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。延長・PKは含まない場合あり。",
+ "matches": [
+  {
+   "matchID": 559715,
+   "kickoffUTC": "2026-08-21T18:45:00Z",
+   "matchday": 1,
+   "home": "Olympique de Marseille",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559712,
+   "kickoffUTC": "2026-08-22T15:15:00Z",
+   "matchday": 1,
+   "home": "Racing Club de Lens",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559711,
+   "kickoffUTC": "2026-08-22T18:45:00Z",
+   "matchday": 1,
+   "home": "Le Mans FC",
+   "away": "Stade Brestois 29",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559714,
+   "kickoffUTC": "2026-08-22T18:45:00Z",
+   "matchday": 1,
+   "home": "ES Troyes AC",
+   "away": "Paris FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559716,
+   "kickoffUTC": "2026-08-22T18:45:00Z",
+   "matchday": 1,
+   "home": "OGC Nice",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559718,
+   "kickoffUTC": "2026-08-22T18:45:00Z",
+   "matchday": 1,
+   "home": "Toulouse FC",
+   "away": "Olympique Lyonnais",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559717,
+   "kickoffUTC": "2026-08-23T13:00:00Z",
+   "matchday": 1,
+   "home": "Angers SCO",
+   "away": "Lille OSC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559719,
+   "kickoffUTC": "2026-08-23T15:15:00Z",
+   "matchday": 1,
+   "home": "Le Havre AC",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559713,
+   "kickoffUTC": "2026-08-23T18:45:00Z",
+   "matchday": 1,
+   "home": "Stade Rennais FC 1901",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559702,
+   "kickoffUTC": "2026-08-28T18:45:00Z",
+   "matchday": 2,
+   "home": "Lille OSC",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559704,
+   "kickoffUTC": "2026-08-29T15:15:00Z",
+   "matchday": 2,
+   "home": "RC Strasbourg Alsace",
+   "away": "Racing Club de Lens",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559705,
+   "kickoffUTC": "2026-08-29T18:45:00Z",
+   "matchday": 2,
+   "home": "FC Lorient",
+   "away": "ES Troyes AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559706,
+   "kickoffUTC": "2026-08-29T18:45:00Z",
+   "matchday": 2,
+   "home": "Olympique Lyonnais",
+   "away": "Le Havre AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559708,
+   "kickoffUTC": "2026-08-29T18:45:00Z",
+   "matchday": 2,
+   "home": "AJ Auxerre",
+   "away": "Angers SCO",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559710,
+   "kickoffUTC": "2026-08-29T18:45:00Z",
+   "matchday": 2,
+   "home": "Stade Brestois 29",
+   "away": "Toulouse FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559707,
+   "kickoffUTC": "2026-08-30T13:00:00Z",
+   "matchday": 2,
+   "home": "Paris FC",
+   "away": "OGC Nice",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559709,
+   "kickoffUTC": "2026-08-30T15:15:00Z",
+   "matchday": 2,
+   "home": "Stade Rennais FC 1901",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559703,
+   "kickoffUTC": "2026-08-30T18:45:00Z",
+   "matchday": 2,
+   "home": "AS Monaco FC",
+   "away": "Olympique de Marseille",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559696,
+   "kickoffUTC": "2026-09-03T18:45:00Z",
+   "matchday": 3,
+   "home": "Toulouse FC",
+   "away": "Lille OSC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559699,
+   "kickoffUTC": "2026-09-04T17:00:00Z",
+   "matchday": 3,
+   "home": "Olympique Lyonnais",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559697,
+   "kickoffUTC": "2026-09-04T19:05:00Z",
+   "matchday": 3,
+   "home": "Paris Saint-Germain FC",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559695,
+   "kickoffUTC": "2026-09-05T15:15:00Z",
+   "matchday": 3,
+   "home": "Racing Club de Lens",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559693,
+   "kickoffUTC": "2026-09-05T18:45:00Z",
+   "matchday": 3,
+   "home": "Le Havre AC",
+   "away": "Stade Brestois 29",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559701,
+   "kickoffUTC": "2026-09-05T18:45:00Z",
+   "matchday": 3,
+   "home": "OGC Nice",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559700,
+   "kickoffUTC": "2026-09-06T13:00:00Z",
+   "matchday": 3,
+   "home": "ES Troyes AC",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 559698,
+   "kickoffUTC": "2026-09-06T15:15:00Z",
+   "matchday": 3,
+   "home": "Angers SCO",
+   "away": "Stade Rennais FC 1901",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559694,
+   "kickoffUTC": "2026-09-06T18:45:00Z",
+   "matchday": 3,
+   "home": "Olympique de Marseille",
+   "away": "Paris FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559689,
+   "kickoffUTC": "2026-09-11T18:45:00Z",
+   "matchday": 4,
+   "home": "Stade Rennais FC 1901",
+   "away": "Olympique de Marseille",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559687,
+   "kickoffUTC": "2026-09-12T15:15:00Z",
+   "matchday": 4,
+   "home": "RC Strasbourg Alsace",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559684,
+   "kickoffUTC": "2026-09-12T18:45:00Z",
+   "matchday": 4,
+   "home": "FC Lorient",
+   "away": "Toulouse FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559688,
+   "kickoffUTC": "2026-09-12T18:45:00Z",
+   "matchday": 4,
+   "home": "AJ Auxerre",
+   "away": "OGC Nice",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559690,
+   "kickoffUTC": "2026-09-12T18:45:00Z",
+   "matchday": 4,
+   "home": "Le Havre AC",
+   "away": "Angers SCO",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559692,
+   "kickoffUTC": "2026-09-12T18:45:00Z",
+   "matchday": 4,
+   "home": "Paris FC",
+   "away": "Olympique Lyonnais",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559685,
+   "kickoffUTC": "2026-09-13T13:00:00Z",
+   "matchday": 4,
+   "home": "Lille OSC",
+   "away": "ES Troyes AC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559686,
+   "kickoffUTC": "2026-09-13T15:15:00Z",
+   "matchday": 4,
+   "home": "Le Mans FC",
+   "away": "Racing Club de Lens",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559691,
+   "kickoffUTC": "2026-09-13T18:45:00Z",
+   "matchday": 4,
+   "home": "Stade Brestois 29",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559682,
+   "kickoffUTC": "2026-09-18T18:45:00Z",
+   "matchday": 5,
+   "home": "AS Monaco FC",
+   "away": "Racing Club de Lens",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559679,
+   "kickoffUTC": "2026-09-19T15:15:00Z",
+   "matchday": 5,
+   "home": "Paris FC",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559677,
+   "kickoffUTC": "2026-09-19T18:45:00Z",
+   "matchday": 5,
+   "home": "Le Mans FC",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559680,
+   "kickoffUTC": "2026-09-19T18:45:00Z",
+   "matchday": 5,
+   "home": "Toulouse FC",
+   "away": "Le Havre AC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559681,
+   "kickoffUTC": "2026-09-19T18:45:00Z",
+   "matchday": 5,
+   "home": "Angers SCO",
+   "away": "ES Troyes AC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559683,
+   "kickoffUTC": "2026-09-19T18:45:00Z",
+   "matchday": 5,
+   "home": "Olympique Lyonnais",
+   "away": "Stade Rennais FC 1901",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559676,
+   "kickoffUTC": "2026-09-20T13:00:00Z",
+   "matchday": 5,
+   "home": "AJ Auxerre",
+   "away": "Stade Brestois 29",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559678,
+   "kickoffUTC": "2026-09-20T15:15:00Z",
+   "matchday": 5,
+   "home": "OGC Nice",
+   "away": "Lille OSC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559675,
+   "kickoffUTC": "2026-09-20T18:45:00Z",
+   "matchday": 5,
+   "home": "Olympique de Marseille",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559669,
+   "kickoffUTC": "2026-10-09T18:45:00Z",
+   "matchday": 6,
+   "home": "Racing Club de Lens",
+   "away": "Olympique Lyonnais",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559674,
+   "kickoffUTC": "2026-10-10T15:15:00Z",
+   "matchday": 6,
+   "home": "Lille OSC",
+   "away": "Le Havre AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559666,
+   "kickoffUTC": "2026-10-10T18:45:00Z",
+   "matchday": 6,
+   "home": "Stade Brestois 29",
+   "away": "Angers SCO",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559668,
+   "kickoffUTC": "2026-10-10T18:45:00Z",
+   "matchday": 6,
+   "home": "FC Lorient",
+   "away": "Paris FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559672,
+   "kickoffUTC": "2026-10-10T18:45:00Z",
+   "matchday": 6,
+   "home": "Paris Saint-Germain FC",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559673,
+   "kickoffUTC": "2026-10-10T18:45:00Z",
+   "matchday": 6,
+   "home": "AS Monaco FC",
+   "away": "Toulouse FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559670,
+   "kickoffUTC": "2026-10-11T13:00:00Z",
+   "matchday": 6,
+   "home": "OGC Nice",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559667,
+   "kickoffUTC": "2026-10-11T15:15:00Z",
+   "matchday": 6,
+   "home": "Stade Rennais FC 1901",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559671,
+   "kickoffUTC": "2026-10-11T18:45:00Z",
+   "matchday": 6,
+   "home": "ES Troyes AC",
+   "away": "Olympique de Marseille",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559661,
+   "kickoffUTC": "2026-10-16T18:45:00Z",
+   "matchday": 7,
+   "home": "Le Mans FC",
+   "away": "Toulouse FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559662,
+   "kickoffUTC": "2026-10-17T15:15:00Z",
+   "matchday": 7,
+   "home": "RC Strasbourg Alsace",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559659,
+   "kickoffUTC": "2026-10-17T18:45:00Z",
+   "matchday": 7,
+   "home": "ES Troyes AC",
+   "away": "Racing Club de Lens",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559660,
+   "kickoffUTC": "2026-10-17T18:45:00Z",
+   "matchday": 7,
+   "home": "Lille OSC",
+   "away": "Stade Brestois 29",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559664,
+   "kickoffUTC": "2026-10-18T13:00:00Z",
+   "matchday": 7,
+   "home": "Angers SCO",
+   "away": "Olympique de Marseille",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 559657,
+   "kickoffUTC": "2026-10-18T15:15:00Z",
+   "matchday": 7,
+   "home": "FC Lorient",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559658,
+   "kickoffUTC": "2026-10-18T15:15:00Z",
+   "matchday": 7,
+   "home": "Paris FC",
+   "away": "Stade Rennais FC 1901",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559663,
+   "kickoffUTC": "2026-10-18T15:15:00Z",
+   "matchday": 7,
+   "home": "Le Havre AC",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559665,
+   "kickoffUTC": "2026-10-18T18:45:00Z",
+   "matchday": 7,
+   "home": "Olympique Lyonnais",
+   "away": "OGC Nice",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559654,
+   "kickoffUTC": "2026-10-23T18:45:00Z",
+   "matchday": 8,
+   "home": "Stade Brestois 29",
+   "away": "OGC Nice",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559652,
+   "kickoffUTC": "2026-10-24T18:45:00Z",
+   "matchday": 8,
+   "home": "Racing Club de Lens",
+   "away": "Paris FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559650,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": 8,
+   "home": "AS Monaco FC",
+   "away": "Lille OSC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559649,
+   "kickoffUTC": "2026-10-25T16:15:00Z",
+   "matchday": 8,
+   "home": "Olympique de Marseille",
+   "away": "Le Havre AC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559651,
+   "kickoffUTC": "2026-10-25T16:15:00Z",
+   "matchday": 8,
+   "home": "Stade Rennais FC 1901",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559653,
+   "kickoffUTC": "2026-10-25T16:15:00Z",
+   "matchday": 8,
+   "home": "Angers SCO",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559655,
+   "kickoffUTC": "2026-10-25T16:15:00Z",
+   "matchday": 8,
+   "home": "Toulouse FC",
+   "away": "ES Troyes AC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559656,
+   "kickoffUTC": "2026-10-25T16:15:00Z",
+   "matchday": 8,
+   "home": "AJ Auxerre",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559648,
+   "kickoffUTC": "2026-10-26T19:30:00Z",
+   "matchday": 8,
+   "home": "Paris Saint-Germain FC",
+   "away": "Olympique Lyonnais",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559644,
+   "kickoffUTC": "2026-10-30T18:00:00Z",
+   "matchday": 9,
+   "home": "Le Havre AC",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 559646,
+   "kickoffUTC": "2026-10-30T18:00:00Z",
+   "matchday": 9,
+   "home": "OGC Nice",
+   "away": "Stade Rennais FC 1901",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559639,
+   "kickoffUTC": "2026-10-30T20:05:00Z",
+   "matchday": 9,
+   "home": "Lille OSC",
+   "away": "Racing Club de Lens",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559643,
+   "kickoffUTC": "2026-10-31T19:45:00Z",
+   "matchday": 9,
+   "home": "ES Troyes AC",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559647,
+   "kickoffUTC": "2026-11-01T14:00:00Z",
+   "matchday": 9,
+   "home": "RC Strasbourg Alsace",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559640,
+   "kickoffUTC": "2026-11-01T16:15:00Z",
+   "matchday": 9,
+   "home": "Olympique Lyonnais",
+   "away": "Angers SCO",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559642,
+   "kickoffUTC": "2026-11-01T16:15:00Z",
+   "matchday": 9,
+   "home": "Paris FC",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559645,
+   "kickoffUTC": "2026-11-01T19:45:00Z",
+   "matchday": 9,
+   "home": "Olympique de Marseille",
+   "away": "Toulouse FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559641,
+   "kickoffUTC": "2026-11-02T19:45:00Z",
+   "matchday": 9,
+   "home": "FC Lorient",
+   "away": "Stade Brestois 29",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559638,
+   "kickoffUTC": "2026-11-06T19:45:00Z",
+   "matchday": 10,
+   "home": "Toulouse FC",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559637,
+   "kickoffUTC": "2026-11-07T18:00:00Z",
+   "matchday": 10,
+   "home": "AJ Auxerre",
+   "away": "Paris FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559635,
+   "kickoffUTC": "2026-11-07T20:05:00Z",
+   "matchday": 10,
+   "home": "Paris Saint-Germain FC",
+   "away": "ES Troyes AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559636,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": 10,
+   "home": "Stade Rennais FC 1901",
+   "away": "Lille OSC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559631,
+   "kickoffUTC": "2026-11-08T16:15:00Z",
+   "matchday": 10,
+   "home": "Le Mans FC",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559632,
+   "kickoffUTC": "2026-11-08T16:15:00Z",
+   "matchday": 10,
+   "home": "Stade Brestois 29",
+   "away": "Olympique Lyonnais",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559633,
+   "kickoffUTC": "2026-11-08T16:15:00Z",
+   "matchday": 10,
+   "home": "Le Havre AC",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559634,
+   "kickoffUTC": "2026-11-08T16:15:00Z",
+   "matchday": 10,
+   "home": "Angers SCO",
+   "away": "OGC Nice",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559630,
+   "kickoffUTC": "2026-11-08T19:45:00Z",
+   "matchday": 10,
+   "home": "Racing Club de Lens",
+   "away": "Olympique de Marseille",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559622,
+   "kickoffUTC": "2026-11-20T19:45:00Z",
+   "matchday": 11,
+   "home": "ES Troyes AC",
+   "away": "Le Havre AC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559628,
+   "kickoffUTC": "2026-11-21T16:15:00Z",
+   "matchday": 11,
+   "home": "OGC Nice",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559621,
+   "kickoffUTC": "2026-11-21T19:45:00Z",
+   "matchday": 11,
+   "home": "AS Monaco FC",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559623,
+   "kickoffUTC": "2026-11-21T19:45:00Z",
+   "matchday": 11,
+   "home": "Racing Club de Lens",
+   "away": "Toulouse FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559624,
+   "kickoffUTC": "2026-11-21T19:45:00Z",
+   "matchday": 11,
+   "home": "Lille OSC",
+   "away": "Olympique Lyonnais",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559627,
+   "kickoffUTC": "2026-11-21T19:45:00Z",
+   "matchday": 11,
+   "home": "RC Strasbourg Alsace",
+   "away": "Stade Brestois 29",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559625,
+   "kickoffUTC": "2026-11-22T14:00:00Z",
+   "matchday": 11,
+   "home": "Paris FC",
+   "away": "Angers SCO",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559626,
+   "kickoffUTC": "2026-11-22T16:15:00Z",
+   "matchday": 11,
+   "home": "FC Lorient",
+   "away": "Stade Rennais FC 1901",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559629,
+   "kickoffUTC": "2026-11-22T19:45:00Z",
+   "matchday": 11,
+   "home": "Olympique de Marseille",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559616,
+   "kickoffUTC": "2026-11-27T19:45:00Z",
+   "matchday": 12,
+   "home": "Stade Brestois 29",
+   "away": "Paris FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559612,
+   "kickoffUTC": "2026-11-28T16:15:00Z",
+   "matchday": 12,
+   "home": "Angers SCO",
+   "away": "Racing Club de Lens",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 559617,
+   "kickoffUTC": "2026-11-28T19:45:00Z",
+   "matchday": 12,
+   "home": "Le Mans FC",
+   "away": "Lille OSC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559620,
+   "kickoffUTC": "2026-11-28T19:45:00Z",
+   "matchday": 12,
+   "home": "OGC Nice",
+   "away": "ES Troyes AC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559613,
+   "kickoffUTC": "2026-11-28T19:45:00Z",
+   "matchday": 12,
+   "home": "Le Havre AC",
+   "away": "RC Strasbourg Alsace",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559614,
+   "kickoffUTC": "2026-11-28T19:45:00Z",
+   "matchday": 12,
+   "home": "Paris Saint-Germain FC",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559619,
+   "kickoffUTC": "2026-11-29T14:00:00Z",
+   "matchday": 12,
+   "home": "AJ Auxerre",
+   "away": "Olympique de Marseille",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559618,
+   "kickoffUTC": "2026-11-29T16:15:00Z",
+   "matchday": 12,
+   "home": "Toulouse FC",
+   "away": "Stade Rennais FC 1901",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559615,
+   "kickoffUTC": "2026-11-29T19:45:00Z",
+   "matchday": 12,
+   "home": "Olympique Lyonnais",
+   "away": "AS Monaco FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 559609,
+   "kickoffUTC": "2026-12-04T19:45:00Z",
+   "matchday": 13,
+   "home": "Toulouse FC",
+   "away": "Paris Saint-Germain FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559606,
+   "kickoffUTC": "2026-12-05T16:15:00Z",
+   "matchday": 13,
+   "home": "Lille OSC",
+   "away": "AJ Auxerre",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559604,
+   "kickoffUTC": "2026-12-05T19:45:00Z",
+   "matchday": 13,
+   "home": "AS Monaco FC",
+   "away": "Angers SCO",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559605,
+   "kickoffUTC": "2026-12-05T19:45:00Z",
+   "matchday": 13,
+   "home": "Racing Club de Lens",
+   "away": "Le Havre AC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 559610,
+   "kickoffUTC": "2026-12-05T19:45:00Z",
+   "matchday": 13,
+   "home": "RC Strasbourg Alsace",
+   "away": "FC Lorient",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 559611,
+   "kickoffUTC": "2026-12-05T19:45:00Z",
+   "matchday": 13,
+   "home": "Paris FC",
+   "away": "Le Mans FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 559603,
+   "kickoffUTC": "2026-12-06T14:00:00Z",
+   "matchday": 13,
+   "home": "ES Troyes AC",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559608,
+   "kickoffUTC": "2026-12-06T16:15:00Z",
+   "matchday": 13,
+   "home": "Stade Rennais FC 1901",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559607,
+   "kickoffUTC": "2026-12-06T19:45:00Z",
+   "matchday": 13,
+   "home": "Olympique de Marseille",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559602,
+   "kickoffUTC": "2026-12-11T19:45:00Z",
+   "matchday": 14,
+   "home": "AJ Auxerre",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559596,
+   "kickoffUTC": "2026-12-12T16:15:00Z",
+   "matchday": 14,
+   "home": "Paris Saint-Germain FC",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559595,
+   "kickoffUTC": "2026-12-12T19:45:00Z",
+   "matchday": 14,
+   "home": "OGC Nice",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559597,
+   "kickoffUTC": "2026-12-12T19:45:00Z",
+   "matchday": 14,
+   "home": "Angers SCO",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559598,
+   "kickoffUTC": "2026-12-12T19:45:00Z",
+   "matchday": 14,
+   "home": "Stade Brestois 29",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559599,
+   "kickoffUTC": "2026-12-12T19:45:00Z",
+   "matchday": 14,
+   "home": "Le Havre AC",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559601,
+   "kickoffUTC": "2026-12-13T14:00:00Z",
+   "matchday": 14,
+   "home": "FC Lorient",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559600,
+   "kickoffUTC": "2026-12-13T16:15:00Z",
+   "matchday": 14,
+   "home": "Stade Rennais FC 1901",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559594,
+   "kickoffUTC": "2026-12-13T19:45:00Z",
+   "matchday": 14,
+   "home": "Olympique Lyonnais",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559587,
+   "kickoffUTC": "2027-01-02T16:00:00Z",
+   "matchday": 15,
+   "home": "Stade Brestois 29",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559588,
+   "kickoffUTC": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "home": "ES Troyes AC",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559589,
+   "kickoffUTC": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "home": "Toulouse FC",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559590,
+   "kickoffUTC": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "home": "AS Monaco FC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559592,
+   "kickoffUTC": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "home": "FC Lorient",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559586,
+   "kickoffUTC": "2027-01-03T14:00:00Z",
+   "matchday": 15,
+   "home": "Le Mans FC",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559591,
+   "kickoffUTC": "2027-01-03T16:15:00Z",
+   "matchday": 15,
+   "home": "Paris FC",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559593,
+   "kickoffUTC": "2027-01-03T16:15:00Z",
+   "matchday": 15,
+   "home": "Lille OSC",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559585,
+   "kickoffUTC": "2027-01-03T19:45:00Z",
+   "matchday": 15,
+   "home": "Racing Club de Lens",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559576,
+   "kickoffUTC": "2027-01-15T19:45:00Z",
+   "matchday": 16,
+   "home": "Olympique de Marseille",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559584,
+   "kickoffUTC": "2027-01-16T16:15:00Z",
+   "matchday": 16,
+   "home": "Angers SCO",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559579,
+   "kickoffUTC": "2027-01-16T19:45:00Z",
+   "matchday": 16,
+   "home": "Stade Rennais FC 1901",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559580,
+   "kickoffUTC": "2027-01-16T19:45:00Z",
+   "matchday": 16,
+   "home": "OGC Nice",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559581,
+   "kickoffUTC": "2027-01-16T19:45:00Z",
+   "matchday": 16,
+   "home": "AJ Auxerre",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559582,
+   "kickoffUTC": "2027-01-16T19:45:00Z",
+   "matchday": 16,
+   "home": "RC Strasbourg Alsace",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559578,
+   "kickoffUTC": "2027-01-17T14:00:00Z",
+   "matchday": 16,
+   "home": "Paris FC",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559583,
+   "kickoffUTC": "2027-01-17T16:15:00Z",
+   "matchday": 16,
+   "home": "AS Monaco FC",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559577,
+   "kickoffUTC": "2027-01-17T19:45:00Z",
+   "matchday": 16,
+   "home": "Olympique Lyonnais",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559572,
+   "kickoffUTC": "2027-01-22T19:45:00Z",
+   "matchday": 17,
+   "home": "ES Troyes AC",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559569,
+   "kickoffUTC": "2027-01-23T16:15:00Z",
+   "matchday": 17,
+   "home": "Lille OSC",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559570,
+   "kickoffUTC": "2027-01-23T19:45:00Z",
+   "matchday": 17,
+   "home": "Racing Club de Lens",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559571,
+   "kickoffUTC": "2027-01-23T19:45:00Z",
+   "matchday": 17,
+   "home": "Paris Saint-Germain FC",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559574,
+   "kickoffUTC": "2027-01-23T19:45:00Z",
+   "matchday": 17,
+   "home": "Le Mans FC",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559575,
+   "kickoffUTC": "2027-01-23T19:45:00Z",
+   "matchday": 17,
+   "home": "Toulouse FC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559567,
+   "kickoffUTC": "2027-01-24T14:00:00Z",
+   "matchday": 17,
+   "home": "Le Havre AC",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559573,
+   "kickoffUTC": "2027-01-24T16:15:00Z",
+   "matchday": 17,
+   "home": "FC Lorient",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559568,
+   "kickoffUTC": "2027-01-24T19:45:00Z",
+   "matchday": 17,
+   "home": "RC Strasbourg Alsace",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559564,
+   "kickoffUTC": "2027-01-29T19:45:00Z",
+   "matchday": 18,
+   "home": "Stade Brestois 29",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559565,
+   "kickoffUTC": "2027-01-30T16:15:00Z",
+   "matchday": 18,
+   "home": "AS Monaco FC",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559558,
+   "kickoffUTC": "2027-01-30T19:45:00Z",
+   "matchday": 18,
+   "home": "Paris FC",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559561,
+   "kickoffUTC": "2027-01-30T19:45:00Z",
+   "matchday": 18,
+   "home": "Le Mans FC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559563,
+   "kickoffUTC": "2027-01-30T19:45:00Z",
+   "matchday": 18,
+   "home": "Angers SCO",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559566,
+   "kickoffUTC": "2027-01-30T19:45:00Z",
+   "matchday": 18,
+   "home": "Toulouse FC",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559560,
+   "kickoffUTC": "2027-01-31T14:00:00Z",
+   "matchday": 18,
+   "home": "Stade Rennais FC 1901",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559562,
+   "kickoffUTC": "2027-01-31T16:15:00Z",
+   "matchday": 18,
+   "home": "Olympique de Marseille",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559559,
+   "kickoffUTC": "2027-01-31T19:45:00Z",
+   "matchday": 18,
+   "home": "Olympique Lyonnais",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559550,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "ES Troyes AC",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559551,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "Racing Club de Lens",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559552,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "Le Havre AC",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559553,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "FC Lorient",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559554,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "OGC Nice",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559555,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "Stade Rennais FC 1901",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559556,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "RC Strasbourg Alsace",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559557,
+   "kickoffUTC": "2027-02-06T00:00:00Z",
+   "matchday": 19,
+   "home": "AJ Auxerre",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559549,
+   "kickoffUTC": "2027-02-07T19:45:00Z",
+   "matchday": 19,
+   "home": "Paris Saint-Germain FC",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559540,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Stade Brestois 29",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559541,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Paris FC",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559542,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Le Mans FC",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559543,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "FC Lorient",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559544,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "AJ Auxerre",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559545,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Toulouse FC",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559546,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Olympique de Marseille",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559547,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Lille OSC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559548,
+   "kickoffUTC": "2027-02-13T00:00:00Z",
+   "matchday": 20,
+   "home": "Olympique Lyonnais",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559531,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "Angers SCO",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559532,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "Stade Rennais FC 1901",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559533,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "Paris Saint-Germain FC",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559534,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "RC Strasbourg Alsace",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559535,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "OGC Nice",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559536,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "Le Havre AC",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559537,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "AS Monaco FC",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559538,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "Lille OSC",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559539,
+   "kickoffUTC": "2027-02-20T00:00:00Z",
+   "matchday": 21,
+   "home": "Racing Club de Lens",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559523,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "RC Strasbourg Alsace",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559524,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "AJ Auxerre",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559525,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "ES Troyes AC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559526,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "Stade Brestois 29",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559527,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "FC Lorient",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559528,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "Olympique de Marseille",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559529,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "Olympique Lyonnais",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559530,
+   "kickoffUTC": "2027-02-27T00:00:00Z",
+   "matchday": 22,
+   "home": "Le Mans FC",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559522,
+   "kickoffUTC": "2027-02-28T19:45:00Z",
+   "matchday": 22,
+   "home": "Paris Saint-Germain FC",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559513,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Le Havre AC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559514,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Paris Saint-Germain FC",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559515,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Racing Club de Lens",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559516,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Toulouse FC",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559517,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "ES Troyes AC",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559518,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Angers SCO",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559519,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "AS Monaco FC",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559520,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Paris FC",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559521,
+   "kickoffUTC": "2027-03-06T00:00:00Z",
+   "matchday": 23,
+   "home": "Lille OSC",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559504,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "OGC Nice",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559505,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "Paris FC",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559506,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "RC Strasbourg Alsace",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559507,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "Le Mans FC",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559508,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "Stade Brestois 29",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559509,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "Le Havre AC",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559510,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "Olympique de Marseille",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559511,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "AJ Auxerre",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559512,
+   "kickoffUTC": "2027-03-13T00:00:00Z",
+   "matchday": 24,
+   "home": "Olympique Lyonnais",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559496,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "Angers SCO",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559497,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "Toulouse FC",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559498,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "ES Troyes AC",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559499,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "Stade Rennais FC 1901",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559500,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "AS Monaco FC",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559501,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "Paris Saint-Germain FC",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559502,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "Racing Club de Lens",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559503,
+   "kickoffUTC": "2027-03-20T00:00:00Z",
+   "matchday": 25,
+   "home": "FC Lorient",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559495,
+   "kickoffUTC": "2027-03-21T19:45:00Z",
+   "matchday": 25,
+   "home": "Olympique de Marseille",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559486,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "Le Havre AC",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559487,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "Angers SCO",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559488,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "Le Mans FC",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559489,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "AJ Auxerre",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559490,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "Lille OSC",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559491,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "Stade Brestois 29",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559492,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "RC Strasbourg Alsace",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559493,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "Paris FC",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559494,
+   "kickoffUTC": "2027-04-03T00:00:00Z",
+   "matchday": 26,
+   "home": "OGC Nice",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559477,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "FC Lorient",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559478,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "Olympique de Marseille",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559479,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "AS Monaco FC",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559480,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "ES Troyes AC",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559481,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "Paris Saint-Germain FC",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559482,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "Olympique Lyonnais",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559483,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "Le Mans FC",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559484,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "Lille OSC",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559485,
+   "kickoffUTC": "2027-04-10T00:00:00Z",
+   "matchday": 27,
+   "home": "OGC Nice",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559468,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "AJ Auxerre",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559469,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Stade Brestois 29",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559470,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "AS Monaco FC",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559471,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Angers SCO",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559472,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Racing Club de Lens",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559473,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Stade Rennais FC 1901",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559474,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Le Havre AC",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559475,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Paris Saint-Germain FC",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559476,
+   "kickoffUTC": "2027-04-17T00:00:00Z",
+   "matchday": 28,
+   "home": "Toulouse FC",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559459,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "Paris FC",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559460,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "Olympique de Marseille",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559461,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "Lille OSC",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559462,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "FC Lorient",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559463,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "ES Troyes AC",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559464,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "OGC Nice",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559465,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "Olympique Lyonnais",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559466,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "Le Mans FC",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559467,
+   "kickoffUTC": "2027-04-24T00:00:00Z",
+   "matchday": 29,
+   "home": "RC Strasbourg Alsace",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559450,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "RC Strasbourg Alsace",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559451,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "AS Monaco FC",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559452,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "ES Troyes AC",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559453,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "Racing Club de Lens",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559454,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "Paris Saint-Germain FC",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559455,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "Le Havre AC",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559456,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "AJ Auxerre",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559457,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "Stade Rennais FC 1901",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559458,
+   "kickoffUTC": "2027-05-01T00:00:00Z",
+   "matchday": 30,
+   "home": "Toulouse FC",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559442,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "Paris FC",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559443,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "FC Lorient",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559444,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "Stade Brestois 29",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559445,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "Le Mans FC",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559446,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "Stade Rennais FC 1901",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559447,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "Racing Club de Lens",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559448,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "Angers SCO",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559449,
+   "kickoffUTC": "2027-05-08T00:00:00Z",
+   "matchday": 31,
+   "home": "OGC Nice",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559441,
+   "kickoffUTC": "2027-05-09T18:45:00Z",
+   "matchday": 31,
+   "home": "Olympique Lyonnais",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559432,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "AS Monaco FC",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559433,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "Olympique Lyonnais",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559434,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "Paris Saint-Germain FC",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559435,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "Toulouse FC",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559436,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "Stade Brestois 29",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559437,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "Olympique de Marseille",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559438,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "Lille OSC",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559439,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "AJ Auxerre",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559440,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 32,
+   "home": "RC Strasbourg Alsace",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559423,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "OGC Nice",
+   "away": "AS Monaco FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559424,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "Angers SCO",
+   "away": "Stade Brestois 29",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559425,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "FC Lorient",
+   "away": "Olympique Lyonnais",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559426,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "ES Troyes AC",
+   "away": "Paris Saint-Germain FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559427,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "Le Mans FC",
+   "away": "RC Strasbourg Alsace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559428,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "Toulouse FC",
+   "away": "AJ Auxerre",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559429,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "Le Havre AC",
+   "away": "Lille OSC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559430,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "Paris FC",
+   "away": "Olympique de Marseille",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559431,
+   "kickoffUTC": "2027-05-22T00:00:00Z",
+   "matchday": 33,
+   "home": "Racing Club de Lens",
+   "away": "Stade Rennais FC 1901",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559414,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "AS Monaco FC",
+   "away": "ES Troyes AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559415,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "Paris Saint-Germain FC",
+   "away": "Toulouse FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559416,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "Lille OSC",
+   "away": "Le Mans FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559417,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "Stade Brestois 29",
+   "away": "Racing Club de Lens",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559418,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "Olympique de Marseille",
+   "away": "FC Lorient",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559419,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "Stade Rennais FC 1901",
+   "away": "Angers SCO",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559420,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "Olympique Lyonnais",
+   "away": "Paris FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559421,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "AJ Auxerre",
+   "away": "Le Havre AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 559422,
+   "kickoffUTC": "2027-05-29T00:00:00Z",
+   "matchday": 34,
+   "home": "RC Strasbourg Alsace",
+   "away": "OGC Nice",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

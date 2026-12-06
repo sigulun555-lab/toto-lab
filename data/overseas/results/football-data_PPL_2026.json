@@ -1,0 +1,3068 @@
+{
+ "source": "https://api.football-data.org/v4/competitions/PPL/matches?season=2026",
+ "competition": "Primeira Liga",
+ "season": "2026",
+ "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。延長・PKは含まない場合あり。",
+ "matches": [
+  {
+   "matchID": 567264,
+   "kickoffUTC": "2026-08-07T19:15:00Z",
+   "matchday": 1,
+   "home": "GD Estoril Praia",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567263,
+   "kickoffUTC": "2026-08-08T14:30:00Z",
+   "matchday": 1,
+   "home": "CS Marítimo",
+   "away": "Casa Pia AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567258,
+   "kickoffUTC": "2026-08-08T17:00:00Z",
+   "matchday": 1,
+   "home": "Vitória SC",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567260,
+   "kickoffUTC": "2026-08-08T19:30:00Z",
+   "matchday": 1,
+   "home": "CF Estrela da Amadora",
+   "away": "Sporting Clube de Portugal",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567265,
+   "kickoffUTC": "2026-08-09T17:00:00Z",
+   "matchday": 1,
+   "home": "FC Porto",
+   "away": "FC Alverca",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567259,
+   "kickoffUTC": "2026-08-09T19:30:00Z",
+   "matchday": 1,
+   "home": "Moreirense FC",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567261,
+   "kickoffUTC": "2026-08-09T19:30:00Z",
+   "matchday": 1,
+   "home": "Gil Vicente FC",
+   "away": "Rio Ave FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567262,
+   "kickoffUTC": "2026-08-09T19:30:00Z",
+   "matchday": 1,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Académico de Viseu FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567257,
+   "kickoffUTC": "2026-08-10T19:15:00Z",
+   "matchday": 1,
+   "home": "CD Santa Clara",
+   "away": "CD Nacional",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567268,
+   "kickoffUTC": "2026-08-14T19:15:00Z",
+   "matchday": 2,
+   "home": "Sporting Clube de Portugal",
+   "away": "Vitória SC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567266,
+   "kickoffUTC": "2026-08-15T14:30:00Z",
+   "matchday": 2,
+   "home": "FC Alverca",
+   "away": "CF Estrela da Amadora",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567273,
+   "kickoffUTC": "2026-08-15T17:00:00Z",
+   "matchday": 2,
+   "home": "Académico de Viseu FC",
+   "away": "CD Santa Clara",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567274,
+   "kickoffUTC": "2026-08-15T19:30:00Z",
+   "matchday": 2,
+   "home": "Rio Ave FC",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567270,
+   "kickoffUTC": "2026-08-16T14:30:00Z",
+   "matchday": 2,
+   "home": "CD Nacional",
+   "away": "GD Estoril Praia",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567272,
+   "kickoffUTC": "2026-08-16T17:00:00Z",
+   "matchday": 2,
+   "home": "FC Arouca",
+   "away": "Moreirense FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567269,
+   "kickoffUTC": "2026-08-16T19:30:00Z",
+   "matchday": 2,
+   "home": "FC Famalicão",
+   "away": "CS Marítimo",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567267,
+   "kickoffUTC": "2026-08-17T19:15:00Z",
+   "matchday": 2,
+   "home": "Casa Pia AC",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 7
+  },
+  {
+   "matchID": 567283,
+   "kickoffUTC": "2026-08-22T14:30:00Z",
+   "matchday": 3,
+   "home": "CS Marítimo",
+   "away": "Académico de Viseu FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567279,
+   "kickoffUTC": "2026-08-22T17:00:00Z",
+   "matchday": 3,
+   "home": "GD Estoril Praia",
+   "away": "Rio Ave FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567275,
+   "kickoffUTC": "2026-08-22T19:30:00Z",
+   "matchday": 3,
+   "home": "Sporting Clube de Portugal",
+   "away": "FC Alverca",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567278,
+   "kickoffUTC": "2026-08-23T14:30:00Z",
+   "matchday": 3,
+   "home": "Vitória SC",
+   "away": "CD Nacional",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567281,
+   "kickoffUTC": "2026-08-23T17:00:00Z",
+   "matchday": 3,
+   "home": "CD Santa Clara",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567280,
+   "kickoffUTC": "2026-08-23T19:30:00Z",
+   "matchday": 3,
+   "home": "FC Porto",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567277,
+   "kickoffUTC": "2026-08-24T19:15:00Z",
+   "matchday": 3,
+   "home": "Gil Vicente FC",
+   "away": "Casa Pia AC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567291,
+   "kickoffUTC": "2026-08-28T19:15:00Z",
+   "matchday": 4,
+   "home": "Rio Ave FC",
+   "away": "Sporting Clube de Portugal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567285,
+   "kickoffUTC": "2026-08-29T14:30:00Z",
+   "matchday": 4,
+   "home": "FC Alverca",
+   "away": "CD Santa Clara",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567287,
+   "kickoffUTC": "2026-08-29T14:30:00Z",
+   "matchday": 4,
+   "home": "FC Arouca",
+   "away": "CS Marítimo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567289,
+   "kickoffUTC": "2026-08-29T17:00:00Z",
+   "matchday": 4,
+   "home": "Académico de Viseu FC",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567286,
+   "kickoffUTC": "2026-08-30T14:30:00Z",
+   "matchday": 4,
+   "home": "CD Nacional",
+   "away": "CF Estrela da Amadora",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567290,
+   "kickoffUTC": "2026-08-30T17:00:00Z",
+   "matchday": 4,
+   "home": "Casa Pia AC",
+   "away": "Moreirense FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567284,
+   "kickoffUTC": "2026-08-30T19:30:00Z",
+   "matchday": 4,
+   "home": "FC Famalicão",
+   "away": "Gil Vicente FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567288,
+   "kickoffUTC": "2026-08-31T19:15:00Z",
+   "matchday": 4,
+   "home": "Sport Lisboa e Benfica",
+   "away": "GD Estoril Praia",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567292,
+   "kickoffUTC": "2026-08-31T19:15:00Z",
+   "matchday": 4,
+   "home": "Sporting Clube de Braga",
+   "away": "Vitória SC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567299,
+   "kickoffUTC": "2026-09-04T19:15:00Z",
+   "matchday": 5,
+   "home": "FC Porto",
+   "away": "Moreirense FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567297,
+   "kickoffUTC": "2026-09-05T14:30:00Z",
+   "matchday": 5,
+   "home": "CF Estrela da Amadora",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567296,
+   "kickoffUTC": "2026-09-05T17:00:00Z",
+   "matchday": 5,
+   "home": "FC Alverca",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567293,
+   "kickoffUTC": "2026-09-05T17:00:00Z",
+   "matchday": 5,
+   "home": "CS Marítimo",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567298,
+   "kickoffUTC": "2026-09-05T19:30:00Z",
+   "matchday": 5,
+   "home": "Sporting Clube de Portugal",
+   "away": "CD Nacional",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567300,
+   "kickoffUTC": "2026-09-06T14:30:00Z",
+   "matchday": 5,
+   "home": "CD Santa Clara",
+   "away": "Rio Ave FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567294,
+   "kickoffUTC": "2026-09-06T17:00:00Z",
+   "matchday": 5,
+   "home": "Vitória SC",
+   "away": "Casa Pia AC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567301,
+   "kickoffUTC": "2026-09-06T19:30:00Z",
+   "matchday": 5,
+   "home": "Gil Vicente FC",
+   "away": "Académico de Viseu FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567295,
+   "kickoffUTC": "2026-09-07T19:15:00Z",
+   "matchday": 5,
+   "home": "GD Estoril Praia",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567282,
+   "kickoffUTC": "2026-09-09T19:45:00Z",
+   "matchday": 3,
+   "home": "Moreirense FC",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567276,
+   "kickoffUTC": "2026-09-10T19:15:00Z",
+   "matchday": 3,
+   "home": "CF Estrela da Amadora",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567306,
+   "kickoffUTC": "2026-09-12T14:30:00Z",
+   "matchday": 6,
+   "home": "CD Nacional",
+   "away": "FC Alverca",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567307,
+   "kickoffUTC": "2026-09-12T17:00:00Z",
+   "matchday": 6,
+   "home": "Casa Pia AC",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567309,
+   "kickoffUTC": "2026-09-12T19:30:00Z",
+   "matchday": 6,
+   "home": "Académico de Viseu FC",
+   "away": "Vitória SC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567304,
+   "kickoffUTC": "2026-09-13T17:00:00Z",
+   "matchday": 6,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Gil Vicente FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567310,
+   "kickoffUTC": "2026-09-13T17:00:00Z",
+   "matchday": 6,
+   "home": "FC Arouca",
+   "away": "CD Santa Clara",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567305,
+   "kickoffUTC": "2026-09-13T19:30:00Z",
+   "matchday": 6,
+   "home": "FC Famalicão",
+   "away": "Sporting Clube de Portugal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567303,
+   "kickoffUTC": "2026-09-14T17:45:00Z",
+   "matchday": 6,
+   "home": "Rio Ave FC",
+   "away": "CF Estrela da Amadora",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567302,
+   "kickoffUTC": "2026-09-14T19:15:00Z",
+   "matchday": 6,
+   "home": "Moreirense FC",
+   "away": "CS Marítimo",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567308,
+   "kickoffUTC": "2026-09-14T19:45:00Z",
+   "matchday": 6,
+   "home": "Sporting Clube de Braga",
+   "away": "GD Estoril Praia",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567311,
+   "kickoffUTC": "2026-09-19T14:30:00Z",
+   "matchday": 7,
+   "home": "CD Nacional",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567312,
+   "kickoffUTC": "2026-09-19T14:30:00Z",
+   "matchday": 7,
+   "home": "Gil Vicente FC",
+   "away": "CS Marítimo",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567318,
+   "kickoffUTC": "2026-09-19T17:00:00Z",
+   "matchday": 7,
+   "home": "FC Alverca",
+   "away": "Rio Ave FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567313,
+   "kickoffUTC": "2026-09-19T19:30:00Z",
+   "matchday": 7,
+   "home": "Sporting Clube de Portugal",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567315,
+   "kickoffUTC": "2026-09-20T14:30:00Z",
+   "matchday": 7,
+   "home": "Vitória SC",
+   "away": "Moreirense FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567317,
+   "kickoffUTC": "2026-09-20T14:30:00Z",
+   "matchday": 7,
+   "home": "CF Estrela da Amadora",
+   "away": "Académico de Viseu FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567314,
+   "kickoffUTC": "2026-09-20T17:00:00Z",
+   "matchday": 7,
+   "home": "CD Santa Clara",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567319,
+   "kickoffUTC": "2026-09-20T17:00:00Z",
+   "matchday": 7,
+   "home": "GD Estoril Praia",
+   "away": "Casa Pia AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567316,
+   "kickoffUTC": "2026-09-20T19:30:00Z",
+   "matchday": 7,
+   "home": "FC Porto",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567327,
+   "kickoffUTC": "2026-10-09T17:45:00Z",
+   "matchday": 8,
+   "home": "Moreirense FC",
+   "away": "Gil Vicente FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567326,
+   "kickoffUTC": "2026-10-09T19:15:00Z",
+   "matchday": 8,
+   "home": "Sporting Clube de Braga",
+   "away": "Sporting Clube de Portugal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567323,
+   "kickoffUTC": "2026-10-10T17:00:00Z",
+   "matchday": 8,
+   "home": "CS Marítimo",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567321,
+   "kickoffUTC": "2026-10-10T19:30:00Z",
+   "matchday": 8,
+   "home": "Casa Pia AC",
+   "away": "CD Santa Clara",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567322,
+   "kickoffUTC": "2026-10-10T19:30:00Z",
+   "matchday": 8,
+   "home": "Académico de Viseu FC",
+   "away": "GD Estoril Praia",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567328,
+   "kickoffUTC": "2026-10-11T14:30:00Z",
+   "matchday": 8,
+   "home": "Rio Ave FC",
+   "away": "CD Nacional",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567320,
+   "kickoffUTC": "2026-10-11T17:00:00Z",
+   "matchday": 8,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Vitória SC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567324,
+   "kickoffUTC": "2026-10-11T19:30:00Z",
+   "matchday": 8,
+   "home": "FC Arouca",
+   "away": "CF Estrela da Amadora",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567325,
+   "kickoffUTC": "2026-10-12T19:15:00Z",
+   "matchday": 8,
+   "home": "FC Famalicão",
+   "away": "FC Alverca",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567271,
+   "kickoffUTC": "2026-10-19T19:15:00Z",
+   "matchday": 2,
+   "home": "Sporting Clube de Braga",
+   "away": "Gil Vicente FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567329,
+   "kickoffUTC": "2026-10-23T19:45:00Z",
+   "matchday": 9,
+   "home": "Vitória SC",
+   "away": "CS Marítimo",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567337,
+   "kickoffUTC": "2026-10-24T14:30:00Z",
+   "matchday": 9,
+   "home": "CF Estrela da Amadora",
+   "away": "Casa Pia AC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567333,
+   "kickoffUTC": "2026-10-24T17:00:00Z",
+   "matchday": 9,
+   "home": "FC Alverca",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567335,
+   "kickoffUTC": "2026-10-24T19:30:00Z",
+   "matchday": 9,
+   "home": "Gil Vicente FC",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567336,
+   "kickoffUTC": "2026-10-25T15:30:00Z",
+   "matchday": 9,
+   "home": "GD Estoril Praia",
+   "away": "Moreirense FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567330,
+   "kickoffUTC": "2026-10-25T18:00:00Z",
+   "matchday": 9,
+   "home": "Rio Ave FC",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567334,
+   "kickoffUTC": "2026-10-25T18:00:00Z",
+   "matchday": 9,
+   "home": "CD Nacional",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567332,
+   "kickoffUTC": "2026-10-25T20:30:00Z",
+   "matchday": 9,
+   "home": "Sporting Clube de Portugal",
+   "away": "Académico de Viseu FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567331,
+   "kickoffUTC": "2026-10-26T18:45:00Z",
+   "matchday": 9,
+   "home": "CD Santa Clara",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567344,
+   "kickoffUTC": "2026-10-30T20:15:00Z",
+   "matchday": 10,
+   "home": "Casa Pia AC",
+   "away": "Sporting Clube de Portugal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567343,
+   "kickoffUTC": "2026-10-31T15:30:00Z",
+   "matchday": 10,
+   "home": "Moreirense FC",
+   "away": "CF Estrela da Amadora",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567338,
+   "kickoffUTC": "2026-10-31T20:30:00Z",
+   "matchday": 10,
+   "home": "FC Porto",
+   "away": "GD Estoril Praia",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567341,
+   "kickoffUTC": "2026-11-01T15:30:00Z",
+   "matchday": 10,
+   "home": "FC Arouca",
+   "away": "CD Nacional",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567340,
+   "kickoffUTC": "2026-11-01T18:00:00Z",
+   "matchday": 10,
+   "home": "CS Marítimo",
+   "away": "CD Santa Clara",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567345,
+   "kickoffUTC": "2026-11-01T18:00:00Z",
+   "matchday": 10,
+   "home": "Académico de Viseu FC",
+   "away": "Rio Ave FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567339,
+   "kickoffUTC": "2026-11-01T20:30:00Z",
+   "matchday": 10,
+   "home": "Sporting Clube de Braga",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567342,
+   "kickoffUTC": "2026-11-02T20:15:00Z",
+   "matchday": 10,
+   "home": "Sport Lisboa e Benfica",
+   "away": "FC Alverca",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567346,
+   "kickoffUTC": "2026-11-02T20:15:00Z",
+   "matchday": 10,
+   "home": "Gil Vicente FC",
+   "away": "Vitória SC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567353,
+   "kickoffUTC": "2026-11-06T20:45:00Z",
+   "matchday": 11,
+   "home": "FC Famalicão",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567347,
+   "kickoffUTC": "2026-11-07T18:00:00Z",
+   "matchday": 11,
+   "home": "FC Alverca",
+   "away": "Casa Pia AC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567350,
+   "kickoffUTC": "2026-11-07T20:30:00Z",
+   "matchday": 11,
+   "home": "Sporting Clube de Portugal",
+   "away": "Moreirense FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567351,
+   "kickoffUTC": "2026-11-08T15:30:00Z",
+   "matchday": 11,
+   "home": "CD Santa Clara",
+   "away": "Gil Vicente FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567352,
+   "kickoffUTC": "2026-11-08T15:30:00Z",
+   "matchday": 11,
+   "home": "CD Nacional",
+   "away": "Académico de Viseu FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567349,
+   "kickoffUTC": "2026-11-08T18:00:00Z",
+   "matchday": 11,
+   "home": "Vitória SC",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567354,
+   "kickoffUTC": "2026-11-08T20:30:00Z",
+   "matchday": 11,
+   "home": "Rio Ave FC",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567355,
+   "kickoffUTC": "2026-11-08T20:30:00Z",
+   "matchday": 11,
+   "home": "CF Estrela da Amadora",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 567361,
+   "kickoffUTC": "2026-11-27T20:15:00Z",
+   "matchday": 12,
+   "home": "CS Marítimo",
+   "away": "CD Nacional",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567357,
+   "kickoffUTC": "2026-11-28T15:30:00Z",
+   "matchday": 12,
+   "home": "Moreirense FC",
+   "away": "CD Santa Clara",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567362,
+   "kickoffUTC": "2026-11-28T15:30:00Z",
+   "matchday": 12,
+   "home": "FC Arouca",
+   "away": "Rio Ave FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567364,
+   "kickoffUTC": "2026-11-28T18:00:00Z",
+   "matchday": 12,
+   "home": "Académico de Viseu FC",
+   "away": "FC Alverca",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567356,
+   "kickoffUTC": "2026-11-28T20:30:00Z",
+   "matchday": 12,
+   "home": "Vitória SC",
+   "away": "CF Estrela da Amadora",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567363,
+   "kickoffUTC": "2026-11-29T18:00:00Z",
+   "matchday": 12,
+   "home": "Gil Vicente FC",
+   "away": "GD Estoril Praia",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567358,
+   "kickoffUTC": "2026-11-29T20:30:00Z",
+   "matchday": 12,
+   "home": "FC Porto",
+   "away": "Sporting Clube de Portugal",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567359,
+   "kickoffUTC": "2026-11-30T20:15:00Z",
+   "matchday": 12,
+   "home": "Casa Pia AC",
+   "away": "Sporting Clube de Braga",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 567360,
+   "kickoffUTC": "2026-11-30T20:15:00Z",
+   "matchday": 12,
+   "home": "Sport Lisboa e Benfica",
+   "away": "FC Famalicão",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 567365,
+   "kickoffUTC": "2026-12-04T20:15:00Z",
+   "matchday": 13,
+   "home": "Sporting Clube de Portugal",
+   "away": "CS Marítimo",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567369,
+   "kickoffUTC": "2026-12-05T15:30:00Z",
+   "matchday": 13,
+   "home": "CD Nacional",
+   "away": "Sport Lisboa e Benfica",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 567368,
+   "kickoffUTC": "2026-12-05T18:00:00Z",
+   "matchday": 13,
+   "home": "CD Santa Clara",
+   "away": "FC Porto",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567372,
+   "kickoffUTC": "2026-12-05T20:30:00Z",
+   "matchday": 13,
+   "home": "Sporting Clube de Braga",
+   "away": "FC Arouca",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 567366,
+   "kickoffUTC": "2026-12-06T15:30:00Z",
+   "matchday": 13,
+   "home": "CF Estrela da Amadora",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567371,
+   "kickoffUTC": "2026-12-06T15:30:00Z",
+   "matchday": 13,
+   "home": "Rio Ave FC",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567370,
+   "kickoffUTC": "2026-12-06T18:00:00Z",
+   "matchday": 13,
+   "home": "GD Estoril Praia",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567373,
+   "kickoffUTC": "2026-12-06T20:30:00Z",
+   "matchday": 13,
+   "home": "FC Famalicão",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567367,
+   "kickoffUTC": "2026-12-07T20:15:00Z",
+   "matchday": 13,
+   "home": "FC Alverca",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567375,
+   "kickoffUTC": "2026-12-11T20:15:00Z",
+   "matchday": 14,
+   "home": "Académico de Viseu FC",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567380,
+   "kickoffUTC": "2026-12-12T15:30:00Z",
+   "matchday": 14,
+   "home": "GD Estoril Praia",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567374,
+   "kickoffUTC": "2026-12-12T18:00:00Z",
+   "matchday": 14,
+   "home": "CS Marítimo",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567376,
+   "kickoffUTC": "2026-12-12T20:30:00Z",
+   "matchday": 14,
+   "home": "Gil Vicente FC",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567377,
+   "kickoffUTC": "2026-12-13T15:30:00Z",
+   "matchday": 14,
+   "home": "Casa Pia AC",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567379,
+   "kickoffUTC": "2026-12-13T15:30:00Z",
+   "matchday": 14,
+   "home": "Moreirense FC",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567378,
+   "kickoffUTC": "2026-12-13T18:00:00Z",
+   "matchday": 14,
+   "home": "Vitória SC",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567382,
+   "kickoffUTC": "2026-12-13T20:30:00Z",
+   "matchday": 14,
+   "home": "FC Porto",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567381,
+   "kickoffUTC": "2026-12-14T20:15:00Z",
+   "matchday": 14,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567388,
+   "kickoffUTC": "2026-12-19T18:00:00Z",
+   "matchday": 15,
+   "home": "FC Alverca",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567391,
+   "kickoffUTC": "2026-12-19T20:30:00Z",
+   "matchday": 15,
+   "home": "FC Arouca",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567390,
+   "kickoffUTC": "2026-12-20T15:30:00Z",
+   "matchday": 15,
+   "home": "CD Nacional",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567386,
+   "kickoffUTC": "2026-12-20T18:00:00Z",
+   "matchday": 15,
+   "home": "CF Estrela da Amadora",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567389,
+   "kickoffUTC": "2026-12-20T20:30:00Z",
+   "matchday": 15,
+   "home": "CD Santa Clara",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567383,
+   "kickoffUTC": "2026-12-21T18:45:00Z",
+   "matchday": 15,
+   "home": "Rio Ave FC",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567387,
+   "kickoffUTC": "2026-12-21T20:45:00Z",
+   "matchday": 15,
+   "home": "FC Famalicão",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567384,
+   "kickoffUTC": "2026-12-22T18:45:00Z",
+   "matchday": 15,
+   "home": "Sporting Clube de Braga",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567385,
+   "kickoffUTC": "2026-12-22T20:45:00Z",
+   "matchday": 15,
+   "home": "Sporting Clube de Portugal",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567395,
+   "kickoffUTC": "2026-12-27T15:30:00Z",
+   "matchday": 16,
+   "home": "CD Santa Clara",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567399,
+   "kickoffUTC": "2026-12-28T18:00:00Z",
+   "matchday": 16,
+   "home": "CS Marítimo",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567398,
+   "kickoffUTC": "2026-12-28T18:45:00Z",
+   "matchday": 16,
+   "home": "Gil Vicente FC",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567394,
+   "kickoffUTC": "2026-12-28T20:45:00Z",
+   "matchday": 16,
+   "home": "FC Porto",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567393,
+   "kickoffUTC": "2026-12-29T18:45:00Z",
+   "matchday": 16,
+   "home": "Casa Pia AC",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567397,
+   "kickoffUTC": "2026-12-29T20:45:00Z",
+   "matchday": 16,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567400,
+   "kickoffUTC": "2026-12-30T20:15:00Z",
+   "matchday": 16,
+   "home": "GD Estoril Praia",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567409,
+   "kickoffUTC": "2027-01-02T20:30:00Z",
+   "matchday": 17,
+   "home": "Sporting Clube de Portugal",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567396,
+   "kickoffUTC": "2027-01-03T15:30:00Z",
+   "matchday": 16,
+   "home": "Moreirense FC",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567392,
+   "kickoffUTC": "2027-01-03T20:30:00Z",
+   "matchday": 16,
+   "home": "Vitória SC",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567348,
+   "kickoffUTC": "2027-01-04T20:15:00Z",
+   "matchday": 11,
+   "home": "GD Estoril Praia",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567401,
+   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "matchday": 17,
+   "home": "Sporting Clube de Braga",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567405,
+   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "matchday": 17,
+   "home": "Rio Ave FC",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567406,
+   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "matchday": 17,
+   "home": "FC Arouca",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567408,
+   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "matchday": 17,
+   "home": "Académico de Viseu FC",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567404,
+   "kickoffUTC": "2027-01-10T15:30:00Z",
+   "matchday": 17,
+   "home": "CD Nacional",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567407,
+   "kickoffUTC": "2027-01-10T15:30:00Z",
+   "matchday": 17,
+   "home": "FC Alverca",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567402,
+   "kickoffUTC": "2027-01-11T00:00:00Z",
+   "matchday": 17,
+   "home": "CF Estrela da Amadora",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567403,
+   "kickoffUTC": "2027-01-11T00:00:00Z",
+   "matchday": 17,
+   "home": "FC Famalicão",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567416,
+   "kickoffUTC": "2027-01-15T20:15:00Z",
+   "matchday": 18,
+   "home": "FC Alverca",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567412,
+   "kickoffUTC": "2027-01-16T00:00:00Z",
+   "matchday": 18,
+   "home": "Sporting Clube de Braga",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567415,
+   "kickoffUTC": "2027-01-16T15:30:00Z",
+   "matchday": 18,
+   "home": "CD Nacional",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567411,
+   "kickoffUTC": "2027-01-16T20:30:00Z",
+   "matchday": 18,
+   "home": "Sporting Clube de Portugal",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567414,
+   "kickoffUTC": "2027-01-17T15:30:00Z",
+   "matchday": 18,
+   "home": "Casa Pia AC",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567417,
+   "kickoffUTC": "2027-01-17T18:00:00Z",
+   "matchday": 18,
+   "home": "Académico de Viseu FC",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567413,
+   "kickoffUTC": "2027-01-17T20:30:00Z",
+   "matchday": 18,
+   "home": "Rio Ave FC",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567410,
+   "kickoffUTC": "2027-01-18T18:45:00Z",
+   "matchday": 18,
+   "home": "FC Famalicão",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567418,
+   "kickoffUTC": "2027-01-18T20:45:00Z",
+   "matchday": 18,
+   "home": "FC Arouca",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567419,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "CF Estrela da Amadora",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567420,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "Moreirense FC",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567421,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "GD Estoril Praia",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567422,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "FC Porto",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567423,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567424,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "CD Santa Clara",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567425,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "CS Marítimo",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567426,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "Gil Vicente FC",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567427,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 19,
+   "home": "Vitória SC",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567428,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "Casa Pia AC",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567429,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "CD Nacional",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567430,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567431,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "Sporting Clube de Braga",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567432,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "FC Arouca",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567433,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "FC Famalicão",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567434,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "Académico de Viseu FC",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567435,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "Rio Ave FC",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567436,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 20,
+   "home": "FC Alverca",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567437,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "CS Marítimo",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567438,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "CD Santa Clara",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567439,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "GD Estoril Praia",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567440,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "Sporting Clube de Portugal",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567441,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "FC Porto",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567442,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "CF Estrela da Amadora",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567443,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "Vitória SC",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567444,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "Gil Vicente FC",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567445,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 21,
+   "home": "Moreirense FC",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567446,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "FC Arouca",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567447,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "CD Nacional",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567448,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "Moreirense FC",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567449,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "Sporting Clube de Braga",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567450,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "Académico de Viseu FC",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567451,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "Sport Lisboa e Benfica",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567452,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "Casa Pia AC",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567453,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "FC Famalicão",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567454,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 22,
+   "home": "Rio Ave FC",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567455,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "Vitória SC",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567456,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "CS Marítimo",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567457,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "GD Estoril Praia",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567458,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "Gil Vicente FC",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567459,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "FC Porto",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567460,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "Sporting Clube de Portugal",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567461,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "CD Santa Clara",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567462,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "CF Estrela da Amadora",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567463,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 23,
+   "home": "FC Alverca",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567464,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "Rio Ave FC",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567465,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "CS Marítimo",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567466,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "Casa Pia AC",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567467,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "Moreirense FC",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567468,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "Sport Lisboa e Benfica",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567469,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "FC Famalicão",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567470,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "Sporting Clube de Braga",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567471,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "FC Arouca",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567472,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 24,
+   "home": "Académico de Viseu FC",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567473,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "Gil Vicente FC",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567474,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "FC Porto",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567475,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "FC Alverca",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567476,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "CD Santa Clara",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567477,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "Sporting Clube de Portugal",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567478,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "CF Estrela da Amadora",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567479,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "Vitória SC",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567480,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "CD Nacional",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567481,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 25,
+   "home": "GD Estoril Praia",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567482,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "CS Marítimo",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567483,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "Sport Lisboa e Benfica",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567484,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "FC Arouca",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567485,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "Académico de Viseu FC",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567486,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "FC Porto",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567487,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "Casa Pia AC",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567488,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "Sporting Clube de Braga",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567489,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "FC Famalicão",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567490,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 26,
+   "home": "Moreirense FC",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567491,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "CD Nacional",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567492,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "Vitória SC",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567493,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "CF Estrela da Amadora",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567494,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "FC Alverca",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567495,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "GD Estoril Praia",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567496,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "CD Santa Clara",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567497,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "Sporting Clube de Portugal",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567498,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "Rio Ave FC",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567499,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 27,
+   "home": "FC Famalicão",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567500,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "FC Arouca",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567501,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "Gil Vicente FC",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567502,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "Casa Pia AC",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567503,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "Moreirense FC",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567504,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "Académico de Viseu FC",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567505,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "Sporting Clube de Braga",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567506,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "CS Marítimo",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567507,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "FC Porto",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567508,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 28,
+   "home": "Sport Lisboa e Benfica",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567509,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "Sporting Clube de Portugal",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567510,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "FC Famalicão",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567511,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "CD Nacional",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567512,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "CD Santa Clara",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567513,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "Rio Ave FC",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567514,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "Sporting Clube de Braga",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567515,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "FC Alverca",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567516,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "CF Estrela da Amadora",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567517,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 29,
+   "home": "GD Estoril Praia",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567518,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "Sport Lisboa e Benfica",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567519,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "FC Porto",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567520,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "CS Marítimo",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567521,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "Moreirense FC",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567522,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "Académico de Viseu FC",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567523,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "Vitória SC",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567524,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "Casa Pia AC",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567525,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "Gil Vicente FC",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567526,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 30,
+   "home": "FC Arouca",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567527,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "FC Alverca",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567528,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "Rio Ave FC",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567529,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "CD Nacional",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567530,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "CF Estrela da Amadora",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567531,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "Sporting Clube de Portugal",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567532,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "Sporting Clube de Braga",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567533,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "CD Santa Clara",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567534,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "FC Arouca",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567535,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 31,
+   "home": "FC Famalicão",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567536,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "Gil Vicente FC",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567537,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "Vitória SC",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567538,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "GD Estoril Praia",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567539,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "FC Porto",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567540,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "Moreirense FC",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567541,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "Casa Pia AC",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567542,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "Académico de Viseu FC",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567543,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "CS Marítimo",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567544,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 32,
+   "home": "Sport Lisboa e Benfica",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567552,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "Sporting Clube de Portugal",
+   "away": "Sport Lisboa e Benfica",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567553,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "CF Estrela da Amadora",
+   "away": "CD Santa Clara",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567545,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "Rio Ave FC",
+   "away": "Vitória SC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567546,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "Académico de Viseu FC",
+   "away": "Moreirense FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567547,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "FC Famalicão",
+   "away": "Casa Pia AC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567548,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "Sporting Clube de Braga",
+   "away": "CS Marítimo",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567549,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "FC Alverca",
+   "away": "GD Estoril Praia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567550,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "FC Arouca",
+   "away": "Gil Vicente FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567551,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 33,
+   "home": "CD Nacional",
+   "away": "FC Porto",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567554,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "CS Marítimo",
+   "away": "FC Alverca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567555,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "Gil Vicente FC",
+   "away": "CD Nacional",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567556,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "Sport Lisboa e Benfica",
+   "away": "FC Arouca",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567557,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "GD Estoril Praia",
+   "away": "CF Estrela da Amadora",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567558,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "FC Porto",
+   "away": "Sporting Clube de Braga",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567559,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "Casa Pia AC",
+   "away": "Académico de Viseu FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567560,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "Vitória SC",
+   "away": "FC Famalicão",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567561,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "CD Santa Clara",
+   "away": "Sporting Clube de Portugal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 567562,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 34,
+   "home": "Moreirense FC",
+   "away": "Rio Ave FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

@@ -1,0 +1,3808 @@
+{
+ "source": "https://api.football-data.org/v4/competitions/SA/matches?season=2026",
+ "competition": "Serie A",
+ "season": "2026",
+ "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。延長・PKは含まない場合あり。",
+ "matches": [
+  {
+   "matchID": 558629,
+   "kickoffUTC": "2026-08-22T16:30:00Z",
+   "matchday": 1,
+   "home": "Udinese Calcio",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558632,
+   "kickoffUTC": "2026-08-22T16:30:00Z",
+   "matchday": 1,
+   "home": "FC Internazionale Milano",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558631,
+   "kickoffUTC": "2026-08-22T18:45:00Z",
+   "matchday": 1,
+   "home": "Genoa CFC",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558636,
+   "kickoffUTC": "2026-08-22T18:45:00Z",
+   "matchday": 1,
+   "home": "Parma Calcio 1913",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558635,
+   "kickoffUTC": "2026-08-23T16:30:00Z",
+   "matchday": 1,
+   "home": "Frosinone Calcio",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558637,
+   "kickoffUTC": "2026-08-23T16:30:00Z",
+   "matchday": 1,
+   "home": "Venezia FC",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558633,
+   "kickoffUTC": "2026-08-23T18:45:00Z",
+   "matchday": 1,
+   "home": "Atalanta BC",
+   "away": "US Sassuolo Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558634,
+   "kickoffUTC": "2026-08-23T18:45:00Z",
+   "matchday": 1,
+   "home": "Torino FC",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558630,
+   "kickoffUTC": "2026-08-24T16:30:00Z",
+   "matchday": 1,
+   "home": "Bologna FC 1909",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558638,
+   "kickoffUTC": "2026-08-24T18:45:00Z",
+   "matchday": 1,
+   "home": "AS Roma",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558625,
+   "kickoffUTC": "2026-08-28T18:45:00Z",
+   "matchday": 2,
+   "home": "AC Milan",
+   "away": "Venezia FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558620,
+   "kickoffUTC": "2026-08-29T16:30:00Z",
+   "matchday": 2,
+   "home": "US Sassuolo Calcio",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558624,
+   "kickoffUTC": "2026-08-29T16:30:00Z",
+   "matchday": 2,
+   "home": "AC Monza",
+   "away": "Udinese Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558627,
+   "kickoffUTC": "2026-08-29T16:30:00Z",
+   "matchday": 2,
+   "home": "ACF Fiorentina",
+   "away": "Frosinone Calcio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558619,
+   "kickoffUTC": "2026-08-29T18:45:00Z",
+   "matchday": 2,
+   "home": "Juventus FC",
+   "away": "Parma Calcio 1913",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558626,
+   "kickoffUTC": "2026-08-30T16:30:00Z",
+   "matchday": 2,
+   "home": "SSC Napoli",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558622,
+   "kickoffUTC": "2026-08-30T18:45:00Z",
+   "matchday": 2,
+   "home": "SS Lazio",
+   "away": "Genoa CFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558623,
+   "kickoffUTC": "2026-08-30T18:45:00Z",
+   "matchday": 2,
+   "home": "Cagliari Calcio",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558621,
+   "kickoffUTC": "2026-08-31T16:30:00Z",
+   "matchday": 2,
+   "home": "US Lecce",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558628,
+   "kickoffUTC": "2026-08-31T18:45:00Z",
+   "matchday": 2,
+   "home": "Atalanta BC",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558609,
+   "kickoffUTC": "2026-09-04T18:45:00Z",
+   "matchday": 3,
+   "home": "Genoa CFC",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558616,
+   "kickoffUTC": "2026-09-05T13:00:00Z",
+   "matchday": 3,
+   "home": "ACF Fiorentina",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558614,
+   "kickoffUTC": "2026-09-05T16:00:00Z",
+   "matchday": 3,
+   "home": "FC Internazionale Milano",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558611,
+   "kickoffUTC": "2026-09-05T18:45:00Z",
+   "matchday": 3,
+   "home": "AS Roma",
+   "away": "Atalanta BC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558612,
+   "kickoffUTC": "2026-09-06T13:00:00Z",
+   "matchday": 3,
+   "home": "Parma Calcio 1913",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558615,
+   "kickoffUTC": "2026-09-06T13:00:00Z",
+   "matchday": 3,
+   "home": "Frosinone Calcio",
+   "away": "Venezia FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558613,
+   "kickoffUTC": "2026-09-06T16:00:00Z",
+   "matchday": 3,
+   "home": "Bologna FC 1909",
+   "away": "US Sassuolo Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558618,
+   "kickoffUTC": "2026-09-06T18:45:00Z",
+   "matchday": 3,
+   "home": "Juventus FC",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558610,
+   "kickoffUTC": "2026-09-07T16:30:00Z",
+   "matchday": 3,
+   "home": "Cagliari Calcio",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558617,
+   "kickoffUTC": "2026-09-07T18:45:00Z",
+   "matchday": 3,
+   "home": "Udinese Calcio",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558606,
+   "kickoffUTC": "2026-09-11T18:45:00Z",
+   "matchday": 4,
+   "home": "Venezia FC",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558604,
+   "kickoffUTC": "2026-09-12T13:00:00Z",
+   "matchday": 4,
+   "home": "Genoa CFC",
+   "away": "Frosinone Calcio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558600,
+   "kickoffUTC": "2026-09-12T16:00:00Z",
+   "matchday": 4,
+   "home": "SS Lazio",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558607,
+   "kickoffUTC": "2026-09-12T18:45:00Z",
+   "matchday": 4,
+   "home": "Atalanta BC",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558605,
+   "kickoffUTC": "2026-09-13T13:00:00Z",
+   "matchday": 4,
+   "home": "US Lecce",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558599,
+   "kickoffUTC": "2026-09-13T16:00:00Z",
+   "matchday": 4,
+   "home": "SSC Napoli",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558608,
+   "kickoffUTC": "2026-09-13T18:45:00Z",
+   "matchday": 4,
+   "home": "US Sassuolo Calcio",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558602,
+   "kickoffUTC": "2026-09-14T16:30:00Z",
+   "matchday": 4,
+   "home": "Como 1907",
+   "away": "Parma Calcio 1913",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558603,
+   "kickoffUTC": "2026-09-14T16:30:00Z",
+   "matchday": 4,
+   "home": "Torino FC",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558601,
+   "kickoffUTC": "2026-09-14T18:45:00Z",
+   "matchday": 4,
+   "home": "FC Internazionale Milano",
+   "away": "Udinese Calcio",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558596,
+   "kickoffUTC": "2026-09-18T18:45:00Z",
+   "matchday": 5,
+   "home": "AC Monza",
+   "away": "US Sassuolo Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558598,
+   "kickoffUTC": "2026-09-19T13:00:00Z",
+   "matchday": 5,
+   "home": "Bologna FC 1909",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558589,
+   "kickoffUTC": "2026-09-19T13:00:00Z",
+   "matchday": 5,
+   "home": "Udinese Calcio",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558593,
+   "kickoffUTC": "2026-09-19T16:00:00Z",
+   "matchday": 5,
+   "home": "AS Roma",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558594,
+   "kickoffUTC": "2026-09-19T18:45:00Z",
+   "matchday": 5,
+   "home": "Venezia FC",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558591,
+   "kickoffUTC": "2026-09-20T10:30:00Z",
+   "matchday": 5,
+   "home": "ACF Fiorentina",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558592,
+   "kickoffUTC": "2026-09-20T13:00:00Z",
+   "matchday": 5,
+   "home": "Frosinone Calcio",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558590,
+   "kickoffUTC": "2026-09-20T13:00:00Z",
+   "matchday": 5,
+   "home": "Parma Calcio 1913",
+   "away": "Genoa CFC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558595,
+   "kickoffUTC": "2026-09-20T16:00:00Z",
+   "matchday": 5,
+   "home": "Juventus FC",
+   "away": "Atalanta BC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558597,
+   "kickoffUTC": "2026-09-20T18:45:00Z",
+   "matchday": 5,
+   "home": "AC Milan",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558588,
+   "kickoffUTC": "2026-10-10T13:00:00Z",
+   "matchday": 6,
+   "home": "Genoa CFC",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558582,
+   "kickoffUTC": "2026-10-10T16:00:00Z",
+   "matchday": 6,
+   "home": "FC Internazionale Milano",
+   "away": "Parma Calcio 1913",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558586,
+   "kickoffUTC": "2026-10-10T18:45:00Z",
+   "matchday": 6,
+   "home": "SSC Napoli",
+   "away": "Frosinone Calcio",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558585,
+   "kickoffUTC": "2026-10-11T10:30:00Z",
+   "matchday": 6,
+   "home": "Como 1907",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558581,
+   "kickoffUTC": "2026-10-11T13:00:00Z",
+   "matchday": 6,
+   "home": "US Lecce",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558583,
+   "kickoffUTC": "2026-10-11T13:00:00Z",
+   "matchday": 6,
+   "home": "SS Lazio",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558580,
+   "kickoffUTC": "2026-10-11T16:00:00Z",
+   "matchday": 6,
+   "home": "US Sassuolo Calcio",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558584,
+   "kickoffUTC": "2026-10-11T18:45:00Z",
+   "matchday": 6,
+   "home": "Cagliari Calcio",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558579,
+   "kickoffUTC": "2026-10-12T16:30:00Z",
+   "matchday": 6,
+   "home": "Atalanta BC",
+   "away": "Venezia FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558587,
+   "kickoffUTC": "2026-10-12T18:45:00Z",
+   "matchday": 6,
+   "home": "Torino FC",
+   "away": "Udinese Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558573,
+   "kickoffUTC": "2026-10-16T18:45:00Z",
+   "matchday": 7,
+   "home": "Frosinone Calcio",
+   "away": "US Sassuolo Calcio",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558575,
+   "kickoffUTC": "2026-10-17T13:00:00Z",
+   "matchday": 7,
+   "home": "Venezia FC",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558571,
+   "kickoffUTC": "2026-10-17T16:00:00Z",
+   "matchday": 7,
+   "home": "Bologna FC 1909",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558572,
+   "kickoffUTC": "2026-10-17T18:45:00Z",
+   "matchday": 7,
+   "home": "AS Roma",
+   "away": "Genoa CFC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558574,
+   "kickoffUTC": "2026-10-18T10:30:00Z",
+   "matchday": 7,
+   "home": "Udinese Calcio",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558577,
+   "kickoffUTC": "2026-10-18T13:00:00Z",
+   "matchday": 7,
+   "home": "ACF Fiorentina",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558569,
+   "kickoffUTC": "2026-10-18T16:00:00Z",
+   "matchday": 7,
+   "home": "AC Milan",
+   "away": "Atalanta BC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558570,
+   "kickoffUTC": "2026-10-18T18:45:00Z",
+   "matchday": 7,
+   "home": "Juventus FC",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558576,
+   "kickoffUTC": "2026-10-19T16:30:00Z",
+   "matchday": 7,
+   "home": "AC Monza",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558578,
+   "kickoffUTC": "2026-10-19T18:45:00Z",
+   "matchday": 7,
+   "home": "Parma Calcio 1913",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558567,
+   "kickoffUTC": "2026-10-23T18:45:00Z",
+   "matchday": 8,
+   "home": "Torino FC",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558560,
+   "kickoffUTC": "2026-10-24T13:00:00Z",
+   "matchday": 8,
+   "home": "Cagliari Calcio",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558561,
+   "kickoffUTC": "2026-10-24T13:00:00Z",
+   "matchday": 8,
+   "home": "Como 1907",
+   "away": "US Sassuolo Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558564,
+   "kickoffUTC": "2026-10-24T16:00:00Z",
+   "matchday": 8,
+   "home": "SSC Napoli",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558565,
+   "kickoffUTC": "2026-10-24T18:45:00Z",
+   "matchday": 8,
+   "home": "SS Lazio",
+   "away": "Parma Calcio 1913",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558563,
+   "kickoffUTC": "2026-10-25T11:30:00Z",
+   "matchday": 8,
+   "home": "FC Internazionale Milano",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558562,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": 8,
+   "home": "Atalanta BC",
+   "away": "Frosinone Calcio",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558568,
+   "kickoffUTC": "2026-10-25T14:00:00Z",
+   "matchday": 8,
+   "home": "Genoa CFC",
+   "away": "Venezia FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558566,
+   "kickoffUTC": "2026-10-25T17:00:00Z",
+   "matchday": 8,
+   "home": "US Lecce",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558559,
+   "kickoffUTC": "2026-10-25T19:45:00Z",
+   "matchday": 8,
+   "home": "Udinese Calcio",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558556,
+   "kickoffUTC": "2026-10-27T17:30:00Z",
+   "matchday": 9,
+   "home": "US Sassuolo Calcio",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 558555,
+   "kickoffUTC": "2026-10-27T19:45:00Z",
+   "matchday": 9,
+   "home": "AS Roma",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558557,
+   "kickoffUTC": "2026-10-27T19:45:00Z",
+   "matchday": 9,
+   "home": "Torino FC",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558549,
+   "kickoffUTC": "2026-10-28T17:30:00Z",
+   "matchday": 9,
+   "home": "AC Milan",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558550,
+   "kickoffUTC": "2026-10-28T17:30:00Z",
+   "matchday": 9,
+   "home": "Venezia FC",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558553,
+   "kickoffUTC": "2026-10-28T17:30:00Z",
+   "matchday": 9,
+   "home": "Parma Calcio 1913",
+   "away": "Udinese Calcio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558552,
+   "kickoffUTC": "2026-10-28T19:45:00Z",
+   "matchday": 9,
+   "home": "Genoa CFC",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558554,
+   "kickoffUTC": "2026-10-28T19:45:00Z",
+   "matchday": 9,
+   "home": "AC Monza",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558558,
+   "kickoffUTC": "2026-10-29T17:30:00Z",
+   "matchday": 9,
+   "home": "Frosinone Calcio",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558551,
+   "kickoffUTC": "2026-10-29T19:45:00Z",
+   "matchday": 9,
+   "home": "ACF Fiorentina",
+   "away": "Atalanta BC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558539,
+   "kickoffUTC": "2026-10-31T14:00:00Z",
+   "matchday": 10,
+   "home": "Bologna FC 1909",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558542,
+   "kickoffUTC": "2026-10-31T17:00:00Z",
+   "matchday": 10,
+   "home": "Udinese Calcio",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 558548,
+   "kickoffUTC": "2026-10-31T19:45:00Z",
+   "matchday": 10,
+   "home": "AC Milan",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558543,
+   "kickoffUTC": "2026-11-01T11:30:00Z",
+   "matchday": 10,
+   "home": "Como 1907",
+   "away": "Venezia FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558544,
+   "kickoffUTC": "2026-11-01T14:00:00Z",
+   "matchday": 10,
+   "home": "Frosinone Calcio",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558546,
+   "kickoffUTC": "2026-11-01T14:00:00Z",
+   "matchday": 10,
+   "home": "SS Lazio",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558540,
+   "kickoffUTC": "2026-11-01T17:00:00Z",
+   "matchday": 10,
+   "home": "US Lecce",
+   "away": "Genoa CFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558547,
+   "kickoffUTC": "2026-11-01T19:45:00Z",
+   "matchday": 10,
+   "home": "Juventus FC",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558541,
+   "kickoffUTC": "2026-11-02T17:30:00Z",
+   "matchday": 10,
+   "home": "US Sassuolo Calcio",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558545,
+   "kickoffUTC": "2026-11-02T19:45:00Z",
+   "matchday": 10,
+   "home": "Atalanta BC",
+   "away": "Parma Calcio 1913",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 558537,
+   "kickoffUTC": "2026-11-06T19:45:00Z",
+   "matchday": 11,
+   "home": "Venezia FC",
+   "away": "Udinese Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558532,
+   "kickoffUTC": "2026-11-07T14:00:00Z",
+   "matchday": 11,
+   "home": "Torino FC",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558534,
+   "kickoffUTC": "2026-11-07T14:00:00Z",
+   "matchday": 11,
+   "home": "Cagliari Calcio",
+   "away": "Frosinone Calcio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558535,
+   "kickoffUTC": "2026-11-07T17:00:00Z",
+   "matchday": 11,
+   "home": "Parma Calcio 1913",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558531,
+   "kickoffUTC": "2026-11-07T19:45:00Z",
+   "matchday": 11,
+   "home": "AS Roma",
+   "away": "US Sassuolo Calcio",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558533,
+   "kickoffUTC": "2026-11-08T11:30:00Z",
+   "matchday": 11,
+   "home": "SSC Napoli",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558536,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": 11,
+   "home": "Genoa CFC",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558538,
+   "kickoffUTC": "2026-11-08T14:00:00Z",
+   "matchday": 11,
+   "home": "AC Monza",
+   "away": "Atalanta BC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558530,
+   "kickoffUTC": "2026-11-08T17:00:00Z",
+   "matchday": 11,
+   "home": "FC Internazionale Milano",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558529,
+   "kickoffUTC": "2026-11-08T19:45:00Z",
+   "matchday": 11,
+   "home": "ACF Fiorentina",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558525,
+   "kickoffUTC": "2026-11-21T14:00:00Z",
+   "matchday": 12,
+   "home": "Como 1907",
+   "away": "Cagliari Calcio",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558528,
+   "kickoffUTC": "2026-11-21T14:00:00Z",
+   "matchday": 12,
+   "home": "SS Lazio",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558526,
+   "kickoffUTC": "2026-11-21T17:00:00Z",
+   "matchday": 12,
+   "home": "Parma Calcio 1913",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 558527,
+   "kickoffUTC": "2026-11-21T19:45:00Z",
+   "matchday": 12,
+   "home": "SSC Napoli",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558521,
+   "kickoffUTC": "2026-11-22T11:30:00Z",
+   "matchday": 12,
+   "home": "Juventus FC",
+   "away": "Venezia FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558522,
+   "kickoffUTC": "2026-11-22T14:00:00Z",
+   "matchday": 12,
+   "home": "Bologna FC 1909",
+   "away": "Udinese Calcio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558524,
+   "kickoffUTC": "2026-11-22T14:00:00Z",
+   "matchday": 12,
+   "home": "US Sassuolo Calcio",
+   "away": "Genoa CFC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558523,
+   "kickoffUTC": "2026-11-22T17:00:00Z",
+   "matchday": 12,
+   "home": "AC Milan",
+   "away": "Frosinone Calcio",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558520,
+   "kickoffUTC": "2026-11-22T19:45:00Z",
+   "matchday": 12,
+   "home": "Atalanta BC",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558519,
+   "kickoffUTC": "2026-11-23T19:45:00Z",
+   "matchday": 12,
+   "home": "AC Monza",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558515,
+   "kickoffUTC": "2026-11-27T19:45:00Z",
+   "matchday": 13,
+   "home": "Venezia FC",
+   "away": "Bologna FC 1909",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558513,
+   "kickoffUTC": "2026-11-28T14:00:00Z",
+   "matchday": 13,
+   "home": "Frosinone Calcio",
+   "away": "Parma Calcio 1913",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558514,
+   "kickoffUTC": "2026-11-28T17:00:00Z",
+   "matchday": 13,
+   "home": "Torino FC",
+   "away": "SS Lazio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558518,
+   "kickoffUTC": "2026-11-28T19:45:00Z",
+   "matchday": 13,
+   "home": "FC Internazionale Milano",
+   "away": "Genoa CFC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558517,
+   "kickoffUTC": "2026-11-29T11:30:00Z",
+   "matchday": 13,
+   "home": "Udinese Calcio",
+   "away": "ACF Fiorentina",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558509,
+   "kickoffUTC": "2026-11-29T14:00:00Z",
+   "matchday": 13,
+   "home": "US Sassuolo Calcio",
+   "away": "SSC Napoli",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558512,
+   "kickoffUTC": "2026-11-29T17:00:00Z",
+   "matchday": 13,
+   "home": "AS Roma",
+   "away": "AC Monza",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558511,
+   "kickoffUTC": "2026-11-29T19:45:00Z",
+   "matchday": 13,
+   "home": "Como 1907",
+   "away": "Juventus FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558516,
+   "kickoffUTC": "2026-11-30T17:30:00Z",
+   "matchday": 13,
+   "home": "US Lecce",
+   "away": "Atalanta BC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558510,
+   "kickoffUTC": "2026-11-30T19:45:00Z",
+   "matchday": 13,
+   "home": "Cagliari Calcio",
+   "away": "AC Milan",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558502,
+   "kickoffUTC": "2026-12-04T19:45:00Z",
+   "matchday": 14,
+   "home": "Bologna FC 1909",
+   "away": "AS Roma",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558507,
+   "kickoffUTC": "2026-12-05T14:00:00Z",
+   "matchday": 14,
+   "home": "AC Monza",
+   "away": "Como 1907",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 558501,
+   "kickoffUTC": "2026-12-05T17:00:00Z",
+   "matchday": 14,
+   "home": "Frosinone Calcio",
+   "away": "FC Internazionale Milano",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 558508,
+   "kickoffUTC": "2026-12-05T19:45:00Z",
+   "matchday": 14,
+   "home": "SSC Napoli",
+   "away": "US Lecce",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 558499,
+   "kickoffUTC": "2026-12-06T11:30:00Z",
+   "matchday": 14,
+   "home": "Genoa CFC",
+   "away": "Torino FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 558504,
+   "kickoffUTC": "2026-12-06T14:00:00Z",
+   "matchday": 14,
+   "home": "SS Lazio",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558500,
+   "kickoffUTC": "2026-12-06T17:00:00Z",
+   "matchday": 14,
+   "home": "Juventus FC",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558505,
+   "kickoffUTC": "2026-12-06T19:45:00Z",
+   "matchday": 14,
+   "home": "AC Milan",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558506,
+   "kickoffUTC": "2026-12-07T17:30:00Z",
+   "matchday": 14,
+   "home": "Venezia FC",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558503,
+   "kickoffUTC": "2026-12-07T19:45:00Z",
+   "matchday": 14,
+   "home": "ACF Fiorentina",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558491,
+   "kickoffUTC": "2026-12-11T19:45:00Z",
+   "matchday": 15,
+   "home": "Udinese Calcio",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558494,
+   "kickoffUTC": "2026-12-12T14:00:00Z",
+   "matchday": 15,
+   "home": "Cagliari Calcio",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558492,
+   "kickoffUTC": "2026-12-12T17:00:00Z",
+   "matchday": 15,
+   "home": "US Lecce",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558490,
+   "kickoffUTC": "2026-12-12T19:45:00Z",
+   "matchday": 15,
+   "home": "Como 1907",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558498,
+   "kickoffUTC": "2026-12-13T11:30:00Z",
+   "matchday": 15,
+   "home": "SS Lazio",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558495,
+   "kickoffUTC": "2026-12-13T14:00:00Z",
+   "matchday": 15,
+   "home": "FC Internazionale Milano",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558493,
+   "kickoffUTC": "2026-12-13T17:00:00Z",
+   "matchday": 15,
+   "home": "Parma Calcio 1913",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558489,
+   "kickoffUTC": "2026-12-13T19:45:00Z",
+   "matchday": 15,
+   "home": "SSC Napoli",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558497,
+   "kickoffUTC": "2026-12-14T17:30:00Z",
+   "matchday": 15,
+   "home": "Atalanta BC",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558496,
+   "kickoffUTC": "2026-12-14T19:45:00Z",
+   "matchday": 15,
+   "home": "Juventus FC",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558482,
+   "kickoffUTC": "2026-12-18T17:30:00Z",
+   "matchday": 16,
+   "home": "Frosinone Calcio",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558486,
+   "kickoffUTC": "2026-12-18T19:45:00Z",
+   "matchday": 16,
+   "home": "US Lecce",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558480,
+   "kickoffUTC": "2026-12-19T14:00:00Z",
+   "matchday": 16,
+   "home": "US Sassuolo Calcio",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558479,
+   "kickoffUTC": "2026-12-19T17:00:00Z",
+   "matchday": 16,
+   "home": "AC Milan",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558481,
+   "kickoffUTC": "2026-12-19T19:45:00Z",
+   "matchday": 16,
+   "home": "AS Roma",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558484,
+   "kickoffUTC": "2026-12-20T11:30:00Z",
+   "matchday": 16,
+   "home": "ACF Fiorentina",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558487,
+   "kickoffUTC": "2026-12-20T14:00:00Z",
+   "matchday": 16,
+   "home": "Torino FC",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558488,
+   "kickoffUTC": "2026-12-20T14:00:00Z",
+   "matchday": 16,
+   "home": "Venezia FC",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558485,
+   "kickoffUTC": "2026-12-20T17:00:00Z",
+   "matchday": 16,
+   "home": "Genoa CFC",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558483,
+   "kickoffUTC": "2026-12-20T19:45:00Z",
+   "matchday": 16,
+   "home": "Atalanta BC",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558473,
+   "kickoffUTC": "2027-01-02T11:30:00Z",
+   "matchday": 17,
+   "home": "Cagliari Calcio",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558474,
+   "kickoffUTC": "2027-01-02T14:00:00Z",
+   "matchday": 17,
+   "home": "Torino FC",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558478,
+   "kickoffUTC": "2027-01-02T14:00:00Z",
+   "matchday": 17,
+   "home": "ACF Fiorentina",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558471,
+   "kickoffUTC": "2027-01-02T17:00:00Z",
+   "matchday": 17,
+   "home": "AS Roma",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558475,
+   "kickoffUTC": "2027-01-02T19:45:00Z",
+   "matchday": 17,
+   "home": "AC Monza",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558476,
+   "kickoffUTC": "2027-01-03T11:30:00Z",
+   "matchday": 17,
+   "home": "FC Internazionale Milano",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558469,
+   "kickoffUTC": "2027-01-03T14:00:00Z",
+   "matchday": 17,
+   "home": "Udinese Calcio",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558470,
+   "kickoffUTC": "2027-01-03T14:00:00Z",
+   "matchday": 17,
+   "home": "Como 1907",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558472,
+   "kickoffUTC": "2027-01-03T17:00:00Z",
+   "matchday": 17,
+   "home": "Parma Calcio 1913",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558477,
+   "kickoffUTC": "2027-01-03T19:45:00Z",
+   "matchday": 17,
+   "home": "Bologna FC 1909",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558461,
+   "kickoffUTC": "2027-01-05T17:30:00Z",
+   "matchday": 18,
+   "home": "Genoa CFC",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558462,
+   "kickoffUTC": "2027-01-05T17:30:00Z",
+   "matchday": 18,
+   "home": "Venezia FC",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558464,
+   "kickoffUTC": "2027-01-05T19:45:00Z",
+   "matchday": 18,
+   "home": "AC Milan",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558465,
+   "kickoffUTC": "2027-01-06T11:30:00Z",
+   "matchday": 18,
+   "home": "Juventus FC",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558459,
+   "kickoffUTC": "2027-01-06T14:00:00Z",
+   "matchday": 18,
+   "home": "Frosinone Calcio",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558468,
+   "kickoffUTC": "2027-01-06T14:00:00Z",
+   "matchday": 18,
+   "home": "US Lecce",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558466,
+   "kickoffUTC": "2027-01-06T17:00:00Z",
+   "matchday": 18,
+   "home": "Atalanta BC",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558467,
+   "kickoffUTC": "2027-01-06T19:45:00Z",
+   "matchday": 18,
+   "home": "SS Lazio",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558460,
+   "kickoffUTC": "2027-01-07T17:30:00Z",
+   "matchday": 18,
+   "home": "US Sassuolo Calcio",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558463,
+   "kickoffUTC": "2027-01-07T19:45:00Z",
+   "matchday": 18,
+   "home": "SSC Napoli",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558452,
+   "kickoffUTC": "2027-01-09T14:00:00Z",
+   "matchday": 19,
+   "home": "AC Monza",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558458,
+   "kickoffUTC": "2027-01-09T17:00:00Z",
+   "matchday": 19,
+   "home": "AS Roma",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558455,
+   "kickoffUTC": "2027-01-09T19:45:00Z",
+   "matchday": 19,
+   "home": "Bologna FC 1909",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558457,
+   "kickoffUTC": "2027-01-10T11:30:00Z",
+   "matchday": 19,
+   "home": "Como 1907",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558449,
+   "kickoffUTC": "2027-01-10T14:00:00Z",
+   "matchday": 19,
+   "home": "ACF Fiorentina",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558454,
+   "kickoffUTC": "2027-01-10T14:00:00Z",
+   "matchday": 19,
+   "home": "Parma Calcio 1913",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558451,
+   "kickoffUTC": "2027-01-10T17:00:00Z",
+   "matchday": 19,
+   "home": "Torino FC",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558453,
+   "kickoffUTC": "2027-01-10T19:45:00Z",
+   "matchday": 19,
+   "home": "FC Internazionale Milano",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558456,
+   "kickoffUTC": "2027-01-11T17:30:00Z",
+   "matchday": 19,
+   "home": "Cagliari Calcio",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558450,
+   "kickoffUTC": "2027-01-11T19:45:00Z",
+   "matchday": 19,
+   "home": "Udinese Calcio",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558439,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "AC Milan",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558440,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "Parma Calcio 1913",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558441,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "Juventus FC",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558442,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "US Lecce",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558443,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "Cagliari Calcio",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558444,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "US Sassuolo Calcio",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558445,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "SSC Napoli",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558446,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "SS Lazio",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558447,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "Venezia FC",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558448,
+   "kickoffUTC": "2027-01-17T00:00:00Z",
+   "matchday": 20,
+   "home": "Atalanta BC",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558429,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "US Lecce",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558430,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "Juventus FC",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558431,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "FC Internazionale Milano",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558432,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "ACF Fiorentina",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558433,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "Frosinone Calcio",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558434,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "AS Roma",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558435,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "Bologna FC 1909",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558436,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "Genoa CFC",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558437,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "Como 1907",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558438,
+   "kickoffUTC": "2027-01-24T00:00:00Z",
+   "matchday": 21,
+   "home": "AC Monza",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558419,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "AC Milan",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558420,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "AC Monza",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558421,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "Torino FC",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558422,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "Udinese Calcio",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558423,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "US Sassuolo Calcio",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558424,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "Genoa CFC",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558425,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "Cagliari Calcio",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558426,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "Atalanta BC",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558427,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "SS Lazio",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558428,
+   "kickoffUTC": "2027-01-31T00:00:00Z",
+   "matchday": 22,
+   "home": "SSC Napoli",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558409,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "Juventus FC",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558410,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "FC Internazionale Milano",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558411,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "Como 1907",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558412,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "US Lecce",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558413,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "Venezia FC",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558414,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "AS Roma",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558415,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "Atalanta BC",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558416,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "Parma Calcio 1913",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558417,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "Bologna FC 1909",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558418,
+   "kickoffUTC": "2027-02-07T00:00:00Z",
+   "matchday": 23,
+   "home": "ACF Fiorentina",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558399,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "SSC Napoli",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558400,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "AC Monza",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558401,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "Torino FC",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558402,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "Frosinone Calcio",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558403,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "Bologna FC 1909",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558404,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "AS Roma",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558405,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "Udinese Calcio",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558406,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "Genoa CFC",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558407,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "Cagliari Calcio",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558408,
+   "kickoffUTC": "2027-02-14T00:00:00Z",
+   "matchday": 24,
+   "home": "FC Internazionale Milano",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558389,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "Como 1907",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558390,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "Atalanta BC",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558391,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "Udinese Calcio",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558392,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "Juventus FC",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558393,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "ACF Fiorentina",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558394,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "US Sassuolo Calcio",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558395,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "AC Milan",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558396,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "Venezia FC",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558397,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "US Lecce",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558398,
+   "kickoffUTC": "2027-02-21T00:00:00Z",
+   "matchday": 25,
+   "home": "SS Lazio",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558379,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "FC Internazionale Milano",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558380,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Cagliari Calcio",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558381,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Parma Calcio 1913",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558382,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Genoa CFC",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558383,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "AS Roma",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558384,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Como 1907",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558385,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Torino FC",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558386,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Bologna FC 1909",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558387,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "AC Monza",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558388,
+   "kickoffUTC": "2027-02-28T00:00:00Z",
+   "matchday": 26,
+   "home": "Frosinone Calcio",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558369,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "Udinese Calcio",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558370,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "Atalanta BC",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558371,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "SSC Napoli",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558372,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "US Lecce",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558373,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "SS Lazio",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558374,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "US Sassuolo Calcio",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558375,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "AC Monza",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558376,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "ACF Fiorentina",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558377,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "AC Milan",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558378,
+   "kickoffUTC": "2027-03-07T00:00:00Z",
+   "matchday": 27,
+   "home": "Juventus FC",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558359,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Bologna FC 1909",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558360,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Cagliari Calcio",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558361,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "AC Milan",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558362,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Genoa CFC",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558363,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Parma Calcio 1913",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558364,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Torino FC",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558365,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Frosinone Calcio",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558366,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Como 1907",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558367,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "SS Lazio",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558368,
+   "kickoffUTC": "2027-03-14T00:00:00Z",
+   "matchday": 28,
+   "home": "Venezia FC",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558349,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "SSC Napoli",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558350,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "Udinese Calcio",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558351,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "Juventus FC",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558352,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "ACF Fiorentina",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558353,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "Parma Calcio 1913",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558354,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "US Sassuolo Calcio",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558355,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "AC Monza",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558356,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "FC Internazionale Milano",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558357,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "AS Roma",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558358,
+   "kickoffUTC": "2027-03-21T00:00:00Z",
+   "matchday": 29,
+   "home": "Atalanta BC",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558339,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "US Lecce",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558340,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "Cagliari Calcio",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558341,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "Como 1907",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558342,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "US Sassuolo Calcio",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558343,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "AS Roma",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558344,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "AC Milan",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558345,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "Genoa CFC",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558346,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "Torino FC",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558347,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "Venezia FC",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558348,
+   "kickoffUTC": "2027-04-04T00:00:00Z",
+   "matchday": 30,
+   "home": "Frosinone Calcio",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558336,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "Juventus FC",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558337,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "SSC Napoli",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558338,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "ACF Fiorentina",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558329,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "SS Lazio",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558330,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "Cagliari Calcio",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558331,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "Parma Calcio 1913",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558332,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "Bologna FC 1909",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558333,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "Frosinone Calcio",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558334,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "FC Internazionale Milano",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558335,
+   "kickoffUTC": "2027-04-11T00:00:00Z",
+   "matchday": 31,
+   "home": "Udinese Calcio",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558319,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "AC Monza",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558320,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "ACF Fiorentina",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558321,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "AS Roma",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558322,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "Como 1907",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558323,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "US Sassuolo Calcio",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558324,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "Bologna FC 1909",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558325,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "Atalanta BC",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558326,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "Venezia FC",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558327,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "AC Milan",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558328,
+   "kickoffUTC": "2027-04-18T00:00:00Z",
+   "matchday": 32,
+   "home": "Torino FC",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558309,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "Frosinone Calcio",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558310,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "Cagliari Calcio",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558311,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "SSC Napoli",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558312,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "Parma Calcio 1913",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558313,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "SS Lazio",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558314,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "Juventus FC",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558315,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "Genoa CFC",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558316,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "US Lecce",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558317,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "Venezia FC",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558318,
+   "kickoffUTC": "2027-04-25T00:00:00Z",
+   "matchday": 33,
+   "home": "FC Internazionale Milano",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558299,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "Atalanta BC",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558300,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "Torino FC",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558301,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "AC Milan",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558302,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "Udinese Calcio",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558303,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "US Sassuolo Calcio",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558304,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "Bologna FC 1909",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558305,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "Como 1907",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558306,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "AC Monza",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558307,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "US Lecce",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558308,
+   "kickoffUTC": "2027-05-02T00:00:00Z",
+   "matchday": 34,
+   "home": "AS Roma",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558289,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "Parma Calcio 1913",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558290,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "Genoa CFC",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558291,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "SS Lazio",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558292,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "SSC Napoli",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558293,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "FC Internazionale Milano",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558294,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "Venezia FC",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558295,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "Udinese Calcio",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558296,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "Torino FC",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558297,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "Frosinone Calcio",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558298,
+   "kickoffUTC": "2027-05-09T00:00:00Z",
+   "matchday": 35,
+   "home": "ACF Fiorentina",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558279,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "SSC Napoli",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558280,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "US Lecce",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558281,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "SS Lazio",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558282,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "Bologna FC 1909",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558283,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "Como 1907",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558284,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "Juventus FC",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558285,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "US Sassuolo Calcio",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558286,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "AC Monza",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558287,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "AC Milan",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558288,
+   "kickoffUTC": "2027-05-16T00:00:00Z",
+   "matchday": 36,
+   "home": "Cagliari Calcio",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558269,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "AS Roma",
+   "away": "Como 1907",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558270,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Parma Calcio 1913",
+   "away": "Juventus FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558271,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Torino FC",
+   "away": "SSC Napoli",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558272,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Atalanta BC",
+   "away": "US Lecce",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558273,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "FC Internazionale Milano",
+   "away": "SS Lazio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558274,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Udinese Calcio",
+   "away": "US Sassuolo Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558275,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Frosinone Calcio",
+   "away": "Cagliari Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558276,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "ACF Fiorentina",
+   "away": "AC Monza",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558277,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Venezia FC",
+   "away": "AC Milan",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558278,
+   "kickoffUTC": "2027-05-23T00:00:00Z",
+   "matchday": 37,
+   "home": "Genoa CFC",
+   "away": "Bologna FC 1909",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558259,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "AC Milan",
+   "away": "Udinese Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558260,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "Juventus FC",
+   "away": "Frosinone Calcio",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558261,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "AC Monza",
+   "away": "Torino FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558262,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "US Sassuolo Calcio",
+   "away": "FC Internazionale Milano",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558263,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "Cagliari Calcio",
+   "away": "AS Roma",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558264,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "SS Lazio",
+   "away": "ACF Fiorentina",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558265,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "Como 1907",
+   "away": "Genoa CFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558266,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "SSC Napoli",
+   "away": "Atalanta BC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558267,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "US Lecce",
+   "away": "Venezia FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 558268,
+   "kickoffUTC": "2027-05-30T00:00:00Z",
+   "matchday": 38,
+   "home": "Bologna FC 1909",
+   "away": "Parma Calcio 1913",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

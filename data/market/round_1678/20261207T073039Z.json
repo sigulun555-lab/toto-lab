@@ -1,0 +1,144 @@
+{
+  "round": 1678,
+  "product": "toto13",
+  "source": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=01&fromId=SSIN026&gameAssortment=1&holdCntId=1678",
+  "pageDisplayAt": "2026-12-07T16:30:00+09:00",
+  "retrievedAt": "2026-12-07T07:30:39Z",
+  "matches": [
+    {
+      "matchNumber": 1,
+      "homeVotes": 207214,
+      "drawVotes": 32610,
+      "awayVotes": 27457,
+      "homePct": 77.53,
+      "drawPct": 12.2,
+      "awayPct": 10.27,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 2,
+      "homeVotes": 39662,
+      "drawVotes": 45650,
+      "awayVotes": 181969,
+      "homePct": 14.84,
+      "drawPct": 17.08,
+      "awayPct": 68.08,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 3,
+      "homeVotes": 197106,
+      "drawVotes": 37646,
+      "awayVotes": 32529,
+      "homePct": 73.75,
+      "drawPct": 14.08,
+      "awayPct": 12.17,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 4,
+      "homeVotes": 40597,
+      "drawVotes": 46880,
+      "awayVotes": 179804,
+      "homePct": 15.19,
+      "drawPct": 17.54,
+      "awayPct": 67.27,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 5,
+      "homeVotes": 121783,
+      "drawVotes": 69536,
+      "awayVotes": 75962,
+      "homePct": 45.56,
+      "drawPct": 26.02,
+      "awayPct": 28.42,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 6,
+      "homeVotes": 91869,
+      "drawVotes": 64656,
+      "awayVotes": 110756,
+      "homePct": 34.37,
+      "drawPct": 24.19,
+      "awayPct": 41.44,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 7,
+      "homeVotes": 153285,
+      "drawVotes": 58267,
+      "awayVotes": 55729,
+      "homePct": 57.35,
+      "drawPct": 21.8,
+      "awayPct": 20.85,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 8,
+      "homeVotes": 94840,
+      "drawVotes": 74385,
+      "awayVotes": 98056,
+      "homePct": 35.48,
+      "drawPct": 27.83,
+      "awayPct": 36.69,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 9,
+      "homeVotes": 96707,
+      "drawVotes": 68770,
+      "awayVotes": 101804,
+      "homePct": 36.18,
+      "drawPct": 25.73,
+      "awayPct": 38.09,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 10,
+      "homeVotes": 141274,
+      "drawVotes": 55913,
+      "awayVotes": 70094,
+      "homePct": 52.86,
+      "drawPct": 20.92,
+      "awayPct": 26.22,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 11,
+      "homeVotes": 150645,
+      "drawVotes": 60634,
+      "awayVotes": 56002,
+      "homePct": 56.36,
+      "drawPct": 22.69,
+      "awayPct": 20.95,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 12,
+      "homeVotes": 114260,
+      "drawVotes": 64805,
+      "awayVotes": 88216,
+      "homePct": 42.75,
+      "drawPct": 24.25,
+      "awayPct": 33.0,
+      "totalVotes": 267281
+    },
+    {
+      "matchNumber": 13,
+      "homeVotes": 140820,
+      "drawVotes": 54529,
+      "awayVotes": 71932,
+      "homePct": 52.69,
+      "drawPct": 20.4,
+      "awayPct": 26.91,
+      "totalVotes": 267281
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "issues": []
+  },
+  "status": "ok"
+}

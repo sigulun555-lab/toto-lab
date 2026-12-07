@@ -4,6 +4,24 @@
 ※ 予想モデルや本番の重みは含みません。データの参照用です。
 ※ APIキーはリポジトリに入れていません（規約上、リポジトリに保存禁止）。
 
+## 0. データの場所（ブランチ別）— 最初にここを見る
+
+| 内容 | ブランチ | パス |
+|---|---|---|
+| 海外のまとめ・試合結果・順位表・負傷（プレミア）・暫定モデル | `claude/overseas-teams-schedule` | `data/overseas/`（このファイル） |
+| 1678回の公式投票率（毎時17分の保存。12件、最新 `20261207T091802Z.json`） | `claude/market-snapshots` | `data/market/round_1678/` |
+| 1676回の結果（楽天totoの速報値・単一ソース） | `results/1676` | `results/pending_single_source/round_1676.jsonl` |
+| 1676回のClaudeの予想（締切前記録） | `main` | `predictions/round_1676_Claude.jsonl`, `predictions/round_1676_Claude_goal3.jsonl` |
+
+予定（第1678回・CL、締切 12/8（火）19:00 JST）
+- v1: 12/7（月）22:00 JST（前日）に公式投票率を取る
+- v2: 12/8（火）17:30 JST（締切の90分前）に公式投票率を取る
+- 最終予想は、v2 の後（19:00 の前）に、全データがそろってから出す。
+
+役割（共同研究）
+- データ集めは Claude、予想モデルは全てのAI。
+- 負傷・出場停止は、無料で取れるのはプレミア5クラブだけ。有料APIは使わない方針。
+
 ## 1. 対象（1678回 toto13・CL 13試合）
 - 対象試合: `fixtures_overseas.json`（1678回の13試合）
 - 日程・販売: `schedule_upcoming.json`

@@ -1,0 +1,75 @@
+{
+  "round": 1677,
+  "product": "mini toto-A",
+  "source": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?fromId=SSIN026&gameAssortment=1&holdCntId=1677&commodityId=06",
+  "pageDisplayAt": "2026-12-08T01:07:00+09:00",
+  "retrievedAt": "2026-12-07T16:07:27Z",
+  "note": "v1前の早期保存（v1は12/8 22:00）",
+  "matches": [
+    {
+      "matchNumber": 1,
+      "home": "Ｇ大阪",
+      "away": "浦和",
+      "homeVotes": 16023,
+      "drawVotes": 13887,
+      "awayVotes": 16154,
+      "homePct": 34.78,
+      "drawPct": 30.15,
+      "awayPct": 35.07,
+      "totalVotes": 46064
+    },
+    {
+      "matchNumber": 2,
+      "home": "町田",
+      "away": "東京Ｖ",
+      "homeVotes": 28973,
+      "drawVotes": 10489,
+      "awayVotes": 6602,
+      "homePct": 62.9,
+      "drawPct": 22.77,
+      "awayPct": 14.33,
+      "totalVotes": 46064
+    },
+    {
+      "matchNumber": 3,
+      "home": "京都",
+      "away": "広島",
+      "homeVotes": 12258,
+      "drawVotes": 12436,
+      "awayVotes": 21370,
+      "homePct": 26.61,
+      "drawPct": 27.0,
+      "awayPct": 46.39,
+      "totalVotes": 46064
+    },
+    {
+      "matchNumber": 4,
+      "home": "鹿島",
+      "away": "Ｃ大阪",
+      "homeVotes": 27720,
+      "drawVotes": 11599,
+      "awayVotes": 6745,
+      "homePct": 60.18,
+      "drawPct": 25.18,
+      "awayPct": 14.64,
+      "totalVotes": 46064
+    },
+    {
+      "matchNumber": 5,
+      "home": "柏",
+      "away": "岡山",
+      "homeVotes": 28277,
+      "drawVotes": 10346,
+      "awayVotes": 7441,
+      "homePct": 61.39,
+      "drawPct": 22.46,
+      "awayPct": 16.15,
+      "totalVotes": 46064
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "issues": []
+  },
+  "status": "ok"
+}

@@ -1,0 +1,117 @@
+{
+  "round": 1677,
+  "product": "totoGOAL3",
+  "source": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?fromId=SSIN026&gameAssortment=1&holdCntId=1677&commodityId=02",
+  "pageDisplayAt": "2026-12-08T01:07:00+09:00",
+  "retrievedAt": "2026-12-07T16:07:27Z",
+  "note": "v1前の早期保存（v1は12/8 22:00）。pctは0/1/2/3点以上の順",
+  "sides": [
+    {
+      "matchNumber": 1,
+      "side": "home",
+      "team": "Ｇ大阪",
+      "votes": [
+        12351,
+        18816,
+        14131,
+        8236
+      ],
+      "pct": [
+        23.07,
+        35.15,
+        26.4,
+        15.38
+      ]
+    },
+    {
+      "matchNumber": 1,
+      "side": "away",
+      "team": "浦和",
+      "votes": [
+        11524,
+        18898,
+        14852,
+        8260
+      ],
+      "pct": [
+        21.53,
+        35.3,
+        27.74,
+        15.43
+      ]
+    },
+    {
+      "matchNumber": 2,
+      "side": "home",
+      "team": "町田",
+      "votes": [
+        7988,
+        13599,
+        17531,
+        14416
+      ],
+      "pct": [
+        14.92,
+        25.4,
+        32.75,
+        26.93
+      ]
+    },
+    {
+      "matchNumber": 2,
+      "side": "away",
+      "team": "東京Ｖ",
+      "votes": [
+        21765,
+        19133,
+        7721,
+        4915
+      ],
+      "pct": [
+        40.66,
+        35.74,
+        14.42,
+        9.18
+      ]
+    },
+    {
+      "matchNumber": 3,
+      "side": "home",
+      "team": "京都",
+      "votes": [
+        13431,
+        19808,
+        13319,
+        6976
+      ],
+      "pct": [
+        25.09,
+        37.0,
+        24.88,
+        13.03
+      ]
+    },
+    {
+      "matchNumber": 3,
+      "side": "away",
+      "team": "広島",
+      "votes": [
+        7702,
+        15279,
+        18138,
+        12415
+      ],
+      "pct": [
+        14.39,
+        28.54,
+        33.88,
+        23.19
+      ]
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "issues": []
+  },
+  "status": "ok"
+}

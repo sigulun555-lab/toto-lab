@@ -7,10 +7,7 @@
  "deadlineJST": "2026-12-08T19:00:00+09:00",
  "museMethod": "Claude側の共有λ（1421試合の攻撃/守備レーティング）を土台に、CL今季5試合の得点・失点率で補正（係数0.85〜1.15、λ上限3.6）→独立ポアソンで確率化。負傷・先発は未反映。",
  "marketReferenced": "12/7 18:18時点（GOAL3のみ18:35時点）。toto13の市場値は toto-lab 保存の 20261207T091802Z と一致を確認（差は丸め程度）。",
- "incomplete": [
-  "No.13は貼り付けが途中で切れている（市場の値・一致の判定なし）",
-  "totoGOAL3は本文に含まれていない"
- ],
+ "incomplete": [],
  "matches": [
   {
    "matchNumber": 1,
@@ -178,7 +175,128 @@
     "away": 47.0
    },
    "pick": 2,
-   "note": "貼り付けが途中で切れていた。アウェイ47.0は、ホーム31.2＋引分21.8を100から引いた値（原文は「47」まで）。pickも同じ理由で導出。"
+   "marketPick_per_muse": 1,
+   "market_pct_per_muse": {
+    "home": 52.7,
+    "draw": 20.3,
+    "away": 27.0
+   },
+   "splits_with_market": true
   }
- ]
+ ],
+ "predictionConfirmedAtJST": "2026-12-07T18:40:00+09:00",
+ "marketSnapshotUsed": "toto13=2026-12-07 18:18 JST（toto-labの20261207T091802Z）、GOAL3=18:35 JST",
+ "supplementReceivedAtUTC": "2026-12-07T09:40:10+00:00",
+ "supplementNote": "No.13の全文・GOAL3・確定時刻は、Museからの追記メッセージ。No.13の値は、Claudeが先に導出した値と一致。",
+ "v2Plan": "12/8（火）17:30 JST。確定投票率＋負傷情報を反映。",
+ "goal3": {
+  "targets": "No.1・2・3（バイエルン/スラヴィア、アストン・ヴィラ/PSG、リヴァプール/ポルト）",
+  "marketTime": "2026-12-07 18:35 JST",
+  "teams": [
+   {
+    "team": "バイエルン",
+    "model_pct": [
+     2.7,
+     9.8,
+     17.7,
+     69.7
+    ],
+    "pick": "3点以上",
+    "market_pct": [
+     7.8,
+     13.0,
+     30.0,
+     49.2
+    ],
+    "market_pick": "3点以上"
+   },
+   {
+    "team": "スラヴィア",
+    "model_pct": [
+     56.7,
+     32.2,
+     9.1,
+     2.0
+    ],
+    "pick": "0点",
+    "market_pct": [
+     44.3,
+     34.1,
+     13.2,
+     8.4
+    ],
+    "market_pick": "0点"
+   },
+   {
+    "team": "アストン・ヴィラ",
+    "model_pct": [
+     22.7,
+     33.7,
+     25.0,
+     18.7
+    ],
+    "pick": "1点",
+    "market_pct": [
+     25.4,
+     38.4,
+     23.9,
+     12.3
+    ],
+    "market_pick": "1点"
+   },
+   {
+    "team": "PSG",
+    "model_pct": [
+     6.3,
+     17.5,
+     24.1,
+     52.1
+    ],
+    "pick": "3点以上",
+    "market_pct": [
+     9.1,
+     18.9,
+     34.3,
+     37.7
+    ],
+    "market_pick": "3点以上"
+   },
+   {
+    "team": "リヴァプール",
+    "model_pct": [
+     17.3,
+     30.4,
+     26.6,
+     25.7
+    ],
+    "pick": "1点",
+    "market_pct": [
+     9.8,
+     20.2,
+     35.4,
+     34.6
+    ],
+    "market_pick": "2点",
+    "splits_with_market": true
+   },
+   {
+    "team": "ポルト",
+    "model_pct": [
+     25.8,
+     34.9,
+     23.7,
+     15.6
+    ],
+    "pick": "1点",
+    "market_pct": [
+     31.4,
+     36.9,
+     21.0,
+     10.8
+    ],
+    "market_pick": "1点"
+   }
+  ],
+  "columns": "0点/1点/2点/3点以上（%）"
+ }
 }

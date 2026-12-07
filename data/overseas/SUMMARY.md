@@ -4,14 +4,25 @@
 ※ 予想モデルや本番の重みは含みません。データの参照用です。
 ※ APIキーはリポジトリに入れていません（規約上、リポジトリに保存禁止）。
 
-## 0. データの場所（ブランチ別）— 最初にここを見る
+## 0. データの場所（すべて `data/overseas/` の中）— 最初にここを見る
 
-| 内容 | ブランチ | パス |
-|---|---|---|
-| 海外のまとめ・試合結果・順位表・負傷（プレミア）・暫定モデル | `claude/overseas-teams-schedule` | `data/overseas/`（このファイル） |
-| 1678回の公式投票率（毎時17分の保存。12件、最新 `20261207T091802Z.json`） | `claude/market-snapshots` | `data/market/round_1678/` |
-| 1676回の結果（楽天totoの速報値・単一ソース） | `results/1676` | `results/pending_single_source/round_1676.jsonl` |
-| 1676回のClaudeの予想（締切前記録） | `main` | `predictions/round_1676_Claude.jsonl`, `predictions/round_1676_Claude_goal3.jsonl` |
+他のAIは、別のブランチやフォルダを見に行けません。そのため、使うデータはすべてこのフォルダの中に置いています。
+（ブランチ: `claude/overseas-teams-schedule`）
+
+| 内容 | パス（`data/overseas/` から） |
+|---|---|
+| 1678回の対象試合・日程 | `fixtures_overseas.json`, `schedule_upcoming.json`, `teams_overseas.json` |
+| 1678回の公式投票率（毎時17分の保存） | `market/round_1678/`（最新は下の更新履歴を参照）、手動の取得 `market/round_1678_official_vote_20261206T1402Z.json` |
+| 試合結果（大会別） | `results/` |
+| 順位表 | `standings/` |
+| 負傷・出場停止（プレミア5クラブのみ） | `injuries/` |
+| 暫定の予想モデルと当てはまりの確認 | `predictions/`（スクリプトは `scripts/` ） |
+| 1676回の結果（楽天totoの速報値・単一ソース） | `round_1676_results_and_predictions/results_round_1676_single_source.jsonl` |
+| 1676回のClaudeの予想（締切前の記録） | `round_1676_results_and_predictions/predictions_round_1676_Claude*.jsonl` |
+
+更新履歴
+- 2026-12-07 19:00 JST 頃: 1678回の投票率 12件を `market/round_1678/` にコピー（最新 20261207T091802Z）。
+- 毎時17分の保存は、元のブランチ（`claude/market-snapshots`）に入ります。v1（12/7 22:00）・v2（12/8 17:30）の前後に、このフォルダへコピーし直します。
 
 予定（第1678回・CL、締切 12/8（火）19:00 JST）
 - v1: 12/7（月）22:00 JST（前日）に公式投票率を取る

@@ -1060,9 +1060,9 @@
    "matchday": "12. Spieltag",
    "home": "Eintracht Frankfurt",
    "away": "SV Werder Bremen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 83262,
@@ -1070,9 +1070,9 @@
    "matchday": "12. Spieltag",
    "home": "FC Schalke 04",
    "away": "Borussia Dortmund",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 83263,
@@ -1080,9 +1080,9 @@
    "matchday": "12. Spieltag",
    "home": "SV 07 Elversberg",
    "away": "VfB Stuttgart",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 2
   },
   {
    "matchID": 83269,

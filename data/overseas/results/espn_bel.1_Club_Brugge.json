@@ -2,7 +2,7 @@
  "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/teams/570/schedule",
  "competition": "Belgian Pro League",
  "team": "Club Brugge",
- "note": "ESPN公開データ（キー不要）。チーム単位の日程。得点は試合終了時のスコア（延長・PK含む場合あり）。",
+ "note": "ESPN公開データ（非公式）。チーム単位の日程。",
  "matches": [
   {
    "eventID": "401878927",

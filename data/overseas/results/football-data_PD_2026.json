@@ -2,7 +2,7 @@
  "source": "https://api.football-data.org/v4/competitions/PD/matches?season=2026",
  "competition": "La Liga",
  "season": "2026",
- "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。延長・PKは含まない場合あり。",
+ "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。",
  "matches": [
   {
    "matchID": 564634,
@@ -1470,9 +1470,9 @@
    "matchday": 15,
    "home": "CA Osasuna",
    "away": "Elche CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 564775,
@@ -1480,9 +1480,9 @@
    "matchday": 15,
    "home": "Athletic Club",
    "away": "Real Madrid CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 564774,
@@ -1490,9 +1490,9 @@
    "matchday": 15,
    "home": "Getafe CF",
    "away": "Valencia CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 564771,
@@ -1500,9 +1500,9 @@
    "matchday": 15,
    "home": "Club Atlético de Madrid",
    "away": "Real Betis Balompié",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 6
   },
   {
    "matchID": 564769,

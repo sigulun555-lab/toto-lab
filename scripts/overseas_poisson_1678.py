@@ -167,12 +167,13 @@ def predict(model, home, away, comp='UCL'):
 
 
 def main():
+    label = sys.argv[3] if len(sys.argv) > 3 else 'provisional'
     now = dt.datetime.now(dt.timezone.utc)
     rows = load_matches()
     model = fit(rows, now)
     fx = json.load(open(f'{ROOT}/fixtures_overseas.json', encoding='utf-8'))['fixtures']
     fx = [x for x in fx if x['round'] == 1678]
-    mk_file = sorted(glob.glob(f'{ROOT}/market/round_1678_*.json'))[-1]
+    mk_file = sys.argv[2] if len(sys.argv) > 2 else sorted(glob.glob(f'{ROOT}/market/round_1678_*.json'))[-1]
     mk = json.load(open(mk_file, encoding='utf-8'))
     mk_by = {m['matchNumber']: m for m in mk['matches']}
     out = []
@@ -194,7 +195,7 @@ def main():
             'blend_30model_70market': {'home': round(blend[0], 4), 'draw': round(blend[1], 4), 'away': round(blend[2], 4)},
         })
     doc = {
-        'round': 1678, 'status': 'provisional', 'kind': 'research (not official prediction)',
+        'round': 1678, 'status': label, 'kind': 'research (not official prediction)',
         'generatedAtUTC': now.isoformat(timespec='seconds'),
         'marketSnapshot': {'file': mk_file.split('/')[-1], 'pageDisplayAt': mk['pageDisplayAt']},
         'modelParams': {'halfLifeDays': HALF_LIFE_DAYS, 'ridge': RIDGE, 'homeAdvantage_logRate': round(float(model['home']), 3),
@@ -203,7 +204,7 @@ def main():
                   '市場は取得時点の値。v1/v2の時刻に取り直して差し替える'],
         'matches': out,
     }
-    path = f'{ROOT}/predictions/round_1678_provisional_claude.json'
+    path = sys.argv[1] if len(sys.argv) > 1 else f'{ROOT}/predictions/round_1678_provisional_claude.json'
     import os
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(doc, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

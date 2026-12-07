@@ -1,0 +1,337 @@
+{
+ "round": 1678,
+ "status": "v1",
+ "kind": "research (not official prediction)",
+ "generatedAtUTC": "2026-12-07T13:02:09+00:00",
+ "marketSnapshot": {
+  "file": "round_1678_v1_20261207T130121Z.json",
+  "pageDisplayAt": "2026-12-07T22:01:00+09:00"
+ },
+ "modelParams": {
+  "halfLifeDays": 480.0,
+  "ridge": 2.0,
+  "homeAdvantage_logRate": 0.209,
+  "matchesUsed": 1438,
+  "teams": 187
+ },
+ "notes": [
+  "負傷・出場停止・先発は未反映",
+  "xGは未使用",
+  "スラヴィアは国内リーグ未取得（CLのみ）",
+  "市場は取得時点の値。v1/v2の時刻に取り直して差し替える"
+ ],
+ "matches": [
+  {
+   "matchNumber": 1,
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "expectedGoals": {
+    "home": 4.36,
+    "away": 0.66
+   },
+   "model": {
+    "home": 0.9348,
+    "draw": 0.046,
+    "away": 0.0192
+   },
+   "market": {
+    "home": 0.8166,
+    "draw": 0.1018,
+    "away": 0.0816
+   },
+   "blend_30model_70market": {
+    "home": 0.8521,
+    "draw": 0.0851,
+    "away": 0.0629
+   }
+  },
+  {
+   "matchNumber": 2,
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "expectedGoals": {
+    "home": 1.48,
+    "away": 2.41
+   },
+   "model": {
+    "home": 0.2293,
+    "draw": 0.1913,
+    "away": 0.5794
+   },
+   "market": {
+    "home": 0.1356,
+    "draw": 0.1625,
+    "away": 0.7019
+   },
+   "blend_30model_70market": {
+    "home": 0.1637,
+    "draw": 0.1711,
+    "away": 0.6652
+   }
+  },
+  {
+   "matchNumber": 3,
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "expectedGoals": {
+    "home": 1.58,
+    "away": 1.4
+   },
+   "model": {
+    "home": 0.4186,
+    "draw": 0.2429,
+    "away": 0.3385
+   },
+   "market": {
+    "home": 0.7689,
+    "draw": 0.126,
+    "away": 0.1051
+   },
+   "blend_30model_70market": {
+    "home": 0.6638,
+    "draw": 0.1611,
+    "away": 0.1751
+   }
+  },
+  {
+   "matchNumber": 4,
+   "home": "PSV Eindhoven",
+   "away": "Atlético Madrid",
+   "expectedGoals": {
+    "home": 1.7,
+    "away": 1.73
+   },
+   "model": {
+    "home": 0.3811,
+    "draw": 0.2256,
+    "away": 0.3933
+   },
+   "market": {
+    "home": 0.1346,
+    "draw": 0.16879999999999998,
+    "away": 0.6966
+   },
+   "blend_30model_70market": {
+    "home": 0.2086,
+    "draw": 0.1858,
+    "away": 0.6056
+   }
+  },
+  {
+   "matchNumber": 5,
+   "home": "VfB Stuttgart",
+   "away": "LOSC Lille",
+   "expectedGoals": {
+    "home": 1.61,
+    "away": 1.15
+   },
+   "model": {
+    "home": 0.4801,
+    "draw": 0.2476,
+    "away": 0.2723
+   },
+   "market": {
+    "home": 0.46590000000000004,
+    "draw": 0.2569,
+    "away": 0.2772
+   },
+   "blend_30model_70market": {
+    "home": 0.4702,
+    "draw": 0.2541,
+    "away": 0.2757
+   }
+  },
+  {
+   "matchNumber": 6,
+   "home": "Viking FK",
+   "away": "Feyenoord",
+   "expectedGoals": {
+    "home": 2.23,
+    "away": 1.3
+   },
+   "model": {
+    "home": 0.5846,
+    "draw": 0.1997,
+    "away": 0.2157
+   },
+   "market": {
+    "home": 0.36869999999999997,
+    "draw": 0.2365,
+    "away": 0.3948
+   },
+   "blend_30model_70market": {
+    "home": 0.4335,
+    "draw": 0.2255,
+    "away": 0.3411
+   }
+  },
+  {
+   "matchNumber": 7,
+   "home": "FC Barcelona",
+   "away": "Manchester City",
+   "expectedGoals": {
+    "home": 3.42,
+    "away": 1.74
+   },
+   "model": {
+    "home": 0.6952,
+    "draw": 0.1415,
+    "away": 0.1633
+   },
+   "market": {
+    "home": 0.5919,
+    "draw": 0.20600000000000002,
+    "away": 0.2021
+   },
+   "blend_30model_70market": {
+    "home": 0.6229,
+    "draw": 0.1867,
+    "away": 0.1905
+   }
+  },
+  {
+   "matchNumber": 8,
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "expectedGoals": {
+    "home": 1.64,
+    "away": 1.1
+   },
+   "model": {
+    "home": 0.5013,
+    "draw": 0.2451,
+    "away": 0.2535
+   },
+   "market": {
+    "home": 0.34740000000000004,
+    "draw": 0.2792,
+    "away": 0.3734
+   },
+   "blend_30model_70market": {
+    "home": 0.3936,
+    "draw": 0.269,
+    "away": 0.3374
+   }
+  },
+  {
+   "matchNumber": 9,
+   "home": "Borussia Dortmund",
+   "away": "Inter Milan",
+   "expectedGoals": {
+    "home": 1.8,
+    "away": 1.59
+   },
+   "model": {
+    "home": 0.4308,
+    "draw": 0.2256,
+    "away": 0.3436
+   },
+   "market": {
+    "home": 0.3685,
+    "draw": 0.25670000000000004,
+    "away": 0.37479999999999997
+   },
+   "blend_30model_70market": {
+    "home": 0.3872,
+    "draw": 0.2474,
+    "away": 0.3654
+   }
+  },
+  {
+   "matchNumber": 10,
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "expectedGoals": {
+    "home": 1.93,
+    "away": 2.26
+   },
+   "model": {
+    "home": 0.3367,
+    "draw": 0.1996,
+    "away": 0.4637
+   },
+   "market": {
+    "home": 0.5414,
+    "draw": 0.203,
+    "away": 0.2556
+   },
+   "blend_30model_70market": {
+    "home": 0.48,
+    "draw": 0.202,
+    "away": 0.318
+   }
+  },
+  {
+   "matchNumber": 11,
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "expectedGoals": {
+    "home": 2.35,
+    "away": 1.41
+   },
+   "model": {
+    "home": 0.5849,
+    "draw": 0.1934,
+    "away": 0.2217
+   },
+   "market": {
+    "home": 0.5770000000000001,
+    "draw": 0.2183,
+    "away": 0.2047
+   },
+   "blend_30model_70market": {
+    "home": 0.5794,
+    "draw": 0.2108,
+    "away": 0.2098
+   }
+  },
+  {
+   "matchNumber": 12,
+   "home": "Real Betis",
+   "away": "Como 1907",
+   "expectedGoals": {
+    "home": 1.55,
+    "away": 1.82
+   },
+   "model": {
+    "home": 0.3317,
+    "draw": 0.2254,
+    "away": 0.4429
+   },
+   "market": {
+    "home": 0.435,
+    "draw": 0.2382,
+    "away": 0.3268
+   },
+   "blend_30model_70market": {
+    "home": 0.404,
+    "draw": 0.2344,
+    "away": 0.3616
+   }
+  },
+  {
+   "matchNumber": 13,
+   "home": "SSC Napoli",
+   "away": "Club Brugge",
+   "expectedGoals": {
+    "home": 1.6,
+    "away": 1.75
+   },
+   "model": {
+    "home": 0.3561,
+    "draw": 0.2277,
+    "away": 0.4162
+   },
+   "market": {
+    "home": 0.5262,
+    "draw": 0.1962,
+    "away": 0.2776
+   },
+   "blend_30model_70market": {
+    "home": 0.4752,
+    "draw": 0.2057,
+    "away": 0.3192
+   }
+  }
+ ]
+}

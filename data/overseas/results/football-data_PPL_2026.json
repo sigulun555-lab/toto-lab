@@ -2,7 +2,7 @@
  "source": "https://api.football-data.org/v4/competitions/PPL/matches?season=2026",
  "competition": "Primeira Liga",
  "season": "2026",
- "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。延長・PKは含まない場合あり。",
+ "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。",
  "matches": [
   {
    "matchID": 567264,
@@ -1120,9 +1120,9 @@
    "matchday": 13,
    "home": "CF Estrela da Amadora",
    "away": "Gil Vicente FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 567371,
@@ -1130,9 +1130,9 @@
    "matchday": 13,
    "home": "Rio Ave FC",
    "away": "Casa Pia AC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 567370,
@@ -1140,9 +1140,9 @@
    "matchday": 13,
    "home": "GD Estoril Praia",
    "away": "Vitória SC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 567373,
@@ -1150,9 +1150,9 @@
    "matchday": 13,
    "home": "FC Famalicão",
    "away": "Académico de Viseu FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 567367,

@@ -2,7 +2,7 @@
  "source": "https://api.football-data.org/v4/competitions/FL1/matches?season=2026",
  "competition": "Ligue 1",
  "season": "2026",
- "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。延長・PKは含まない場合あり。",
+ "retrieved_note": "football-data.org（APIキー使用）。結果は fullTime の得点。",
  "matches": [
   {
    "matchID": 559715,
@@ -1150,9 +1150,9 @@
    "matchday": 13,
    "home": "ES Troyes AC",
    "away": "Olympique Lyonnais",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 559608,
@@ -1160,9 +1160,9 @@
    "matchday": 13,
    "home": "Stade Rennais FC 1901",
    "away": "Stade Brestois 29",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
   },
   {
    "matchID": 559607,
@@ -1170,9 +1170,9 @@
    "matchday": 13,
    "home": "Olympique de Marseille",
    "away": "OGC Nice",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 559602,

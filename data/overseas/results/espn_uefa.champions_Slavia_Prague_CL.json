@@ -2,7 +2,7 @@
  "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/494/schedule",
  "competition": "UEFA Champions League",
  "team": "Slavia Prague",
- "note": "チェコ国内リーグは未取得（ESPNでは取得できず）。CLの試合のみ。",
+ "note": "ESPN公開データ（非公式）。チーム単位の日程。",
  "matches": [
   {
    "eventID": "401915293",

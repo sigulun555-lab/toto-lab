@@ -1,0 +1,184 @@
+{
+ "round": 1678,
+ "product": "toto13",
+ "model": "Muse v1",
+ "provenance": "ユーザーが貼り付けたMuseの出力（本文の手法の説明つき）。Claudeは内容を編集していない。",
+ "receivedAtUTC": "2026-12-07T09:37:23+00:00",
+ "deadlineJST": "2026-12-08T19:00:00+09:00",
+ "museMethod": "Claude側の共有λ（1421試合の攻撃/守備レーティング）を土台に、CL今季5試合の得点・失点率で補正（係数0.85〜1.15、λ上限3.6）→独立ポアソンで確率化。負傷・先発は未反映。",
+ "marketReferenced": "12/7 18:18時点（GOAL3のみ18:35時点）。toto13の市場値は toto-lab 保存の 20261207T091802Z と一致を確認（差は丸め程度）。",
+ "incomplete": [
+  "No.13は貼り付けが途中で切れている（市場の値・一致の判定なし）",
+  "totoGOAL3は本文に含まれていない"
+ ],
+ "matches": [
+  {
+   "matchNumber": 1,
+   "home": "バイエルン",
+   "away": "スラヴィア",
+   "probabilities_pct": {
+    "home": 90.4,
+    "draw": 6.8,
+    "away": 2.7
+   },
+   "pick": 1,
+   "marketPick_per_muse": 1,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 2,
+   "home": "アストン・ヴィラ",
+   "away": "PSG",
+   "probabilities_pct": {
+    "home": 18.7,
+    "draw": 16.9,
+    "away": 64.3
+   },
+   "pick": 2,
+   "marketPick_per_muse": 2,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 3,
+   "home": "リヴァプール",
+   "away": "ポルト",
+   "probabilities_pct": {
+    "home": 46.9,
+    "draw": 23.3,
+    "away": 29.8
+   },
+   "pick": 1,
+   "marketPick_per_muse": 1,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 4,
+   "home": "PSV",
+   "away": "アトレティコ",
+   "probabilities_pct": {
+    "home": 32.4,
+    "draw": 25.0,
+    "away": 42.6
+   },
+   "pick": 2,
+   "marketPick_per_muse": 2,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 5,
+   "home": "シュツットガルト",
+   "away": "リール",
+   "probabilities_pct": {
+    "home": 52.6,
+    "draw": 25.0,
+    "away": 22.3
+   },
+   "pick": 1,
+   "marketPick_per_muse": 1,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 6,
+   "home": "バイキング",
+   "away": "フェイエノールト",
+   "probabilities_pct": {
+    "home": 62.7,
+    "draw": 18.7,
+    "away": 18.6
+   },
+   "pick": 1,
+   "marketPick_per_muse": 2,
+   "splits_with_market": true
+  },
+  {
+   "matchNumber": 7,
+   "home": "バルセロナ",
+   "away": "マンチェスター・シティ",
+   "probabilities_pct": {
+    "home": 69.9,
+    "draw": 13.6,
+    "away": 16.4
+   },
+   "pick": 1,
+   "marketPick_per_muse": 1,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 8,
+   "home": "アーセナル",
+   "away": "レアル・マドリード",
+   "probabilities_pct": {
+    "home": 47.7,
+    "draw": 24.5,
+    "away": 27.8
+   },
+   "pick": 1,
+   "marketPick_per_muse": 2,
+   "splits_with_market": true
+  },
+  {
+   "matchNumber": 9,
+   "home": "ドルトムント",
+   "away": "インテル",
+   "probabilities_pct": {
+    "home": 40.5,
+    "draw": 23.5,
+    "away": 36.0
+   },
+   "pick": 1,
+   "marketPick_per_muse": 2,
+   "splits_with_market": true
+  },
+  {
+   "matchNumber": 10,
+   "home": "マンチェスター・ユナイテッド",
+   "away": "ライプツィヒ",
+   "probabilities_pct": {
+    "home": 36.8,
+    "draw": 19.8,
+    "away": 43.4
+   },
+   "pick": 2,
+   "marketPick_per_muse": 1,
+   "splits_with_market": true
+  },
+  {
+   "matchNumber": 11,
+   "home": "ローマ",
+   "away": "スポルティングCP",
+   "probabilities_pct": {
+    "home": 56.7,
+    "draw": 19.7,
+    "away": 23.6
+   },
+   "pick": 1,
+   "marketPick_per_muse": 1,
+   "splits_with_market": false
+  },
+  {
+   "matchNumber": 12,
+   "home": "ベティス",
+   "away": "コモ",
+   "probabilities_pct": {
+    "home": 25.7,
+    "draw": 22.4,
+    "away": 51.9
+   },
+   "pick": 2,
+   "marketPick_per_muse": 1,
+   "splits_with_market": true
+  },
+  {
+   "matchNumber": 13,
+   "home": "ナポリ",
+   "away": "ブルッヘ",
+   "probabilities_pct": {
+    "home": 31.2,
+    "draw": 21.8,
+    "away": 47.0
+   },
+   "pick": 2,
+   "note": "貼り付けが途中で切れていた。アウェイ47.0は、ホーム31.2＋引分21.8を100から引いた値（原文は「47」まで）。pickも同じ理由で導出。"
+  }
+ ]
+}

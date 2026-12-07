@@ -36,9 +36,9 @@
       "home": "Bayern Munich",
       "away": "Slavia Prague",
       "model": {
-        "home": 0.6554000000000001,
-        "draw": 0.1582,
-        "away": 0.1864
+        "home": 0.6893,
+        "draw": 0.1621,
+        "away": 0.1486
       },
       "market": {
         "home": 0.6893,
@@ -46,14 +46,14 @@
         "away": 0.14859999999999998
       },
       "blend30Model70Market": {
-        "home": 0.6554000000000001,
-        "draw": 0.1582,
-        "away": 0.1864
+        "home": 0.6893,
+        "draw": 0.1621,
+        "away": 0.1486
       },
       "blendPct": {
-        "home": 65.54,
-        "draw": 15.82,
-        "away": 18.64
+        "home": 68.93,
+        "draw": 16.21,
+        "away": 14.86
       }
     },
     {

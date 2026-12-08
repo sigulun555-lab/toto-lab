@@ -1,0 +1,293 @@
+{
+ "round": 1678,
+ "source": "round_1678_Claude_v1.json",
+ "spec": "docs/prediction-data-items-spec-2026-12-08.md (Muse)",
+ "note": "バリュー差分は、提出した確率（モデル30%＋市場70%）と、モデル単独の2通りで記録。市場は予想ファイルに記録された値。",
+ "matches": [
+  {
+   "matchNumber": 1,
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 85.2,
+    "draw": 8.5,
+    "away": 6.3
+   },
+   "marketPct": {
+    "home": 81.7,
+    "draw": 10.2,
+    "away": 8.2
+   },
+   "valueDiff_blend_pt": 3.5,
+   "valueDiff_modelOnly_pt": 11.8,
+   "lambdaTotal": 5.02,
+   "confidenceGap_pt": 76.7,
+   "confidenceBand": "60%以上"
+  },
+  {
+   "matchNumber": 2,
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "favorite": "away",
+   "ownProbPct": {
+    "home": 16.4,
+    "draw": 17.1,
+    "away": 66.5
+   },
+   "marketPct": {
+    "home": 13.6,
+    "draw": 16.2,
+    "away": 70.2
+   },
+   "valueDiff_blend_pt": -3.7,
+   "valueDiff_modelOnly_pt": -12.2,
+   "lambdaTotal": 3.89,
+   "confidenceGap_pt": 49.4,
+   "confidenceBand": "60%以上"
+  },
+  {
+   "matchNumber": 3,
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 66.4,
+    "draw": 16.1,
+    "away": 17.5
+   },
+   "marketPct": {
+    "home": 76.9,
+    "draw": 12.6,
+    "away": 10.5
+   },
+   "valueDiff_blend_pt": -10.5,
+   "valueDiff_modelOnly_pt": -35.0,
+   "lambdaTotal": 2.98,
+   "confidenceGap_pt": 48.9,
+   "confidenceBand": "60%以上"
+  },
+  {
+   "matchNumber": 4,
+   "home": "PSV Eindhoven",
+   "away": "Atlético Madrid",
+   "favorite": "away",
+   "ownProbPct": {
+    "home": 20.9,
+    "draw": 18.6,
+    "away": 60.6
+   },
+   "marketPct": {
+    "home": 13.5,
+    "draw": 16.9,
+    "away": 69.7
+   },
+   "valueDiff_blend_pt": -9.1,
+   "valueDiff_modelOnly_pt": -30.3,
+   "lambdaTotal": 3.43,
+   "confidenceGap_pt": 39.7,
+   "confidenceBand": "60%以上"
+  },
+  {
+   "matchNumber": 5,
+   "home": "VfB Stuttgart",
+   "away": "LOSC Lille",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 47.0,
+    "draw": 25.4,
+    "away": 27.6
+   },
+   "marketPct": {
+    "home": 46.6,
+    "draw": 25.7,
+    "away": 27.7
+   },
+   "valueDiff_blend_pt": 0.4,
+   "valueDiff_modelOnly_pt": 1.4,
+   "lambdaTotal": 2.76,
+   "confidenceGap_pt": 19.4,
+   "confidenceBand": "40〜50%"
+  },
+  {
+   "matchNumber": 6,
+   "home": "Viking FK",
+   "away": "Feyenoord",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 43.4,
+    "draw": 22.6,
+    "away": 34.1
+   },
+   "marketPct": {
+    "home": 36.9,
+    "draw": 23.6,
+    "away": 39.5
+   },
+   "valueDiff_blend_pt": 6.5,
+   "valueDiff_modelOnly_pt": 21.6,
+   "lambdaTotal": 3.53,
+   "confidenceGap_pt": 9.2,
+   "confidenceBand": "40〜50%"
+  },
+  {
+   "matchNumber": 7,
+   "home": "FC Barcelona",
+   "away": "Manchester City",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 62.3,
+    "draw": 18.7,
+    "away": 19.1
+   },
+   "marketPct": {
+    "home": 59.2,
+    "draw": 20.6,
+    "away": 20.2
+   },
+   "valueDiff_blend_pt": 3.1,
+   "valueDiff_modelOnly_pt": 10.3,
+   "lambdaTotal": 5.16,
+   "confidenceGap_pt": 43.2,
+   "confidenceBand": "60%以上"
+  },
+  {
+   "matchNumber": 8,
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 39.4,
+    "draw": 26.9,
+    "away": 33.7
+   },
+   "marketPct": {
+    "home": 34.7,
+    "draw": 27.9,
+    "away": 37.3
+   },
+   "valueDiff_blend_pt": 4.6,
+   "valueDiff_modelOnly_pt": 15.4,
+   "lambdaTotal": 2.74,
+   "confidenceGap_pt": 5.6,
+   "confidenceBand": "40%未満"
+  },
+  {
+   "matchNumber": 9,
+   "home": "Borussia Dortmund",
+   "away": "Inter Milan",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 38.7,
+    "draw": 24.7,
+    "away": 36.5
+   },
+   "marketPct": {
+    "home": 36.9,
+    "draw": 25.7,
+    "away": 37.5
+   },
+   "valueDiff_blend_pt": 1.9,
+   "valueDiff_modelOnly_pt": 6.2,
+   "lambdaTotal": 3.39,
+   "confidenceGap_pt": 2.2,
+   "confidenceBand": "40%未満"
+  },
+  {
+   "matchNumber": 10,
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 48.0,
+    "draw": 20.2,
+    "away": 31.8
+   },
+   "marketPct": {
+    "home": 54.1,
+    "draw": 20.3,
+    "away": 25.6
+   },
+   "valueDiff_blend_pt": -6.1,
+   "valueDiff_modelOnly_pt": -20.5,
+   "lambdaTotal": 4.19,
+   "confidenceGap_pt": 16.2,
+   "confidenceBand": "40〜50%"
+  },
+  {
+   "matchNumber": 11,
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 57.9,
+    "draw": 21.1,
+    "away": 21.0
+   },
+   "marketPct": {
+    "home": 57.7,
+    "draw": 21.8,
+    "away": 20.5
+   },
+   "valueDiff_blend_pt": 0.2,
+   "valueDiff_modelOnly_pt": 0.8,
+   "lambdaTotal": 3.76,
+   "confidenceGap_pt": 36.9,
+   "confidenceBand": "50〜60%"
+  },
+  {
+   "matchNumber": 12,
+   "home": "Real Betis",
+   "away": "Como 1907",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 40.4,
+    "draw": 23.4,
+    "away": 36.2
+   },
+   "marketPct": {
+    "home": 43.5,
+    "draw": 23.8,
+    "away": 32.7
+   },
+   "valueDiff_blend_pt": -3.1,
+   "valueDiff_modelOnly_pt": -10.3,
+   "lambdaTotal": 3.37,
+   "confidenceGap_pt": 4.2,
+   "confidenceBand": "40〜50%"
+  },
+  {
+   "matchNumber": 13,
+   "home": "SSC Napoli",
+   "away": "Club Brugge",
+   "favorite": "home",
+   "ownProbPct": {
+    "home": 47.5,
+    "draw": 20.6,
+    "away": 31.9
+   },
+   "marketPct": {
+    "home": 52.6,
+    "draw": 19.6,
+    "away": 27.8
+   },
+   "valueDiff_blend_pt": -5.1,
+   "valueDiff_modelOnly_pt": -17.0,
+   "lambdaTotal": 3.35,
+   "confidenceGap_pt": 15.6,
+   "confidenceBand": "40〜50%"
+  }
+ ],
+ "summary": {
+  "expectedDraws": 2.64,
+  "lambdaTotalMean": 3.66,
+  "carryOver": "未確認",
+  "valueDiffPlus10_modelOnly": [
+   1,
+   6,
+   7,
+   8
+  ],
+  "valueDiffPlus10_blend": []
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "round": 1678,
+ "product": "totoGOAL3",
+ "author": "Claude（GPTさんの代わりの暫定・参考。GPTさんの予想ではありません）",
+ "status": "research_provisional_not_gpt",
+ "method": "Claude v2（λのポアソン30%＋市場70%、暫定）とMuse v2の50:50平均を正規化。市場は混ぜていない。GOAL3は海外未検証。",
+ "sides": [
+  {
+   "matchNumber": 1,
+   "team": "バイエルン",
+   "probabilities": [
+    0.0445,
+    0.1195,
+    0.226,
+    0.61
+   ],
+   "inputs": {
+    "claude_v2_provisional": [
+     0.049,
+     0.111,
+     0.246,
+     0.594
+    ],
+    "muse_v2": [
+     0.04,
+     0.128,
+     0.206,
+     0.626
+    ]
+   }
+  },
+  {
+   "matchNumber": 1,
+   "team": "スラヴィア",
+   "probabilities": [
+    0.5073,
+    0.3372,
+    0.1146,
+    0.041
+   ],
+   "inputs": {
+    "claude_v2_provisional": [
+     0.465,
+     0.345,
+     0.13,
+     0.059
+    ],
+    "muse_v2": [
+     0.549,
+     0.329,
+     0.099,
+     0.023
+    ]
+   }
+  },
+  {
+   "matchNumber": 2,
+   "team": "アストン・ヴィラ",
+   "probabilities": [
+    0.2405,
+    0.355,
+    0.2465,
+    0.158
+   ],
+   "inputs": {
+    "claude_v2_provisional": [
+     0.239,
+     0.367,
+     0.249,
+     0.145
+    ],
+    "muse_v2": [
+     0.242,
+     0.343,
+     0.244,
+     0.171
+    ]
+   }
+  },
+  {
+   "matchNumber": 2,
+   "team": "PSG",
+   "probabilities": [
+    0.08,
+    0.1914,
+    0.2839,
+    0.4448
+   ],
+   "inputs": {
+    "claude_v2_provisional": [
+     0.084,
+     0.188,
+     0.316,
+     0.413
+    ],
+    "muse_v2": [
+     0.076,
+     0.195,
+     0.252,
+     0.477
+    ]
+   }
+  },
+  {
+   "matchNumber": 3,
+   "team": "リヴァプール",
+   "probabilities": [
+    0.1725,
+    0.2845,
+    0.288,
+    0.255
+   ],
+   "inputs": {
+    "claude_v2_provisional": [
+     0.12,
+     0.233,
+     0.326,
+     0.321
+    ],
+    "muse_v2": [
+     0.225,
+     0.336,
+     0.25,
+     0.189
+    ]
+   }
+  },
+  {
+   "matchNumber": 3,
+   "team": "ポルト",
+   "probabilities": [
+    0.265,
+    0.355,
+    0.233,
+    0.147
+   ],
+   "inputs": {
+    "claude_v2_provisional": [
+     0.288,
+     0.367,
+     0.222,
+     0.123
+    ],
+    "muse_v2": [
+     0.242,
+     0.343,
+     0.244,
+     0.171
+    ]
+   }
+  }
+ ]
+}

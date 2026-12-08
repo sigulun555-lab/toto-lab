@@ -21,6 +21,7 @@
 | 1676回のClaudeの予想（締切前の記録） | `round_1676_results_and_predictions/predictions_round_1676_Claude*.jsonl` |
 
 更新履歴
+- 2026-12-08 17:00 JST（v2）: 公式投票率（17:00表示）`market/round_1678_v2_20261208T080044Z.json`。プレミア5クラブの負傷 `injuries/pl_fpl_5clubs_20261208_v2.json` と、12/6からの差分 `injuries/pl_fpl_changes_20261206_to_20261208.json`（変更はマンチェスター・ユナイテッドのみ）。休養日数の訂正版 `predictions/rest_days_1678_v1_corrected.json`（初版は部分一致の誤りあり）。Claude v1 の追加項目 `predictions/round_1678_Claude_v1_extra_items.json`（定義書：docs/prediction-data-items-spec-2026-12-08.md、バリュー差分の正式定義＝モデル単独−市場）。他クラブの負傷は未確認。
 - 2026-12-07 22:30 JST 頃（v1）: v1用の公式投票率 `market/round_1678_v1_20261207T130121Z.json`（表示 22:01 JST、13試合、検証OK）。試合結果を最新に取り直し（`scripts/overseas_refresh_results.py`）。連戦・休養日数を計算し直し `predictions/rest_days_1678_v1.json`（前回の連戦の数字は、チーム名の一致が緩く、マンチェスター・シティとマンUの試合数を多く数えていたため、訂正）。Claude v1 の予想 `predictions/round_1678_Claude_v1.json`（モデルの確率と、v1の市場との比較）。
 - 2026-12-07 19:00 JST 頃: 1678回の投票率 12件を `market/round_1678/` にコピー（最新 20261207T091802Z）。
 - 毎時17分の保存は、元のブランチ（`claude/market-snapshots`）に入ります。v1（12/7 22:00）・v2（12/8 17:30）の前後に、このフォルダへコピーし直します。

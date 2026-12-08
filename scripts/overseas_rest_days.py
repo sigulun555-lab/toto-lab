@@ -7,6 +7,9 @@ import glob
 import json
 import sys
 
+sys.path.insert(0, "scripts")
+from overseas_poisson_1678 import ALIAS_MAP  # 正式名への完全一致（部分一致は使わない）
+
 KEYS = {'Bayern Munich': 'Bayern', 'Aston Villa': 'Aston Villa', 'Paris Saint-Germain': 'Paris', 'Liverpool': 'Liverpool', 'FC Porto': 'Porto',
         'PSV Eindhoven': 'PSV', 'Atlético Madrid': 'Atl', 'VfB Stuttgart': 'Stuttgart', 'LOSC Lille': 'Lille', 'Feyenoord': 'Feyenoord',
         'FC Barcelona': 'Barcelona', 'Manchester City': 'City', 'Arsenal': 'Arsenal', 'Real Madrid': 'Real Madrid', 'Borussia Dortmund': 'Dortmund',
@@ -32,14 +35,9 @@ def main():
                 ts = ts.replace(tzinfo=datetime.timezone.utc)
             events.append((ts, str(m.get('home')), str(m.get('away'))))
     out = {}
-    for en, k in KEYS.items():
+    for en in KEYS:
         def hit(n):
-            n = n.lower()
-            if en == 'Manchester City':
-                return 'manchester city' in n
-            if en == 'Manchester United':
-                return 'manchester united' in n
-            return k.lower() in n
+            return ALIAS_MAP.get(n.strip()) == en
         played = sorted({e for e in events if (hit(e[1]) or hit(e[2])) and e[0] <= now})
         if not played:
             out[en] = {'last': None, 'days_since': None, 'games_last_14d': 0}
@@ -47,7 +45,7 @@ def main():
         last = played[-1][0]
         out[en] = {'last': last.strftime('%Y-%m-%d'), 'days_since': (now - last).days,
                    'games_last_14d': sum(1 for p in played if (now - p[0]).days <= 14)}
-    doc = {'asOfUTC': now.isoformat(), 'note': '結果ファイルの日付から計算。取得できているリーグの試合のみ（スラヴィアは国内未取得）。',
+    doc = {'asOfUTC': now.isoformat(), 'note': '結果ファイルの日付から計算（クラブ名は完全一致。v1の初版は部分一致で、Paris FC・Bragaなどを誤って数えていたため修正）。取得できているリーグの試合のみ（スラヴィアは国内未取得）。',
            'clubs': out}
     json.dump(doc, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     for en, v in out.items():

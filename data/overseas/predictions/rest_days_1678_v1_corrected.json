@@ -1,0 +1,136 @@
+{
+ "asOfUTC": "2026-12-07T13:00:00+00:00",
+ "note": "結果ファイルの日付から計算（クラブ名は完全一致。v1の初版は部分一致で、Paris FC・Bragaなどを誤って数えていたため修正）。取得できているリーグの試合のみ（スラヴィアは国内未取得）。",
+ "clubs": {
+  "Bayern Munich": {
+   "last": "2026-12-04",
+   "days_since": 2,
+   "games_last_14d": 3
+  },
+  "Aston Villa": {
+   "last": "2026-12-02",
+   "days_since": 4,
+   "games_last_14d": 3
+  },
+  "Paris Saint-Germain": {
+   "last": "2026-12-04",
+   "days_since": 2,
+   "games_last_14d": 3
+  },
+  "Liverpool": {
+   "last": "2026-12-02",
+   "days_since": 4,
+   "games_last_14d": 4
+  },
+  "FC Porto": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 3
+  },
+  "PSV Eindhoven": {
+   "last": "2026-11-24",
+   "days_since": 12,
+   "games_last_14d": 1
+  },
+  "Atlético Madrid": {
+   "last": "2026-12-06",
+   "days_since": 0,
+   "games_last_14d": 5
+  },
+  "VfB Stuttgart": {
+   "last": "2026-12-06",
+   "days_since": 0,
+   "games_last_14d": 3
+  },
+  "LOSC Lille": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 3
+  },
+  "Feyenoord": {
+   "last": "2026-11-24",
+   "days_since": 12,
+   "games_last_14d": 1
+  },
+  "FC Barcelona": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 4
+  },
+  "Manchester City": {
+   "last": "2026-12-02",
+   "days_since": 4,
+   "games_last_14d": 3
+  },
+  "Arsenal": {
+   "last": "2026-12-02",
+   "days_since": 4,
+   "games_last_14d": 3
+  },
+  "Real Madrid": {
+   "last": "2026-12-06",
+   "days_since": 0,
+   "games_last_14d": 4
+  },
+  "Borussia Dortmund": {
+   "last": "2026-12-06",
+   "days_since": 0,
+   "games_last_14d": 3
+  },
+  "Inter Milan": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 4
+  },
+  "Manchester United": {
+   "last": "2026-12-02",
+   "days_since": 4,
+   "games_last_14d": 4
+  },
+  "RB Leipzig": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 3
+  },
+  "AS Roma": {
+   "last": "2026-12-04",
+   "days_since": 2,
+   "games_last_14d": 3
+  },
+  "Sporting CP": {
+   "last": "2026-12-04",
+   "days_since": 2,
+   "games_last_14d": 3
+  },
+  "Real Betis": {
+   "last": "2026-12-06",
+   "days_since": 0,
+   "games_last_14d": 3
+  },
+  "Como 1907": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 3
+  },
+  "SSC Napoli": {
+   "last": "2026-12-05",
+   "days_since": 1,
+   "games_last_14d": 3
+  },
+  "Club Brugge": {
+   "last": "2026-11-29",
+   "days_since": 7,
+   "games_last_14d": 2
+  },
+  "Viking FK": {
+   "last": "2026-12-04",
+   "days_since": 2,
+   "games_last_14d": 3
+  },
+  "Slavia Prague": {
+   "last": "2026-11-25",
+   "days_since": 11,
+   "games_last_14d": 2
+  }
+ }
+}

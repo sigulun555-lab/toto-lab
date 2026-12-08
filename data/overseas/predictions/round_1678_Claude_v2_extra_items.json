@@ -2,17 +2,31 @@
  "round": 1678,
  "source": "round_1678_Claude_v2.json",
  "spec": "docs/prediction-data-items-spec-2026-12-08.md (Muse)",
- "note": "バリュー差分の正式定義は「モデル単独の確率（本命の枠）− 市場（同じ枠）」（Muse推奨）。提出した確率（モデル30%＋市場70%）との差は参考として併記。市場は予想ファイルに記録された値。",
+ "note": "バリュー差分の正式定義は、モデル単独の本命の枠での「モデル単独の確率−市場」。提出（モデル30%＋市場70%）側は参考として別名で併記。",
  "matches": [
   {
    "matchNumber": 1,
    "home": "Bayern Munich",
    "away": "Slavia Prague",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 88.8,
-    "draw": 6.8,
-    "away": 4.4
+   "modelOnly": {
+    "probPct": {
+     "home": 93.5,
+     "draw": 4.6,
+     "away": 1.9
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 89.0,
+    "confidenceBand": "60%以上"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 88.8,
+     "draw": 6.8,
+     "away": 4.4
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 81.9,
+    "confidenceBand": "60%以上"
    },
    "marketPct": {
     "home": 86.7,
@@ -21,19 +35,31 @@
    },
    "valueDiff_pt": 6.8,
    "valueDiff_submitted_pt_reference": 2.0,
-   "lambdaTotal": 5.03,
-   "confidenceGap_pt": 81.9,
-   "confidenceBand": "60%以上"
+   "lambdaTotal": 5.03
   },
   {
    "matchNumber": 2,
    "home": "Aston Villa",
    "away": "Paris Saint-Germain",
-   "favorite": "away",
-   "ownProbPct": {
-    "home": 15.3,
-    "draw": 16.8,
-    "away": 67.9
+   "modelOnly": {
+    "probPct": {
+     "home": 23.0,
+     "draw": 19.1,
+     "away": 57.8
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 34.8,
+    "confidenceBand": "50〜60%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 15.3,
+     "draw": 16.8,
+     "away": 67.9
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 51.1,
+    "confidenceBand": "60%以上"
    },
    "marketPct": {
     "home": 12.0,
@@ -42,19 +68,31 @@
    },
    "valueDiff_pt": -14.4,
    "valueDiff_submitted_pt_reference": -4.3,
-   "lambdaTotal": 3.9,
-   "confidenceGap_pt": 51.1,
-   "confidenceBand": "60%以上"
+   "lambdaTotal": 3.9
   },
   {
    "matchNumber": 3,
    "home": "Liverpool",
    "away": "FC Porto",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 69.1,
-    "draw": 15.0,
-    "away": 15.9
+   "modelOnly": {
+    "probPct": {
+     "home": 42.0,
+     "draw": 24.3,
+     "away": 33.6
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 8.4,
+    "confidenceBand": "40〜50%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 69.1,
+     "draw": 15.0,
+     "away": 15.9
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 53.2,
+    "confidenceBand": "60%以上"
    },
    "marketPct": {
     "home": 80.7,
@@ -63,19 +101,31 @@
    },
    "valueDiff_pt": -38.7,
    "valueDiff_submitted_pt_reference": -11.6,
-   "lambdaTotal": 2.97,
-   "confidenceGap_pt": 53.2,
-   "confidenceBand": "60%以上"
+   "lambdaTotal": 2.97
   },
   {
    "matchNumber": 4,
    "home": "PSV Eindhoven",
    "away": "Atlético Madrid",
-   "favorite": "away",
-   "ownProbPct": {
-    "home": 20.7,
-    "draw": 18.8,
-    "away": 60.5
+   "modelOnly": {
+    "probPct": {
+     "home": 38.2,
+     "draw": 22.6,
+     "away": 39.2
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 0.9,
+    "confidenceBand": "40%未満"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 20.7,
+     "draw": 18.8,
+     "away": 60.5
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 39.8,
+    "confidenceBand": "60%以上"
    },
    "marketPct": {
     "home": 13.2,
@@ -84,19 +134,31 @@
    },
    "valueDiff_pt": -30.4,
    "valueDiff_submitted_pt_reference": -9.1,
-   "lambdaTotal": 3.42,
-   "confidenceGap_pt": 39.8,
-   "confidenceBand": "60%以上"
+   "lambdaTotal": 3.42
   },
   {
    "matchNumber": 5,
    "home": "VfB Stuttgart",
    "away": "LOSC Lille",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 48.3,
-    "draw": 24.9,
-    "away": 26.8
+   "modelOnly": {
+    "probPct": {
+     "home": 48.2,
+     "draw": 24.7,
+     "away": 27.1
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 21.0,
+    "confidenceBand": "40〜50%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 48.3,
+     "draw": 24.9,
+     "away": 26.8
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 21.5,
+    "confidenceBand": "40〜50%"
    },
    "marketPct": {
     "home": 48.3,
@@ -105,19 +167,31 @@
    },
    "valueDiff_pt": -0.2,
    "valueDiff_submitted_pt_reference": -0.1,
-   "lambdaTotal": 2.76,
-   "confidenceGap_pt": 21.5,
-   "confidenceBand": "40〜50%"
+   "lambdaTotal": 2.76
   },
   {
    "matchNumber": 6,
    "home": "Viking FK",
    "away": "Feyenoord",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 47.0,
-    "draw": 22.4,
-    "away": 30.6
+   "modelOnly": {
+    "probPct": {
+     "home": 58.6,
+     "draw": 19.9,
+     "away": 21.5
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 37.1,
+    "confidenceBand": "50〜60%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 47.0,
+     "draw": 22.4,
+     "away": 30.6
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 16.4,
+    "confidenceBand": "40〜50%"
    },
    "marketPct": {
     "home": 42.1,
@@ -126,19 +200,31 @@
    },
    "valueDiff_pt": 16.5,
    "valueDiff_submitted_pt_reference": 5.0,
-   "lambdaTotal": 3.54,
-   "confidenceGap_pt": 16.4,
-   "confidenceBand": "40〜50%"
+   "lambdaTotal": 3.54
   },
   {
    "matchNumber": 7,
    "home": "FC Barcelona",
    "away": "Manchester City",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 63.0,
-    "draw": 18.2,
-    "away": 18.8
+   "modelOnly": {
+    "probPct": {
+     "home": 69.8,
+     "draw": 14.1,
+     "away": 16.1
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 53.7,
+    "confidenceBand": "60%以上"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 63.0,
+     "draw": 18.2,
+     "away": 18.8
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 44.2,
+    "confidenceBand": "60%以上"
    },
    "marketPct": {
     "home": 60.1,
@@ -147,19 +233,31 @@
    },
    "valueDiff_pt": 9.8,
    "valueDiff_submitted_pt_reference": 2.9,
-   "lambdaTotal": 5.16,
-   "confidenceGap_pt": 44.2,
-   "confidenceBand": "60%以上"
+   "lambdaTotal": 5.16
   },
   {
    "matchNumber": 8,
    "home": "Arsenal",
    "away": "Real Madrid",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 38.9,
-    "draw": 27.1,
-    "away": 33.9
+   "modelOnly": {
+    "probPct": {
+     "home": 50.3,
+     "draw": 24.5,
+     "away": 25.2
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 25.0,
+    "confidenceBand": "50〜60%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 38.9,
+     "draw": 27.1,
+     "away": 33.9
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 5.0,
+    "confidenceBand": "40%未満"
    },
    "marketPct": {
     "home": 34.1,
@@ -168,19 +266,31 @@
    },
    "valueDiff_pt": 16.2,
    "valueDiff_submitted_pt_reference": 4.9,
-   "lambdaTotal": 2.73,
-   "confidenceGap_pt": 5.0,
-   "confidenceBand": "40%未満"
+   "lambdaTotal": 2.73
   },
   {
    "matchNumber": 9,
    "home": "Borussia Dortmund",
    "away": "Inter Milan",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 39.9,
-    "draw": 24.6,
-    "away": 35.4
+   "modelOnly": {
+    "probPct": {
+     "home": 43.2,
+     "draw": 22.6,
+     "away": 34.3
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 8.9,
+    "confidenceBand": "40〜50%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 39.9,
+     "draw": 24.6,
+     "away": 35.4
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 4.5,
+    "confidenceBand": "40%未満"
    },
    "marketPct": {
     "home": 38.5,
@@ -189,40 +299,64 @@
    },
    "valueDiff_pt": 4.7,
    "valueDiff_submitted_pt_reference": 1.4,
-   "lambdaTotal": 3.39,
-   "confidenceGap_pt": 4.5,
-   "confidenceBand": "40%未満"
+   "lambdaTotal": 3.39
   },
   {
    "matchNumber": 10,
    "home": "Manchester United",
    "away": "RB Leipzig",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 49.1,
-    "draw": 19.4,
-    "away": 31.5
+   "modelOnly": {
+    "probPct": {
+     "home": 33.8,
+     "draw": 19.9,
+     "away": 46.3
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 12.5,
+    "confidenceBand": "40〜50%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 49.1,
+     "draw": 19.4,
+     "away": 31.5
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 17.6,
+    "confidenceBand": "40〜50%"
    },
    "marketPct": {
     "home": 55.6,
     "draw": 19.2,
     "away": 25.2
    },
-   "valueDiff_pt": -21.8,
+   "valueDiff_pt": 21.1,
    "valueDiff_submitted_pt_reference": -6.6,
-   "lambdaTotal": 4.2,
-   "confidenceGap_pt": 17.6,
-   "confidenceBand": "40〜50%"
+   "lambdaTotal": 4.2
   },
   {
    "matchNumber": 11,
    "home": "AS Roma",
    "away": "Sporting CP",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 58.6,
-    "draw": 20.6,
-    "away": 20.8
+   "modelOnly": {
+    "probPct": {
+     "home": 58.4,
+     "draw": 19.4,
+     "away": 22.2
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 36.2,
+    "confidenceBand": "50〜60%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 58.6,
+     "draw": 20.6,
+     "away": 20.8
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 37.7,
+    "confidenceBand": "50〜60%"
    },
    "marketPct": {
     "home": 58.6,
@@ -231,61 +365,87 @@
    },
    "valueDiff_pt": -0.2,
    "valueDiff_submitted_pt_reference": -0.1,
-   "lambdaTotal": 3.74,
-   "confidenceGap_pt": 37.7,
-   "confidenceBand": "50〜60%"
+   "lambdaTotal": 3.74
   },
   {
    "matchNumber": 12,
    "home": "Real Betis",
    "away": "Como 1907",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 40.7,
-    "draw": 22.4,
-    "away": 36.9
+   "modelOnly": {
+    "probPct": {
+     "home": 33.3,
+     "draw": 22.7,
+     "away": 44.1
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 10.8,
+    "confidenceBand": "40〜50%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 40.7,
+     "draw": 22.4,
+     "away": 36.9
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 3.8,
+    "confidenceBand": "40〜50%"
    },
    "marketPct": {
     "home": 43.9,
     "draw": 22.3,
     "away": 33.8
    },
-   "valueDiff_pt": -10.7,
+   "valueDiff_pt": 10.3,
    "valueDiff_submitted_pt_reference": -3.2,
-   "lambdaTotal": 3.34,
-   "confidenceGap_pt": 3.8,
-   "confidenceBand": "40〜50%"
+   "lambdaTotal": 3.34
   },
   {
    "matchNumber": 13,
    "home": "SSC Napoli",
    "away": "Club Brugge",
-   "favorite": "home",
-   "ownProbPct": {
-    "home": 46.2,
-    "draw": 21.1,
-    "away": 32.7
+   "modelOnly": {
+    "probPct": {
+     "home": 35.8,
+     "draw": 22.8,
+     "away": 41.4
+    },
+    "favorite": "away",
+    "confidenceGap_pt": 5.6,
+    "confidenceBand": "40〜50%"
+   },
+   "submitted": {
+    "probPct": {
+     "home": 46.2,
+     "draw": 21.1,
+     "away": 32.7
+    },
+    "favorite": "home",
+    "confidenceGap_pt": 13.5,
+    "confidenceBand": "40〜50%"
    },
    "marketPct": {
     "home": 50.6,
     "draw": 20.4,
     "away": 29.0
    },
-   "valueDiff_pt": -14.8,
+   "valueDiff_pt": 12.5,
    "valueDiff_submitted_pt_reference": -4.4,
-   "lambdaTotal": 3.35,
-   "confidenceGap_pt": 13.5,
-   "confidenceBand": "40〜50%"
+   "lambdaTotal": 3.35
   }
  ],
  "summary": {
-  "expectedDraws": 2.58,
+  "expectedDraws_modelOnly": 2.61,
+  "expectedDraws_submitted": 2.58,
   "lambdaTotalMean": 3.66,
   "carryOver": "未確認",
-  "valueDiffPlus10_submitted_reference": [],
   "valueDiffPlus10": [
    6,
-   8
-  ]
+   8,
+   10,
+   12,
+   13
+  ],
+  "valueDiffPlus10_submitted_reference": []
  }
 }

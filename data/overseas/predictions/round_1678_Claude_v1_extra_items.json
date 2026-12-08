@@ -2,7 +2,7 @@
  "round": 1678,
  "source": "round_1678_Claude_v1.json",
  "spec": "docs/prediction-data-items-spec-2026-12-08.md (Muse)",
- "note": "バリュー差分は、提出した確率（モデル30%＋市場70%）と、モデル単独の2通りで記録。市場は予想ファイルに記録された値。",
+ "note": "バリュー差分は定義書どおり「提出した確率（本命の枠）− 市場（同じ枠）」。モデル単独との差は参考として別項目に併記。市場は予想ファイルに記録された値。",
  "matches": [
   {
    "matchNumber": 1,
@@ -19,8 +19,8 @@
     "draw": 10.2,
     "away": 8.2
    },
-   "valueDiff_blend_pt": 3.5,
-   "valueDiff_modelOnly_pt": 11.8,
+   "valueDiff_pt": 3.5,
+   "valueDiff_modelOnly_pt_reference": 11.8,
    "lambdaTotal": 5.02,
    "confidenceGap_pt": 76.7,
    "confidenceBand": "60%以上"
@@ -40,8 +40,8 @@
     "draw": 16.2,
     "away": 70.2
    },
-   "valueDiff_blend_pt": -3.7,
-   "valueDiff_modelOnly_pt": -12.2,
+   "valueDiff_pt": -3.7,
+   "valueDiff_modelOnly_pt_reference": -12.2,
    "lambdaTotal": 3.89,
    "confidenceGap_pt": 49.4,
    "confidenceBand": "60%以上"
@@ -61,8 +61,8 @@
     "draw": 12.6,
     "away": 10.5
    },
-   "valueDiff_blend_pt": -10.5,
-   "valueDiff_modelOnly_pt": -35.0,
+   "valueDiff_pt": -10.5,
+   "valueDiff_modelOnly_pt_reference": -35.0,
    "lambdaTotal": 2.98,
    "confidenceGap_pt": 48.9,
    "confidenceBand": "60%以上"
@@ -82,8 +82,8 @@
     "draw": 16.9,
     "away": 69.7
    },
-   "valueDiff_blend_pt": -9.1,
-   "valueDiff_modelOnly_pt": -30.3,
+   "valueDiff_pt": -9.1,
+   "valueDiff_modelOnly_pt_reference": -30.3,
    "lambdaTotal": 3.43,
    "confidenceGap_pt": 39.7,
    "confidenceBand": "60%以上"
@@ -103,8 +103,8 @@
     "draw": 25.7,
     "away": 27.7
    },
-   "valueDiff_blend_pt": 0.4,
-   "valueDiff_modelOnly_pt": 1.4,
+   "valueDiff_pt": 0.4,
+   "valueDiff_modelOnly_pt_reference": 1.4,
    "lambdaTotal": 2.76,
    "confidenceGap_pt": 19.4,
    "confidenceBand": "40〜50%"
@@ -124,8 +124,8 @@
     "draw": 23.6,
     "away": 39.5
    },
-   "valueDiff_blend_pt": 6.5,
-   "valueDiff_modelOnly_pt": 21.6,
+   "valueDiff_pt": 6.5,
+   "valueDiff_modelOnly_pt_reference": 21.6,
    "lambdaTotal": 3.53,
    "confidenceGap_pt": 9.2,
    "confidenceBand": "40〜50%"
@@ -145,8 +145,8 @@
     "draw": 20.6,
     "away": 20.2
    },
-   "valueDiff_blend_pt": 3.1,
-   "valueDiff_modelOnly_pt": 10.3,
+   "valueDiff_pt": 3.1,
+   "valueDiff_modelOnly_pt_reference": 10.3,
    "lambdaTotal": 5.16,
    "confidenceGap_pt": 43.2,
    "confidenceBand": "60%以上"
@@ -166,8 +166,8 @@
     "draw": 27.9,
     "away": 37.3
    },
-   "valueDiff_blend_pt": 4.6,
-   "valueDiff_modelOnly_pt": 15.4,
+   "valueDiff_pt": 4.6,
+   "valueDiff_modelOnly_pt_reference": 15.4,
    "lambdaTotal": 2.74,
    "confidenceGap_pt": 5.6,
    "confidenceBand": "40%未満"
@@ -187,8 +187,8 @@
     "draw": 25.7,
     "away": 37.5
    },
-   "valueDiff_blend_pt": 1.9,
-   "valueDiff_modelOnly_pt": 6.2,
+   "valueDiff_pt": 1.9,
+   "valueDiff_modelOnly_pt_reference": 6.2,
    "lambdaTotal": 3.39,
    "confidenceGap_pt": 2.2,
    "confidenceBand": "40%未満"
@@ -208,8 +208,8 @@
     "draw": 20.3,
     "away": 25.6
    },
-   "valueDiff_blend_pt": -6.1,
-   "valueDiff_modelOnly_pt": -20.5,
+   "valueDiff_pt": -6.1,
+   "valueDiff_modelOnly_pt_reference": -20.5,
    "lambdaTotal": 4.19,
    "confidenceGap_pt": 16.2,
    "confidenceBand": "40〜50%"
@@ -229,8 +229,8 @@
     "draw": 21.8,
     "away": 20.5
    },
-   "valueDiff_blend_pt": 0.2,
-   "valueDiff_modelOnly_pt": 0.8,
+   "valueDiff_pt": 0.2,
+   "valueDiff_modelOnly_pt_reference": 0.8,
    "lambdaTotal": 3.76,
    "confidenceGap_pt": 36.9,
    "confidenceBand": "50〜60%"
@@ -250,8 +250,8 @@
     "draw": 23.8,
     "away": 32.7
    },
-   "valueDiff_blend_pt": -3.1,
-   "valueDiff_modelOnly_pt": -10.3,
+   "valueDiff_pt": -3.1,
+   "valueDiff_modelOnly_pt_reference": -10.3,
    "lambdaTotal": 3.37,
    "confidenceGap_pt": 4.2,
    "confidenceBand": "40〜50%"
@@ -271,8 +271,8 @@
     "draw": 19.6,
     "away": 27.8
    },
-   "valueDiff_blend_pt": -5.1,
-   "valueDiff_modelOnly_pt": -17.0,
+   "valueDiff_pt": -5.1,
+   "valueDiff_modelOnly_pt_reference": -17.0,
    "lambdaTotal": 3.35,
    "confidenceGap_pt": 15.6,
    "confidenceBand": "40〜50%"
@@ -282,12 +282,12 @@
   "expectedDraws": 2.64,
   "lambdaTotalMean": 3.66,
   "carryOver": "未確認",
-  "valueDiffPlus10_modelOnly": [
+  "valueDiffPlus10_modelOnly_reference": [
    1,
    6,
    7,
    8
   ],
-  "valueDiffPlus10_blend": []
+  "valueDiffPlus10": []
  }
 }

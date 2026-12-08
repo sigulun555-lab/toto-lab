@@ -1,0 +1,68 @@
+{
+ "comparedFrom": "pl_fpl_5clubs_20261206.json",
+ "comparedTo": "pl_fpl_5clubs_20261208_v2.json",
+ "changes": [
+  {
+   "team": "Manchester United",
+   "player": "Mainoo",
+   "before": null,
+   "after": [
+    "d",
+    75,
+    "Illness - 75% chance of playing"
+   ]
+  },
+  {
+   "team": "Manchester United",
+   "player": "Martinez",
+   "before": null,
+   "after": [
+    "d",
+    75,
+    "Unspecified injury - 75% chance of playing"
+   ]
+  },
+  {
+   "team": "Manchester United",
+   "player": "Rashford",
+   "before": [
+    "i",
+    0,
+    "Hip injury - Unknown return date"
+   ],
+   "after": [
+    "d",
+    75,
+    "Hip injury - 75% chance of playing"
+   ]
+  },
+  {
+   "team": "Manchester United",
+   "player": "Shaw",
+   "before": [
+    "d",
+    50,
+    "Unspecified injury - 50% chance of playing"
+   ],
+   "after": [
+    "d",
+    75,
+    "Unspecified injury - 75% chance of playing"
+   ]
+  },
+  {
+   "team": "Manchester United",
+   "player": "Yoro",
+   "before": [
+    "d",
+    50,
+    "Hamstring injury - 50% chance of playing"
+   ],
+   "after": [
+    "i",
+    0,
+    "Hamstring injury - Unknown return date"
+   ]
+  }
+ ]
+}

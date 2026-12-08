@@ -1160,9 +1160,9 @@
    "matchday": 13,
    "home": "FC Alverca",
    "away": "Moreirense FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
   },
   {
    "matchID": 567375,

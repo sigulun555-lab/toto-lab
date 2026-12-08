@@ -1390,9 +1390,9 @@
    "matchday": 14,
    "home": "Venezia FC",
    "away": "US Sassuolo Calcio",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 558503,
@@ -1400,9 +1400,9 @@
    "matchday": 14,
    "home": "ACF Fiorentina",
    "away": "Cagliari Calcio",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 558491,

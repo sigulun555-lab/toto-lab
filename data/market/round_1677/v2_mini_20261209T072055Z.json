@@ -1,0 +1,58 @@
+{
+  "round": 1677,
+  "product": "mini toto-A",
+  "pageDisplayAt": "2026-12-09T16:20:00+09:00",
+  "retrievedAt": "2026-12-09T07:20:55Z",
+  "matches": [
+    {
+      "matchNumber": 1,
+      "home": "Ｇ大阪",
+      "away": "浦和",
+      "homePct": 35.32,
+      "drawPct": 30.38,
+      "awayPct": 34.3,
+      "totalVotes": 100330
+    },
+    {
+      "matchNumber": 2,
+      "home": "町田",
+      "away": "東京Ｖ",
+      "homePct": 62.51,
+      "drawPct": 23.87,
+      "awayPct": 13.62,
+      "totalVotes": 100330
+    },
+    {
+      "matchNumber": 3,
+      "home": "京都",
+      "away": "広島",
+      "homePct": 27.21,
+      "drawPct": 26.64,
+      "awayPct": 46.15,
+      "totalVotes": 100330
+    },
+    {
+      "matchNumber": 4,
+      "home": "鹿島",
+      "away": "Ｃ大阪",
+      "homePct": 60.2,
+      "drawPct": 25.02,
+      "awayPct": 14.78,
+      "totalVotes": 100330
+    },
+    {
+      "matchNumber": 5,
+      "home": "柏",
+      "away": "岡山",
+      "homePct": 60.56,
+      "drawPct": 23.61,
+      "awayPct": 15.83,
+      "totalVotes": 100330
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "issues": []
+  },
+  "status": "ok"
+}

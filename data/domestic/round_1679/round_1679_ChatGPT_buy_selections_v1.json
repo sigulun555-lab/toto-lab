@@ -1,0 +1,157 @@
+{
+  "round": 1679,
+  "product": "toto13（国内）",
+  "model": "ChatGPT buy selections V1",
+  "generatedAtJST": "2026-12-12 12:35",
+  "status": "research ticket; separate from probability forecast; no budget specified",
+  "sourceRefs": {
+    "gpt": "data/domestic/round_1679/round_1679_ChatGPT_independent_v2.json",
+    "claude": "predictions/round_1679_Claude.jsonl",
+    "muse": "Muse round 1673 historical approach only; no round 1679 Muse forecast located"
+  },
+  "method": {
+    "description": "GPT V2 probabilities as primary, compare Claude V1 probabilities for model disagreement; use Muse historical Elo-Poisson-restday approach as a draw-risk reference only. Do not treat historical Muse round 1673 picks as current round predictions.",
+    "budgetApplied": false,
+    "ticketCount": 32,
+    "combination": "5 doubles; all other matches single",
+    "selectionPolicy": "cover high disagreement/uncertainty matches while retaining strongest consensus favorites as singles",
+    "caveat": "Muse round 1679 probabilities were not found. No current Muse prediction is fabricated."
+  },
+  "matches": [
+    {
+      "no": 1,
+      "home": "Ｃ大阪",
+      "away": "町田",
+      "selection": [
+        "2"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor away"
+    },
+    {
+      "no": 2,
+      "home": "京都",
+      "away": "千葉",
+      "selection": [
+        "1"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor home"
+    },
+    {
+      "no": 3,
+      "home": "広島",
+      "away": "鹿島",
+      "selection": [
+        "1"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor home"
+    },
+    {
+      "no": 4,
+      "home": "浦和",
+      "away": "川崎Ｆ",
+      "selection": [
+        "1",
+        "2"
+      ],
+      "type": "double",
+      "reason": "GPT favors away narrowly; Claude favors home; three-way balance"
+    },
+    {
+      "no": 5,
+      "home": "名古屋",
+      "away": "水戸",
+      "selection": [
+        "1",
+        "0"
+      ],
+      "type": "double",
+      "reason": "GPT favors home while Claude sees near-balanced home/draw"
+    },
+    {
+      "no": 6,
+      "home": "清水",
+      "away": "神戸",
+      "selection": [
+        "0",
+        "2"
+      ],
+      "type": "double",
+      "reason": "GPT favors away; Claude rates draw and away almost equally"
+    },
+    {
+      "no": 7,
+      "home": "横浜FM",
+      "away": "長崎",
+      "selection": [
+        "1"
+      ],
+      "type": "single",
+      "reason": "GPT, Claude and market all favor home"
+    },
+    {
+      "no": 8,
+      "home": "岡山",
+      "away": "柏",
+      "selection": [
+        "0",
+        "2"
+      ],
+      "type": "double",
+      "reason": "GPT favors away; Claude favors draw; material disagreement"
+    },
+    {
+      "no": 9,
+      "home": "福岡",
+      "away": "FC東京",
+      "selection": [
+        "2"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor away"
+    },
+    {
+      "no": 10,
+      "home": "Ｇ大阪",
+      "away": "東京Ｖ",
+      "selection": [
+        "1"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor home"
+    },
+    {
+      "no": 11,
+      "home": "いわき",
+      "away": "徳島",
+      "selection": [
+        "1"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor home"
+    },
+    {
+      "no": 12,
+      "home": "鳥栖",
+      "away": "横浜FC",
+      "selection": [
+        "1"
+      ],
+      "type": "single",
+      "reason": "GPT and Claude both favor home"
+    },
+    {
+      "no": 13,
+      "home": "山形",
+      "away": "八戸",
+      "selection": [
+        "0",
+        "1"
+      ],
+      "type": "double",
+      "reason": "GPT slightly favors home; Claude strongly favors draw; include draw risk"
+    }
+  ]
+}

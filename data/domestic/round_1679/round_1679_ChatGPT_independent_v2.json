@@ -1,0 +1,239 @@
+{
+  "round": 1679,
+  "product": "toto13（国内）",
+  "model": "ChatGPT independent V2",
+  "generatedAtJST": "2026-12-12 12:35",
+  "deadlineJST": "2026-12-12 13:50",
+  "status": "pre-deadline V2 research/submission candidate; PR pending review",
+  "marketSnapshot": {
+    "source": "スポーツくじ公式 第1679回 toto投票状況",
+    "observedAtJST": "2026-12-12 12:35",
+    "url": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1679",
+    "values": "home/draw/away percentages, as published by official site",
+    "note": "5分ごとに更新される公式投票状況。締切前のスナップショット。"
+  },
+  "method": {
+    "name": "Three-source weighted ensemble",
+    "formula": "GPT independent V1 modelOnly 50% + Claude V1 modelOnly 20% + official market vote share 30%",
+    "rationale": "GPT independent baselineを主軸に、別モデルのClaudeを補助、市場情報を30%取り込む。市場値の単純コピーではない。",
+    "marketUsed": true,
+    "lineupInjuryNewsUsed": false,
+    "caveats": [
+      "GPT V1の学習データ最終日2026-12-09。負傷・欠場・先発情報は未反映。",
+      "Claude V1は2026-12-11 22:02生成。第1677回（12/9）の結果が未反映と記載され、J2/J3の12/9-10開催も未確認。",
+      "GPT/Claudeの元確率は表示値から復元したため、各ソースの元の未丸め内部値ではない。",
+      "市場は公式投票率の2026-12-12 12:35時点。市場投票率は勝率そのものではない。"
+    ],
+    "normalization": "各試合の最終値は小数第1位、合計100.0%に調整。pickは最大確率。"
+  },
+  "matches": [
+    {
+      "no": 1,
+      "home": "Ｃ大阪",
+      "away": "町田",
+      "market": {
+        "home": 12.57,
+        "draw": 19.64,
+        "away": 67.79
+      },
+      "probabilities": {
+        "home": 10.6,
+        "draw": 15.9,
+        "away": 73.5
+      },
+      "pick": "2"
+    },
+    {
+      "no": 2,
+      "home": "京都",
+      "away": "千葉",
+      "market": {
+        "home": 48.01,
+        "draw": 24.79,
+        "away": 27.2
+      },
+      "probabilities": {
+        "home": 51.1,
+        "draw": 22.6,
+        "away": 26.3
+      },
+      "pick": "1"
+    },
+    {
+      "no": 3,
+      "home": "広島",
+      "away": "鹿島",
+      "market": {
+        "home": 47.17,
+        "draw": 27.58,
+        "away": 25.25
+      },
+      "probabilities": {
+        "home": 59.7,
+        "draw": 20.2,
+        "away": 20.1
+      },
+      "pick": "1"
+    },
+    {
+      "no": 4,
+      "home": "浦和",
+      "away": "川崎Ｆ",
+      "market": {
+        "home": 37.67,
+        "draw": 27.37,
+        "away": 34.96
+      },
+      "probabilities": {
+        "home": 37,
+        "draw": 24.9,
+        "away": 38.1
+      },
+      "pick": "2"
+    },
+    {
+      "no": 5,
+      "home": "名古屋",
+      "away": "水戸",
+      "market": {
+        "home": 59.5,
+        "draw": 23.96,
+        "away": 16.54
+      },
+      "probabilities": {
+        "home": 54.7,
+        "draw": 29.9,
+        "away": 15.4
+      },
+      "pick": "1"
+    },
+    {
+      "no": 6,
+      "home": "清水",
+      "away": "神戸",
+      "market": {
+        "home": 16.75,
+        "draw": 19.86,
+        "away": 63.39
+      },
+      "probabilities": {
+        "home": 17,
+        "draw": 22.8,
+        "away": 60.2
+      },
+      "pick": "2"
+    },
+    {
+      "no": 7,
+      "home": "横浜FM",
+      "away": "長崎",
+      "market": {
+        "home": 73.19,
+        "draw": 17.09,
+        "away": 9.72
+      },
+      "probabilities": {
+        "home": 60.7,
+        "draw": 23.9,
+        "away": 15.4
+      },
+      "pick": "1"
+    },
+    {
+      "no": 8,
+      "home": "岡山",
+      "away": "柏",
+      "market": {
+        "home": 14.76,
+        "draw": 17.86,
+        "away": 67.38
+      },
+      "probabilities": {
+        "home": 20.9,
+        "draw": 24.6,
+        "away": 54.5
+      },
+      "pick": "2"
+    },
+    {
+      "no": 9,
+      "home": "福岡",
+      "away": "FC東京",
+      "market": {
+        "home": 9.47,
+        "draw": 12.91,
+        "away": 77.62
+      },
+      "probabilities": {
+        "home": 7.4,
+        "draw": 12.4,
+        "away": 80.2
+      },
+      "pick": "2"
+    },
+    {
+      "no": 10,
+      "home": "Ｇ大阪",
+      "away": "東京Ｖ",
+      "market": {
+        "home": 51.04,
+        "draw": 28.03,
+        "away": 20.93
+      },
+      "probabilities": {
+        "home": 45.5,
+        "draw": 29.2,
+        "away": 25.3
+      },
+      "pick": "1"
+    },
+    {
+      "no": 11,
+      "home": "いわき",
+      "away": "徳島",
+      "market": {
+        "home": 44.37,
+        "draw": 25.89,
+        "away": 29.74
+      },
+      "probabilities": {
+        "home": 56.9,
+        "draw": 23.6,
+        "away": 19.5
+      },
+      "pick": "1"
+    },
+    {
+      "no": 12,
+      "home": "鳥栖",
+      "away": "横浜FC",
+      "market": {
+        "home": 44.64,
+        "draw": 24.2,
+        "away": 31.16
+      },
+      "probabilities": {
+        "home": 49.7,
+        "draw": 24.2,
+        "away": 26.1
+      },
+      "pick": "1"
+    },
+    {
+      "no": 13,
+      "home": "山形",
+      "away": "八戸",
+      "market": {
+        "home": 61.14,
+        "draw": 19.84,
+        "away": 19.02
+      },
+      "probabilities": {
+        "home": 38.3,
+        "draw": 31.7,
+        "away": 30
+      },
+      "pick": "1"
+    }
+  ]
+}

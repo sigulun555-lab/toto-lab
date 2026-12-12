@@ -1,0 +1,286 @@
+{
+ "round": 1679,
+ "author": "Muse",
+ "version": "v2（最終）",
+ "receivedFromUser": "2026-12-12 12:4x JST（ユーザーが貼り付け）",
+ "probabilityUnit": "percent: home/draw/away",
+ "carryoverYen": 67828075,
+ "carryoverNote": "Muse表記「確定」。ClaudeもRakutenで確認済み",
+ "matches": [
+  {
+   "no": 1,
+   "home": "C大阪",
+   "away": "町田",
+   "probs": {
+    "home": 17.6,
+    "draw": 21.6,
+    "away": 60.8
+   },
+   "marketShownByMuse": {
+    "home": 12.7,
+    "draw": 19.8,
+    "away": 67.6
+   }
+  },
+  {
+   "no": 2,
+   "home": "京都",
+   "away": "千葉",
+   "probs": {
+    "home": 51.8,
+    "draw": 24.1,
+    "away": 24.1
+   },
+   "marketShownByMuse": {
+    "home": 48.0,
+    "draw": 24.8,
+    "away": 27.2
+   }
+  },
+  {
+   "no": 3,
+   "home": "広島",
+   "away": "鹿島",
+   "probs": {
+    "home": 48.0,
+    "draw": 24.9,
+    "away": 27.1
+   },
+   "marketShownByMuse": {
+    "home": 47.3,
+    "draw": 27.5,
+    "away": 25.2
+   }
+  },
+  {
+   "no": 4,
+   "home": "浦和",
+   "away": "川崎Ｆ",
+   "probs": {
+    "home": 42.1,
+    "draw": 25.6,
+    "away": 32.3
+   },
+   "marketShownByMuse": {
+    "home": 37.6,
+    "draw": 27.4,
+    "away": 35.0
+   }
+  },
+  {
+   "no": 5,
+   "home": "名古屋",
+   "away": "水戸",
+   "probs": {
+    "home": 50.6,
+    "draw": 24.4,
+    "away": 25.0
+   },
+   "marketShownByMuse": {
+    "home": 59.5,
+    "draw": 24.0,
+    "away": 16.6
+   }
+  },
+  {
+   "no": 6,
+   "home": "清水",
+   "away": "神戸",
+   "probs": {
+    "home": 23.7,
+    "draw": 24.0,
+    "away": 52.3
+   },
+   "marketShownByMuse": {
+    "home": 16.9,
+    "draw": 19.8,
+    "away": 63.3
+   }
+  },
+  {
+   "no": 7,
+   "home": "横浜FM",
+   "away": "長崎",
+   "probs": {
+    "home": 64.4,
+    "draw": 20.3,
+    "away": 15.3
+   },
+   "marketShownByMuse": {
+    "home": 73.0,
+    "draw": 17.2,
+    "away": 9.8
+   }
+  },
+  {
+   "no": 8,
+   "home": "岡山",
+   "away": "柏",
+   "probs": {
+    "home": 22.2,
+    "draw": 23.5,
+    "away": 54.3
+   },
+   "marketShownByMuse": {
+    "home": 14.8,
+    "draw": 18.0,
+    "away": 67.2
+   }
+  },
+  {
+   "no": 9,
+   "home": "福岡",
+   "away": "FC東京",
+   "probs": {
+    "home": 3.1,
+    "draw": 7.9,
+    "away": 89.0
+   },
+   "marketShownByMuse": {
+    "home": 9.6,
+    "draw": 13.0,
+    "away": 77.4
+   }
+  },
+  {
+   "no": 10,
+   "home": "Ｇ大阪",
+   "away": "東京Ｖ",
+   "probs": {
+    "home": 40.6,
+    "draw": 25.8,
+    "away": 33.7
+   },
+   "marketShownByMuse": {
+    "home": 51.0,
+    "draw": 28.0,
+    "away": 21.0
+   }
+  },
+  {
+   "no": 11,
+   "home": "いわき",
+   "away": "徳島",
+   "probs": {
+    "home": 45.8,
+    "draw": 25.2,
+    "away": 28.9
+   },
+   "marketShownByMuse": {
+    "home": 44.3,
+    "draw": 25.9,
+    "away": 29.8
+   }
+  },
+  {
+   "no": 12,
+   "home": "鳥栖",
+   "away": "横浜FC",
+   "probs": {
+    "home": 37.5,
+    "draw": 25.9,
+    "away": 36.7
+   },
+   "marketShownByMuse": {
+    "home": 44.6,
+    "draw": 24.2,
+    "away": 31.2
+   }
+  },
+  {
+   "no": 13,
+   "home": "山形",
+   "away": "八戸",
+   "probs": {
+    "home": 44.2,
+    "draw": 25.4,
+    "away": 30.4
+   },
+   "marketShownByMuse": {
+    "home": 61.4,
+    "draw": 19.7,
+    "away": 18.9
+   }
+  }
+ ],
+ "favoriteColumn": "2/1/1/1/1/2/1/2/2/1/1/1/1",
+ "miniTotoA": "2/1/1/1/1",
+ "miniTotoB": "2/1/2/2/1",
+ "splitMatches": "0（Muse＋市場＋Claude参考で割れなし）",
+ "valueDiff10ptPlus": "No.9 FC東京勝ち +11.6のみ",
+ "drawExpectation": 2.99,
+ "avgLambdaTotal": 2.85,
+ "goal3": [
+  {
+   "team": "C大阪",
+   "p": [
+    39.2,
+    36.7,
+    17.2,
+    6.9
+   ],
+   "pick": 0,
+   "marketFav": 1
+  },
+  {
+   "team": "町田",
+   "p": [
+    14.4,
+    27.9,
+    27.0,
+    30.6
+   ],
+   "pick": "3+",
+   "marketFav": 2
+  },
+  {
+   "team": "浦和",
+   "p": [
+    23.3,
+    33.9,
+    24.7,
+    18.0
+   ],
+   "pick": 1
+  },
+  {
+   "team": "川崎F",
+   "p": [
+    28.8,
+    35.9,
+    22.3,
+    13.0
+   ],
+   "pick": 1
+  },
+  {
+   "team": "名古屋",
+   "p": [
+    19.0,
+    31.6,
+    26.2,
+    23.2
+   ],
+   "pick": 1
+  },
+  {
+   "team": "水戸",
+   "p": [
+    33.5,
+    36.6,
+    20.0,
+    9.8
+   ],
+   "pick": 1
+  }
+ ],
+ "buyPlansUnpurchased": {
+  "single": "1口100円",
+  "A": "No.4・10・12ダブル 8口800円",
+  "B": "A＋No.11・13 32口3,200円",
+  "C": "B＋No.3 64口6,400円",
+  "BtripleNo12": "48口4,800円",
+  "EVtrial": "7口700円（モデル内EV約831円）"
+ },
+ "note": "確率はv1から不変。Muse側の『Claude分身との相違』欄は、ClaudeモデルのみがNo.8・No.13で引き分け本命であることを指す。"
+}

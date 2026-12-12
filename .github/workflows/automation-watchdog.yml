@@ -90,7 +90,6 @@ jobs:
                 repo: context.repo.repo,
                 title,
                 body,
-                labels: ['automation-watchdog']
               });
             }
             core.setFailed('No successful scheduled GOAL3 sync found in the last 2 hours.');

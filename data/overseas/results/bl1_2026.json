@@ -1090,9 +1090,9 @@
    "matchday": "13. Spieltag",
    "home": "Hamburger SV",
    "away": "FC Schalke 04",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 83264,
@@ -1100,9 +1100,9 @@
    "matchday": "13. Spieltag",
    "home": "Borussia Dortmund",
    "away": "FC Augsburg",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
   },
   {
    "matchID": 83265,
@@ -1110,9 +1110,9 @@
    "matchday": "13. Spieltag",
    "home": "VfB Stuttgart",
    "away": "1. FC Union Berlin",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 83270,
@@ -1120,9 +1120,9 @@
    "matchday": "13. Spieltag",
    "home": "1. FC Köln",
    "away": "RB Leipzig",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "matchID": 83272,
@@ -1130,9 +1130,9 @@
    "matchday": "13. Spieltag",
    "home": "SC Paderborn 07",
    "away": "SV 07 Elversberg",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
   },
   {
    "matchID": 83268,
@@ -1140,9 +1140,9 @@
    "matchday": "13. Spieltag",
    "home": "Borussia Mönchengladbach",
    "away": "Eintracht Frankfurt",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 83267,
@@ -1150,9 +1150,9 @@
    "matchday": "13. Spieltag",
    "home": "1. FSV Mainz 05",
    "away": "SC Freiburg",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
   },
   {
    "matchID": 83266,
@@ -1160,9 +1160,9 @@
    "matchday": "13. Spieltag",
    "home": "TSG Hoffenheim",
    "away": "FC Bayern München",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 83271,
@@ -1170,9 +1170,9 @@
    "matchday": "13. Spieltag",
    "home": "SV Werder Bremen",
    "away": "Bayer 04 Leverkusen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 83273,
@@ -1436,7 +1436,7 @@
   },
   {
    "matchID": 83298,
-   "kickoffUTC": "2027-01-13T19:30:00Z",
+   "kickoffUTC": "2027-01-14T19:30:00Z",
    "matchday": "16. Spieltag",
    "home": "FC Schalke 04",
    "away": "SV Werder Bremen",

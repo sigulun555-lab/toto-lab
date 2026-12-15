@@ -1170,9 +1170,9 @@
    "matchday": 14,
    "home": "Académico de Viseu FC",
    "away": "FC Arouca",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 567380,
@@ -1180,9 +1180,9 @@
    "matchday": 14,
    "home": "GD Estoril Praia",
    "away": "CD Santa Clara",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 567374,
@@ -1190,9 +1190,9 @@
    "matchday": 14,
    "home": "CS Marítimo",
    "away": "Rio Ave FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 567376,
@@ -1200,9 +1200,9 @@
    "matchday": 14,
    "home": "Gil Vicente FC",
    "away": "Sporting Clube de Portugal",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
   },
   {
    "matchID": 567377,
@@ -1210,9 +1210,9 @@
    "matchday": 14,
    "home": "Casa Pia AC",
    "away": "CD Nacional",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 567379,
@@ -1220,9 +1220,9 @@
    "matchday": 14,
    "home": "Moreirense FC",
    "away": "FC Famalicão",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 567378,
@@ -1230,9 +1230,9 @@
    "matchday": 14,
    "home": "Vitória SC",
    "away": "FC Alverca",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 567382,
@@ -1240,9 +1240,9 @@
    "matchday": 14,
    "home": "FC Porto",
    "away": "CF Estrela da Amadora",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 567381,

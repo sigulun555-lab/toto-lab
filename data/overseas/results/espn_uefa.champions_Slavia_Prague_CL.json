@@ -5,6 +5,15 @@
  "note": "ESPN公開データ（非公式）。チーム単位の日程。",
  "matches": [
   {
+   "eventID": "401915284",
+   "kickoffUTC": "2026-12-08T20:00Z",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 5
+  },
+  {
    "eventID": "401915293",
    "kickoffUTC": "2026-11-25T17:45Z",
    "home": "Slavia Prague",

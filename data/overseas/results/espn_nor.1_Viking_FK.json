@@ -5,6 +5,15 @@
  "note": "ESPN公開データ（非公式）。チーム単位の日程。",
  "matches": [
   {
+   "eventID": "401843510",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "home": "Viking FK",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
    "eventID": "401843502",
    "kickoffUTC": "2026-12-04T18:00Z",
    "home": "Molde",

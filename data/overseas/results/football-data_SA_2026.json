@@ -1410,9 +1410,9 @@
    "matchday": 15,
    "home": "Udinese Calcio",
    "away": "Frosinone Calcio",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
   },
   {
    "matchID": 558494,
@@ -1420,9 +1420,9 @@
    "matchday": 15,
    "home": "Cagliari Calcio",
    "away": "Venezia FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 558492,
@@ -1430,9 +1430,9 @@
    "matchday": 15,
    "home": "US Lecce",
    "away": "US Sassuolo Calcio",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 558490,
@@ -1440,9 +1440,9 @@
    "matchday": 15,
    "home": "Como 1907",
    "away": "Bologna FC 1909",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 558498,
@@ -1450,9 +1450,9 @@
    "matchday": 15,
    "home": "SS Lazio",
    "away": "AS Roma",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 558495,
@@ -1460,9 +1460,9 @@
    "matchday": 15,
    "home": "FC Internazionale Milano",
    "away": "Torino FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
   },
   {
    "matchID": 558493,
@@ -1470,9 +1470,9 @@
    "matchday": 15,
    "home": "Parma Calcio 1913",
    "away": "ACF Fiorentina",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 558489,
@@ -1480,9 +1480,9 @@
    "matchday": 15,
    "home": "SSC Napoli",
    "away": "AC Milan",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 558497,
@@ -1490,9 +1490,9 @@
    "matchday": 15,
    "home": "Atalanta BC",
    "away": "Genoa CFC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 558496,
@@ -1500,9 +1500,9 @@
    "matchday": 15,
    "home": "Juventus FC",
    "away": "AC Monza",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 558482,

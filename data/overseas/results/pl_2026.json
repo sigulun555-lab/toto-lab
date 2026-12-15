@@ -1310,9 +1310,9 @@
    "matchday": "14. Spieltag",
    "home": "Chelsea FC",
    "away": "FC Liverpool",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 86659,
@@ -1320,9 +1320,9 @@
    "matchday": "14. Spieltag",
    "home": "AFC Bournemouth",
    "away": "Hull City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 86660,
@@ -1330,9 +1330,9 @@
    "matchday": "14. Spieltag",
    "home": "Aston Villa",
    "away": "Crystal Palace FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
   },
   {
    "matchID": 86664,
@@ -1340,9 +1340,9 @@
    "matchday": "14. Spieltag",
    "home": "Leeds United",
    "away": "Ipswich Town",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 86665,
@@ -1350,9 +1350,9 @@
    "matchday": "14. Spieltag",
    "home": "Manchester United FC",
    "away": "Coventry City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 86667,
@@ -1360,9 +1360,9 @@
    "matchday": "14. Spieltag",
    "home": "Nottingham Forest",
    "away": "Brighton & Hove Albion",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 86661,
@@ -1370,9 +1370,9 @@
    "matchday": "14. Spieltag",
    "home": "Brentford F.C.",
    "away": "Manchester City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 86663,
@@ -1380,9 +1380,9 @@
    "matchday": "14. Spieltag",
    "home": "Everton FC",
    "away": "Fulham FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 86666,
@@ -1390,9 +1390,9 @@
    "matchday": "14. Spieltag",
    "home": "Newcastle United FC",
    "away": "Sunderland",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 86668,
@@ -1400,9 +1400,9 @@
    "matchday": "14. Spieltag",
    "home": "Tottenham Hotspur FC",
    "away": "FC Arsenal",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 86673,
@@ -1410,9 +1410,9 @@
    "matchday": "15. Spieltag",
    "home": "Fulham FC",
    "away": "Brentford F.C.",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 86675,
@@ -1420,9 +1420,9 @@
    "matchday": "15. Spieltag",
    "home": "Ipswich Town",
    "away": "Newcastle United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 86676,
@@ -1430,9 +1430,9 @@
    "matchday": "15. Spieltag",
    "home": "FC Liverpool",
    "away": "Leeds United",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 86677,
@@ -1440,9 +1440,9 @@
    "matchday": "15. Spieltag",
    "home": "Manchester City",
    "away": "Chelsea FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
   },
   {
    "matchID": 86669,
@@ -1450,9 +1450,9 @@
    "matchday": "15. Spieltag",
    "home": "FC Arsenal",
    "away": "AFC Bournemouth",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "matchID": 86670,
@@ -1460,9 +1460,9 @@
    "matchday": "15. Spieltag",
    "home": "Brighton & Hove Albion",
    "away": "Everton FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 86678,
@@ -1470,9 +1470,9 @@
    "matchday": "15. Spieltag",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 86671,
@@ -1480,9 +1480,9 @@
    "matchday": "15. Spieltag",
    "home": "Coventry City",
    "away": "Aston Villa",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
   },
   {
    "matchID": 86672,
@@ -1490,9 +1490,9 @@
    "matchday": "15. Spieltag",
    "home": "Crystal Palace FC",
    "away": "Manchester United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 86674,

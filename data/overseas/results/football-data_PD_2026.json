@@ -1520,9 +1520,9 @@
    "matchday": 8,
    "home": "Rayo Vallecano de Madrid",
    "away": "Athletic Club",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
   },
   {
    "matchID": 564783,
@@ -1530,9 +1530,9 @@
    "matchday": 16,
    "home": "Elche CF",
    "away": "Sevilla FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 564782,
@@ -1540,9 +1540,9 @@
    "matchday": 16,
    "home": "Levante UD",
    "away": "Deportivo Alavés",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
   },
   {
    "matchID": 564784,
@@ -1550,9 +1550,9 @@
    "matchday": 16,
    "home": "Villarreal CF",
    "away": "Rayo Vallecano de Madrid",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 564779,
@@ -1560,9 +1560,9 @@
    "matchday": 16,
    "home": "Málaga CF",
    "away": "FC Barcelona",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
   },
   {
    "matchID": 564785,
@@ -1570,9 +1570,9 @@
    "matchday": 16,
    "home": "Real Betis Balompié",
    "away": "Real Racing Club de Santander",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 564787,
@@ -1580,9 +1580,9 @@
    "matchday": 16,
    "home": "Club Atlético de Madrid",
    "away": "Valencia CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 564781,
@@ -1590,9 +1590,9 @@
    "matchday": 16,
    "home": "RC Deportivo La Coruña",
    "away": "Athletic Club",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 564786,
@@ -1600,9 +1600,9 @@
    "matchday": 16,
    "home": "Real Sociedad de Fútbol",
    "away": "Getafe CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 564780,
@@ -1610,9 +1610,9 @@
    "matchday": 16,
    "home": "Real Madrid CF",
    "away": "CA Osasuna",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
   },
   {
    "matchID": 564778,

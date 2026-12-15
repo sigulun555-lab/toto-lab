@@ -1,0 +1,211 @@
+{
+ "updatedAt": "2026-12-15",
+ "source": "https://toto.rakuten.co.jp/toto/schedule/<round>/（各回のtoto13表と、mini toto A/B表を照合）",
+ "note": "1682回は13試合すべて海外。1684・1685回はtoto13の一部が海外（プレミア）と思われるが、toto13全13試合の一覧は未取得（楽天ページはmini toto A/B表のみ確認）。1683回は未発表。1684・1685回の一覧は、前日に取り直す。",
+ "rounds": {
+  "1682": [
+   {
+    "matchNumber": 1,
+    "date": "12/19",
+    "home_jp": "バイヤー レヴァークーゼン",
+    "away_jp": "アイントラハト フランクフルト"
+   },
+   {
+    "matchNumber": 2,
+    "date": "12/19",
+    "home_jp": "ＦＳＶマインツ０５",
+    "away_jp": "１．ＦＣケルン"
+   },
+   {
+    "matchNumber": 3,
+    "date": "12/20",
+    "home_jp": "ＳＣフライブルク",
+    "away_jp": "シュツットガルト"
+   },
+   {
+    "matchNumber": 4,
+    "date": "12/21",
+    "home_jp": "ウニオン ベルリン",
+    "away_jp": "ホッフェンハイム"
+   },
+   {
+    "matchNumber": 5,
+    "date": "12/21",
+    "home_jp": "シャルケ０４",
+    "away_jp": "ボルシア メンヘングラードバッ"
+   },
+   {
+    "matchNumber": 6,
+    "date": "12/19",
+    "home_jp": "ＦＣアウグスブルク",
+    "away_jp": "ＳＣパーダーボルン"
+   },
+   {
+    "matchNumber": 7,
+    "date": "12/19",
+    "home_jp": "エルフェアスベルク",
+    "away_jp": "ハンブルガー"
+   },
+   {
+    "matchNumber": 8,
+    "date": "12/20",
+    "home_jp": "ＲＢライプツィヒ",
+    "away_jp": "ボルシア ドルトムント"
+   },
+   {
+    "matchNumber": 9,
+    "date": "12/20",
+    "home_jp": "ブライトンアンドホーヴアルビオ",
+    "away_jp": "イプスウィッチ タウン"
+   },
+   {
+    "matchNumber": 10,
+    "date": "12/20",
+    "home_jp": "マンチェスター シティ",
+    "away_jp": "ハル シティ"
+   },
+   {
+    "matchNumber": 11,
+    "date": "12/20",
+    "home_jp": "リヴァプール",
+    "away_jp": "トテナム ホットスパー"
+   },
+   {
+    "matchNumber": 12,
+    "date": "12/20",
+    "home_jp": "リーズ ユナイテッド",
+    "away_jp": "フラム"
+   },
+   {
+    "matchNumber": 13,
+    "date": "12/20",
+    "home_jp": "ＡＦＣボーンマウス",
+    "away_jp": "コヴェントリー シティ"
+   }
+  ],
+  "1684": [
+   {
+    "matchNumber": 1,
+    "date": "12/26",
+    "home_jp": "アストン ヴィラ",
+    "away_jp": "リーズ ユナイテッド"
+   },
+   {
+    "matchNumber": 2,
+    "date": "12/27",
+    "home_jp": "フラム",
+    "away_jp": "ブライトンアンドホーヴアルビオ"
+   },
+   {
+    "matchNumber": 3,
+    "date": "12/27",
+    "home_jp": "イプスウィッチ タウン",
+    "away_jp": "ブレントフォード"
+   },
+   {
+    "matchNumber": 4,
+    "date": "12/27",
+    "home_jp": "ハル シティ",
+    "away_jp": "リヴァプール"
+   },
+   {
+    "matchNumber": 5,
+    "date": "12/27",
+    "home_jp": "コヴェントリー シティ",
+    "away_jp": "チェルシー"
+   },
+   {
+    "matchNumber": 6,
+    "date": "12/27",
+    "home_jp": "エヴァートン",
+    "away_jp": "サンダーランド"
+   },
+   {
+    "matchNumber": 7,
+    "date": "12/27",
+    "home_jp": "トテナム ホットスパー",
+    "away_jp": "ＡＦＣボーンマウス"
+   },
+   {
+    "matchNumber": 8,
+    "date": "12/27",
+    "home_jp": "ニューカッスル ユナイテッド",
+    "away_jp": "マンチェスター シティ"
+   },
+   {
+    "matchNumber": 9,
+    "date": "12/28",
+    "home_jp": "クリスタル パレス",
+    "away_jp": "アーセナル"
+   },
+   {
+    "matchNumber": 10,
+    "date": "12/28",
+    "home_jp": "マンチェスター ユナイテッド",
+    "away_jp": "ノッティンガム フォレスト"
+   }
+  ],
+  "1685": [
+   {
+    "matchNumber": 1,
+    "date": "12/30",
+    "home_jp": "ハル シティ",
+    "away_jp": "リーズ ユナイテッド"
+   },
+   {
+    "matchNumber": 2,
+    "date": "12/30",
+    "home_jp": "トテナム ホットスパー",
+    "away_jp": "ブライトンアンドホーヴアルビオ"
+   },
+   {
+    "matchNumber": 3,
+    "date": "12/31",
+    "home_jp": "コヴェントリー シティ",
+    "away_jp": "ブレントフォード"
+   },
+   {
+    "matchNumber": 4,
+    "date": "12/31",
+    "home_jp": "アストン ヴィラ",
+    "away_jp": "リヴァプール"
+   },
+   {
+    "matchNumber": 5,
+    "date": "12/31",
+    "home_jp": "イプスウィッチ タウン",
+    "away_jp": "チェルシー"
+   },
+   {
+    "matchNumber": 6,
+    "date": "12/30",
+    "home_jp": "エヴァートン",
+    "away_jp": "マンチェスター シティ"
+   },
+   {
+    "matchNumber": 7,
+    "date": "12/31",
+    "home_jp": "クリスタル パレス",
+    "away_jp": "ＡＦＣボーンマウス"
+   },
+   {
+    "matchNumber": 8,
+    "date": "12/31",
+    "home_jp": "フラム",
+    "away_jp": "アーセナル"
+   },
+   {
+    "matchNumber": 9,
+    "date": "12/31",
+    "home_jp": "ニューカッスル ユナイテッド",
+    "away_jp": "ノッティンガム フォレスト"
+   },
+   {
+    "matchNumber": 10,
+    "date": "12/31",
+    "home_jp": "マンチェスター ユナイテッド",
+    "away_jp": "サンダーランド"
+   }
+  ]
+ }
+}

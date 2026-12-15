@@ -260,9 +260,9 @@
    "matchday": "4. Spieltag",
    "home": "Excelsior Rotterdam",
    "away": "Sparta Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 88836,
@@ -470,9 +470,9 @@
    "matchday": "6. Spieltag",
    "home": "Go Ahead Eagles",
    "away": "FC Groningen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88855,
@@ -550,9 +550,9 @@
    "matchday": "7. Spieltag",
    "home": "FC Groningen",
    "away": "PEC Zwolle",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 88862,
@@ -560,9 +560,9 @@
    "matchday": "7. Spieltag",
    "home": "ADO Den Haag",
    "away": "SC Cambuur",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88864,
@@ -570,9 +570,9 @@
    "matchday": "7. Spieltag",
    "home": "Sparta Rotterdam",
    "away": "SC Heerenveen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
   },
   {
    "matchID": 89309,
@@ -580,9 +580,9 @@
    "matchday": "7. Spieltag",
    "home": "AFC Ajax",
    "away": "Excelsior Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88866,
@@ -590,9 +590,9 @@
    "matchday": "7. Spieltag",
    "home": "Willem II",
    "away": "Fortuna Sittard",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 88867,
@@ -600,9 +600,9 @@
    "matchday": "7. Spieltag",
    "home": "Feyenoord Rotterdam",
    "away": "FC Utrecht",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
   },
   {
    "matchID": 88868,
@@ -610,9 +610,9 @@
    "matchday": "7. Spieltag",
    "home": "AZ Alkmaar",
    "away": "SC Telstar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88869,
@@ -620,9 +620,9 @@
    "matchday": "7. Spieltag",
    "home": "FC Twente Enschede",
    "away": "PSV Eindhoven",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 88870,
@@ -630,9 +630,9 @@
    "matchday": "7. Spieltag",
    "home": "NEC Nijmegen",
    "away": "Go Ahead Eagles",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88871,
@@ -640,9 +640,9 @@
    "matchday": "8. Spieltag",
    "home": "PSV Eindhoven",
    "away": "SC Heerenveen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 88872,
@@ -650,9 +650,9 @@
    "matchday": "8. Spieltag",
    "home": "Go Ahead Eagles",
    "away": "Sparta Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
   },
   {
    "matchID": 88873,
@@ -660,9 +660,9 @@
    "matchday": "8. Spieltag",
    "home": "Feyenoord Rotterdam",
    "away": "AZ Alkmaar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 88874,
@@ -670,9 +670,9 @@
    "matchday": "8. Spieltag",
    "home": "Fortuna Sittard",
    "away": "FC Twente Enschede",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88875,
@@ -680,9 +680,9 @@
    "matchday": "8. Spieltag",
    "home": "AFC Ajax",
    "away": "NEC Nijmegen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88876,
@@ -690,9 +690,9 @@
    "matchday": "8. Spieltag",
    "home": "FC Utrecht",
    "away": "Willem II",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 88877,
@@ -700,9 +700,9 @@
    "matchday": "8. Spieltag",
    "home": "PEC Zwolle",
    "away": "SC Cambuur",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 88878,
@@ -710,9 +710,9 @@
    "matchday": "8. Spieltag",
    "home": "SC Telstar",
    "away": "ADO Den Haag",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 89310,
@@ -720,9 +720,9 @@
    "matchday": "8. Spieltag",
    "home": "Excelsior Rotterdam",
    "away": "FC Groningen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
   },
   {
    "matchID": 89311,
@@ -730,9 +730,9 @@
    "matchday": "9. Spieltag",
    "home": "SC Heerenveen",
    "away": "Excelsior Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 88881,
@@ -740,9 +740,9 @@
    "matchday": "9. Spieltag",
    "home": "ADO Den Haag",
    "away": "PSV Eindhoven",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 88882,
@@ -750,9 +750,9 @@
    "matchday": "9. Spieltag",
    "home": "SC Telstar",
    "away": "Feyenoord Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
   },
   {
    "matchID": 88883,
@@ -760,9 +760,9 @@
    "matchday": "9. Spieltag",
    "home": "Sparta Rotterdam",
    "away": "Willem II",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 88884,
@@ -770,9 +770,9 @@
    "matchday": "9. Spieltag",
    "home": "PEC Zwolle",
    "away": "Go Ahead Eagles",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "matchID": 88885,
@@ -780,9 +780,9 @@
    "matchday": "9. Spieltag",
    "home": "SC Cambuur",
    "away": "AZ Alkmaar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88886,
@@ -790,9 +790,9 @@
    "matchday": "9. Spieltag",
    "home": "FC Groningen",
    "away": "AFC Ajax",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
   },
   {
    "matchID": 88887,
@@ -800,9 +800,9 @@
    "matchday": "9. Spieltag",
    "home": "NEC Nijmegen",
    "away": "Fortuna Sittard",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88888,
@@ -810,9 +810,9 @@
    "matchday": "9. Spieltag",
    "home": "FC Twente Enschede",
    "away": "FC Utrecht",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 88889,
@@ -820,9 +820,9 @@
    "matchday": "10. Spieltag",
    "home": "Go Ahead Eagles",
    "away": "SC Telstar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 88890,
@@ -830,9 +830,9 @@
    "matchday": "10. Spieltag",
    "home": "FC Utrecht",
    "away": "PEC Zwolle",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88891,
@@ -840,9 +840,9 @@
    "matchday": "10. Spieltag",
    "home": "Willem II",
    "away": "SC Cambuur",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 6
   },
   {
    "matchID": 88892,
@@ -850,9 +850,9 @@
    "matchday": "10. Spieltag",
    "home": "ADO Den Haag",
    "away": "SC Heerenveen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
   },
   {
    "matchID": 89312,
@@ -860,9 +860,9 @@
    "matchday": "10. Spieltag",
    "home": "Fortuna Sittard",
    "away": "Excelsior Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88894,
@@ -870,9 +870,9 @@
    "matchday": "10. Spieltag",
    "home": "NEC Nijmegen",
    "away": "FC Groningen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88895,
@@ -880,9 +880,9 @@
    "matchday": "10. Spieltag",
    "home": "PSV Eindhoven",
    "away": "Feyenoord Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88896,
@@ -890,9 +890,9 @@
    "matchday": "10. Spieltag",
    "home": "Sparta Rotterdam",
    "away": "AFC Ajax",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 88897,
@@ -900,9 +900,9 @@
    "matchday": "10. Spieltag",
    "home": "AZ Alkmaar",
    "away": "FC Twente Enschede",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 88898,
@@ -910,9 +910,9 @@
    "matchday": "11. Spieltag",
    "home": "Feyenoord Rotterdam",
    "away": "Fortuna Sittard",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88899,
@@ -920,9 +920,9 @@
    "matchday": "11. Spieltag",
    "home": "PSV Eindhoven",
    "away": "Willem II",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 7,
+   "awayGoals": 0
   },
   {
    "matchID": 88900,
@@ -930,9 +930,9 @@
    "matchday": "11. Spieltag",
    "home": "SC Heerenveen",
    "away": "NEC Nijmegen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88901,
@@ -940,9 +940,9 @@
    "matchday": "11. Spieltag",
    "home": "AFC Ajax",
    "away": "AZ Alkmaar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88902,
@@ -950,9 +950,9 @@
    "matchday": "11. Spieltag",
    "home": "SC Cambuur",
    "away": "Go Ahead Eagles",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 88903,
@@ -960,9 +960,9 @@
    "matchday": "11. Spieltag",
    "home": "PEC Zwolle",
    "away": "ADO Den Haag",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88905,
@@ -970,9 +970,9 @@
    "matchday": "11. Spieltag",
    "home": "SC Telstar",
    "away": "FC Utrecht",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
   },
   {
    "matchID": 89313,
@@ -980,9 +980,9 @@
    "matchday": "11. Spieltag",
    "home": "Excelsior Rotterdam",
    "away": "FC Twente Enschede",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 9
   },
   {
    "matchID": 88906,
@@ -990,9 +990,9 @@
    "matchday": "11. Spieltag",
    "home": "FC Groningen",
    "away": "Sparta Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
   },
   {
    "matchID": 88907,
@@ -1000,9 +1000,9 @@
    "matchday": "12. Spieltag",
    "home": "Willem II",
    "away": "PEC Zwolle",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88908,
@@ -1010,9 +1010,9 @@
    "matchday": "12. Spieltag",
    "home": "Fortuna Sittard",
    "away": "SC Telstar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88909,
@@ -1020,9 +1020,9 @@
    "matchday": "12. Spieltag",
    "home": "ADO Den Haag",
    "away": "Sparta Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 89314,
@@ -1030,9 +1030,9 @@
    "matchday": "12. Spieltag",
    "home": "Excelsior Rotterdam",
    "away": "Go Ahead Eagles",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 88911,
@@ -1040,9 +1040,9 @@
    "matchday": "12. Spieltag",
    "home": "SC Heerenveen",
    "away": "Feyenoord Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 3
   },
   {
    "matchID": 88912,
@@ -1050,9 +1050,9 @@
    "matchday": "12. Spieltag",
    "home": "FC Twente Enschede",
    "away": "AFC Ajax",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88913,
@@ -1060,9 +1060,9 @@
    "matchday": "12. Spieltag",
    "home": "SC Cambuur",
    "away": "PSV Eindhoven",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
   },
   {
    "matchID": 88914,
@@ -1070,9 +1070,9 @@
    "matchday": "12. Spieltag",
    "home": "AZ Alkmaar",
    "away": "FC Groningen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
   },
   {
    "matchID": 88915,
@@ -1080,9 +1080,9 @@
    "matchday": "12. Spieltag",
    "home": "FC Utrecht",
    "away": "NEC Nijmegen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
   },
   {
    "matchID": 88916,
@@ -1090,9 +1090,9 @@
    "matchday": "13. Spieltag",
    "home": "NEC Nijmegen",
    "away": "PSV Eindhoven",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
   },
   {
    "matchID": 88917,
@@ -1100,9 +1100,9 @@
    "matchday": "13. Spieltag",
    "home": "FC Utrecht",
    "away": "SC Cambuur",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
   },
   {
    "matchID": 89315,
@@ -1110,9 +1110,9 @@
    "matchday": "13. Spieltag",
    "home": "Feyenoord Rotterdam",
    "away": "Excelsior Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
   },
   {
    "matchID": 88919,
@@ -1120,9 +1120,9 @@
    "matchday": "13. Spieltag",
    "home": "FC Groningen",
    "away": "SC Heerenveen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 88920,
@@ -1130,9 +1130,9 @@
    "matchday": "13. Spieltag",
    "home": "SC Telstar",
    "away": "PEC Zwolle",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 88921,
@@ -1140,9 +1140,9 @@
    "matchday": "13. Spieltag",
    "home": "FC Twente Enschede",
    "away": "Willem II",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 88922,
@@ -1150,9 +1150,9 @@
    "matchday": "13. Spieltag",
    "home": "AFC Ajax",
    "away": "ADO Den Haag",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 88923,
@@ -1160,9 +1160,9 @@
    "matchday": "13. Spieltag",
    "home": "Sparta Rotterdam",
    "away": "AZ Alkmaar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
   },
   {
    "matchID": 88924,
@@ -1170,9 +1170,9 @@
    "matchday": "13. Spieltag",
    "home": "Go Ahead Eagles",
    "away": "Fortuna Sittard",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 88925,
@@ -1180,9 +1180,19 @@
    "matchday": "14. Spieltag",
    "home": "FC Groningen",
    "away": "Willem II",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 89316,
+   "kickoffUTC": "2026-11-28T15:30:00Z",
+   "matchday": "14. Spieltag",
+   "home": "Excelsior Rotterdam",
+   "away": "SC Telstar",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88927,
@@ -1190,9 +1200,9 @@
    "matchday": "14. Spieltag",
    "home": "PSV Eindhoven",
    "away": "Go Ahead Eagles",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 88928,
@@ -1200,9 +1210,9 @@
    "matchday": "14. Spieltag",
    "home": "SC Cambuur",
    "away": "Sparta Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 88929,
@@ -1210,9 +1220,9 @@
    "matchday": "14. Spieltag",
    "home": "ADO Den Haag",
    "away": "FC Utrecht",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
   },
   {
    "matchID": 88930,
@@ -1220,9 +1230,9 @@
    "matchday": "14. Spieltag",
    "home": "Feyenoord Rotterdam",
    "away": "AFC Ajax",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88931,
@@ -1230,9 +1240,9 @@
    "matchday": "14. Spieltag",
    "home": "Fortuna Sittard",
    "away": "SC Heerenveen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 88932,
@@ -1240,9 +1250,9 @@
    "matchday": "14. Spieltag",
    "home": "PEC Zwolle",
    "away": "AZ Alkmaar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88933,
@@ -1250,9 +1260,9 @@
    "matchday": "14. Spieltag",
    "home": "NEC Nijmegen",
    "away": "FC Twente Enschede",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 88943,
@@ -1260,19 +1270,9 @@
    "matchday": "15. Spieltag",
    "home": "SC Telstar",
    "away": "FC Groningen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 89316,
-   "kickoffUTC": "2026-12-05T14:30:00Z",
-   "matchday": "14. Spieltag",
-   "home": "Excelsior Rotterdam",
-   "away": "SC Telstar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 88944,
@@ -1280,9 +1280,9 @@
    "matchday": "15. Spieltag",
    "home": "Willem II",
    "away": "Feyenoord Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88945,
@@ -1290,9 +1290,9 @@
    "matchday": "15. Spieltag",
    "home": "Sparta Rotterdam",
    "away": "NEC Nijmegen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 88946,
@@ -1300,9 +1300,9 @@
    "matchday": "15. Spieltag",
    "home": "AZ Alkmaar",
    "away": "PSV Eindhoven",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 88947,
@@ -1310,9 +1310,9 @@
    "matchday": "15. Spieltag",
    "home": "Fortuna Sittard",
    "away": "PEC Zwolle",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 88948,
@@ -1320,9 +1320,9 @@
    "matchday": "15. Spieltag",
    "home": "SC Heerenveen",
    "away": "SC Cambuur",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 88949,
@@ -1330,9 +1330,9 @@
    "matchday": "15. Spieltag",
    "home": "AFC Ajax",
    "away": "FC Utrecht",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 88950,
@@ -1340,9 +1340,9 @@
    "matchday": "15. Spieltag",
    "home": "Go Ahead Eagles",
    "away": "FC Twente Enschede",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 89317,
@@ -1360,9 +1360,9 @@
    "matchday": "16. Spieltag",
    "home": "FC Utrecht",
    "away": "Fortuna Sittard",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88953,
@@ -1370,9 +1370,9 @@
    "matchday": "16. Spieltag",
    "home": "SC Heerenveen",
    "away": "Go Ahead Eagles",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 89318,
@@ -1380,9 +1380,9 @@
    "matchday": "16. Spieltag",
    "home": "PEC Zwolle",
    "away": "Excelsior Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 88955,
@@ -1390,9 +1390,9 @@
    "matchday": "16. Spieltag",
    "home": "PSV Eindhoven",
    "away": "SC Telstar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "matchID": 88956,
@@ -1400,9 +1400,9 @@
    "matchday": "16. Spieltag",
    "home": "FC Groningen",
    "away": "Feyenoord Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 5
   },
   {
    "matchID": 88957,
@@ -1410,9 +1410,9 @@
    "matchday": "16. Spieltag",
    "home": "Willem II",
    "away": "ADO Den Haag",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 88958,
@@ -1420,9 +1420,9 @@
    "matchday": "16. Spieltag",
    "home": "AZ Alkmaar",
    "away": "NEC Nijmegen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 88959,
@@ -1430,9 +1430,9 @@
    "matchday": "16. Spieltag",
    "home": "AFC Ajax",
    "away": "SC Cambuur",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 88961,

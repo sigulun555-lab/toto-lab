@@ -910,9 +910,9 @@
    "matchday": "6.Spieltag",
    "home": "Villarreal CF",
    "away": "Sabah",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
   },
   {
    "matchID": 87479,
@@ -920,9 +920,9 @@
    "matchday": "6.Spieltag",
    "home": "Viking",
    "away": "Feyenoord Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 87480,
@@ -930,9 +930,9 @@
    "matchday": "6.Spieltag",
    "home": "FC Barcelona",
    "away": "Manchester City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 87481,
@@ -940,9 +940,9 @@
    "matchday": "6.Spieltag",
    "home": "Aston Villa",
    "away": "Paris St. Germain",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 87482,
@@ -950,9 +950,9 @@
    "matchday": "6.Spieltag",
    "home": "FC Bayern München",
    "away": "Slavia Prag",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 5
   },
   {
    "matchID": 87483,
@@ -960,9 +960,9 @@
    "matchday": "6.Spieltag",
    "home": "SSC Napoli ",
    "away": "FC Brügge",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 87484,
@@ -970,9 +970,9 @@
    "matchday": "6.Spieltag",
    "home": "AS Rom",
    "away": "Sporting CP",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 87485,
@@ -980,9 +980,9 @@
    "matchday": "6.Spieltag",
    "home": "Manchester United FC",
    "away": "RB Leipzig",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 87486,
@@ -990,9 +990,9 @@
    "matchday": "6.Spieltag",
    "home": "AEK Athen",
    "away": "Galatasaray Istanbul",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
   },
   {
    "matchID": 87487,
@@ -1000,9 +1000,9 @@
    "matchday": "6.Spieltag",
    "home": "Real Betis",
    "away": "Como 1907",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 87488,
@@ -1010,9 +1010,9 @@
    "matchday": "6.Spieltag",
    "home": "Slovan Bratislava",
    "away": "Shakhtar Donetsk",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 87489,
@@ -1020,9 +1020,9 @@
    "matchday": "6.Spieltag",
    "home": "FC Arsenal",
    "away": "Real Madrid",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
   },
   {
    "matchID": 87490,
@@ -1030,9 +1030,9 @@
    "matchday": "6.Spieltag",
    "home": "Borussia Dortmund",
    "away": "Inter Mailand",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 87491,
@@ -1040,9 +1040,9 @@
    "matchday": "6.Spieltag",
    "home": "PSV Eindhoven",
    "away": "Atletico Madrid",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 87492,
@@ -1050,9 +1050,9 @@
    "matchday": "6.Spieltag",
    "home": "FC Liverpool",
    "away": "FC Porto",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 87493,
@@ -1060,9 +1060,9 @@
    "matchday": "6.Spieltag",
    "home": "RC Lens",
    "away": "FK Bodö/Glimt",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 87494,
@@ -1070,9 +1070,9 @@
    "matchday": "6.Spieltag",
    "home": "LASK",
    "away": "Fenerbahçe SK",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 87495,
@@ -1080,9 +1080,9 @@
    "matchday": "6.Spieltag",
    "home": "VfB Stuttgart",
    "away": "Lille OSC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 87496,

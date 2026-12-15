@@ -1180,9 +1180,9 @@
    "matchday": 14,
    "home": "AJ Auxerre",
    "away": "Toulouse FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 559596,
@@ -1190,9 +1190,9 @@
    "matchday": 14,
    "home": "Paris Saint-Germain FC",
    "away": "Paris FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 559595,
@@ -1200,9 +1200,9 @@
    "matchday": 14,
    "home": "OGC Nice",
    "away": "Racing Club de Lens",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 559597,
@@ -1210,9 +1210,9 @@
    "matchday": 14,
    "home": "Angers SCO",
    "away": "RC Strasbourg Alsace",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 559598,
@@ -1220,9 +1220,9 @@
    "matchday": 14,
    "home": "Stade Brestois 29",
    "away": "ES Troyes AC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 559599,
@@ -1230,9 +1230,9 @@
    "matchday": 14,
    "home": "Le Havre AC",
    "away": "Le Mans FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 559601,
@@ -1240,9 +1240,9 @@
    "matchday": 14,
    "home": "FC Lorient",
    "away": "Lille OSC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 559600,
@@ -1250,9 +1250,9 @@
    "matchday": 14,
    "home": "Stade Rennais FC 1901",
    "away": "AS Monaco FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
   },
   {
    "matchID": 559594,
@@ -1260,9 +1260,9 @@
    "matchday": 14,
    "home": "Olympique Lyonnais",
    "away": "Olympique de Marseille",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 559587,

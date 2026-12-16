@@ -27,6 +27,7 @@ MAX_GOALS = 8
 
 # 1678回の対象クラブ（canonical -> 各情報源の表記）
 ALIASES = {
+    'Brentford': ['Brentford F.C.', 'Brentford FC', 'Brentford'],
     'Bayern Munich': ['FC Bayern München'],
     'Slavia Prague': ['Slavia Prag', 'Slavia Prague'],
     'Aston Villa': ['Aston Villa'],

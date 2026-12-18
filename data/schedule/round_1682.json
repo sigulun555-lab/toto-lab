@@ -1,0 +1,27 @@
+{
+  "round": 1682,
+  "holdDates": ["2026-12-19", "2026-12-20", "2026-12-21"],
+  "matches": [
+    { "matchNumber": 1, "homeTeam": "バイヤー・レヴァークーゼン", "awayTeam": "アイントラハト・フランクフルト" },
+    { "matchNumber": 2, "homeTeam": "FSVマインツ05", "awayTeam": "1.FCケルン" },
+    { "matchNumber": 3, "homeTeam": "SCフライブルク", "awayTeam": "シュツットガルト" },
+    { "matchNumber": 4, "homeTeam": "ウニオン・ベルリン", "awayTeam": "ホッフェンハイム" },
+    { "matchNumber": 5, "homeTeam": "シャルケ04", "awayTeam": "ボルシア・メンヘングラードバッハ" },
+    { "matchNumber": 6, "homeTeam": "FCアウグスブルク", "awayTeam": "SCパーダーボルン" },
+    { "matchNumber": 7, "homeTeam": "エルフェアスベルク", "awayTeam": "ハンブルガーSV" },
+    { "matchNumber": 8, "homeTeam": "RBライプツィヒ", "awayTeam": "ボルシア・ドルトムント" },
+    { "matchNumber": 9, "homeTeam": "ブライトン・アンド・ホーヴ・アルビオン", "awayTeam": "イプスウィッチ・タウン" },
+    { "matchNumber": 10, "homeTeam": "マンチェスター・シティ", "awayTeam": "ハル・シティ" },
+    { "matchNumber": 11, "homeTeam": "リヴァプール", "awayTeam": "トテナム・ホットスパー" },
+    { "matchNumber": 12, "homeTeam": "リーズ・ユナイテッド", "awayTeam": "フラム" },
+    { "matchNumber": 13, "homeTeam": "AFCボーンマウス", "awayTeam": "コヴェントリー・シティ" }
+  ],
+  "miniTotoA": [1, 2, 3, 4, 5],
+  "miniTotoB": [9, 10, 11, 12, 13],
+  "sources": [
+    "https://www.jpnsport.go.jp/sinko/Portals/0/sinko/toto/pdf/shiteijiai_1682.pdf",
+    "https://toto.rakuten.co.jp/toto/schedule/1682/",
+    "https://www.smbc.co.jp/kojin/toto/schedule.html"
+  ],
+  "retrievedAt": "2026-12-18T12:00:00Z"
+}

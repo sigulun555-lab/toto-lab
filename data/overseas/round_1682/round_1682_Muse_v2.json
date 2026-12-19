@@ -1,0 +1,86 @@
+{
+ "round": 1682,
+ "author": "Muse",
+ "version": "v2",
+ "kind": "Muse-run shared model, blended (not an independent Muse model)",
+ "received": "2026-12-19 JST via user",
+ "market_time": "17:15",
+ "method": "model 30% + market 70% (same blend as Claude v2)",
+ "toto13_probs_1_0_2": [
+  [
+   0.717,
+   0.152,
+   0.132
+  ],
+  [
+   0.397,
+   0.281,
+   0.321
+  ],
+  [
+   0.568,
+   0.197,
+   0.234
+  ],
+  [
+   0.197,
+   0.216,
+   0.587
+  ],
+  [
+   0.394,
+   0.315,
+   0.291
+  ],
+  [
+   0.669,
+   0.173,
+   0.158
+  ],
+  [
+   0.603,
+   0.186,
+   0.211
+  ],
+  [
+   0.309,
+   0.241,
+   0.45
+  ],
+  [
+   0.8,
+   0.127,
+   0.072
+  ],
+  [
+   0.651,
+   0.194,
+   0.156
+  ],
+  [
+   0.579,
+   0.249,
+   0.172
+  ],
+  [
+   0.602,
+   0.261,
+   0.137
+  ],
+  [
+   0.692,
+   0.166,
+   0.142
+  ]
+ ],
+ "picks": "1/1/1/2/1/1/1/2/1/1/1/1/1",
+ "GOAL3_picks": {
+  "レヴァークーゼン": "3+",
+  "フランクフルト": "1",
+  "フライブルク": "1",
+  "シュツットガルト": "1",
+  "シャルケ": "1",
+  "Ｍグラートバッハ": "1"
+ },
+ "note": "Claude/GPT not yet at Muse's time. Treat as museInd:false (shared model); GOAL3 probabilities not provided."
+}

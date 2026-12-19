@@ -1,0 +1,75 @@
+{
+ "round": 1682,
+ "version": "v2",
+ "author": "Claude",
+ "method": "0.3*Claude model-only (Poisson) + 0.7*official market (same as v1/1678 v2 method)",
+ "market_file": "market/round_1682_v2_20261219T0845Z.json",
+ "note": "Auto-run at 17:30 produced nothing; made manually by Claude before 19:00 deadline. injuries/lineups not reflected in the model.",
+ "toto13_probs_1_0_2": [
+  [
+   0.7155,
+   0.1549,
+   0.1295
+  ],
+  [
+   0.3962,
+   0.2821,
+   0.3218
+  ],
+  [
+   0.5663,
+   0.2006,
+   0.2331
+  ],
+  [
+   0.1948,
+   0.2164,
+   0.5888
+  ],
+  [
+   0.3934,
+   0.3159,
+   0.2907
+  ],
+  [
+   0.6706,
+   0.1728,
+   0.1566
+  ],
+  [
+   0.6047,
+   0.1849,
+   0.2104
+  ],
+  [
+   0.3111,
+   0.2416,
+   0.4473
+  ],
+  [
+   0.7993,
+   0.1296,
+   0.0711
+  ],
+  [
+   0.6495,
+   0.1965,
+   0.154
+  ],
+  [
+   0.5809,
+   0.2478,
+   0.1713
+  ],
+  [
+   0.6011,
+   0.2636,
+   0.1353
+  ],
+  [
+   0.6912,
+   0.167,
+   0.1417
+  ]
+ ]
+}

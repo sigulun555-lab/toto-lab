@@ -1,0 +1,225 @@
+{
+  "round": 1682,
+  "product": "toto13",
+  "model": "GPT V1 provisional overseas Poisson baseline",
+  "generatedAt": "2026-12-19T13:14:00+09:00",
+  "sourceBranch": "claude/overseas-teams-schedule",
+  "outputBranch": "gpt/overseas-round-1682-v1",
+  "status": "provisional_not_canonical_v1",
+  "trainingData": {
+    "files": [
+      "data/overseas/results/bl1_2026.json",
+      "data/overseas/results/bl1_2025.json",
+      "data/overseas/results/pl_2026.json"
+    ],
+    "finishedMatchesAfterDeduplication": 572,
+    "teams": 41,
+    "method": "Poisson attack/defence/home-advantage fit; exponential time decay half-life 480 days; L2 ridge 2.0; league-specific intercept",
+    "marketBlend": false
+  },
+  "matches": [
+    {
+      "matchNumber": 1,
+      "home": "バイヤー レヴァークーゼン",
+      "away": "アイントラハト フランクフルト",
+      "expectedGoals": {
+        "home": 2.91,
+        "away": 1.38
+      },
+      "probabilityPct": {
+        "homeWin": 68.8,
+        "draw": 15.6,
+        "awayWin": 15.6
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 2,
+      "home": "ＦＳＶマインツ０５",
+      "away": "１．ＦＣケルン",
+      "expectedGoals": {
+        "home": 1.84,
+        "away": 1.44
+      },
+      "probabilityPct": {
+        "homeWin": 47.1,
+        "draw": 22.6,
+        "awayWin": 30.3
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 3,
+      "home": "ＳＣフライブルク",
+      "away": "シュツットガルト",
+      "expectedGoals": {
+        "home": 1.93,
+        "away": 1.57
+      },
+      "probabilityPct": {
+        "homeWin": 46.4,
+        "draw": 21.9,
+        "awayWin": 31.7
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 4,
+      "home": "ウニオン ベルリン",
+      "away": "ホッフェンハイム",
+      "expectedGoals": {
+        "home": 1.42,
+        "away": 1.85
+      },
+      "probabilityPct": {
+        "homeWin": 29.7,
+        "draw": 22.6,
+        "awayWin": 47.7
+      },
+      "pick": "2"
+    },
+    {
+      "matchNumber": 5,
+      "home": "シャルケ０４",
+      "away": "ボルシア メンヘングラードバッ",
+      "expectedGoals": {
+        "home": 1.19,
+        "away": 1.12
+      },
+      "probabilityPct": {
+        "homeWin": 37.6,
+        "draw": 28.3,
+        "awayWin": 34.1
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 6,
+      "home": "ＦＣアウグスブルク",
+      "away": "ＳＣパーダーボルン",
+      "expectedGoals": {
+        "home": 1.86,
+        "away": 1.34
+      },
+      "probabilityPct": {
+        "homeWin": 49.7,
+        "draw": 22.6,
+        "awayWin": 27.7
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 7,
+      "home": "エルフェアスベルク",
+      "away": "ハンブルガー",
+      "expectedGoals": {
+        "home": 2.49,
+        "away": 1.24
+      },
+      "probabilityPct": {
+        "homeWin": 64.7,
+        "draw": 17.9,
+        "awayWin": 17.4
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 8,
+      "home": "ＲＢライプツィヒ",
+      "away": "ボルシア ドルトムント",
+      "expectedGoals": {
+        "home": 1.59,
+        "away": 1.65
+      },
+      "probabilityPct": {
+        "homeWin": 37.1,
+        "draw": 23.3,
+        "awayWin": 39.6
+      },
+      "pick": "2"
+    },
+    {
+      "matchNumber": 9,
+      "home": "ブライトンアンドホーヴアルビオ",
+      "away": "イプスウィッチ タウン",
+      "expectedGoals": {
+        "home": 3.75,
+        "away": 0.79
+      },
+      "probabilityPct": {
+        "homeWin": 88.6,
+        "draw": 7.5,
+        "awayWin": 3.9
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 10,
+      "home": "マンチェスター シティ",
+      "away": "ハル シティ",
+      "expectedGoals": {
+        "home": 1.93,
+        "away": 1.35
+      },
+      "probabilityPct": {
+        "homeWin": 51,
+        "draw": 22.1,
+        "awayWin": 26.8
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 11,
+      "home": "リヴァプール",
+      "away": "トテナム ホットスパー",
+      "expectedGoals": {
+        "home": 1.45,
+        "away": 0.9
+      },
+      "probabilityPct": {
+        "homeWin": 49.9,
+        "draw": 26.7,
+        "awayWin": 23.4
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 12,
+      "home": "リーズ ユナイテッド",
+      "away": "フラム",
+      "expectedGoals": {
+        "home": 1.65,
+        "away": 0.7
+      },
+      "probabilityPct": {
+        "homeWin": 60.2,
+        "draw": 24.2,
+        "awayWin": 15.6
+      },
+      "pick": "1"
+    },
+    {
+      "matchNumber": 13,
+      "home": "ＡＦＣボーンマウス",
+      "away": "コヴェントリー シティ",
+      "expectedGoals": {
+        "home": 3.31,
+        "away": 1.17
+      },
+      "probabilityPct": {
+        "homeWin": 78.3,
+        "draw": 12.1,
+        "awayWin": 9.6
+      },
+      "pick": "1"
+    }
+  ],
+  "limitations": [
+    "Provisional independent reproduction of the research Poisson approach; not execution of the repository's canonical predictor and not the established GPT V1 implementation.",
+    "No official vote-rate blend applied.",
+    "Injuries, suspensions, predicted lineups and official lineups not checked or incorporated.",
+    "Training data limited to listed files; Premier League historical coverage incomplete.",
+    "Probabilities not independently calibrated for this round."
+  ],
+  "pickString": "1-1-1-2-1-1-1-2-1-1-1-1-1"
+}

@@ -1,0 +1,66 @@
+{
+  "round": 1682,
+  "product": "mini-toto-A",
+  "capturedAt": "2026-12-19T15:14:00+09:00",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=06&holdCntId=1682",
+  "source": "Sports Promotion official mini toto-A vote situation",
+  "type": "vote_share_pct",
+  "outcomes": [
+    "1",
+    "0",
+    "2"
+  ],
+  "matches": [
+    {
+      "matchNumber": 1,
+      "homeTeam": "バイヤー・レヴァークーゼン",
+      "awayTeam": "アイントラハト・フランクフルト",
+      "voteSharePct": {
+        "0": 21.01,
+        "1": 61.71,
+        "2": 17.28
+      }
+    },
+    {
+      "matchNumber": 2,
+      "homeTeam": "マインツ０５",
+      "awayTeam": "１．ＦＣケルン",
+      "voteSharePct": {
+        "0": 31.24,
+        "1": 39.36,
+        "2": 29.4
+      }
+    },
+    {
+      "matchNumber": 3,
+      "homeTeam": "ＳＣフライブルク",
+      "awayTeam": "シュツットガルト",
+      "voteSharePct": {
+        "0": 22.68,
+        "1": 55.22,
+        "2": 22.1
+      }
+    },
+    {
+      "matchNumber": 4,
+      "homeTeam": "ウニオン・ベルリン",
+      "awayTeam": "ホッフェンハイム",
+      "voteSharePct": {
+        "0": 26.58,
+        "1": 21.29,
+        "2": 52.13
+      }
+    },
+    {
+      "matchNumber": 5,
+      "homeTeam": "シャルケ０４",
+      "awayTeam": "ボルシア・メンヘングラードバッハ",
+      "voteSharePct": {
+        "0": 32.55,
+        "1": 39.37,
+        "2": 28.08
+      }
+    }
+  ],
+  "note": "Official page display timestamp 15:14 JST. Vote share is not outcome probability."
+}

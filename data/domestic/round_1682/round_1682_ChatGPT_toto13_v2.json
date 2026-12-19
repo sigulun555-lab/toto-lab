@@ -1,0 +1,431 @@
+{
+  "round": 1682,
+  "product": "toto13",
+  "model": "ChatGPT independent V2",
+  "generatedAtJST": "2026-12-19T17:20:12+09:00",
+  "deadlineJST": "2026-12-19 19:00",
+  "status": "pre-deadline research/submission candidate; PR pending review; not merged",
+  "marketSnapshot": {
+    "source": "Sports Promotion official round 1682 toto vote situation",
+    "observedAtJST": "2026-12-19 16:43 JST",
+    "url": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1682",
+    "note": "Official vote shares are purchaser selections, not outcome probabilities."
+  },
+  "method": {
+    "name": "Three-source weighted ensemble",
+    "formula": "GPT independent V1 provisional 50% + Claude V1 20% + official market vote share 30%; match 7 uses GPT 70% + market 30% because Claude V1 record is absent",
+    "normalization": "per-match probabilities normalized to 100%, rounded to 0.1 percentage point",
+    "caveats": [
+      "GPT V1 is provisional overseas Poisson baseline, not canonical predictor output.",
+      "Claude V1 main file contains 12/13 matches; match 7 is missing and is not fabricated.",
+      "Injuries, suspensions and confirmed lineups not checked.",
+      "Weights carried forward from round 1679 ensemble precedent; not independently calibrated for this overseas round.",
+      "Market vote share is not the same as outcome probability."
+    ]
+  },
+  "sourceRefs": {
+    "gpt": "data/overseas/predictions/round_1682_gpt_v1.json (PR #166 branch)",
+    "claude": "predictions/round_1682_Claude.jsonl (main; 12 records)"
+  },
+  "matches": [
+    {
+      "no": 1,
+      "home": "バイヤー レヴァークーゼン",
+      "away": "アイントラハト フランクフルト",
+      "gptV1": {
+        "home": 68.8,
+        "draw": 15.6,
+        "away": 15.6
+      },
+      "claudeV1": {
+        "home": 75.1,
+        "draw": 13.6,
+        "away": 11.3
+      },
+      "officialMarket": {
+        "home": 73.5,
+        "draw": 14.8,
+        "away": 11.7
+      },
+      "probabilities": {
+        "home": 71.4,
+        "draw": 15,
+        "away": 13.6
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 2,
+      "home": "ＦＳＶマインツ０５",
+      "away": "１．ＦＣケルン",
+      "gptV1": {
+        "home": 47.1,
+        "draw": 22.6,
+        "away": 30.3
+      },
+      "claudeV1": {
+        "home": 32,
+        "draw": 42.8,
+        "away": 25.2
+      },
+      "officialMarket": {
+        "home": 37.4,
+        "draw": 30.6,
+        "away": 32
+      },
+      "probabilities": {
+        "home": 41.2,
+        "draw": 29,
+        "away": 29.8
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 3,
+      "home": "ＳＣフライブルク",
+      "away": "シュツットガルト",
+      "gptV1": {
+        "home": 46.4,
+        "draw": 21.9,
+        "away": 31.7
+      },
+      "claudeV1": {
+        "home": 67.6,
+        "draw": 18.5,
+        "away": 13.9
+      },
+      "officialMarket": {
+        "home": 62.7,
+        "draw": 18.4,
+        "away": 18.9
+      },
+      "probabilities": {
+        "home": 55.5,
+        "draw": 20.2,
+        "away": 24.3
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 4,
+      "home": "ウニオン ベルリン",
+      "away": "ホッフェンハイム",
+      "gptV1": {
+        "home": 29.7,
+        "draw": 22.6,
+        "away": 47.7
+      },
+      "claudeV1": {
+        "home": 29.4,
+        "draw": 48.1,
+        "away": 22.5
+      },
+      "officialMarket": {
+        "home": 16.3,
+        "draw": 21.5,
+        "away": 62.2
+      },
+      "probabilities": {
+        "home": 25.6,
+        "draw": 27.4,
+        "away": 47
+      },
+      "pick": "2",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 5,
+      "home": "シャルケ０４",
+      "away": "ボルシア メンヘングラードバッ",
+      "gptV1": {
+        "home": 37.6,
+        "draw": 28.3,
+        "away": 34.1
+      },
+      "claudeV1": {
+        "home": 17,
+        "draw": 35.5,
+        "away": 47.5
+      },
+      "officialMarket": {
+        "home": 40.9,
+        "draw": 33,
+        "away": 26.1
+      },
+      "probabilities": {
+        "home": 34.4,
+        "draw": 31.2,
+        "away": 34.4
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 6,
+      "home": "ＦＣアウグスブルク",
+      "away": "ＳＣパーダーボルン",
+      "gptV1": {
+        "home": 49.7,
+        "draw": 22.6,
+        "away": 27.7
+      },
+      "claudeV1": {
+        "home": 72.3,
+        "draw": 19.1,
+        "away": 8.6
+      },
+      "officialMarket": {
+        "home": 75.5,
+        "draw": 15,
+        "away": 9.5
+      },
+      "probabilities": {
+        "home": 62,
+        "draw": 19.6,
+        "away": 18.4
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 7,
+      "home": "エルフェアスベルク",
+      "away": "ハンブルガー",
+      "gptV1": {
+        "home": 64.7,
+        "draw": 17.9,
+        "away": 17.4
+      },
+      "claudeV1": null,
+      "officialMarket": {
+        "home": 59.3,
+        "draw": 18.6,
+        "away": 22.1
+      },
+      "probabilities": {
+        "home": 63.1,
+        "draw": 18.1,
+        "away": 18.8
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.7,
+        "claude": 0,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 8,
+      "home": "ＲＢライプツィヒ",
+      "away": "ボルシア ドルトムント",
+      "gptV1": {
+        "home": 37.1,
+        "draw": 23.3,
+        "away": 39.6
+      },
+      "claudeV1": {
+        "home": 73.9,
+        "draw": 13.9,
+        "away": 12.2
+      },
+      "officialMarket": {
+        "home": 28,
+        "draw": 24.9,
+        "away": 47.1
+      },
+      "probabilities": {
+        "home": 41.7,
+        "draw": 21.9,
+        "away": 36.4
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 9,
+      "home": "ブライトンアンドホーヴアルビオ",
+      "away": "イプスウィッチ タウン",
+      "gptV1": {
+        "home": 88.6,
+        "draw": 7.5,
+        "away": 3.9
+      },
+      "claudeV1": {
+        "home": 71.1,
+        "draw": 16.6,
+        "away": 12.3
+      },
+      "officialMarket": {
+        "home": 78.9,
+        "draw": 13.2,
+        "away": 7.9
+      },
+      "probabilities": {
+        "home": 82.2,
+        "draw": 11,
+        "away": 6.8
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 10,
+      "home": "マンチェスター シティ",
+      "away": "ハル シティ",
+      "gptV1": {
+        "home": 51.1,
+        "draw": 22.1,
+        "away": 26.8
+      },
+      "claudeV1": {
+        "home": 62.5,
+        "draw": 19.7,
+        "away": 17.8
+      },
+      "officialMarket": {
+        "home": 71.8,
+        "draw": 17.1,
+        "away": 11.1
+      },
+      "probabilities": {
+        "home": 59.6,
+        "draw": 20.1,
+        "away": 20.3
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 11,
+      "home": "リヴァプール",
+      "away": "トテナム ホットスパー",
+      "gptV1": {
+        "home": 49.9,
+        "draw": 26.7,
+        "away": 23.4
+      },
+      "claudeV1": {
+        "home": 40.2,
+        "draw": 35.7,
+        "away": 24.1
+      },
+      "officialMarket": {
+        "home": 61.9,
+        "draw": 24.2,
+        "away": 13.9
+      },
+      "probabilities": {
+        "home": 51.5,
+        "draw": 27.8,
+        "away": 20.7
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 12,
+      "home": "リーズ ユナイテッド",
+      "away": "フラム",
+      "gptV1": {
+        "home": 60.2,
+        "draw": 24.2,
+        "away": 15.6
+      },
+      "claudeV1": {
+        "home": 54.4,
+        "draw": 24.1,
+        "away": 21.5
+      },
+      "officialMarket": {
+        "home": 63.3,
+        "draw": 24.7,
+        "away": 12
+      },
+      "probabilities": {
+        "home": 60,
+        "draw": 24.3,
+        "away": 15.7
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    },
+    {
+      "no": 13,
+      "home": "ＡＦＣボーンマウス",
+      "away": "コヴェントリー シティ",
+      "gptV1": {
+        "home": 78.3,
+        "draw": 12.1,
+        "away": 9.6
+      },
+      "claudeV1": {
+        "home": 52.5,
+        "draw": 27.1,
+        "away": 20.4
+      },
+      "officialMarket": {
+        "home": 68.4,
+        "draw": 16.5,
+        "away": 15.1
+      },
+      "probabilities": {
+        "home": 70.2,
+        "draw": 16.4,
+        "away": 13.4
+      },
+      "pick": "1",
+      "weights": {
+        "gpt": 0.5,
+        "claude": 0.2,
+        "market": 0.3
+      }
+    }
+  ]
+}

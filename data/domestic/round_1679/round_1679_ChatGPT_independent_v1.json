@@ -1,0 +1,37 @@
+{
+  "round": 1679,
+  "product": "toto13（国内）",
+  "model": "ChatGPT independent V1",
+  "generatedAtJST": "2026-12-12",
+  "generatedAtPrecision": "date only; exact execution time not retained",
+  "deadlineJST": "2026-12-12 13:50",
+  "status": "research record; independent model-only forecast; not production",
+  "method": {
+    "name": "Poisson baseline from model.js",
+    "description": "各チームの試合日より前の直近最大12試合から攻撃・守備指標を算出し、リーグのホーム/アウェイ得点平均に適用。得点分布から1X2確率を算出。",
+    "marketUsed": false,
+    "lineupInjuryNewsUsed": false,
+    "dataCutoff": "2026-12-09",
+    "probabilityPrecision": "表示値0.1ポイントを基に各試合で合計100%へ正規化"
+  },
+  "dataGaps": [
+    "先発・負傷・出場停止情報は未反映。",
+    "市場投票率は予測確率の算出に使用していない。",
+    "確率は小数第1位表示を正規化した値であり、元モデルの未丸め内部値ではない。"
+  ],
+  "matches": [
+    {"no":1,"date":"12/12","home":"Ｃ大阪","away":"町田","modelOnly":{"home":0.063,"draw":0.122,"away":0.815,"pick":"away"}},
+    {"no":2,"date":"12/13","home":"京都","away":"千葉","modelOnly":{"home":0.436,"draw":0.242,"away":0.322,"pick":"home"}},
+    {"no":3,"date":"12/13","home":"広島","away":"鹿島","modelOnly":{"home":0.663,"draw":0.173,"away":0.164,"pick":"home"}},
+    {"no":4,"date":"12/13","home":"浦和","away":"川崎Ｆ","modelOnly":{"home":0.325,"draw":0.229,"away":0.446,"pick":"away"}},
+    {"no":5,"date":"12/13","home":"名古屋","away":"水戸","modelOnly":{"home":0.587,"draw":0.304,"away":0.109,"pick":"home"}},
+    {"no":6,"date":"12/12","home":"清水","away":"神戸","modelOnly":{"home":0.137,"draw":0.191,"away":0.672,"pick":"away"}},
+    {"no":7,"date":"12/13","home":"横浜FM","away":"長崎","modelOnly":{"home":0.478,"draw":0.310,"away":0.212,"pick":"home"}},
+    {"no":8,"date":"12/13","home":"岡山","away":"柏","modelOnly":{"home":0.219,"draw":0.216,"away":0.565,"pick":"away"}},
+    {"no":9,"date":"12/13","home":"福岡","away":"FC東京","modelOnly":{"home":0.011,"draw":0.082,"away":0.907,"pick":"away"}},
+    {"no":10,"date":"12/12","home":"Ｇ大阪","away":"東京Ｖ","modelOnly":{"home":0.376,"draw":0.306,"away":0.318,"pick":"home"}},
+    {"no":11,"date":"12/12","home":"いわき","away":"徳島","modelOnly":{"home":0.631,"draw":0.223,"away":0.146,"pick":"home"}},
+    {"no":12,"date":"12/12","home":"鳥栖","away":"横浜FC","modelOnly":{"home":0.470,"draw":0.263,"away":0.267,"pick":"home"}},
+    {"no":13,"date":"12/13","home":"山形","away":"八戸","modelOnly":{"home":0.303,"draw":0.309,"away":0.388,"pick":"away"}}
+  ]
+}

@@ -80,5 +80,6 @@
   "シャルケ": "1",
   "Ｍグラートバッハ": "1"
  },
- "note": "GOAL3 probabilities not provided. Values match Claude model-only within rounding (max diff 0.0006) - independence to be confirmed."
+ "note": "Per Muse: Claude's v1 had not arrived; Muse ran the shared overseas Poisson model and base data from toto-lab with 12:50 vote rates and aggregated probabilities/picks/GOAL3. Model design is the shared Claude-side model, so values match Claude model-only. Not counted as independent in the buy decision.",
+ "kind": "Muse-run shared model (not an independent Muse model)"
 }

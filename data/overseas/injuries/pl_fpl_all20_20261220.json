@@ -1,0 +1,314 @@
+{
+ "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
+ "retrievedAtUTC": "2026-12-19T16:06:02+00:00",
+ "scope": "プレミア全20クラブ。退団・レンタル中（status=u）は除外。今季450分以上出場した選手のみ（主力の目安）。",
+ "note": "FPL公式の負傷・出場停止の表示。status: i=負傷, d=出場が怪しい, s=出場停止, n=その他。",
+ "players": [
+  {
+   "team": "Arsenal",
+   "player": "Saka",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Thigh injury - Expected back 27 Dec",
+   "news_added": "2026-10-21T20:30:09.540957Z",
+   "minutes": 596
+  },
+  {
+   "team": "Aston Villa",
+   "player": "Lindelöf",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 2 Jan",
+   "news_added": "2026-12-13T18:00:05.153898Z",
+   "minutes": 1226
+  },
+  {
+   "team": "Brentford",
+   "player": "Kelleher",
+   "status": "s",
+   "chance_next_round": 0,
+   "news": "Suspended until 30 Dec",
+   "news_added": "2026-12-19T13:30:06.583768Z",
+   "minutes": 1380
+  },
+  {
+   "team": "Brighton",
+   "player": "Dunk",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hip injury - Unknown return date",
+   "news_added": "2026-11-29T14:30:05.705898Z",
+   "minutes": 839
+  },
+  {
+   "team": "Brighton",
+   "player": "Struijk",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "news_added": "2026-12-18T16:30:06.447312Z",
+   "minutes": 470
+  },
+  {
+   "team": "Chelsea",
+   "player": "João Pedro",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Thigh injury - 75% chance of playing",
+   "news_added": "2026-10-24T16:30:09.687729Z",
+   "minutes": 521
+  },
+  {
+   "team": "Coventry City",
+   "player": "Awoniyi",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Ankle injury - Unknown return date",
+   "news_added": "2026-11-21T16:30:05.778377Z",
+   "minutes": 487
+  },
+  {
+   "team": "Crystal Palace",
+   "player": "Mitchell",
+   "status": "d",
+   "chance_next_round": 25,
+   "news": "Knee injury - 25% chance of playing",
+   "news_added": "2026-12-03T17:00:06.221627Z",
+   "minutes": 1098
+  },
+  {
+   "team": "Crystal Palace",
+   "player": "Timber",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Ankle injury - Expected back 2 Jan",
+   "news_added": "2026-12-18T15:00:07.016936Z",
+   "minutes": 598
+  },
+  {
+   "team": "Everton",
+   "player": "Hackney",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Knock - 75% chance of playing",
+   "news_added": "2026-12-18T13:30:15.119958Z",
+   "minutes": 489
+  },
+  {
+   "team": "Fulham",
+   "player": "Bobb",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Groin injury - Expected back 16 Jan",
+   "news_added": "2026-11-28T23:00:06.007355Z",
+   "minutes": 805
+  },
+  {
+   "team": "Fulham",
+   "player": "King",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Ankle injury - Expected back 16 Jan",
+   "news_added": "2026-12-06T17:00:06.555944Z",
+   "minutes": 1063
+  },
+  {
+   "team": "Fulham",
+   "player": "Robinson",
+   "status": "s",
+   "chance_next_round": 0,
+   "news": "Suspended until 30 Dec",
+   "news_added": "2026-12-19T16:00:06.510309Z",
+   "minutes": 1157
+  },
+  {
+   "team": "Hull City",
+   "player": "Giles",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Calf injury - Expected back 26 Dec",
+   "news_added": "2026-12-17T22:00:06.258956Z",
+   "minutes": 934
+  },
+  {
+   "team": "Hull City",
+   "player": "McBurnie",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Thigh injury - Unknown return date",
+   "news_added": "2026-12-14T21:30:06.231567Z",
+   "minutes": 1204
+  },
+  {
+   "team": "Hull City",
+   "player": "Stroud",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Calf injury - Unknown return date",
+   "news_added": "2026-12-03T16:30:05.584185Z",
+   "minutes": 700
+  },
+  {
+   "team": "Ipswich Town",
+   "player": "Palacios",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Unknown return date",
+   "news_added": "2026-12-04T14:30:06.538624Z",
+   "minutes": 868
+  },
+  {
+   "team": "Leeds",
+   "player": "Okafor",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Thigh injury - Expected back 1 Jan",
+   "news_added": "2026-12-05T19:00:05.944794Z",
+   "minutes": 735
+  },
+  {
+   "team": "Liverpool",
+   "player": "Virgil",
+   "status": "d",
+   "chance_next_round": 25,
+   "news": "Knee injury - 25% chance of playing",
+   "news_added": "2026-12-10T07:00:06.082425Z",
+   "minutes": 1260
+  },
+  {
+   "team": "Man Utd",
+   "player": "Cunha",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "news_added": "2026-12-13T19:00:06.308632Z",
+   "minutes": 872
+  },
+  {
+   "team": "Man Utd",
+   "player": "Martinez",
+   "status": "d",
+   "chance_next_round": 50,
+   "news": "Unspecified injury - 50% chance of playing",
+   "news_added": "2026-12-07T15:00:06.115927Z",
+   "minutes": 791
+  },
+  {
+   "team": "Man Utd",
+   "player": "Yoro",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Unknown return date",
+   "news_added": "2026-12-05T17:00:06.700257Z",
+   "minutes": 630
+  },
+  {
+   "team": "Newcastle",
+   "player": "Botman",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Back injury - 75% chance of playing",
+   "news_added": "2026-12-19T15:00:06.672160Z",
+   "minutes": 664
+  },
+  {
+   "team": "Newcastle",
+   "player": "Burn",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Ankle injury - 75% chance of playing",
+   "news_added": "2026-12-19T14:00:06.777294Z",
+   "minutes": 777
+  },
+  {
+   "team": "Newcastle",
+   "player": "Wissa",
+   "status": "s",
+   "chance_next_round": 0,
+   "news": "Suspended until 30 Dec",
+   "news_added": "2026-12-19T15:30:06.535492Z",
+   "minutes": 776
+  },
+  {
+   "team": "Nott'm Forest",
+   "player": "McAtee",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 2 Jan",
+   "news_added": "2026-12-02T20:00:06.129898Z",
+   "minutes": 995
+  },
+  {
+   "team": "Nott'm Forest",
+   "player": "Murillo",
+   "status": "s",
+   "chance_next_round": 0,
+   "news": "Suspended until 27 Dec",
+   "news_added": "2026-12-13T16:00:05.631403Z",
+   "minutes": 1349
+  },
+  {
+   "team": "Sunderland",
+   "player": "Ballard",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 2 Jan",
+   "news_added": "2026-09-25T21:30:10.370384Z",
+   "minutes": 450
+  },
+  {
+   "team": "Sunderland",
+   "player": "E.Le Fée",
+   "status": "d",
+   "chance_next_round": 50,
+   "news": "Knee injury - 50% chance of playing",
+   "news_added": "2026-11-29T17:00:06.022267Z",
+   "minutes": 1021
+  },
+  {
+   "team": "Sunderland",
+   "player": "Isidor",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Hamstring injury - 75% chance of playing",
+   "news_added": "2026-12-13T16:30:05.980255Z",
+   "minutes": 629
+  },
+  {
+   "team": "Sunderland",
+   "player": "Rigg",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Unspecified injury - 75% chance of playing",
+   "news_added": "2026-12-17T06:00:06.941588Z",
+   "minutes": 520
+  },
+  {
+   "team": "Sunderland",
+   "player": "Sadiki",
+   "status": "d",
+   "chance_next_round": 75,
+   "news": "Calf injury - 75% chance of playing",
+   "news_added": "2026-12-10T21:30:06.667726Z",
+   "minutes": 1195
+  },
+  {
+   "team": "Sunderland",
+   "player": "Talbi",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Hamstring injury - Expected back 16 Jan",
+   "news_added": "2026-12-13T15:00:06.260755Z",
+   "minutes": 501
+  },
+  {
+   "team": "Sunderland",
+   "player": "Xhaka",
+   "status": "i",
+   "chance_next_round": 0,
+   "news": "Calf injury - Unknown return date",
+   "news_added": "2026-11-08T14:30:09.504002Z",
+   "minutes": 813
+  }
+ ]
+}

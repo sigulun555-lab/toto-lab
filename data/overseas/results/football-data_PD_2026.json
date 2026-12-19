@@ -1620,9 +1620,9 @@
    "matchday": 16,
    "home": "RCD Espanyol de Barcelona",
    "away": "RC Celta de Vigo",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 564797,
@@ -1825,18 +1825,8 @@
    "awayGoals": null
   },
   {
-   "matchID": 564808,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
-   "matchday": 19,
-   "home": "Athletic Club",
-   "away": "Villarreal CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 564809,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "kickoffUTC": "2027-01-08T20:00:00Z",
    "matchday": 19,
    "home": "Elche CF",
    "away": "Getafe CF",
@@ -1845,38 +1835,8 @@
    "awayGoals": null
   },
   {
-   "matchID": 564810,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
-   "matchday": 19,
-   "home": "Real Madrid CF",
-   "away": "Levante UD",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 564811,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
-   "matchday": 19,
-   "home": "CA Osasuna",
-   "away": "FC Barcelona",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 564812,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
-   "matchday": 19,
-   "home": "RC Deportivo La Coruña",
-   "away": "Rayo Vallecano de Madrid",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 564813,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "kickoffUTC": "2027-01-09T13:00:00Z",
    "matchday": 19,
    "home": "Club Atlético de Madrid",
    "away": "Real Racing Club de Santander",
@@ -1885,8 +1845,38 @@
    "awayGoals": null
   },
   {
+   "matchID": 564812,
+   "kickoffUTC": "2027-01-09T15:15:00Z",
+   "matchday": 19,
+   "home": "RC Deportivo La Coruña",
+   "away": "Rayo Vallecano de Madrid",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 564817,
+   "kickoffUTC": "2027-01-09T17:30:00Z",
+   "matchday": 19,
+   "home": "Valencia CF",
+   "away": "Málaga CF",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 564810,
+   "kickoffUTC": "2027-01-09T20:00:00Z",
+   "matchday": 19,
+   "home": "Real Madrid CF",
+   "away": "Levante UD",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
    "matchID": 564814,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "kickoffUTC": "2027-01-10T13:00:00Z",
    "matchday": 19,
    "home": "Deportivo Alavés",
    "away": "Real Sociedad de Fútbol",
@@ -1895,18 +1885,8 @@
    "awayGoals": null
   },
   {
-   "matchID": 564815,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
-   "matchday": 19,
-   "home": "Sevilla FC",
-   "away": "RC Celta de Vigo",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 564816,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "kickoffUTC": "2027-01-10T15:15:00Z",
    "matchday": 19,
    "home": "RCD Espanyol de Barcelona",
    "away": "Real Betis Balompié",
@@ -1915,11 +1895,31 @@
    "awayGoals": null
   },
   {
-   "matchID": 564817,
-   "kickoffUTC": "2027-01-10T00:00:00Z",
+   "matchID": 564808,
+   "kickoffUTC": "2027-01-10T17:30:00Z",
    "matchday": 19,
-   "home": "Valencia CF",
-   "away": "Málaga CF",
+   "home": "Athletic Club",
+   "away": "Villarreal CF",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 564811,
+   "kickoffUTC": "2027-01-10T20:00:00Z",
+   "matchday": 19,
+   "home": "CA Osasuna",
+   "away": "FC Barcelona",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 564815,
+   "kickoffUTC": "2027-01-11T20:00:00Z",
+   "matchday": 19,
+   "home": "Sevilla FC",
+   "away": "RC Celta de Vigo",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null

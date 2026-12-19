@@ -1440,9 +1440,9 @@
    "matchday": "17. Spieltag",
    "home": "SC Telstar",
    "away": "Willem II",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 89319,

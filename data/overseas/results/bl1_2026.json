@@ -1180,9 +1180,9 @@
    "matchday": "14. Spieltag",
    "home": "FC Bayern München",
    "away": "SV Werder Bremen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 83275,

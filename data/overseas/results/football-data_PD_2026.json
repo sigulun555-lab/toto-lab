@@ -1630,9 +1630,9 @@
    "matchday": 17,
    "home": "Sevilla FC",
    "away": "Real Racing Club de Santander",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 564791,
@@ -1640,9 +1640,9 @@
    "matchday": 17,
    "home": "Valencia CF",
    "away": "RCD Espanyol de Barcelona",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 564792,
@@ -1650,9 +1650,9 @@
    "matchday": 17,
    "home": "CA Osasuna",
    "away": "Villarreal CF",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 564793,
@@ -1660,9 +1660,9 @@
    "matchday": 17,
    "home": "FC Barcelona",
    "away": "Real Sociedad de Fútbol",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 564795,

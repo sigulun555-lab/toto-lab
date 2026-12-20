@@ -1190,9 +1190,9 @@
    "matchday": "14. Spieltag",
    "home": "Bayer 04 Leverkusen",
    "away": "Eintracht Frankfurt",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "matchID": 83277,
@@ -1200,9 +1200,9 @@
    "matchday": "14. Spieltag",
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 83278,
@@ -1210,9 +1210,9 @@
    "matchday": "14. Spieltag",
    "home": "1. FSV Mainz 05",
    "away": "1. FC Köln",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 83281,
@@ -1220,9 +1220,9 @@
    "matchday": "14. Spieltag",
    "home": "SV 07 Elversberg",
    "away": "Hamburger SV",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 83274,
@@ -1230,9 +1230,9 @@
    "matchday": "14. Spieltag",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 83276,
@@ -1625,21 +1625,11 @@
    "awayGoals": null
   },
   {
-   "matchID": 83318,
-   "kickoffUTC": "2027-01-30T14:30:00Z",
+   "matchID": 83322,
+   "kickoffUTC": "2027-01-29T19:30:00Z",
    "matchday": "19. Spieltag",
-   "home": "FC Bayern München",
-   "away": "FC Schalke 04",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83319,
-   "kickoffUTC": "2027-01-30T14:30:00Z",
-   "matchday": "19. Spieltag",
-   "home": "Borussia Dortmund",
-   "away": "TSG Hoffenheim",
+   "home": "FC Augsburg",
+   "away": "Eintracht Frankfurt",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -1665,41 +1655,11 @@
    "awayGoals": null
   },
   {
-   "matchID": 83322,
-   "kickoffUTC": "2027-01-30T14:30:00Z",
-   "matchday": "19. Spieltag",
-   "home": "FC Augsburg",
-   "away": "Eintracht Frankfurt",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 83323,
    "kickoffUTC": "2027-01-30T14:30:00Z",
    "matchday": "19. Spieltag",
    "home": "1. FSV Mainz 05",
    "away": "Hamburger SV",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83324,
-   "kickoffUTC": "2027-01-30T14:30:00Z",
-   "matchday": "19. Spieltag",
-   "home": "1. FC Union Berlin",
-   "away": "Bayer 04 Leverkusen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83325,
-   "kickoffUTC": "2027-01-30T14:30:00Z",
-   "matchday": "19. Spieltag",
-   "home": "1. FC Köln",
-   "away": "VfB Stuttgart",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -1715,11 +1675,51 @@
    "awayGoals": null
   },
   {
-   "matchID": 83327,
-   "kickoffUTC": "2027-02-06T14:30:00Z",
-   "matchday": "20. Spieltag",
+   "matchID": 83318,
+   "kickoffUTC": "2027-01-30T17:30:00Z",
+   "matchday": "19. Spieltag",
    "home": "FC Bayern München",
-   "away": "SV 07 Elversberg",
+   "away": "FC Schalke 04",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83324,
+   "kickoffUTC": "2027-01-31T14:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "1. FC Union Berlin",
+   "away": "Bayer 04 Leverkusen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83319,
+   "kickoffUTC": "2027-01-31T16:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "Borussia Dortmund",
+   "away": "TSG Hoffenheim",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83325,
+   "kickoffUTC": "2027-01-31T18:30:00Z",
+   "matchday": "19. Spieltag",
+   "home": "1. FC Köln",
+   "away": "VfB Stuttgart",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83333,
+   "kickoffUTC": "2027-02-05T19:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "SV Werder Bremen",
+   "away": "1. FC Köln",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -1765,26 +1765,6 @@
    "awayGoals": null
   },
   {
-   "matchID": 83332,
-   "kickoffUTC": "2027-02-06T14:30:00Z",
-   "matchday": "20. Spieltag",
-   "home": "Hamburger SV",
-   "away": "RB Leipzig",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83333,
-   "kickoffUTC": "2027-02-06T14:30:00Z",
-   "matchday": "20. Spieltag",
-   "home": "SV Werder Bremen",
-   "away": "1. FC Köln",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 83334,
    "kickoffUTC": "2027-02-06T14:30:00Z",
    "matchday": "20. Spieltag",
@@ -1795,11 +1775,41 @@
    "awayGoals": null
   },
   {
+   "matchID": 83332,
+   "kickoffUTC": "2027-02-06T17:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "Hamburger SV",
+   "away": "RB Leipzig",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83327,
+   "kickoffUTC": "2027-02-07T14:30:00Z",
+   "matchday": "20. Spieltag",
+   "home": "FC Bayern München",
+   "away": "SV 07 Elversberg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
    "matchID": 83335,
-   "kickoffUTC": "2027-02-06T14:30:00Z",
+   "kickoffUTC": "2027-02-07T16:30:00Z",
    "matchday": "20. Spieltag",
    "home": "SC Paderborn 07",
    "away": "Borussia Dortmund",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83344,
+   "kickoffUTC": "2027-02-12T19:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "SV 07 Elversberg",
+   "away": "FC Schalke 04",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -1835,26 +1845,6 @@
    "awayGoals": null
   },
   {
-   "matchID": 83339,
-   "kickoffUTC": "2027-02-13T14:30:00Z",
-   "matchday": "21. Spieltag",
-   "home": "SC Freiburg",
-   "away": "Eintracht Frankfurt",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83340,
-   "kickoffUTC": "2027-02-13T14:30:00Z",
-   "matchday": "21. Spieltag",
-   "home": "FC Augsburg",
-   "away": "SV Werder Bremen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 83341,
    "kickoffUTC": "2027-02-13T14:30:00Z",
    "matchday": "21. Spieltag",
@@ -1876,7 +1866,7 @@
   },
   {
    "matchID": 83343,
-   "kickoffUTC": "2027-02-13T14:30:00Z",
+   "kickoffUTC": "2027-02-13T17:30:00Z",
    "matchday": "21. Spieltag",
    "home": "1. FC Köln",
    "away": "Hamburger SV",
@@ -1885,11 +1875,31 @@
    "awayGoals": null
   },
   {
-   "matchID": 83344,
-   "kickoffUTC": "2027-02-13T14:30:00Z",
+   "matchID": 83340,
+   "kickoffUTC": "2027-02-14T14:30:00Z",
    "matchday": "21. Spieltag",
-   "home": "SV 07 Elversberg",
-   "away": "FC Schalke 04",
+   "home": "FC Augsburg",
+   "away": "SV Werder Bremen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83339,
+   "kickoffUTC": "2027-02-14T16:30:00Z",
+   "matchday": "21. Spieltag",
+   "home": "SC Freiburg",
+   "away": "Eintracht Frankfurt",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83352,
+   "kickoffUTC": "2027-02-19T19:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "FC Schalke 04",
+   "away": "SC Freiburg",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -1915,46 +1925,6 @@
    "awayGoals": null
   },
   {
-   "matchID": 83347,
-   "kickoffUTC": "2027-02-20T14:30:00Z",
-   "matchday": "22. Spieltag",
-   "home": "Bayer 04 Leverkusen",
-   "away": "1. FSV Mainz 05",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83348,
-   "kickoffUTC": "2027-02-20T14:30:00Z",
-   "matchday": "22. Spieltag",
-   "home": "Eintracht Frankfurt",
-   "away": "RB Leipzig",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83349,
-   "kickoffUTC": "2027-02-20T14:30:00Z",
-   "matchday": "22. Spieltag",
-   "home": "Borussia Mönchengladbach",
-   "away": "1. FC Köln",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 83350,
-   "kickoffUTC": "2027-02-20T14:30:00Z",
-   "matchday": "22. Spieltag",
-   "home": "Hamburger SV",
-   "away": "TSG Hoffenheim",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 83351,
    "kickoffUTC": "2027-02-20T14:30:00Z",
    "matchday": "22. Spieltag",
@@ -1965,21 +1935,51 @@
    "awayGoals": null
   },
   {
-   "matchID": 83352,
-   "kickoffUTC": "2027-02-20T14:30:00Z",
-   "matchday": "22. Spieltag",
-   "home": "FC Schalke 04",
-   "away": "SC Freiburg",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 83353,
    "kickoffUTC": "2027-02-20T14:30:00Z",
    "matchday": "22. Spieltag",
    "home": "SV 07 Elversberg",
    "away": "1. FC Union Berlin",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83348,
+   "kickoffUTC": "2027-02-20T17:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Eintracht Frankfurt",
+   "away": "RB Leipzig",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83349,
+   "kickoffUTC": "2027-02-21T14:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Borussia Mönchengladbach",
+   "away": "1. FC Köln",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83350,
+   "kickoffUTC": "2027-02-21T16:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Hamburger SV",
+   "away": "TSG Hoffenheim",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 83347,
+   "kickoffUTC": "2027-02-21T18:30:00Z",
+   "matchday": "22. Spieltag",
+   "home": "Bayer 04 Leverkusen",
+   "away": "1. FSV Mainz 05",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null

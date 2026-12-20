@@ -1260,9 +1260,9 @@
    "matchday": 15,
    "home": "FC Alverca",
    "away": "Gil Vicente FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 567391,
@@ -1270,9 +1270,9 @@
    "matchday": 15,
    "home": "FC Arouca",
    "away": "Casa Pia AC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 567390,

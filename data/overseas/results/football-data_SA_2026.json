@@ -1530,9 +1530,9 @@
    "matchday": 16,
    "home": "US Sassuolo Calcio",
    "away": "Parma Calcio 1913",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "matchID": 558479,
@@ -1540,9 +1540,9 @@
    "matchday": 16,
    "home": "AC Milan",
    "away": "Como 1907",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 558481,
@@ -1550,9 +1550,9 @@
    "matchday": 16,
    "home": "AS Roma",
    "away": "Juventus FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 558484,

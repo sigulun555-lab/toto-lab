@@ -1510,9 +1510,9 @@
    "matchday": "16. Spieltag",
    "home": "Brentford F.C.",
    "away": "Newcastle United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
   },
   {
    "matchID": 86679,

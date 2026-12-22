@@ -267,6 +267,17 @@ def results(root):
             save_new(out, {'round': r, 'source': f'{RAK}/result/{r}/', 'note': '90分の得点。楽天totoの単一ソース。', 'products': rows})
 
 
+def team_records(root):
+    """J1の全結果からホーム/アウェイ成績を作り直す（候補データ。本番の画面には自動で反映しない）。"""
+    import refresh_j1_team_records as r
+    ms = r.load(get(ODDS + 'new/JPN.csv'))
+    if not ms:
+        raise RuntimeError('J1の結果が0件（シーズン表記の変更の可能性）')
+    f = f'{root}/team_records/j1_{ms[-1][0]:%Y%m%d}_{len(ms)}.json'
+    if not os.path.exists(f):
+        save_new(f, {'source': ODDS + 'new/JPN.csv', 'lastMatchDate': str(ms[-1][0]), 'matches': len(ms), 'note': 'J1リーグ戦のみ・90分。recentFormは新しい順、勝ち=1。', 'teams': r.records(ms)})
+
+
 def score(root):
     det = []
     for f in sorted(glob.glob(f'{root}/results/round_*.json')):
@@ -304,7 +315,7 @@ def score(root):
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--root', default='data/auto'); a.add_argument('--force', action='store_true'); a = a.parse_args()
     bad = []
-    for step in (lambda: bad.extend(collect(a.root, dt.datetime.now(UTC), a.force)), lambda: results(a.root), lambda: score(a.root)):
+    for step in (lambda: bad.extend(collect(a.root, dt.datetime.now(UTC), a.force)), lambda: results(a.root), lambda: team_records(a.root), lambda: score(a.root)):
         try:
             step()
         except RuntimeError as e:

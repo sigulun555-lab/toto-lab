@@ -1,0 +1,488 @@
+{
+ "source": "https://football-data.co.uk/new/JPN.csv",
+ "lastMatchDateUTC": "2026-12-19",
+ "matches": 199,
+ "note": "J1リーグ戦のみ。recentFormは新しい順、勝ち=1。",
+ "teams": {
+  "fukuoka": {
+   "home": {
+    "wins": 2,
+    "losses": 6,
+    "draws": 3,
+    "goalsFor": 13,
+    "goalsAgainst": 16
+   },
+   "away": {
+    "wins": 0,
+    "losses": 9,
+    "draws": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 18
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "osaka": {
+   "home": {
+    "wins": 3,
+    "losses": 3,
+    "draws": 4,
+    "goalsFor": 11,
+    "goalsAgainst": 13
+   },
+   "away": {
+    "wins": 1,
+    "losses": 6,
+    "draws": 3,
+    "goalsFor": 10,
+    "goalsAgainst": 25
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "chiba": {
+   "home": {
+    "wins": 5,
+    "losses": 3,
+    "draws": 2,
+    "goalsFor": 13,
+    "goalsAgainst": 11
+   },
+   "away": {
+    "wins": 2,
+    "losses": 6,
+    "draws": 2,
+    "goalsFor": 13,
+    "goalsAgainst": 21
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "fc_tokyo": {
+   "home": {
+    "wins": 7,
+    "losses": 1,
+    "draws": 2,
+    "goalsFor": 20,
+    "goalsAgainst": 7
+   },
+   "away": {
+    "wins": 6,
+    "losses": 0,
+    "draws": 4,
+    "goalsFor": 23,
+    "goalsAgainst": 5
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "gamba": {
+   "home": {
+    "wins": 4,
+    "losses": 4,
+    "draws": 3,
+    "goalsFor": 11,
+    "goalsAgainst": 12
+   },
+   "away": {
+    "wins": 2,
+    "losses": 3,
+    "draws": 4,
+    "goalsFor": 10,
+    "goalsAgainst": 14
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  "kashima": {
+   "home": {
+    "wins": 7,
+    "losses": 2,
+    "draws": 2,
+    "goalsFor": 20,
+    "goalsAgainst": 11
+   },
+   "away": {
+    "wins": 2,
+    "losses": 5,
+    "draws": 2,
+    "goalsFor": 17,
+    "goalsAgainst": 22
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "kashiwa": {
+   "home": {
+    "wins": 7,
+    "losses": 3,
+    "draws": 0,
+    "goalsFor": 21,
+    "goalsAgainst": 13
+   },
+   "away": {
+    "wins": 5,
+    "losses": 3,
+    "draws": 2,
+    "goalsFor": 14,
+    "goalsAgainst": 14
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "kawasaki": {
+   "home": {
+    "wins": 6,
+    "losses": 2,
+    "draws": 2,
+    "goalsFor": 23,
+    "goalsAgainst": 14
+   },
+   "away": {
+    "wins": 4,
+    "losses": 4,
+    "draws": 2,
+    "goalsFor": 16,
+    "goalsAgainst": 14
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "kyoto": {
+   "home": {
+    "wins": 5,
+    "losses": 4,
+    "draws": 1,
+    "goalsFor": 21,
+    "goalsAgainst": 16
+   },
+   "away": {
+    "wins": 2,
+    "losses": 4,
+    "draws": 3,
+    "goalsFor": 10,
+    "goalsAgainst": 14
+   },
+   "totalMatches": 19,
+   "recentForm": [
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "machida": {
+   "home": {
+    "wins": 4,
+    "losses": 1,
+    "draws": 5,
+    "goalsFor": 16,
+    "goalsAgainst": 9
+   },
+   "away": {
+    "wins": 6,
+    "losses": 2,
+    "draws": 2,
+    "goalsFor": 21,
+    "goalsAgainst": 6
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "mito": {
+   "home": {
+    "wins": 3,
+    "losses": 4,
+    "draws": 3,
+    "goalsFor": 9,
+    "goalsAgainst": 11
+   },
+   "away": {
+    "wins": 2,
+    "losses": 5,
+    "draws": 3,
+    "goalsFor": 9,
+    "goalsAgainst": 18
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "nagoya": {
+   "home": {
+    "wins": 3,
+    "losses": 4,
+    "draws": 3,
+    "goalsFor": 10,
+    "goalsAgainst": 15
+   },
+   "away": {
+    "wins": 3,
+    "losses": 5,
+    "draws": 2,
+    "goalsFor": 9,
+    "goalsAgainst": 14
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "okayama": {
+   "home": {
+    "wins": 4,
+    "losses": 3,
+    "draws": 2,
+    "goalsFor": 9,
+    "goalsAgainst": 11
+   },
+   "away": {
+    "wins": 3,
+    "losses": 5,
+    "draws": 3,
+    "goalsFor": 13,
+    "goalsAgainst": 18
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "hiroshima": {
+   "home": {
+    "wins": 6,
+    "losses": 1,
+    "draws": 2,
+    "goalsFor": 25,
+    "goalsAgainst": 6
+   },
+   "away": {
+    "wins": 5,
+    "losses": 3,
+    "draws": 3,
+    "goalsFor": 19,
+    "goalsAgainst": 13
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "shimizu": {
+   "home": {
+    "wins": 4,
+    "losses": 4,
+    "draws": 2,
+    "goalsFor": 10,
+    "goalsAgainst": 14
+   },
+   "away": {
+    "wins": 2,
+    "losses": 5,
+    "draws": 3,
+    "goalsFor": 8,
+    "goalsAgainst": 17
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  "urawa": {
+   "home": {
+    "wins": 4,
+    "losses": 3,
+    "draws": 2,
+    "goalsFor": 14,
+    "goalsAgainst": 16
+   },
+   "away": {
+    "wins": 3,
+    "losses": 6,
+    "draws": 2,
+    "goalsFor": 13,
+    "goalsAgainst": 22
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "nagasaki": {
+   "home": {
+    "wins": 3,
+    "losses": 3,
+    "draws": 4,
+    "goalsFor": 16,
+    "goalsAgainst": 14
+   },
+   "away": {
+    "wins": 0,
+    "losses": 7,
+    "draws": 3,
+    "goalsFor": 5,
+    "goalsAgainst": 15
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "verdy": {
+   "home": {
+    "wins": 2,
+    "losses": 5,
+    "draws": 3,
+    "goalsFor": 7,
+    "goalsAgainst": 16
+   },
+   "away": {
+    "wins": 2,
+    "losses": 5,
+    "draws": 3,
+    "goalsFor": 8,
+    "goalsAgainst": 14
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "kobe": {
+   "home": {
+    "wins": 6,
+    "losses": 1,
+    "draws": 3,
+    "goalsFor": 19,
+    "goalsAgainst": 11
+   },
+   "away": {
+    "wins": 5,
+    "losses": 4,
+    "draws": 0,
+    "goalsFor": 13,
+    "goalsAgainst": 10
+   },
+   "totalMatches": 19,
+   "recentForm": [
+    1,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  "yokohama": {
+   "home": {
+    "wins": 4,
+    "losses": 1,
+    "draws": 4,
+    "goalsFor": 16,
+    "goalsAgainst": 11
+   },
+   "away": {
+    "wins": 3,
+    "losses": 2,
+    "draws": 6,
+    "goalsFor": 12,
+    "goalsAgainst": 10
+   },
+   "totalMatches": 20,
+   "recentForm": [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  }
+ }
+}

@@ -46,5 +46,12 @@ class T(unittest.TestCase):
             self.assertEqual(json.load(open(f'{d}/scores.json'))['summary']['vote'], {'n': 1, 'logloss': .9163, 'hits': 1})
 
 
+    def test_j1_records(self):
+        import refresh_j1_team_records as r
+        t = 'League,Season,Date,Home,Away,HG,AG\nJ1 League,2026/2027,07/08/2026,Machida,Mito,2,1\nJ1 League,2026/2027,14/08/2026,Mito,Machida,0,0\n'
+        x = r.records(r.load(t))['machida']
+        self.assertEqual((x['home']['wins'], x['away']['draws'], x['home']['goalsFor'], x['totalMatches'], x['recentForm']), (1, 1, 2, 2, [0, 1]))
+
+
 if __name__ == '__main__':
     unittest.main()

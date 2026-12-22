@@ -1,5 +1,7 @@
 # toto予想 全般の改善分析（2026-12-21・Claude作成・研究用）
 
+> **2026-12-22追記**: 案1（確率を平らにする）は別データで支持されませんでした。優先順位は `toto-general-improvement-analysis-2026-12-22.md` を参照してください。
+
 ## 安全条件
 本番・モデル・市場の重みは変更しない。以下はすべて「提案」。予想ログはappend-only。結果は楽天toto（速報値・90分）の単一ソース（`data/analysis/rakuten_results_1672_1681_single_source.json`）。
 

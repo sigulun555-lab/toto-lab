@@ -1,0 +1,23 @@
+{
+ "note": "OpenLigaDB の誤り・反映遅れの訂正。football-data.co.uk、football-data.org、ESPN の3つが一致したものだけを載せる。",
+ "corrections": [
+  {
+   "file": "pl_2026.json",
+   "matchID": 86558,
+   "home": "AFC Bournemouth",
+   "away": "Brentford F.C.",
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "verified": "2026-12-23"
+  },
+  {
+   "file": "pl_2026.json",
+   "matchID": 86683,
+   "home": "Chelsea FC",
+   "away": "Aston Villa",
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "verified": "2026-12-23"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "source": "https://api.openligadb.de/getmatchdata/ERE/2026",
- "competition": "Eredivisie",
+ "competition": "Eredivisie 2026/2027",
  "season": "2026",
  "retrieved_note": "OpenLigaDB 取得。結果は90分（After90Minutes）の点数。延長・PKは含まない。",
  "matches": [
@@ -1345,16 +1345,6 @@
    "awayGoals": 2
   },
   {
-   "matchID": 89317,
-   "kickoffUTC": "2026-12-06T15:45:00Z",
-   "matchday": "15. Spieltag",
-   "home": "ADO Den Haag",
-   "away": "Excelsior Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 88952,
    "kickoffUTC": "2026-12-12T15:30:00Z",
    "matchday": "16. Spieltag",
@@ -1450,9 +1440,9 @@
    "matchday": "17. Spieltag",
    "home": "Excelsior Rotterdam",
    "away": "AZ Alkmaar",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 88963,
@@ -1460,9 +1450,9 @@
    "matchday": "17. Spieltag",
    "home": "Fortuna Sittard",
    "away": "Sparta Rotterdam",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 88964,
@@ -1470,9 +1460,9 @@
    "matchday": "17. Spieltag",
    "home": "FC Utrecht",
    "away": "SC Heerenveen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 88965,
@@ -1480,9 +1470,9 @@
    "matchday": "17. Spieltag",
    "home": "NEC Nijmegen",
    "away": "ADO Den Haag",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 88966,
@@ -1490,9 +1480,9 @@
    "matchday": "17. Spieltag",
    "home": "Feyenoord Rotterdam",
    "away": "FC Twente Enschede",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
   },
   {
    "matchID": 88967,
@@ -1500,9 +1490,9 @@
    "matchday": "17. Spieltag",
    "home": "SC Cambuur",
    "away": "FC Groningen",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 88968,
@@ -1510,9 +1500,9 @@
    "matchday": "17. Spieltag",
    "home": "Go Ahead Eagles",
    "away": "AFC Ajax",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 88969,
@@ -1520,9 +1510,9 @@
    "matchday": "17. Spieltag",
    "home": "PSV Eindhoven",
    "away": "PEC Zwolle",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 88970,
@@ -1880,6 +1870,16 @@
    "matchday": "21. Spieltag",
    "home": "FC Groningen",
    "away": "NEC Nijmegen",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 89317,
+   "kickoffUTC": "2027-02-05T20:00:00Z",
+   "matchday": "15. Spieltag",
+   "home": "ADO Den Haag",
+   "away": "Excelsior Rotterdam",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null

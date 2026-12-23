@@ -20,6 +20,15 @@ def get(url, compressed=False):
     return json.loads(r.stdout.decode('utf-8'))
 
 
+def corrected(fname, rows):
+    fix = {c['matchID']: c for c in json.load(open('data/overseas/results_corrections.json', encoding='utf-8'))['corrections'] if c['file'] == fname}
+    for r in rows:
+        c = fix.get(r['matchID'])
+        if c and (r['home'], r['away']) == (c['home'], c['away']):
+            r.update(finished=True, homeGoals=c['homeGoals'], awayGoals=c['awayGoals'])
+    return rows
+
+
 def openliga(code, season, fname, label):
     d = get(f'https://api.openligadb.de/getmatchdata/{code}/{season}')
     rows = []
@@ -32,6 +41,7 @@ def openliga(code, season, fname, label):
             hg, ag = r.get('pointsTeam1'), r.get('pointsTeam2')
         rows.append({'matchID': m['matchID'], 'kickoffUTC': m.get('matchDateTimeUTC'), 'matchday': (m.get('group') or {}).get('groupName'),
                      'home': m['team1']['teamName'], 'away': m['team2']['teamName'], 'finished': fin, 'homeGoals': hg, 'awayGoals': ag})
+    corrected(fname, rows)
     doc = {'source': f'https://api.openligadb.de/getmatchdata/{code}/{season}', 'competition': d[0]['leagueName'] if d else label, 'season': season,
            'retrieved_note': 'OpenLigaDB 取得。結果は90分（After90Minutes）の点数。延長・PKは含まない。', 'matches': rows}
     json.dump(doc, open(f'{OUT}/{fname}', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

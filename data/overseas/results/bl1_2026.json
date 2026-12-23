@@ -1240,9 +1240,9 @@
    "matchday": "14. Spieltag",
    "home": "SC Freiburg",
    "away": "VfB Stuttgart",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 83279,
@@ -1250,9 +1250,9 @@
    "matchday": "14. Spieltag",
    "home": "1. FC Union Berlin",
    "away": "TSG Hoffenheim",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
   },
   {
    "matchID": 83280,
@@ -1260,9 +1260,9 @@
    "matchday": "14. Spieltag",
    "home": "FC Schalke 04",
    "away": "Borussia Mönchengladbach",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 83282,

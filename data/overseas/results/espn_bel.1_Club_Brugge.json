@@ -5,6 +5,15 @@
  "note": "ESPN公開データ（非公式）。チーム単位の日程。",
  "matches": [
   {
+   "eventID": "401878908",
+   "kickoffUTC": "2026-12-20T17:30Z",
+   "home": "Union St.-Gilloise",
+   "away": "Club Brugge",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
    "eventID": "401878918",
    "kickoffUTC": "2026-12-13T15:00Z",
    "home": "Club Brugge",

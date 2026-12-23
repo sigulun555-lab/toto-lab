@@ -312,7 +312,7 @@
    "away": "Brentford F.C.",
    "finished": true,
    "homeGoals": 2,
-   "awayGoals": 1
+   "awayGoals": 2
   },
   {
    "matchID": 86559,
@@ -1500,9 +1500,9 @@
    "matchday": "15. Spieltag",
    "home": "Hull City",
    "away": "Tottenham Hotspur FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 86681,
@@ -1520,9 +1520,9 @@
    "matchday": "16. Spieltag",
    "home": "AFC Bournemouth",
    "away": "Coventry City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 86684,
@@ -1530,9 +1530,9 @@
    "matchday": "16. Spieltag",
    "home": "Leeds United",
    "away": "Fulham FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
   },
   {
    "matchID": 86686,
@@ -1540,9 +1540,9 @@
    "matchday": "16. Spieltag",
    "home": "Manchester City",
    "away": "Hull City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 86685,
@@ -1550,9 +1550,9 @@
    "matchday": "16. Spieltag",
    "home": "FC Liverpool",
    "away": "Tottenham Hotspur FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 86682,
@@ -1560,9 +1560,9 @@
    "matchday": "16. Spieltag",
    "home": "Brighton & Hove Albion",
    "away": "Ipswich Town",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
   },
   {
    "matchID": 86687,
@@ -1570,9 +1570,9 @@
    "matchday": "16. Spieltag",
    "home": "Nottingham Forest",
    "away": "Everton FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "matchID": 86688,
@@ -1580,9 +1580,9 @@
    "matchday": "16. Spieltag",
    "home": "Sunderland",
    "away": "Crystal Palace FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 86680,
@@ -1590,9 +1590,9 @@
    "matchday": "16. Spieltag",
    "home": "FC Arsenal",
    "away": "Manchester United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 86683,
@@ -1600,9 +1600,9 @@
    "matchday": "16. Spieltag",
    "home": "Chelsea FC",
    "away": "Aston Villa",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 86689,
@@ -2305,11 +2305,21 @@
    "awayGoals": null
   },
   {
-   "matchID": 86760,
-   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "matchID": 86766,
+   "kickoffUTC": "2027-02-05T20:00:00Z",
    "matchday": "24. Spieltag",
-   "home": "FC Arsenal",
-   "away": "FC Liverpool",
+   "home": "Leeds United",
+   "away": "AFC Bournemouth",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86765,
+   "kickoffUTC": "2027-02-06T12:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Ipswich Town",
+   "away": "Tottenham Hotspur FC",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -2335,56 +2345,6 @@
    "awayGoals": null
   },
   {
-   "matchID": 86763,
-   "kickoffUTC": "2027-02-06T15:00:00Z",
-   "matchday": "24. Spieltag",
-   "home": "Everton FC",
-   "away": "Newcastle United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86764,
-   "kickoffUTC": "2027-02-06T15:00:00Z",
-   "matchday": "24. Spieltag",
-   "home": "Fulham FC",
-   "away": "Manchester City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86765,
-   "kickoffUTC": "2027-02-06T15:00:00Z",
-   "matchday": "24. Spieltag",
-   "home": "Ipswich Town",
-   "away": "Tottenham Hotspur FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86766,
-   "kickoffUTC": "2027-02-06T15:00:00Z",
-   "matchday": "24. Spieltag",
-   "home": "Leeds United",
-   "away": "AFC Bournemouth",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86767,
-   "kickoffUTC": "2027-02-06T15:00:00Z",
-   "matchday": "24. Spieltag",
-   "home": "Manchester United FC",
-   "away": "Chelsea FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 86768,
    "kickoffUTC": "2027-02-06T15:00:00Z",
    "matchday": "24. Spieltag",
@@ -2405,8 +2365,48 @@
    "awayGoals": null
   },
   {
+   "matchID": 86767,
+   "kickoffUTC": "2027-02-06T17:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86763,
+   "kickoffUTC": "2027-02-07T14:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Everton FC",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86764,
+   "kickoffUTC": "2027-02-07T14:00:00Z",
+   "matchday": "24. Spieltag",
+   "home": "Fulham FC",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86760,
+   "kickoffUTC": "2027-02-07T16:30:00Z",
+   "matchday": "24. Spieltag",
+   "home": "FC Arsenal",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
    "matchID": 86770,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "kickoffUTC": "2027-02-09T19:30:00Z",
    "matchday": "25. Spieltag",
    "home": "Aston Villa",
    "away": "AFC Bournemouth",
@@ -2415,18 +2415,8 @@
    "awayGoals": null
   },
   {
-   "matchID": 86771,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
-   "matchday": "25. Spieltag",
-   "home": "Coventry City",
-   "away": "FC Liverpool",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 86772,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "kickoffUTC": "2027-02-09T19:30:00Z",
    "matchday": "25. Spieltag",
    "home": "Crystal Palace FC",
    "away": "Brentford F.C.",
@@ -2435,8 +2425,38 @@
    "awayGoals": null
   },
   {
+   "matchID": 86775,
+   "kickoffUTC": "2027-02-09T19:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Hull City",
+   "away": "Sunderland",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86777,
+   "kickoffUTC": "2027-02-09T20:15:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Manchester United FC",
+   "away": "Brighton & Hove Albion",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86771,
+   "kickoffUTC": "2027-02-10T19:30:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Coventry City",
+   "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
    "matchID": 86773,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "kickoffUTC": "2027-02-10T19:30:00Z",
    "matchday": "25. Spieltag",
    "home": "Everton FC",
    "away": "Leeds United",
@@ -2446,7 +2466,7 @@
   },
   {
    "matchID": 86774,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "kickoffUTC": "2027-02-10T19:30:00Z",
    "matchday": "25. Spieltag",
    "home": "Fulham FC",
    "away": "Nottingham Forest",
@@ -2455,38 +2475,8 @@
    "awayGoals": null
   },
   {
-   "matchID": 86775,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
-   "matchday": "25. Spieltag",
-   "home": "Hull City",
-   "away": "Sunderland",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86776,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
-   "matchday": "25. Spieltag",
-   "home": "Ipswich Town",
-   "away": "FC Arsenal",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86777,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
-   "matchday": "25. Spieltag",
-   "home": "Manchester United FC",
-   "away": "Brighton & Hove Albion",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 86778,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "kickoffUTC": "2027-02-10T19:30:00Z",
    "matchday": "25. Spieltag",
    "home": "Newcastle United FC",
    "away": "Chelsea FC",
@@ -2496,10 +2486,30 @@
   },
   {
    "matchID": 86779,
-   "kickoffUTC": "2027-02-10T20:00:00Z",
+   "kickoffUTC": "2027-02-10T20:15:00Z",
    "matchday": "25. Spieltag",
    "home": "Tottenham Hotspur FC",
    "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86776,
+   "kickoffUTC": "2027-02-11T20:00:00Z",
+   "matchday": "25. Spieltag",
+   "home": "Ipswich Town",
+   "away": "FC Arsenal",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86781,
+   "kickoffUTC": "2027-02-20T12:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "FC Arsenal",
+   "away": "Fulham FC",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -2515,31 +2525,11 @@
    "awayGoals": null
   },
   {
-   "matchID": 86781,
-   "kickoffUTC": "2027-02-20T15:00:00Z",
-   "matchday": "26. Spieltag",
-   "home": "FC Arsenal",
-   "away": "Fulham FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 86782,
    "kickoffUTC": "2027-02-20T15:00:00Z",
    "matchday": "26. Spieltag",
    "home": "Brentford F.C.",
    "away": "Coventry City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86783,
-   "kickoffUTC": "2027-02-20T15:00:00Z",
-   "matchday": "26. Spieltag",
-   "home": "Brighton & Hove Albion",
-   "away": "Tottenham Hotspur FC",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -2565,36 +2555,6 @@
    "awayGoals": null
   },
   {
-   "matchID": 86786,
-   "kickoffUTC": "2027-02-20T15:00:00Z",
-   "matchday": "26. Spieltag",
-   "home": "FC Liverpool",
-   "away": "Hull City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86787,
-   "kickoffUTC": "2027-02-20T15:00:00Z",
-   "matchday": "26. Spieltag",
-   "home": "Manchester City",
-   "away": "Newcastle United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86788,
-   "kickoffUTC": "2027-02-20T15:00:00Z",
-   "matchday": "26. Spieltag",
-   "home": "Nottingham Forest",
-   "away": "Manchester United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 86789,
    "kickoffUTC": "2027-02-20T15:00:00Z",
    "matchday": "26. Spieltag",
@@ -2605,11 +2565,61 @@
    "awayGoals": null
   },
   {
-   "matchID": 86790,
-   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "matchID": 86787,
+   "kickoffUTC": "2027-02-20T17:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Manchester City",
+   "away": "Newcastle United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86786,
+   "kickoffUTC": "2027-02-21T14:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "FC Liverpool",
+   "away": "Hull City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86788,
+   "kickoffUTC": "2027-02-21T16:30:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Nottingham Forest",
+   "away": "Manchester United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86783,
+   "kickoffUTC": "2027-02-22T20:00:00Z",
+   "matchday": "26. Spieltag",
+   "home": "Brighton & Hove Albion",
+   "away": "Tottenham Hotspur FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86794,
+   "kickoffUTC": "2027-02-26T20:00:00Z",
    "matchday": "27. Spieltag",
-   "home": "Aston Villa",
-   "away": "Chelsea FC",
+   "home": "Fulham FC",
+   "away": "Leeds United",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86795,
+   "kickoffUTC": "2027-02-27T12:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Hull City",
+   "away": "Manchester City",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -2645,41 +2655,11 @@
    "awayGoals": null
   },
   {
-   "matchID": 86794,
-   "kickoffUTC": "2027-02-27T15:00:00Z",
-   "matchday": "27. Spieltag",
-   "home": "Fulham FC",
-   "away": "Leeds United",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86795,
-   "kickoffUTC": "2027-02-27T15:00:00Z",
-   "matchday": "27. Spieltag",
-   "home": "Hull City",
-   "away": "Manchester City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
    "matchID": 86796,
    "kickoffUTC": "2027-02-27T15:00:00Z",
    "matchday": "27. Spieltag",
    "home": "Ipswich Town",
    "away": "Brighton & Hove Albion",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
-  },
-  {
-   "matchID": 86797,
-   "kickoffUTC": "2027-02-27T15:00:00Z",
-   "matchday": "27. Spieltag",
-   "home": "Manchester United FC",
-   "away": "FC Arsenal",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -2696,10 +2676,30 @@
   },
   {
    "matchID": 86799,
-   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "kickoffUTC": "2027-02-27T17:30:00Z",
    "matchday": "27. Spieltag",
    "home": "Tottenham Hotspur FC",
    "away": "FC Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86790,
+   "kickoffUTC": "2027-02-28T14:00:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Aston Villa",
+   "away": "Chelsea FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 86797,
+   "kickoffUTC": "2027-02-28T16:30:00Z",
+   "matchday": "27. Spieltag",
+   "home": "Manchester United FC",
+   "away": "FC Arsenal",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null

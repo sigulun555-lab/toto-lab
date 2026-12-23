@@ -1560,9 +1560,9 @@
    "matchday": 16,
    "home": "ACF Fiorentina",
    "away": "Bologna FC 1909",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 558487,
@@ -1570,9 +1570,9 @@
    "matchday": 16,
    "home": "Torino FC",
    "away": "Cagliari Calcio",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 558488,
@@ -1580,9 +1580,9 @@
    "matchday": 16,
    "home": "Venezia FC",
    "away": "AC Monza",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 558485,
@@ -1590,9 +1590,9 @@
    "matchday": 16,
    "home": "Genoa CFC",
    "away": "Udinese Calcio",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 558483,
@@ -1600,9 +1600,9 @@
    "matchday": 16,
    "home": "Atalanta BC",
    "away": "SSC Napoli",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 558473,

@@ -1280,9 +1280,9 @@
    "matchday": 15,
    "home": "CD Nacional",
    "away": "Moreirense FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 567386,
@@ -1290,9 +1290,9 @@
    "matchday": 15,
    "home": "CF Estrela da Amadora",
    "away": "CS Marítimo",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 567389,
@@ -1300,9 +1300,9 @@
    "matchday": 15,
    "home": "CD Santa Clara",
    "away": "Vitória SC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 567383,
@@ -1310,9 +1310,9 @@
    "matchday": 15,
    "home": "Rio Ave FC",
    "away": "Sport Lisboa e Benfica",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
   },
   {
    "matchID": 567387,
@@ -1320,9 +1320,9 @@
    "matchday": 15,
    "home": "FC Famalicão",
    "away": "FC Porto",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
   },
   {
    "matchID": 567384,
@@ -1330,9 +1330,9 @@
    "matchday": 15,
    "home": "Sporting Clube de Braga",
    "away": "Académico de Viseu FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 567385,
@@ -1340,9 +1340,9 @@
    "matchday": 15,
    "home": "Sporting Clube de Portugal",
    "away": "GD Estoril Praia",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 567395,

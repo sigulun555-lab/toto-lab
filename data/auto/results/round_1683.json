@@ -1,0 +1,33 @@
+{
+ "round": 1683,
+ "source": "https://toto.rakuten.co.jp/toto/result/1683/",
+ "note": "90分の得点。楽天totoの単一ソース。",
+ "products": [
+  [
+   {
+    "team": "町田",
+    "goals": 1
+   },
+   {
+    "team": "柏",
+    "goals": 4
+   },
+   {
+    "team": "広島",
+    "goals": 0
+   },
+   {
+    "team": "Ｇ大阪",
+    "goals": 1
+   },
+   {
+    "team": "清水",
+    "goals": 0
+   },
+   {
+    "team": "鹿島",
+    "goals": 2
+   }
+  ]
+ ]
+}

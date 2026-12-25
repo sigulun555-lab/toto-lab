@@ -93,3 +93,4 @@
 - 過去の公式投票と結果: `data/history/official_votes_results.jsonl`（1300〜1682回）。
 - 試合結果の訂正: OpenLigaDBのプレミアに誤り1件・反映遅れ1件があり、3つの情報源で確認して `data/overseas/results_corrections.json` に記録（取り直し時に自動で適用）。予想の前に football-data.co.uk の結果と照合すること。
 - 1683: 最終v2を12/23 17:00の投票率で作成・画面公開済み（`round_1683_Claude_v2.json`、影の記録、Opus総合v2も保存）。答え合わせも保存済み（`round_1683_result_check.json`、報道の一致で確認。楽天totoの公式表との照合だけ残り）。
+- 12/25: プレミア昨季380試合を `data/overseas/results_past/pl_2025.json` に保存（照合済み、計算には未使用）。ブンデスの欠場情報の入手先は同じフォルダの README。1月のtoto13（過去3回とも独・英の13試合）に向けて、昨季を加える効果を検証する。

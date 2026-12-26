@@ -19,6 +19,22 @@ class T(unittest.TestCase):
         self.assertEqual(s[0]['deadline'].isoformat(), '2026-12-26T19:00:00+09:00')
         self.assertEqual(s[0]['matches'], [{'no': 1, 'date': '12/26', 'home': 'アストン ヴィラ', 'away': 'リーズ ユナイテッド'}])
 
+    def test_vote_fix(self):
+        p = a.vote_fix([.7, .2, .1])
+        self.assertAlmostEqual(sum(p), 1, 4); self.assertLess(p[0], .7); self.assertGreater(p[2], .1)
+
+    def test_research_payouts(self):
+        import auto_research as r
+        g = page('等級別当せん金', '等', '当せん金', '当せん口数', '次回への繰越金', '1等', '10,970円', '244口', '0円', '当せん条件')
+        self.assertEqual(r.parse_payouts(g), [[['1等', 10970, 244, 0]]])
+
+    def test_research_model(self):
+        import auto_research as r
+        d = dt.date(2026, 1, 1); tr = [(d, 'X', 'Y', 3, 0, None), (d, 'Y', 'X', 0, 3, None)] * 20
+        A, D, h, w = r.fit(tr, dt.date(2026, 2, 1))
+        p = r.outcome(h * A['X'] * D['Y'], w * A['Y'] * D['X'])
+        self.assertAlmostEqual(sum(p), 1, 6); self.assertGreater(p[0], p[2])
+
     def test_votes_reject_partial(self):
         c = lambda n, p: f'{n}<br> （{p}%）'
         self.assertEqual(a.parse_votes(c('1,000', 50) + c(600, 30) + c(400, 20), 3)[0], [{'votes': [1000, 600, 400], 'pct': [50, 30, 20]}])

@@ -151,6 +151,12 @@ def shadows(vote_pct, odds, model):
     return out
 
 
+def vote_fix(pct):
+    """投票の偏りの補正。係数は第1528回までの投票と結果で決めた固定値（docs/improvement-candidates-ranked-2026-12-23.md の2番）。"""
+    z = [max(x, 1e-6) ** .559 * math.exp(b) for x, b in zip(pct, (0, -.135, -.108))]
+    return [round(x / sum(z), 5) for x in z]
+
+
 def claude_model(rnd):
     """保存済みのClaudeモデルのみの確率（v2優先）。mini A/B は通し番号 1-10。"""
     for v in ('v2', 'v1'):
@@ -291,6 +297,7 @@ def score(root):
                 if p['status'] == 'ok' and dt.datetime.fromisoformat(p['fetchedAtUTC']) < dt.datetime.fromisoformat(p['deadline']):
                     for m in p['matches']:
                         if 'shadows' in m:
+                            m['shadows']['vote_fix'] = vote_fix([x / sum(m['pct']) for x in m['pct']])
                             last[(key(m['home']), key(m['away']))] = (m, s)
         for k, (m, s) in last.items():
             if k in g:
@@ -299,7 +306,7 @@ def score(root):
                             'logloss': {n: round(-math.log(max(p[y], 1e-9)), 5) for n, p in m['shadows'].items()},
                             'hit': {n: int(max(range(3), key=p.__getitem__) == y) for n, p in m['shadows'].items()}})
     summ = {}
-    for n in ('vote', 'vote_pow090', 'current_model30_vote70', 'odds', 'odds30_vote70', 'odds50_vote50'):
+    for n in ('vote', 'vote_pow090', 'vote_fix', 'current_model30_vote70', 'odds', 'odds30_vote70', 'odds50_vote50'):
         x = [d for d in det if n in d['logloss']]
         if x:
             summ[n] = {'n': len(x), 'logloss': round(sum(d['logloss'][n] for d in x) / len(x), 4), 'hits': sum(d['hit'][n] for d in x)}
@@ -322,6 +329,13 @@ if __name__ == '__main__':
             step()
         except RuntimeError as e:
             bad.append(str(e))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    try:
+        import auto_research
+        for b in auto_research.run(a.root):  # 研究の失敗は知らせるだけ。収集は成功のまま
+            print('RESEARCH', b)
+    except Exception as e:
+        print('RESEARCH', type(e).__name__, e)
     for b in bad:
         print('PROBLEM', b)
     sys.exit(1 if bad else 0)

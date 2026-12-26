@@ -236,6 +236,8 @@ def collect(root, now, force):
                 rows, at, issues = parse_votes(get(VOTE.format(c=cid, r=r)), w)
             except RuntimeError as e:
                 rows, at, issues = None, None, [str(e)]
+            if rows and not all(sum(x['pct']) > 0 for x in rows):
+                print(f'{r} {p["product"]}: 発売直後で0票の試合あり。保存せず次回に取り直す'); continue
             exp = len(p['matches']) * (1 if w == 3 else 2)
             if rows is not None and len(rows) != exp:
                 issues.append(f'行数 {len(rows)}、期待 {exp}'); rows = None

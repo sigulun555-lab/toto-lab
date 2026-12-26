@@ -31,21 +31,29 @@ def buckets(lam):
 
 
 EXTRA_ALIASES = {'Racing Club de Lens': 'RC Lens', 'RC Lens': 'RC Lens', 'Lens': 'RC Lens', 'LASK Linz': 'LASK', 'LASK': 'LASK',
-                 'Bodø/Glimt': 'Bodo/Glimt', 'Bodo/Glimt': 'Bodo/Glimt', 'FK Bodö/Glimt': 'Bodo/Glimt'}
+                 'Bodø/Glimt': 'Bodo/Glimt', 'Bodo/Glimt': 'Bodo/Glimt', 'FK Bodö/Glimt': 'Bodo/Glimt',
+                 'Liverpool FC': 'Liverpool', 'Aston Villa FC': 'Aston Villa', 'Manchester City FC': 'Manchester City', 'Arsenal FC': 'Arsenal', 'SSC Neapel': 'SSC Napoli',
+                 'Juventus Turin': 'Juventus', 'Juventus FC': 'Juventus', 'Ajax Amsterdam': 'AFC Ajax', 'AFC Ajax': 'AFC Ajax', 'AEK Athens': 'AEK Athen', 'AEK Athen': 'AEK Athen'}
+# norm() のあとに残る表記ゆれ（同じクラブ）
+SAME = {'atalanta bergamo': 'atalanta bc', 'olympiakos piraus': 'olympiacos', 'lyon': 'olympique lyonnais', 'sl benfica': 'sport lisboa e benfica', 'kairat almaty': 'kairat'}
 
 
 def extended_rows():
     """1686回以降だけ使う追加データ（2部・カップ戦・昨季プレミア・オーストリア・ノルウェー）を足した全試合。"""
     m.ALIAS_MAP.update(EXTRA_ALIASES)
-    rows = {(r[1].date().isoformat(), r[3], r[4]): r for r in m.load_matches()}
+    base = [(*r[:3], SAME.get(r[3], r[3]), SAME.get(r[4], r[4]), *r[5:]) for r in m.load_matches()]
+    rows = {(r[1].date().isoformat(), r[3], r[4]): r for r in base}
     for f in sorted(glob.glob(f'{ROOT}/results_1686plus/*.json')):
         comp = os.path.basename(f)[:-5]
         for x in json.load(open(f, encoding='utf-8'))['matches']:
             if x.get('finished') and x.get('homeGoals') is not None:
                 t = dt.datetime.fromisoformat(x['kickoffUTC'].replace('Z', '+00:00'))
                 t = t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
-                h, a = m.norm(x['home']), m.norm(x['away'])
+                h, a = (SAME.get(m.norm(x[k]), m.norm(x[k])) for k in ('home', 'away'))
                 rows.setdefault((t.date().isoformat(), h, a), (None, t, comp, h, a, x['homeGoals'], x['awayGoals']))
+    names = {t for r in rows.values() for t in r[3:5]}
+    split = {t for t in names if t != t.lower() and t.lower() in names}
+    assert not split, f'同じクラブが別名で分かれている: {split}'
     return list(rows.values())
 
 

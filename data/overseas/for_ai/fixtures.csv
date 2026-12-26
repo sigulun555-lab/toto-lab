@@ -1,0 +1,86 @@
+round,deadline_jst,no,date_jst,competition,home,away,home_jp,away_jp,home_matches_in_results,away_matches_in_results,mini,goal3
+1686,2027-01-01T19:00,1,01/02,Premier League,Leeds United,Everton,リーズ ユナイテッド,エヴァートン,60,60,A,
+1686,2027-01-01T19:00,2,01/02,Premier League,Brighton & Hove Albion,Manchester United,ブライトンアンドホーヴアルビオ,マンチェスター ユナイテッド,61,63,A,yes
+1686,2027-01-01T19:00,3,01/03,Premier League,Liverpool,Coventry City,リヴァプール,コヴェントリー シティ,81,67,A,yes
+1686,2027-01-01T19:00,4,01/03,Premier League,Sunderland,Hull City,サンダーランド,ハル シティ,60,69,A,
+1686,2027-01-01T19:00,5,01/04,Premier League,Manchester City,Tottenham Hotspur,マンチェスター シティ,トテナム ホットスパー,85,69,A,yes
+1686,2027-01-01T19:00,6,01/03,Premier League,Arsenal,Ipswich Town,アーセナル,イプスウィッチ タウン,87,67,B,
+1686,2027-01-01T19:00,7,01/03,Premier League,Brentford,Crystal Palace,ブレントフォード,クリスタル パレス,63,61,B,
+1686,2027-01-01T19:00,8,01/03,Premier League,AFC Bournemouth,Aston Villa,ＡＦＣボーンマウス,アストン ヴィラ,58,65,B,
+1686,2027-01-01T19:00,9,01/03,Premier League,Chelsea,Newcastle United,チェルシー,ニューカッスル ユナイテッド,77,76,B,
+1686,2027-01-01T19:00,10,01/03,Premier League,Nottingham Forest,Fulham,ノッティンガム フォレスト,フラム,56,64,B,
+1687,2027-01-05T19:00,1,01/06,Premier League,Brighton & Hove Albion,AFC Bournemouth,ブライトンアンドホーヴアルビオ,ＡＦＣボーンマウス,61,58,A,yes
+1687,2027-01-05T19:00,2,01/06,Premier League,Nottingham Forest,Hull City,ノッティンガム フォレスト,ハル シティ,56,69,A,
+1687,2027-01-05T19:00,3,01/06,Premier League,Sunderland,Liverpool,サンダーランド,リヴァプール,60,81,A,yes
+1687,2027-01-05T19:00,4,01/07,Premier League,Ipswich Town,Coventry City,イプスウィッチ タウン,コヴェントリー シティ,67,67,A,yes
+1687,2027-01-05T19:00,5,01/07,Premier League,Leeds United,Manchester City,リーズ ユナイテッド,マンチェスター シティ,60,85,A,
+1687,2027-01-05T19:00,6,01/07,Premier League,Leeds United,Manchester City,リーズ ユナイテッド,マンチェスター シティ,60,85,B,
+1687,2027-01-05T19:00,7,01/06,Premier League,Arsenal,Brentford,アーセナル,ブレントフォード,87,63,B,
+1687,2027-01-05T19:00,8,01/06,Premier League,Everton,Aston Villa,エヴァートン,アストン ヴィラ,60,65,B,
+1687,2027-01-05T19:00,9,01/07,Premier League,Crystal Palace,Chelsea,クリスタル パレス,チェルシー,61,77,B,
+1687,2027-01-05T19:00,10,01/07,Premier League,Fulham,Tottenham Hotspur,フラム,トテナム ホットスパー,64,69,B,
+1688,2027-01-09T19:00,1,01/09,Bundesliga,Eintracht Frankfurt,FC Schalke 04,アイントラハト フランクフルト,シャルケ０４,56,14,A,yes
+1688,2027-01-09T19:00,2,01/09,Bundesliga,1. FC Köln,SC Freiburg,１．ＦＣケルン,ＳＣフライブルク,48,48,A,yes
+1688,2027-01-09T19:00,3,01/09,Bundesliga,TSG Hoffenheim,SV Elversberg,ホッフェンハイム,エルフェアスベルク,48,14,A,
+1688,2027-01-09T19:00,4,01/09,Bundesliga,SC Paderborn 07,RB Leipzig,ＳＣパーダーボルン,ＲＢライプツィヒ,14,54,A,
+1688,2027-01-09T19:00,5,01/10,Bundesliga,Borussia Mönchengladbach,Bayern Munich,ボルシア メンヘングラードバッ,バイエルン ミュンヘン,48,68,A,yes
+1688,2027-01-09T19:00,6,01/09,Bundesliga,VfB Stuttgart,FC Augsburg,シュツットガルト,ＦＣアウグスブルク,54,48,,
+1688,2027-01-09T19:00,7,01/09,FA Cup,Bolton Wanderers,Burnley,ボルトン ワンダラーズ,バーンリーＦＣ,24,66,B,
+1688,2027-01-09T19:00,8,01/10,FA Cup,Ipswich Town,AFC Bournemouth,イプスウィッチ タウン,ＡＦＣボーンマウス,67,58,B,
+1688,2027-01-09T19:00,9,01/10,FA Cup,Leeds United,Crystal Palace,リーズ ユナイテッド,クリスタル パレス,60,61,B,
+1688,2027-01-09T19:00,10,01/10,FA Cup,Fulham,Brighton & Hove Albion,フラム,ブライトンアンドホーヴアルビオ,64,61,B,
+1688,2027-01-09T19:00,11,01/10,FA Cup,Nottingham Forest,Liverpool,ノッティンガム フォレスト,リヴァプール,56,81,B,
+1688,2027-01-09T19:00,12,01/10,FA Cup,Aston Villa,Bristol City,アストン ヴィラ,ブリストル シティー,65,72,,
+1688,2027-01-09T19:00,13,01/09,FA Cup,Sunderland,Middlesbrough,サンダーランド,ミドルスブラ,60,76,,
+1689,2027-01-16T19:00,1,01/16,Bundesliga,Borussia Dortmund,SC Freiburg,ボルシア ドルトムント,ＳＣフライブルク,64,48,A,yes
+1689,2027-01-16T19:00,2,01/16,Bundesliga,TSG Hoffenheim,RB Leipzig,ホッフェンハイム,ＲＢライプツィヒ,48,54,A,
+1689,2027-01-16T19:00,3,01/16,Bundesliga,Borussia Mönchengladbach,1. FC Union Berlin,ボルシア メンヘングラードバッ,ウニオン ベルリン,48,48,A,
+1689,2027-01-16T19:00,4,01/17,Bundesliga,Eintracht Frankfurt,Bayern Munich,アイントラハト フランクフルト,バイエルン ミュンヘン,56,68,A,yes
+1689,2027-01-16T19:00,5,01/18,Bundesliga,Bayer 04 Leverkusen,FC Schalke 04,バイヤー レヴァークーゼン,シャルケ０４,60,14,A,yes
+1689,2027-01-16T19:00,6,01/16,Bundesliga,Hamburger SV,FC Augsburg,ハンブルガー,ＦＣアウグスブルク,48,48,,
+1689,2027-01-16T19:00,7,01/16,Bundesliga,SC Paderborn 07,1. FC Köln,ＳＣパーダーボルン,１．ＦＣケルン,14,48,,
+1689,2027-01-16T19:00,8,01/17,Bundesliga,SV Werder Bremen,SV Elversberg,ヴェルダー ブレーメン,エルフェアスベルク,48,14,,
+1689,2027-01-16T19:00,9,01/17,Premier League,Liverpool,Crystal Palace,リヴァプール,クリスタル パレス,81,61,B,
+1689,2027-01-16T19:00,10,01/17,Premier League,Hull City,Arsenal,ハル シティ,アーセナル,69,87,B,
+1689,2027-01-16T19:00,11,01/18,Premier League,Tottenham Hotspur,Leeds United,トテナム ホットスパー,リーズ ユナイテッド,69,60,B,
+1689,2027-01-16T19:00,12,01/17,Premier League,Aston Villa,Manchester United,アストン ヴィラ,マンチェスター ユナイテッド,65,63,B,
+1689,2027-01-16T19:00,13,01/16,Premier League,Coventry City,Everton,コヴェントリー シティ,エヴァートン,67,60,B,
+1690,2027-01-19T19:00,1,01/20,UCL,Inter Milan,Liverpool,インテル ミラノ,リヴァプール,32,81,A,yes
+1690,2027-01-19T19:00,2,01/20,UCL,LOSC Lille,Slovan Bratislava,リール,スロヴァン ブラティスラヴァ,20,11,A,yes
+1690,2027-01-19T19:00,3,01/20,UCL,Aston Villa,Borussia Dortmund,アストン ヴィラ,ボルシア ドルトムント,65,64,A,
+1690,2027-01-19T19:00,4,01/21,UCL,Manchester United,Bayern Munich,マンチェスター ユナイテッド,バイエルン ミュンヘン,63,68,A,yes
+1690,2027-01-19T19:00,5,01/21,UCL,Viking FK,PSV Eindhoven,バイキングFK,PSVアイントホーフェン,38,31,A,
+1690,2027-01-19T19:00,6,01/20,UCL,Bodø/Glimt,Atlético Madrid,ボデ グリムト,アトレティコ マドリード,51,40,B,
+1690,2027-01-19T19:00,7,01/21,UCL,Sporting CP,FC Barcelona,スポルティングCP,バルセロナ,33,36,B,
+1690,2027-01-19T19:00,8,01/21,UCL,Real Betis,Arsenal,ベティス,アーセナル,23,87,B,
+1690,2027-01-19T19:00,9,01/21,UCL,RC Lens,Manchester City,ランス,マンチェスター シティ,20,85,B,
+1690,2027-01-19T19:00,10,01/20,UCL,Real Madrid,LASK,レアル マドリード,LASK,38,23,B,
+1690,2027-01-19T19:00,11,01/21,UCL,Como 1907,Paris Saint-Germain,コモ,パリ サンジェルマン,22,37,,
+1690,2027-01-19T19:00,12,01/20,UCL,FC Porto,Slavia Prague,ポルト,スラヴィアプラハ,21,14,,
+1690,2027-01-19T19:00,13,01/20,UCL,VfB Stuttgart,Club Brugge,シュツットガルト,クルブ ブルッヘ,54,31,,
+1691,2027-01-23T19:00,1,01/23,Bundesliga,VfB Stuttgart,Bayern Munich,シュツットガルト,バイエルン ミュンヘン,54,68,A,yes
+1691,2027-01-23T19:00,2,01/23,Bundesliga,SC Paderborn 07,1. FSV Mainz 05,ＳＣパーダーボルン,ＦＳＶマインツ０５,14,48,A,yes
+1691,2027-01-23T19:00,3,01/23,Bundesliga,FC Schalke 04,FC Augsburg,シャルケ０４,ＦＣアウグスブルク,14,48,A,
+1691,2027-01-23T19:00,4,01/24,Bundesliga,Eintracht Frankfurt,1. FC Union Berlin,アイントラハト フランクフルト,ウニオン ベルリン,56,48,A,yes
+1691,2027-01-23T19:00,5,01/25,Bundesliga,TSG Hoffenheim,1. FC Köln,ホッフェンハイム,１．ＦＣケルン,48,48,A,
+1691,2027-01-23T19:00,6,01/23,Bundesliga,Borussia Mönchengladbach,RB Leipzig,ボルシア メンヘングラードバッ,ＲＢライプツィヒ,48,54,,
+1691,2027-01-23T19:00,7,01/24,Bundesliga,Hamburger SV,Borussia Dortmund,ハンブルガー,ボルシア ドルトムント,48,64,,
+1691,2027-01-23T19:00,8,01/25,Bundesliga,Bayer 04 Leverkusen,SV Elversberg,バイヤー レヴァークーゼン,エルフェアスベルク,60,14,,
+1691,2027-01-23T19:00,9,01/24,Premier League,Ipswich Town,Hull City,イプスウィッチ タウン,ハル シティ,67,69,B,
+1691,2027-01-23T19:00,10,01/24,Premier League,Brighton & Hove Albion,Manchester City,ブライトンアンドホーヴアルビオ,マンチェスター シティ,61,85,B,
+1691,2027-01-23T19:00,11,01/25,Premier League,Manchester United,Liverpool,マンチェスター ユナイテッド,リヴァプール,63,81,B,
+1691,2027-01-23T19:00,12,01/24,Premier League,Fulham,Aston Villa,フラム,アストン ヴィラ,64,65,B,
+1691,2027-01-23T19:00,13,01/24,Premier League,Sunderland,Coventry City,サンダーランド,コヴェントリー シティ,60,67,B,
+1692,2027-01-27T19:00,1,01/28,UCL,Bayern Munich,Real Betis,バイエルン ミュンヘン,ベティス,68,23,A,yes
+1692,2027-01-27T19:00,2,01/28,UCL,Liverpool,RC Lens,リヴァプール,ランス,81,20,A,yes
+1692,2027-01-27T19:00,3,01/28,UCL,Slavia Prague,Aston Villa,スラヴィアプラハ,アストン ヴィラ,14,65,A,yes
+1692,2027-01-27T19:00,4,01/28,UCL,AS Roma,LOSC Lille,ローマ,リール,22,20,A,
+1692,2027-01-27T19:00,5,01/28,UCL,PSV Eindhoven,VfB Stuttgart,PSVアイントホーフェン,シュツットガルト,31,54,A,
+1692,2027-01-27T19:00,6,01/28,UCL,Manchester City,Sporting CP,マンチェスター シティ,スポルティングCP,85,33,B,
+1692,2027-01-27T19:00,7,01/28,UCL,FC Barcelona,Como 1907,バルセロナ,コモ,36,22,B,
+1692,2027-01-27T19:00,8,01/28,UCL,Feyenoord,RB Leipzig,フェイエノールト,ＲＢライプツィヒ,23,54,B,
+1692,2027-01-27T19:00,9,01/28,UCL,Slovan Bratislava,Inter Milan,スロヴァン ブラティスラヴァ,インテル ミラノ,11,32,B,
+1692,2027-01-27T19:00,10,01/28,UCL,Villarreal CF,Manchester United,ビジャレアル,マンチェスター ユナイテッド,23,63,B,
+1692,2027-01-27T19:00,11,01/28,UCL,LASK,FC Porto,LASK,ポルト,23,21,,
+1692,2027-01-27T19:00,12,01/28,UCL,Club Brugge,Bodø/Glimt,クルブ ブルッヘ,ボデ グリムト,31,51,,
+1692,2027-01-27T19:00,13,01/28,UCL,SSC Napoli,Viking FK,ナポリ,バイキングFK,30,38,,

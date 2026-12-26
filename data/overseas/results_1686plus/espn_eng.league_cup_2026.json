@@ -1,0 +1,927 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard?dates=202608-202703",
+ "competition": "League Cup",
+ "note": "90分の得点。延長・PKの試合は得点なし(null)にして計算に使わない。",
+ "matches": [
+  {
+   "eventID": "401877066",
+   "kickoffUTC": "2026-08-01T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Tranmere Rovers",
+   "away": "Rochdale",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877065",
+   "kickoffUTC": "2026-08-03T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "York City",
+   "away": "Crawley Town",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401880618",
+   "kickoffUTC": "2026-08-06T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bristol City",
+   "away": "Walsall",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880604",
+   "kickoffUTC": "2026-08-07T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolverhampton Wanderers",
+   "away": "Port Vale",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880609",
+   "kickoffUTC": "2026-08-07T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wycombe Wanderers",
+   "away": "Stevenage",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881129",
+   "kickoffUTC": "2026-08-07T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Middlesbrough",
+   "away": "Wrexham",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880614",
+   "kickoffUTC": "2026-08-08T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cambridge United",
+   "away": "Barnet",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881122",
+   "kickoffUTC": "2026-08-08T13:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Queens Park Rangers",
+   "away": "Millwall",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880601",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "AFC Wimbledon",
+   "away": "Newport County",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880615",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Barnsley",
+   "away": "Wigan Athletic",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401903410",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bradford City",
+   "away": "Rochdale",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880617",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bristol Rovers",
+   "away": "Peterborough United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880607",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Bromley",
+   "away": "Reading",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880603",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Burnley",
+   "away": "Notts County",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881124",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Burton Albion",
+   "away": "Blackburn Rovers",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881121",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cardiff City",
+   "away": "Swindon Town",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401880608",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Crewe Alexandra",
+   "away": "Accrington Stanley",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880602",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Derby County",
+   "away": "Lincoln City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401880610",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fleetwood Town",
+   "away": "Chesterfield",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880600",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Gillingham",
+   "away": "Luton Town",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401880597",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grimsby Town",
+   "away": "Blackpool",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401880599",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Leicester City",
+   "away": "Northampton Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881126",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Leyton Orient",
+   "away": "Oxford United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880613",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Norwich City",
+   "away": "Milton Keynes Dons",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881123",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Preston North End",
+   "away": "Huddersfield Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880598",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Salford City",
+   "away": "Shrewsbury Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880611",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sheffield Wednesday",
+   "away": "Bolton Wanderers",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880612",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Stockport County",
+   "away": "Doncaster Rovers",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880606",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Stoke City",
+   "away": "Oldham Athletic",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401880605",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Swansea City",
+   "away": "Birmingham City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401903532",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Watford",
+   "away": "Crawley Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881125",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "West Ham United",
+   "away": "Portsmouth",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401880596",
+   "kickoffUTC": "2026-08-08T16:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cheltenham Town",
+   "away": "Charlton Athletic",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881127",
+   "kickoffUTC": "2026-08-08T16:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Colchester United",
+   "away": "Southampton",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401880616",
+   "kickoffUTC": "2026-08-08T16:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rotherham United",
+   "away": "West Bromwich Albion",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401881128",
+   "kickoffUTC": "2026-08-09T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Mansfield Town",
+   "away": "Sheffield United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881130",
+   "kickoffUTC": "2026-08-10T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Plymouth Argyle",
+   "away": "Exeter City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401908119",
+   "kickoffUTC": "2026-08-25T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cardiff City",
+   "away": "Norwich City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401908124",
+   "kickoffUTC": "2026-08-25T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Doncaster Rovers",
+   "away": "Middlesbrough",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401908137",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Barnsley",
+   "away": "Crewe Alexandra",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401908139",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Blackburn Rovers",
+   "away": "Sheffield United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401908122",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Blackpool",
+   "away": "Lincoln City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401907952",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cambridge United",
+   "away": "Millwall",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401908135",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fleetwood Town",
+   "away": "Shrewsbury Town",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401907954",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Ipswich Town",
+   "away": "Leicester City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401908416",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Plymouth Argyle",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401908121",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sheffield Wednesday",
+   "away": "Wolverhampton Wanderers",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401907950",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Southampton",
+   "away": "West Ham United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401907953",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Stevenage",
+   "away": "Reading",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401908126",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Stoke City",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401908120",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Walsall",
+   "away": "Leyton Orient",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401907949",
+   "kickoffUTC": "2026-08-25T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Watford",
+   "away": "Peterborough United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401907951",
+   "kickoffUTC": "2026-08-25T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Birmingham City",
+   "away": "Brentford",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 6
+  },
+  {
+   "eventID": "401908138",
+   "kickoffUTC": "2026-08-25T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Nottingham Forest",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401908136",
+   "kickoffUTC": "2026-08-26T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Bradford City",
+   "away": "Burnley",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401908125",
+   "kickoffUTC": "2026-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Newcastle United",
+   "away": "West Bromwich Albion",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401908140",
+   "kickoffUTC": "2026-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tottenham Hotspur",
+   "away": "Charlton Athletic",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401908123",
+   "kickoffUTC": "2026-08-26T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Preston North End",
+   "away": "Everton",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401908127",
+   "kickoffUTC": "2026-08-27T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Chelsea",
+   "away": "Luton Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401907948",
+   "kickoffUTC": "2026-08-27T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fulham",
+   "away": "AFC Wimbledon",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401914267",
+   "kickoffUTC": "2026-09-08T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "AFC Bournemouth",
+   "away": "Lincoln City",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401914269",
+   "kickoffUTC": "2026-09-08T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Crystal Palace",
+   "away": "Middlesbrough",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401914254",
+   "kickoffUTC": "2026-09-08T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Leyton Orient",
+   "away": "Bradford City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401914259",
+   "kickoffUTC": "2026-09-08T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sunderland",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401914255",
+   "kickoffUTC": "2026-09-08T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Millwall",
+   "away": "Newcastle United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401914256",
+   "kickoffUTC": "2026-09-09T19:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Chelsea",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401914284",
+   "kickoffUTC": "2026-09-15T18:30Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Peterborough United",
+   "away": "Barnsley",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401914283",
+   "kickoffUTC": "2026-09-15T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "West Ham United",
+   "away": "Fulham",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401914268",
+   "kickoffUTC": "2026-09-15T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Ipswich Town",
+   "away": "Arsenal",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401914257",
+   "kickoffUTC": "2026-09-15T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401914285",
+   "kickoffUTC": "2026-09-15T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Reading",
+   "away": "Brentford",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401914282",
+   "kickoffUTC": "2026-09-16T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Everton",
+   "away": "Wolverhampton Wanderers",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401914266",
+   "kickoffUTC": "2026-09-16T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fleetwood Town",
+   "away": "Sheffield United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401914258",
+   "kickoffUTC": "2026-09-16T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401914261",
+   "kickoffUTC": "2026-09-16T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Manchester United",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401914260",
+   "kickoffUTC": "2026-09-17T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Manchester City",
+   "away": "Norwich City",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401921833",
+   "kickoffUTC": "2026-10-27T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bradford City",
+   "away": "Peterborough United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401921835",
+   "kickoffUTC": "2026-10-27T20:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Fleetwood Town",
+   "away": "Arsenal",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401921834",
+   "kickoffUTC": "2026-10-28T19:30Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Manchester City",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401921840",
+   "kickoffUTC": "2026-10-28T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401921841",
+   "kickoffUTC": "2026-10-28T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fulham",
+   "away": "Crystal Palace",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401921843",
+   "kickoffUTC": "2026-10-28T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sunderland",
+   "away": "Brentford",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401921842",
+   "kickoffUTC": "2026-10-28T20:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Liverpool",
+   "away": "Chelsea",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401921844",
+   "kickoffUTC": "2026-10-29T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Everton",
+   "away": "Newcastle United",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401932185",
+   "kickoffUTC": "2026-12-15T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Manchester City",
+   "away": "Bradford City",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401932163",
+   "kickoffUTC": "2026-12-16T19:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Crystal Palace",
+   "away": "Sunderland",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401932187",
+   "kickoffUTC": "2026-12-16T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Liverpool",
+   "away": "AFC Bournemouth",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401932186",
+   "kickoffUTC": "2026-12-17T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fleetwood Town",
+   "away": "Everton",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401945365",
+   "kickoffUTC": "2027-01-12T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Everton",
+   "away": "Manchester City",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401945378",
+   "kickoffUTC": "2027-01-13T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Liverpool",
+   "away": "Crystal Palace",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401945376",
+   "kickoffUTC": "2027-02-03T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Crystal Palace",
+   "away": "Liverpool",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401945377",
+   "kickoffUTC": "2027-02-04T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Manchester City",
+   "away": "Everton",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

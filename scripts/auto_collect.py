@@ -18,7 +18,7 @@ PRODUCTS = {'toto': ('01', 3), 'mini toto A組': ('06', 3), 'mini toto B組': ('
 EN = {'1. FC Köln': 'FC Koln', '1. FC Union Berlin': 'Union Berlin', '1. FSV Mainz 05': 'Mainz', 'Bayer 04 Leverkusen': 'Leverkusen',
       'Borussia Dortmund': 'Dortmund', 'Borussia Mönchengladbach': "M'gladbach", 'Eintracht Frankfurt': 'Ein Frankfurt', 'FC Augsburg': 'Augsburg',
       'FC Schalke 04': 'Schalke 04', 'Hamburger SV': 'Hamburg', 'SC Freiburg': 'Freiburg', 'SC Paderborn 07': 'Paderborn', 'SV Elversberg': 'Elversberg',
-      'TSG Hoffenheim': 'Hoffenheim', 'VfB Stuttgart': 'Stuttgart', 'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Brighton',
+      'TSG Hoffenheim': 'Hoffenheim', 'VfB Stuttgart': 'Stuttgart', 'SV Werder Bremen': 'Werder Bremen', 'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Brighton',
       'Coventry City': 'Coventry', 'Hull City': 'Hull', 'Ipswich Town': 'Ipswich', 'Leeds United': 'Leeds', 'Manchester City': 'Man City',
       'Manchester United': 'Man United', 'Newcastle United': 'Newcastle', 'Nottingham Forest': "Nott'm Forest", 'Tottenham Hotspur': 'Tottenham'}
 

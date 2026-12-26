@@ -1,0 +1,4975 @@
+{
+ "source": "https://api.football-data.org/v4/competitions/ELC/matches?season=2026",
+ "competition": "Championship",
+ "note": "90分の得点。延長・PKの試合は得点なし(null)にして計算に使わない。",
+ "matches": [
+  {
+   "matchID": 561761,
+   "kickoffUTC": "2026-08-14T19:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561762,
+   "kickoffUTC": "2026-08-15T11:30:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561763,
+   "kickoffUTC": "2026-08-15T14:00:00Z",
+   "home": "Norwich City FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561764,
+   "kickoffUTC": "2026-08-15T14:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561765,
+   "kickoffUTC": "2026-08-15T14:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561766,
+   "kickoffUTC": "2026-08-15T14:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561767,
+   "kickoffUTC": "2026-08-15T14:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561768,
+   "kickoffUTC": "2026-08-15T14:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561769,
+   "kickoffUTC": "2026-08-15T16:30:00Z",
+   "home": "Sheffield United FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561770,
+   "kickoffUTC": "2026-08-16T12:30:00Z",
+   "home": "Watford FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561771,
+   "kickoffUTC": "2026-08-16T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561772,
+   "kickoffUTC": "2026-08-17T19:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561773,
+   "kickoffUTC": "2026-08-22T11:30:00Z",
+   "home": "Birmingham City FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561781,
+   "kickoffUTC": "2026-08-22T11:30:00Z",
+   "home": "Lincoln City FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561784,
+   "kickoffUTC": "2026-08-22T11:30:00Z",
+   "home": "Millwall FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561774,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561775,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561777,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Derby County FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561778,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561779,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561780,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561782,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Southampton FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561783,
+   "kickoffUTC": "2026-08-22T14:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561776,
+   "kickoffUTC": "2026-08-23T11:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561796,
+   "kickoffUTC": "2026-08-28T19:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561789,
+   "kickoffUTC": "2026-08-29T11:30:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561791,
+   "kickoffUTC": "2026-08-29T11:30:00Z",
+   "home": "Derby County FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561794,
+   "kickoffUTC": "2026-08-29T11:30:00Z",
+   "home": "Middlesbrough FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561785,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561786,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561787,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561788,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Southampton FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561790,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561792,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561793,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561795,
+   "kickoffUTC": "2026-08-29T14:00:00Z",
+   "home": "Watford FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561798,
+   "kickoffUTC": "2026-09-01T18:45:00Z",
+   "home": "Preston North End FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561799,
+   "kickoffUTC": "2026-09-01T18:45:00Z",
+   "home": "West Ham United FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561800,
+   "kickoffUTC": "2026-09-01T18:45:00Z",
+   "home": "Lincoln City FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561801,
+   "kickoffUTC": "2026-09-01T18:45:00Z",
+   "home": "Sheffield United FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561802,
+   "kickoffUTC": "2026-09-01T18:45:00Z",
+   "home": "Portsmouth FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561804,
+   "kickoffUTC": "2026-09-01T18:45:00Z",
+   "home": "Swansea City AFC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561797,
+   "kickoffUTC": "2026-09-01T19:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561803,
+   "kickoffUTC": "2026-09-01T19:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561806,
+   "kickoffUTC": "2026-09-02T18:45:00Z",
+   "home": "Millwall FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561807,
+   "kickoffUTC": "2026-09-02T18:45:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561808,
+   "kickoffUTC": "2026-09-02T18:45:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561805,
+   "kickoffUTC": "2026-09-02T19:00:00Z",
+   "home": "Burnley FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561813,
+   "kickoffUTC": "2026-09-05T11:30:00Z",
+   "home": "Preston North End FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561815,
+   "kickoffUTC": "2026-09-05T11:30:00Z",
+   "home": "Stoke City FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561820,
+   "kickoffUTC": "2026-09-05T11:30:00Z",
+   "home": "Lincoln City FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561809,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561810,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561812,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561814,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561816,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561817,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "Burnley FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561818,
+   "kickoffUTC": "2026-09-05T14:00:00Z",
+   "home": "Millwall FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561811,
+   "kickoffUTC": "2026-09-05T19:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561819,
+   "kickoffUTC": "2026-09-06T11:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561821,
+   "kickoffUTC": "2026-09-08T18:45:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561822,
+   "kickoffUTC": "2026-09-08T18:45:00Z",
+   "home": "Southampton FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561823,
+   "kickoffUTC": "2026-09-08T18:45:00Z",
+   "home": "Watford FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561824,
+   "kickoffUTC": "2026-09-08T18:45:00Z",
+   "home": "Cardiff City FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561830,
+   "kickoffUTC": "2026-09-08T18:45:00Z",
+   "home": "Wrexham AFC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561827,
+   "kickoffUTC": "2026-09-08T19:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561829,
+   "kickoffUTC": "2026-09-09T18:45:00Z",
+   "home": "Derby County FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561832,
+   "kickoffUTC": "2026-09-09T18:45:00Z",
+   "home": "Norwich City FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561831,
+   "kickoffUTC": "2026-09-09T19:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561842,
+   "kickoffUTC": "2026-09-11T19:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561835,
+   "kickoffUTC": "2026-09-12T11:30:00Z",
+   "home": "Derby County FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561837,
+   "kickoffUTC": "2026-09-12T11:30:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561839,
+   "kickoffUTC": "2026-09-12T11:30:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561833,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Southampton FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561834,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561836,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561838,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561840,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Watford FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561841,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561843,
+   "kickoffUTC": "2026-09-12T14:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561844,
+   "kickoffUTC": "2026-09-13T11:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561825,
+   "kickoffUTC": "2026-09-15T18:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561828,
+   "kickoffUTC": "2026-09-15T18:45:00Z",
+   "home": "Bristol City FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561845,
+   "kickoffUTC": "2026-09-18T19:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561847,
+   "kickoffUTC": "2026-09-19T11:30:00Z",
+   "home": "Stoke City FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561849,
+   "kickoffUTC": "2026-09-19T11:30:00Z",
+   "home": "Millwall FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561852,
+   "kickoffUTC": "2026-09-19T11:30:00Z",
+   "home": "Cardiff City FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561846,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561848,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "home": "Burnley FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561853,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561854,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561855,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561856,
+   "kickoffUTC": "2026-09-19T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561851,
+   "kickoffUTC": "2026-09-20T11:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561850,
+   "kickoffUTC": "2026-09-20T12:30:00Z",
+   "home": "Norwich City FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561862,
+   "kickoffUTC": "2026-10-09T19:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561857,
+   "kickoffUTC": "2026-10-10T11:30:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561860,
+   "kickoffUTC": "2026-10-10T11:30:00Z",
+   "home": "Swansea City AFC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561863,
+   "kickoffUTC": "2026-10-10T11:30:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561858,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561861,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Watford FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561864,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Derby County FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561865,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561866,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561867,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561868,
+   "kickoffUTC": "2026-10-10T14:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561859,
+   "kickoffUTC": "2026-10-11T11:00:00Z",
+   "home": "Southampton FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561869,
+   "kickoffUTC": "2026-10-13T18:45:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561870,
+   "kickoffUTC": "2026-10-13T18:45:00Z",
+   "home": "Wrexham AFC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561871,
+   "kickoffUTC": "2026-10-13T18:45:00Z",
+   "home": "Millwall FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561872,
+   "kickoffUTC": "2026-10-13T18:45:00Z",
+   "home": "Cardiff City FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561873,
+   "kickoffUTC": "2026-10-13T18:45:00Z",
+   "home": "Burnley FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561874,
+   "kickoffUTC": "2026-10-13T18:45:00Z",
+   "home": "Bristol City FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561875,
+   "kickoffUTC": "2026-10-13T19:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561876,
+   "kickoffUTC": "2026-10-13T19:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561877,
+   "kickoffUTC": "2026-10-14T18:45:00Z",
+   "home": "Portsmouth FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561879,
+   "kickoffUTC": "2026-10-14T18:45:00Z",
+   "home": "Norwich City FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561880,
+   "kickoffUTC": "2026-10-14T18:45:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561878,
+   "kickoffUTC": "2026-10-14T19:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
+  },
+  {
+   "matchID": 561883,
+   "kickoffUTC": "2026-10-16T19:00:00Z",
+   "home": "Burnley FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561884,
+   "kickoffUTC": "2026-10-17T11:30:00Z",
+   "home": "Millwall FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561887,
+   "kickoffUTC": "2026-10-17T11:30:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561889,
+   "kickoffUTC": "2026-10-17T11:30:00Z",
+   "home": "Watford FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561881,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561882,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Southampton FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561885,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561886,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561888,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Derby County FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561890,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561891,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561892,
+   "kickoffUTC": "2026-10-17T14:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561826,
+   "kickoffUTC": "2026-10-20T18:45:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561894,
+   "kickoffUTC": "2026-10-23T19:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 561895,
+   "kickoffUTC": "2026-10-24T11:30:00Z",
+   "home": "Sheffield United FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561901,
+   "kickoffUTC": "2026-10-24T11:30:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561904,
+   "kickoffUTC": "2026-10-24T11:30:00Z",
+   "home": "Portsmouth FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561893,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561896,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561897,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561898,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Preston North End FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561899,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561900,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561902,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561903,
+   "kickoffUTC": "2026-10-24T14:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561916,
+   "kickoffUTC": "2026-10-30T20:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561908,
+   "kickoffUTC": "2026-10-31T12:30:00Z",
+   "home": "Stoke City FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561910,
+   "kickoffUTC": "2026-10-31T12:30:00Z",
+   "home": "Norwich City FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561915,
+   "kickoffUTC": "2026-10-31T12:30:00Z",
+   "home": "Lincoln City FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561905,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561906,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561907,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561909,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561911,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561912,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561913,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Millwall FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561914,
+   "kickoffUTC": "2026-10-31T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561920,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561921,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Derby County FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561922,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561924,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Watford FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561928,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561918,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Portsmouth FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561919,
+   "kickoffUTC": "2026-11-03T19:45:00Z",
+   "home": "Preston North End FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561923,
+   "kickoffUTC": "2026-11-03T20:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561917,
+   "kickoffUTC": "2026-11-03T20:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561925,
+   "kickoffUTC": "2026-11-04T19:45:00Z",
+   "home": "Cardiff City FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561927,
+   "kickoffUTC": "2026-11-04T19:45:00Z",
+   "home": "Wrexham AFC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561926,
+   "kickoffUTC": "2026-11-04T20:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561932,
+   "kickoffUTC": "2026-11-06T20:00:00Z",
+   "home": "Derby County FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561933,
+   "kickoffUTC": "2026-11-07T12:30:00Z",
+   "home": "Wrexham AFC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561938,
+   "kickoffUTC": "2026-11-07T12:30:00Z",
+   "home": "Portsmouth FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561939,
+   "kickoffUTC": "2026-11-07T12:30:00Z",
+   "home": "Bristol City FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "matchID": 561929,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561930,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561931,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561934,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Watford FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561935,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561936,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561937,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561940,
+   "kickoffUTC": "2026-11-07T15:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561944,
+   "kickoffUTC": "2026-11-21T12:30:00Z",
+   "home": "Southampton FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561948,
+   "kickoffUTC": "2026-11-21T12:30:00Z",
+   "home": "Norwich City FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561950,
+   "kickoffUTC": "2026-11-21T12:30:00Z",
+   "home": "Millwall FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561941,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561942,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561943,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561945,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561946,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561949,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561951,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561952,
+   "kickoffUTC": "2026-11-21T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561947,
+   "kickoffUTC": "2026-11-22T12:00:00Z",
+   "home": "Burnley FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561953,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Cardiff City FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561954,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561955,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Portsmouth FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561956,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Sheffield United FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561958,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561959,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Bristol City FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561960,
+   "kickoffUTC": "2026-11-24T19:45:00Z",
+   "home": "Norwich City FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561957,
+   "kickoffUTC": "2026-11-24T20:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561961,
+   "kickoffUTC": "2026-11-25T19:45:00Z",
+   "home": "Watford FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561963,
+   "kickoffUTC": "2026-11-25T19:45:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561964,
+   "kickoffUTC": "2026-11-25T19:45:00Z",
+   "home": "Burnley FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561962,
+   "kickoffUTC": "2026-11-25T20:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561968,
+   "kickoffUTC": "2026-11-27T20:00:00Z",
+   "home": "Southampton FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561969,
+   "kickoffUTC": "2026-11-28T12:30:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561972,
+   "kickoffUTC": "2026-11-28T12:30:00Z",
+   "home": "Lincoln City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561973,
+   "kickoffUTC": "2026-11-28T12:30:00Z",
+   "home": "Preston North End FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561965,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561966,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561967,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "Millwall FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561970,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561971,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561974,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561975,
+   "kickoffUTC": "2026-11-28T15:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561976,
+   "kickoffUTC": "2026-11-29T12:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561979,
+   "kickoffUTC": "2026-12-04T20:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561977,
+   "kickoffUTC": "2026-12-05T12:30:00Z",
+   "home": "Bristol City FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 561983,
+   "kickoffUTC": "2026-12-05T12:30:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561984,
+   "kickoffUTC": "2026-12-05T12:30:00Z",
+   "home": "Watford FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561988,
+   "kickoffUTC": "2026-12-05T12:30:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561978,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561980,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561981,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561982,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561985,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561986,
+   "kickoffUTC": "2026-12-05T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561987,
+   "kickoffUTC": "2026-12-06T12:00:00Z",
+   "home": "Burnley FC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561990,
+   "kickoffUTC": "2026-12-08T19:45:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561991,
+   "kickoffUTC": "2026-12-08T19:45:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561992,
+   "kickoffUTC": "2026-12-08T19:45:00Z",
+   "home": "Wrexham AFC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561993,
+   "kickoffUTC": "2026-12-08T19:45:00Z",
+   "home": "Millwall FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561994,
+   "kickoffUTC": "2026-12-08T19:45:00Z",
+   "home": "Swansea City AFC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561995,
+   "kickoffUTC": "2026-12-08T19:45:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561989,
+   "kickoffUTC": "2026-12-08T20:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 561996,
+   "kickoffUTC": "2026-12-08T20:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 561998,
+   "kickoffUTC": "2026-12-09T19:45:00Z",
+   "home": "Preston North End FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 561999,
+   "kickoffUTC": "2026-12-09T19:45:00Z",
+   "home": "Lincoln City FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562000,
+   "kickoffUTC": "2026-12-09T19:45:00Z",
+   "home": "Derby County FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 561997,
+   "kickoffUTC": "2026-12-09T20:00:00Z",
+   "home": "Southampton FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562006,
+   "kickoffUTC": "2026-12-11T20:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Wrexham AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562003,
+   "kickoffUTC": "2026-12-12T12:30:00Z",
+   "home": "Preston North End FC",
+   "away": "Middlesbrough FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 562004,
+   "kickoffUTC": "2026-12-12T12:30:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Watford FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 562005,
+   "kickoffUTC": "2026-12-12T12:30:00Z",
+   "home": "Stoke City FC",
+   "away": "West Bromwich Albion FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562001,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Swansea City AFC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562002,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Bristol City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562008,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Derby County FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562009,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Birmingham City FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562010,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Burnley FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562011,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Millwall FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562012,
+   "kickoffUTC": "2026-12-12T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Southampton FC",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562007,
+   "kickoffUTC": "2026-12-13T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Norwich City FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 562021,
+   "kickoffUTC": "2026-12-18T20:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Sheffield United FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562014,
+   "kickoffUTC": "2026-12-19T12:30:00Z",
+   "home": "Bristol City FC",
+   "away": "Cardiff City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "matchID": 562016,
+   "kickoffUTC": "2026-12-19T12:30:00Z",
+   "home": "Millwall FC",
+   "away": "Charlton Athletic FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562022,
+   "kickoffUTC": "2026-12-19T12:30:00Z",
+   "home": "Birmingham City FC",
+   "away": "West Ham United FC",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 562023,
+   "kickoffUTC": "2026-12-19T12:30:00Z",
+   "home": "Swansea City AFC",
+   "away": "Preston North End FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562024,
+   "kickoffUTC": "2026-12-19T12:30:00Z",
+   "home": "Watford FC",
+   "away": "Bolton Wanderers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 562013,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Portsmouth FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "matchID": 562015,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562017,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Stoke City FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "matchID": 562018,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Lincoln City FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562019,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Queens Park Rangers FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "matchID": 562020,
+   "kickoffUTC": "2026-12-19T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Blackburn Rovers FC",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "matchID": 562025,
+   "kickoffUTC": "2026-12-26T12:30:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562026,
+   "kickoffUTC": "2026-12-26T12:30:00Z",
+   "home": "Sheffield United FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562027,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562028,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562029,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562030,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562031,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562032,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562033,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562034,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562035,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562036,
+   "kickoffUTC": "2026-12-26T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562044,
+   "kickoffUTC": "2026-12-29T18:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562037,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562038,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Derby County FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562039,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Swansea City AFC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562040,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Watford FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562042,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Norwich City FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562043,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Burnley FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562046,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562047,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Bristol City FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562048,
+   "kickoffUTC": "2026-12-29T19:45:00Z",
+   "home": "Millwall FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562045,
+   "kickoffUTC": "2026-12-29T20:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562041,
+   "kickoffUTC": "2026-12-29T20:15:00Z",
+   "home": "Southampton FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562059,
+   "kickoffUTC": "2027-01-01T12:30:00Z",
+   "home": "Millwall FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562049,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562050,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562051,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Watford FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562053,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562054,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562055,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562056,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562057,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562058,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562060,
+   "kickoffUTC": "2027-01-01T15:00:00Z",
+   "home": "Bristol City FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562052,
+   "kickoffUTC": "2027-01-01T17:30:00Z",
+   "home": "Burnley FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562070,
+   "kickoffUTC": "2027-01-15T20:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562061,
+   "kickoffUTC": "2027-01-16T12:30:00Z",
+   "home": "Stoke City FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562063,
+   "kickoffUTC": "2027-01-16T12:30:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562068,
+   "kickoffUTC": "2027-01-16T12:30:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562064,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562065,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562066,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562067,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562069,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562071,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562072,
+   "kickoffUTC": "2027-01-16T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562062,
+   "kickoffUTC": "2027-01-17T12:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562074,
+   "kickoffUTC": "2027-01-22T20:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562076,
+   "kickoffUTC": "2027-01-23T12:30:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562081,
+   "kickoffUTC": "2027-01-23T12:30:00Z",
+   "home": "Birmingham City FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562083,
+   "kickoffUTC": "2027-01-23T12:30:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562073,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562077,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562078,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562079,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562080,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562082,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Watford FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562084,
+   "kickoffUTC": "2027-01-23T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562075,
+   "kickoffUTC": "2027-01-24T12:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562085,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562087,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Lincoln City FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562088,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Sheffield United FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562089,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Southampton FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562090,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Millwall FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562091,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Stoke City FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562092,
+   "kickoffUTC": "2027-01-26T19:45:00Z",
+   "home": "Burnley FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562086,
+   "kickoffUTC": "2027-01-26T20:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562093,
+   "kickoffUTC": "2027-01-27T19:45:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562095,
+   "kickoffUTC": "2027-01-27T19:45:00Z",
+   "home": "West Ham United FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562096,
+   "kickoffUTC": "2027-01-27T19:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562094,
+   "kickoffUTC": "2027-01-27T20:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562102,
+   "kickoffUTC": "2027-01-29T20:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562098,
+   "kickoffUTC": "2027-01-30T12:30:00Z",
+   "home": "Swansea City AFC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562101,
+   "kickoffUTC": "2027-01-30T12:30:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562104,
+   "kickoffUTC": "2027-01-30T12:30:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562097,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562099,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562100,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "Millwall FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562103,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562105,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562106,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562107,
+   "kickoffUTC": "2027-01-30T15:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562108,
+   "kickoffUTC": "2027-01-31T12:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562120,
+   "kickoffUTC": "2027-02-05T20:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562111,
+   "kickoffUTC": "2027-02-06T12:30:00Z",
+   "home": "Watford FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562115,
+   "kickoffUTC": "2027-02-06T12:30:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562116,
+   "kickoffUTC": "2027-02-06T12:30:00Z",
+   "home": "Wrexham AFC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562109,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562110,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562112,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "Preston North End FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562113,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562114,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562118,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562119,
+   "kickoffUTC": "2027-02-06T15:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562117,
+   "kickoffUTC": "2027-02-07T12:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562124,
+   "kickoffUTC": "2027-02-12T20:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562121,
+   "kickoffUTC": "2027-02-13T12:30:00Z",
+   "home": "Bristol City FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562131,
+   "kickoffUTC": "2027-02-13T12:30:00Z",
+   "home": "Portsmouth FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562132,
+   "kickoffUTC": "2027-02-13T12:30:00Z",
+   "home": "Millwall FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562122,
+   "kickoffUTC": "2027-02-13T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562125,
+   "kickoffUTC": "2027-02-13T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562127,
+   "kickoffUTC": "2027-02-13T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562128,
+   "kickoffUTC": "2027-02-13T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562129,
+   "kickoffUTC": "2027-02-13T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562130,
+   "kickoffUTC": "2027-02-13T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562123,
+   "kickoffUTC": "2027-02-13T17:30:00Z",
+   "home": "Lincoln City FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562126,
+   "kickoffUTC": "2027-02-14T12:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562134,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "Sheffield United FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562135,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "West Ham United FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562136,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562137,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "Preston North End FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562139,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562140,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "Derby County FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562144,
+   "kickoffUTC": "2027-02-16T19:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562133,
+   "kickoffUTC": "2027-02-16T20:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562141,
+   "kickoffUTC": "2027-02-17T19:45:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562142,
+   "kickoffUTC": "2027-02-17T19:45:00Z",
+   "home": "Swansea City AFC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562143,
+   "kickoffUTC": "2027-02-17T19:45:00Z",
+   "home": "Southampton FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562138,
+   "kickoffUTC": "2027-02-17T20:00:00Z",
+   "home": "Watford FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562151,
+   "kickoffUTC": "2027-02-19T20:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562148,
+   "kickoffUTC": "2027-02-20T12:30:00Z",
+   "home": "Sheffield United FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562152,
+   "kickoffUTC": "2027-02-20T12:30:00Z",
+   "home": "Watford FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562156,
+   "kickoffUTC": "2027-02-20T12:30:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562145,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562146,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562147,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562149,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562150,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562153,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562155,
+   "kickoffUTC": "2027-02-20T15:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562154,
+   "kickoffUTC": "2027-02-21T12:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562164,
+   "kickoffUTC": "2027-02-26T20:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562157,
+   "kickoffUTC": "2027-02-27T12:30:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562160,
+   "kickoffUTC": "2027-02-27T12:30:00Z",
+   "home": "Norwich City FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562163,
+   "kickoffUTC": "2027-02-27T12:30:00Z",
+   "home": "Bristol City FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562159,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562161,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562162,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562165,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562166,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562167,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562168,
+   "kickoffUTC": "2027-02-27T15:00:00Z",
+   "home": "Millwall FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562158,
+   "kickoffUTC": "2027-02-28T12:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562176,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562169,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Norwich City FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562170,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Burnley FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562171,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Watford FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562172,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562173,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562175,
+   "kickoffUTC": "2027-03-02T19:45:00Z",
+   "home": "Cardiff City FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562174,
+   "kickoffUTC": "2027-03-02T20:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562178,
+   "kickoffUTC": "2027-03-03T19:45:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562179,
+   "kickoffUTC": "2027-03-03T19:45:00Z",
+   "home": "Sheffield United FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562180,
+   "kickoffUTC": "2027-03-03T19:45:00Z",
+   "home": "Stoke City FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562177,
+   "kickoffUTC": "2027-03-03T20:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562181,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562182,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562183,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562184,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562185,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562186,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562187,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562188,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Millwall FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562189,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562190,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562191,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562192,
+   "kickoffUTC": "2027-03-06T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562193,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Watford FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562194,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562195,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562196,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562197,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562198,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Bristol City FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562199,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562200,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Stoke City FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562201,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562202,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562203,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562204,
+   "kickoffUTC": "2027-03-13T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562205,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Preston North End FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562206,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Swansea City AFC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562207,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562208,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562209,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Wrexham AFC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562210,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Lincoln City FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562211,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Derby County FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562212,
+   "kickoffUTC": "2027-03-16T19:45:00Z",
+   "home": "Southampton FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562213,
+   "kickoffUTC": "2027-03-17T19:45:00Z",
+   "home": "West Ham United FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562214,
+   "kickoffUTC": "2027-03-17T19:45:00Z",
+   "home": "Millwall FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562215,
+   "kickoffUTC": "2027-03-17T19:45:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562216,
+   "kickoffUTC": "2027-03-17T20:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562217,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562218,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Millwall FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562219,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562220,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562221,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Watford FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562222,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562223,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562224,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562225,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562226,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562227,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562228,
+   "kickoffUTC": "2027-03-20T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562233,
+   "kickoffUTC": "2027-04-03T11:30:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562229,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562230,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562231,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562232,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562234,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562235,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562236,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562237,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562238,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562239,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562240,
+   "kickoffUTC": "2027-04-03T14:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562241,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Lincoln City FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562242,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Millwall FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562243,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "West Ham United FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562244,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562245,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Stoke City FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562246,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Portsmouth FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562247,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Swansea City AFC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562248,
+   "kickoffUTC": "2027-04-06T18:45:00Z",
+   "home": "Burnley FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562249,
+   "kickoffUTC": "2027-04-07T18:45:00Z",
+   "home": "Preston North End FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562250,
+   "kickoffUTC": "2027-04-07T18:45:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562252,
+   "kickoffUTC": "2027-04-07T18:45:00Z",
+   "home": "Sheffield United FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562251,
+   "kickoffUTC": "2027-04-07T19:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562253,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562254,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562255,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Watford FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562256,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562257,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562258,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562259,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562260,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562261,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Southampton FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562262,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562263,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562264,
+   "kickoffUTC": "2027-04-10T14:00:00Z",
+   "home": "Derby County FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562265,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Preston North End FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562266,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562267,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Birmingham City FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562268,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562269,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562270,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562271,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562272,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562273,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Burnley FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562274,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Millwall FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562275,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Swansea City AFC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562276,
+   "kickoffUTC": "2027-04-17T14:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562277,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562278,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Norwich City FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562279,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562280,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Derby County FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562281,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562282,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Wrexham AFC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562283,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Southampton FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562284,
+   "kickoffUTC": "2027-04-20T18:45:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562285,
+   "kickoffUTC": "2027-04-21T18:45:00Z",
+   "home": "Bristol City FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562286,
+   "kickoffUTC": "2027-04-21T18:45:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562287,
+   "kickoffUTC": "2027-04-21T18:45:00Z",
+   "home": "Cardiff City FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562288,
+   "kickoffUTC": "2027-04-21T18:45:00Z",
+   "home": "Watford FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562289,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Watford FC",
+   "away": "Birmingham City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562290,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "West Ham United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562291,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Stoke City FC",
+   "away": "Lincoln City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562292,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Burnley FC",
+   "away": "Southampton FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562293,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Swansea City AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562294,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Millwall FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562295,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Queens Park Rangers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562296,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Bristol City FC",
+   "away": "Derby County FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562297,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Wrexham AFC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562298,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Blackburn Rovers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562299,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "West Bromwich Albion FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562300,
+   "kickoffUTC": "2027-04-24T14:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Preston North End FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562301,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Norwich City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562302,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "West Ham United FC",
+   "away": "Portsmouth FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562303,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "West Bromwich Albion FC",
+   "away": "Bolton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562304,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Southampton FC",
+   "away": "Sheffield United FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562305,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Birmingham City FC",
+   "away": "Burnley FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562306,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Millwall FC",
+   "away": "Stoke City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562307,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Wrexham AFC",
+   "away": "Bristol City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562308,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Watford FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562309,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Lincoln City FC",
+   "away": "Charlton Athletic FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562310,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Preston North End FC",
+   "away": "Cardiff City FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562311,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Derby County FC",
+   "away": "Wolverhampton Wanderers FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "matchID": 562312,
+   "kickoffUTC": "2027-05-01T11:30:00Z",
+   "home": "Swansea City AFC",
+   "away": "Middlesbrough FC",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

@@ -9,6 +9,7 @@
 出力は研究用。モデルは scripts/overseas_poisson_1678.py の fit/predict（結果ファイルの全試合）を使う。
 """
 import datetime as dt
+import glob
 import json
 import math
 import os
@@ -29,6 +30,31 @@ def buckets(lam):
     return [round(x, 4) for x in p + [1 - sum(p)]]
 
 
+EXTRA_ALIASES = {'Racing Club de Lens': 'RC Lens', 'RC Lens': 'RC Lens', 'Lens': 'RC Lens', 'LASK Linz': 'LASK', 'LASK': 'LASK',
+                 'Bodø/Glimt': 'Bodo/Glimt', 'Bodo/Glimt': 'Bodo/Glimt', 'FK Bodö/Glimt': 'Bodo/Glimt'}
+
+
+def extended_rows():
+    """1686回以降だけ使う追加データ（2部・カップ戦・昨季プレミア・オーストリア・ノルウェー）を足した全試合。"""
+    m.ALIAS_MAP.update(EXTRA_ALIASES)
+    rows = {(r[1].date().isoformat(), r[3], r[4]): r for r in m.load_matches()}
+    for f in sorted(glob.glob(f'{ROOT}/results_1686plus/*.json')):
+        comp = os.path.basename(f)[:-5]
+        for x in json.load(open(f, encoding='utf-8'))['matches']:
+            if x.get('finished') and x.get('homeGoals') is not None:
+                t = dt.datetime.fromisoformat(x['kickoffUTC'].replace('Z', '+00:00'))
+                t = t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+                h, a = m.norm(x['home']), m.norm(x['away'])
+                rows.setdefault((t.date().isoformat(), h, a), (None, t, comp, h, a, x['homeGoals'], x['awayGoals']))
+    return list(rows.values())
+
+
+def load_fixtures(rnd):
+    if int(rnd) < 1686:
+        return json.load(open(f'{ROOT}/fixtures_1682_1685.json', encoding='utf-8'))['rounds'][rnd]
+    return json.load(open(f'{ROOT}/fixtures_1686_1692.json', encoding='utf-8'))['rounds'][rnd]['matches']
+
+
 def main():
     rnd, out = sys.argv[1], sys.argv[2]
     mk = {}
@@ -39,9 +65,12 @@ def main():
     for c in teams:
         for a in [c['canonical_jp_as_shown_on_toto']] + c['aliases_jp']:
             jp[key(a)] = c
-    fx = json.load(open(f'{ROOT}/fixtures_1682_1685.json', encoding='utf-8'))['rounds'][rnd]
+    fx = load_fixtures(rnd)
     now = dt.datetime.now(dt.timezone.utc)
     model = m.fit(m.load_matches(), now)
+    ext = m.fit(extended_rows(), now) if int(rnd) >= 1686 else None
+    # 成績が足りないクラブ（2部・ボデ・LASK・ランス・スロヴァン）の試合だけ、追加データ入りの計算を使う。ほかの試合は従来どおり
+    need = {m.norm(c['canonical_en']) for c in teams if c['canonical_en'] in ('Bolton Wanderers', 'Burnley', 'Bristol City', 'Middlesbrough', 'Bodø/Glimt', 'LASK', 'RC Lens', 'Slovan Bratislava')}
     res = []
     for x in fx:
         h, a = jp.get(key(x['home_jp'])), jp.get(key(x['away_jp']))
@@ -50,8 +79,12 @@ def main():
             row['error'] = '名簿に無い'
             res.append(row)
             continue
-        comp = 'bl1_2026' if h['league'] == 'Bundesliga' else 'pl_2026'
-        r = m.predict(model, m.norm(h['canonical_en']), m.norm(a['canonical_en']), comp)
+        hn, an = m.norm(h['canonical_en']), m.norm(a['canonical_en'])
+        comp = 'UCL' if x.get('competition') == 'UCL' else 'bl1_2026' if h['league'] == 'Bundesliga' else 'pl_2026'
+        use = ext if ext and {hn, an} & need else model
+        r = m.predict(use, hn, an, comp)
+        if ext:
+            row.update(competition=x['competition'], data='追加データ入り' if use is ext else '従来')
         if r is None:
             row['error'] = 'モデルに無い'
             res.append(row)

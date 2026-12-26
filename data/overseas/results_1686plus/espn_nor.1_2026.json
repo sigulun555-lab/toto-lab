@@ -1,0 +1,2407 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=202603-202612",
+ "competition": "Eliteserien",
+ "note": "90分の得点。延長・PKの試合は得点なし(null)にして計算に使わない。",
+ "matches": [
+  {
+   "eventID": "401843275",
+   "kickoffUTC": "2026-03-14T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843276",
+   "kickoffUTC": "2026-03-14T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843277",
+   "kickoffUTC": "2026-03-15T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843280",
+   "kickoffUTC": "2026-03-15T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843279",
+   "kickoffUTC": "2026-03-15T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843281",
+   "kickoffUTC": "2026-03-15T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843282",
+   "kickoffUTC": "2026-03-15T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843283",
+   "kickoffUTC": "2026-03-21T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843284",
+   "kickoffUTC": "2026-03-21T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843285",
+   "kickoffUTC": "2026-03-22T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843287",
+   "kickoffUTC": "2026-03-22T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843288",
+   "kickoffUTC": "2026-03-22T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843289",
+   "kickoffUTC": "2026-03-22T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843291",
+   "kickoffUTC": "2026-04-06T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843292",
+   "kickoffUTC": "2026-04-06T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401843293",
+   "kickoffUTC": "2026-04-06T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843294",
+   "kickoffUTC": "2026-04-06T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843295",
+   "kickoffUTC": "2026-04-06T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843296",
+   "kickoffUTC": "2026-04-06T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843297",
+   "kickoffUTC": "2026-04-07T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843298",
+   "kickoffUTC": "2026-04-07T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843299",
+   "kickoffUTC": "2026-04-11T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843300",
+   "kickoffUTC": "2026-04-11T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843301",
+   "kickoffUTC": "2026-04-11T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843302",
+   "kickoffUTC": "2026-04-12T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843303",
+   "kickoffUTC": "2026-04-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843304",
+   "kickoffUTC": "2026-04-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843305",
+   "kickoffUTC": "2026-04-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843306",
+   "kickoffUTC": "2026-04-12T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843278",
+   "kickoffUTC": "2026-04-15T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843307",
+   "kickoffUTC": "2026-04-15T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843308",
+   "kickoffUTC": "2026-04-18T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843309",
+   "kickoffUTC": "2026-04-18T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843310",
+   "kickoffUTC": "2026-04-18T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843311",
+   "kickoffUTC": "2026-04-19T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843312",
+   "kickoffUTC": "2026-04-19T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843313",
+   "kickoffUTC": "2026-04-19T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843314",
+   "kickoffUTC": "2026-04-19T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843315",
+   "kickoffUTC": "2026-04-19T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843316",
+   "kickoffUTC": "2026-04-25T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843317",
+   "kickoffUTC": "2026-04-25T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843318",
+   "kickoffUTC": "2026-04-26T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843319",
+   "kickoffUTC": "2026-04-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843320",
+   "kickoffUTC": "2026-04-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843321",
+   "kickoffUTC": "2026-04-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843322",
+   "kickoffUTC": "2026-04-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843323",
+   "kickoffUTC": "2026-04-26T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843324",
+   "kickoffUTC": "2026-04-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401843325",
+   "kickoffUTC": "2026-04-30T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843326",
+   "kickoffUTC": "2026-05-01T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843327",
+   "kickoffUTC": "2026-05-02T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843328",
+   "kickoffUTC": "2026-05-03T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843331",
+   "kickoffUTC": "2026-05-03T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843329",
+   "kickoffUTC": "2026-05-03T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843330",
+   "kickoffUTC": "2026-05-03T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843332",
+   "kickoffUTC": "2026-05-03T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843333",
+   "kickoffUTC": "2026-05-04T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843334",
+   "kickoffUTC": "2026-05-08T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843335",
+   "kickoffUTC": "2026-05-09T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843336",
+   "kickoffUTC": "2026-05-10T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843337",
+   "kickoffUTC": "2026-05-10T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843338",
+   "kickoffUTC": "2026-05-10T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843340",
+   "kickoffUTC": "2026-05-10T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843342",
+   "kickoffUTC": "2026-05-16T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843347",
+   "kickoffUTC": "2026-05-16T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843343",
+   "kickoffUTC": "2026-05-16T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843346",
+   "kickoffUTC": "2026-05-16T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843345",
+   "kickoffUTC": "2026-05-16T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843344",
+   "kickoffUTC": "2026-05-16T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843348",
+   "kickoffUTC": "2026-05-16T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843349",
+   "kickoffUTC": "2026-05-16T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843339",
+   "kickoffUTC": "2026-05-20T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843286",
+   "kickoffUTC": "2026-05-20T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843341",
+   "kickoffUTC": "2026-05-20T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843355",
+   "kickoffUTC": "2026-05-24T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843351",
+   "kickoffUTC": "2026-05-24T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843356",
+   "kickoffUTC": "2026-05-25T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843354",
+   "kickoffUTC": "2026-05-25T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843350",
+   "kickoffUTC": "2026-05-25T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843353",
+   "kickoffUTC": "2026-05-25T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843357",
+   "kickoffUTC": "2026-05-25T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843352",
+   "kickoffUTC": "2026-05-25T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843358",
+   "kickoffUTC": "2026-05-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843360",
+   "kickoffUTC": "2026-05-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843364",
+   "kickoffUTC": "2026-05-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843365",
+   "kickoffUTC": "2026-05-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843359",
+   "kickoffUTC": "2026-05-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843363",
+   "kickoffUTC": "2026-05-29T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843361",
+   "kickoffUTC": "2026-05-30T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873906",
+   "kickoffUTC": "2026-07-11T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873915",
+   "kickoffUTC": "2026-07-11T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873909",
+   "kickoffUTC": "2026-07-11T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843377",
+   "kickoffUTC": "2026-07-12T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843376",
+   "kickoffUTC": "2026-07-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843375",
+   "kickoffUTC": "2026-07-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843379",
+   "kickoffUTC": "2026-07-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843374",
+   "kickoffUTC": "2026-07-12T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873893",
+   "kickoffUTC": "2026-07-16T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873917",
+   "kickoffUTC": "2026-07-17T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843383",
+   "kickoffUTC": "2026-07-18T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843386",
+   "kickoffUTC": "2026-07-18T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843389",
+   "kickoffUTC": "2026-07-18T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843388",
+   "kickoffUTC": "2026-07-18T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843387",
+   "kickoffUTC": "2026-07-18T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843385",
+   "kickoffUTC": "2026-07-18T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873902",
+   "kickoffUTC": "2026-07-22T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843362",
+   "kickoffUTC": "2026-07-22T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873924",
+   "kickoffUTC": "2026-07-25T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843394",
+   "kickoffUTC": "2026-07-26T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843393",
+   "kickoffUTC": "2026-07-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843390",
+   "kickoffUTC": "2026-07-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843396",
+   "kickoffUTC": "2026-07-26T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843395",
+   "kickoffUTC": "2026-07-26T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873927",
+   "kickoffUTC": "2026-07-27T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873908",
+   "kickoffUTC": "2026-07-31T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401873907",
+   "kickoffUTC": "2026-07-31T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873925",
+   "kickoffUTC": "2026-08-01T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873931",
+   "kickoffUTC": "2026-08-01T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843402",
+   "kickoffUTC": "2026-08-02T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 6
+  },
+  {
+   "eventID": "401843398",
+   "kickoffUTC": "2026-08-02T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843397",
+   "kickoffUTC": "2026-08-02T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843400",
+   "kickoffUTC": "2026-08-02T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873918",
+   "kickoffUTC": "2026-08-07T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873916",
+   "kickoffUTC": "2026-08-08T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873929",
+   "kickoffUTC": "2026-08-08T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843406",
+   "kickoffUTC": "2026-08-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873928",
+   "kickoffUTC": "2026-08-09T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843410",
+   "kickoffUTC": "2026-08-09T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843409",
+   "kickoffUTC": "2026-08-09T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873930",
+   "kickoffUTC": "2026-08-14T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873910",
+   "kickoffUTC": "2026-08-15T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843418",
+   "kickoffUTC": "2026-08-16T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401843414",
+   "kickoffUTC": "2026-08-16T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843412",
+   "kickoffUTC": "2026-08-16T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843417",
+   "kickoffUTC": "2026-08-16T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843416",
+   "kickoffUTC": "2026-08-16T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843426",
+   "kickoffUTC": "2026-08-30T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843424",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843421",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843422",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843420",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873904",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401873919",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843423",
+   "kickoffUTC": "2026-08-30T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843427",
+   "kickoffUTC": "2026-09-04T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873921",
+   "kickoffUTC": "2026-09-04T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873920",
+   "kickoffUTC": "2026-09-04T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401873923",
+   "kickoffUTC": "2026-09-05T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873914",
+   "kickoffUTC": "2026-09-05T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843431",
+   "kickoffUTC": "2026-09-06T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873911",
+   "kickoffUTC": "2026-09-06T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843430",
+   "kickoffUTC": "2026-09-06T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873905",
+   "kickoffUTC": "2026-09-12T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401873926",
+   "kickoffUTC": "2026-09-12T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843437",
+   "kickoffUTC": "2026-09-13T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 8,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843442",
+   "kickoffUTC": "2026-09-13T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401843438",
+   "kickoffUTC": "2026-09-13T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843441",
+   "kickoffUTC": "2026-09-13T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843436",
+   "kickoffUTC": "2026-09-13T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843435",
+   "kickoffUTC": "2026-09-14T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401873932",
+   "kickoffUTC": "2026-09-18T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401873922",
+   "kickoffUTC": "2026-09-19T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401873903",
+   "kickoffUTC": "2026-09-19T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843450",
+   "kickoffUTC": "2026-09-20T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843447",
+   "kickoffUTC": "2026-09-20T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843445",
+   "kickoffUTC": "2026-09-20T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843444",
+   "kickoffUTC": "2026-09-20T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843443",
+   "kickoffUTC": "2026-09-20T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843455",
+   "kickoffUTC": "2026-10-09T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843456",
+   "kickoffUTC": "2026-10-10T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843451",
+   "kickoffUTC": "2026-10-10T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843454",
+   "kickoffUTC": "2026-10-11T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843457",
+   "kickoffUTC": "2026-10-11T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843458",
+   "kickoffUTC": "2026-10-11T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843452",
+   "kickoffUTC": "2026-10-11T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843453",
+   "kickoffUTC": "2026-10-12T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843465",
+   "kickoffUTC": "2026-10-17T12:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843464",
+   "kickoffUTC": "2026-10-17T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843459",
+   "kickoffUTC": "2026-10-17T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843461",
+   "kickoffUTC": "2026-10-18T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843463",
+   "kickoffUTC": "2026-10-18T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843462",
+   "kickoffUTC": "2026-10-18T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843466",
+   "kickoffUTC": "2026-10-18T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843460",
+   "kickoffUTC": "2026-10-18T17:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843372",
+   "kickoffUTC": "2026-10-24T14:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843371",
+   "kickoffUTC": "2026-10-24T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843373",
+   "kickoffUTC": "2026-10-25T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843366",
+   "kickoffUTC": "2026-10-25T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843370",
+   "kickoffUTC": "2026-10-25T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843369",
+   "kickoffUTC": "2026-10-25T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843367",
+   "kickoffUTC": "2026-10-25T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843368",
+   "kickoffUTC": "2026-10-25T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843468",
+   "kickoffUTC": "2026-10-30T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843473",
+   "kickoffUTC": "2026-10-31T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843467",
+   "kickoffUTC": "2026-10-31T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843474",
+   "kickoffUTC": "2026-11-01T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843470",
+   "kickoffUTC": "2026-11-01T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843472",
+   "kickoffUTC": "2026-11-01T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843471",
+   "kickoffUTC": "2026-11-01T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843469",
+   "kickoffUTC": "2026-11-01T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843478",
+   "kickoffUTC": "2026-11-07T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843476",
+   "kickoffUTC": "2026-11-08T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843481",
+   "kickoffUTC": "2026-11-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843479",
+   "kickoffUTC": "2026-11-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843477",
+   "kickoffUTC": "2026-11-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401843482",
+   "kickoffUTC": "2026-11-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843475",
+   "kickoffUTC": "2026-11-08T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843480",
+   "kickoffUTC": "2026-11-09T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843486",
+   "kickoffUTC": "2026-11-20T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843483",
+   "kickoffUTC": "2026-11-21T13:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843489",
+   "kickoffUTC": "2026-11-21T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843485",
+   "kickoffUTC": "2026-11-21T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843490",
+   "kickoffUTC": "2026-11-22T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843487",
+   "kickoffUTC": "2026-11-22T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843488",
+   "kickoffUTC": "2026-11-22T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843484",
+   "kickoffUTC": "2026-11-22T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843492",
+   "kickoffUTC": "2026-11-28T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843497",
+   "kickoffUTC": "2026-11-28T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843495",
+   "kickoffUTC": "2026-11-29T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843491",
+   "kickoffUTC": "2026-11-29T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843498",
+   "kickoffUTC": "2026-11-29T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843494",
+   "kickoffUTC": "2026-11-29T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843493",
+   "kickoffUTC": "2026-11-29T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 7,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843496",
+   "kickoffUTC": "2026-11-30T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843502",
+   "kickoffUTC": "2026-12-04T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Molde",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401843506",
+   "kickoffUTC": "2026-12-05T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Aalesund",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401843500",
+   "kickoffUTC": "2026-12-05T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vålerenga",
+   "away": "Rosenborg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843501",
+   "kickoffUTC": "2026-12-06T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sarpsborg FK",
+   "away": "SK Brann",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843504",
+   "kickoffUTC": "2026-12-06T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843503",
+   "kickoffUTC": "2026-12-06T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kristiansund BK",
+   "away": "Lillestrom",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843499",
+   "kickoffUTC": "2026-12-06T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tromso",
+   "away": "IK Start",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843505",
+   "kickoffUTC": "2026-12-06T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hamarkameratene",
+   "away": "Sandefjord",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843507",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "Sarpsborg FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843509",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fredrikstad",
+   "away": "Molde",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843513",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "IK Start",
+   "away": "Kristiansund BK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843514",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lillestrom",
+   "away": "Tromso",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401843511",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rosenborg",
+   "away": "KFUM Oslo",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401843512",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sandefjord",
+   "away": "Vålerenga",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401843508",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Brann",
+   "away": "Aalesund",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401843510",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Hamarkameratene",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  }
+ ]
+}

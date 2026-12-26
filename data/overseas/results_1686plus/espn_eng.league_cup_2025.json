@@ -1,0 +1,927 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard?dates=202508-202603",
+ "competition": "League Cup",
+ "note": "90分の得点。延長・PKの試合は得点なし(null)にして計算に使わない。",
+ "matches": [
+  {
+   "eventID": "746257",
+   "kickoffUTC": "2025-08-05T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Accrington Stanley",
+   "away": "Oldham Athletic",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746283",
+   "kickoffUTC": "2025-08-12T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Swansea City",
+   "away": "Crawley Town",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746290",
+   "kickoffUTC": "2025-08-12T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Barrow",
+   "away": "Preston North End",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746275",
+   "kickoffUTC": "2025-08-12T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Middlesbrough",
+   "away": "Doncaster Rovers",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "746285",
+   "kickoffUTC": "2025-08-12T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Newport County",
+   "away": "Millwall",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746281",
+   "kickoffUTC": "2025-08-12T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Stockport County",
+   "away": "Crewe Alexandra",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746284",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Accrington Stanley",
+   "away": "Peterborough United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746259",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Blackburn Rovers",
+   "away": "Bradford City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746260",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Blackpool",
+   "away": "Port Vale",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746262",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bristol City",
+   "away": "Milton Keynes Dons",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746263",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bristol Rovers",
+   "away": "Cambridge United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746265",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cardiff City",
+   "away": "Swindon Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746266",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Charlton Athletic",
+   "away": "Stevenage",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746268",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Chesterfield",
+   "away": "Mansfield Town",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746269",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Coventry City",
+   "away": "Luton Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746270",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Gillingham",
+   "away": "AFC Wimbledon",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746271",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grimsby Town",
+   "away": "Shrewsbury Town",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746292",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Harrogate Town",
+   "away": "Lincoln City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "746274",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Leyton Orient",
+   "away": "Wycombe Wanderers",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746276",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Northampton Town",
+   "away": "Southampton",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746277",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Oxford United",
+   "away": "Colchester United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746278",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Plymouth Argyle",
+   "away": "Queens Park Rangers",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746279",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Portsmouth",
+   "away": "Reading",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746280",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Salford City",
+   "away": "Rotherham United",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746282",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Stoke City",
+   "away": "Walsall",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746287",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Watford",
+   "away": "Norwich City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746288",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "West Bromwich Albion",
+   "away": "Derby County",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746289",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wigan Athletic",
+   "away": "Notts County",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746272",
+   "kickoffUTC": "2025-08-12T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Wrexham",
+   "away": "Hull City",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "746264",
+   "kickoffUTC": "2025-08-12T19:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Bromley",
+   "away": "Ipswich Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746291",
+   "kickoffUTC": "2025-08-13T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Barnsley",
+   "away": "Fleetwood Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746261",
+   "kickoffUTC": "2025-08-13T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Bolton Wanderers",
+   "away": "Sheffield Wednesday",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "746267",
+   "kickoffUTC": "2025-08-13T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cheltenham Town",
+   "away": "Exeter City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "746273",
+   "kickoffUTC": "2025-08-13T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Huddersfield Town",
+   "away": "Leicester City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "746258",
+   "kickoffUTC": "2025-08-13T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Birmingham City",
+   "away": "Sheffield United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "746286",
+   "kickoffUTC": "2025-08-19T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Tranmere Rovers",
+   "away": "Burton Albion",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756234",
+   "kickoffUTC": "2025-08-26T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Reading",
+   "away": "AFC Wimbledon",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756244",
+   "kickoffUTC": "2025-08-26T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cambridge United",
+   "away": "Charlton Athletic",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756240",
+   "kickoffUTC": "2025-08-26T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolverhampton Wanderers",
+   "away": "West Ham United",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "756248",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Accrington Stanley",
+   "away": "Doncaster Rovers",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "756247",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "AFC Bournemouth",
+   "away": "Brentford",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "756238",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Barnsley",
+   "away": "Rotherham United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756241",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Birmingham City",
+   "away": "Port Vale",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756246",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Bromley",
+   "away": "Wycombe Wanderers",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756245",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Burnley",
+   "away": "Derby County",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756239",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Burton Albion",
+   "away": "Lincoln City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756243",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cardiff City",
+   "away": "Cheltenham Town",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "756231",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Norwich City",
+   "away": "Southampton",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "756233",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Preston North End",
+   "away": "Wrexham",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "756235",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Stoke City",
+   "away": "Bradford City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "756236",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Sunderland",
+   "away": "Huddersfield Town",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756237",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Swansea City",
+   "away": "Plymouth Argyle",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756249",
+   "kickoffUTC": "2025-08-26T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wigan Athletic",
+   "away": "Stockport County",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "756230",
+   "kickoffUTC": "2025-08-26T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Millwall",
+   "away": "Coventry City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756242",
+   "kickoffUTC": "2025-08-26T19:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Sheffield Wednesday",
+   "away": "Leeds United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "756250",
+   "kickoffUTC": "2025-08-27T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fulham",
+   "away": "Bristol City",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "756232",
+   "kickoffUTC": "2025-08-27T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Oxford United",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
+  },
+  {
+   "eventID": "756228",
+   "kickoffUTC": "2025-08-27T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Everton",
+   "away": "Mansfield Town",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "756229",
+   "kickoffUTC": "2025-08-27T19:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Grimsby Town",
+   "away": "Manchester United",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "758184",
+   "kickoffUTC": "2025-09-16T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sheffield Wednesday",
+   "away": "Grimsby Town",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "758186",
+   "kickoffUTC": "2025-09-16T19:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Brentford",
+   "away": "Aston Villa",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "758185",
+   "kickoffUTC": "2025-09-16T19:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Crystal Palace",
+   "away": "Millwall",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "758187",
+   "kickoffUTC": "2025-09-17T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Swansea City",
+   "away": "Nottingham Forest",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "758194",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Barnsley",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
+  },
+  {
+   "eventID": "758188",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Burnley",
+   "away": "Cardiff City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "758193",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fulham",
+   "away": "Cambridge United",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "758189",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lincoln City",
+   "away": "Chelsea",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "758191",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wigan Athletic",
+   "away": "Wycombe Wanderers",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "758192",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolverhampton Wanderers",
+   "away": "Everton",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "758190",
+   "kickoffUTC": "2025-09-23T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wrexham",
+   "away": "Reading",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "758195",
+   "kickoffUTC": "2025-09-23T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Liverpool",
+   "away": "Southampton",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "758198",
+   "kickoffUTC": "2025-09-24T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Huddersfield Town",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "758196",
+   "kickoffUTC": "2025-09-24T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Newcastle United",
+   "away": "Bradford City",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "758197",
+   "kickoffUTC": "2025-09-24T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tottenham Hotspur",
+   "away": "Doncaster Rovers",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "758199",
+   "kickoffUTC": "2025-09-24T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Port Vale",
+   "away": "Arsenal",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "759238",
+   "kickoffUTC": "2025-10-28T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grimsby Town",
+   "away": "Brentford",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "759239",
+   "kickoffUTC": "2025-10-28T19:45Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Wycombe Wanderers",
+   "away": "Fulham",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "759240",
+   "kickoffUTC": "2025-10-28T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wrexham",
+   "away": "Cardiff City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "759241",
+   "kickoffUTC": "2025-10-29T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Arsenal",
+   "away": "Brighton & Hove Albion",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "759242",
+   "kickoffUTC": "2025-10-29T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Liverpool",
+   "away": "Crystal Palace",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "759243",
+   "kickoffUTC": "2025-10-29T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Swansea City",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "759244",
+   "kickoffUTC": "2025-10-29T19:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolverhampton Wanderers",
+   "away": "Chelsea",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "759245",
+   "kickoffUTC": "2025-10-29T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Newcastle United",
+   "away": "Tottenham Hotspur",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "760342",
+   "kickoffUTC": "2025-12-16T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Cardiff City",
+   "away": "Chelsea",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "760343",
+   "kickoffUTC": "2025-12-17T19:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Manchester City",
+   "away": "Brentford",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "760344",
+   "kickoffUTC": "2025-12-17T20:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Newcastle United",
+   "away": "Fulham",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "760341",
+   "kickoffUTC": "2025-12-23T20:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Arsenal",
+   "away": "Crystal Palace",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401842433",
+   "kickoffUTC": "2026-01-13T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401842432",
+   "kickoffUTC": "2026-01-14T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Chelsea",
+   "away": "Arsenal",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401842435",
+   "kickoffUTC": "2026-02-03T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Arsenal",
+   "away": "Chelsea",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401842434",
+   "kickoffUTC": "2026-02-04T20:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Manchester City",
+   "away": "Newcastle United",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401859837",
+   "kickoffUTC": "2026-03-22T16:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  }
+ ]
+}

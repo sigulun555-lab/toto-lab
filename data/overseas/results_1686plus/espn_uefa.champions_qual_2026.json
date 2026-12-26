@@ -1,0 +1,907 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions_qual/scoreboard?dates=202607-202608",
+ "competition": "CL予選",
+ "note": "90分の得点。延長・PKの試合は得点なし(null)にして計算に使わない。",
+ "matches": [
+  {
+   "eventID": "401877833",
+   "kickoffUTC": "2026-07-07T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Ararat-Armenia",
+   "away": "Riga FC",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877831",
+   "kickoffUTC": "2026-07-07T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kauno Zalgiris",
+   "away": "Drita Gjilan",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877823",
+   "kickoffUTC": "2026-07-07T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lincoln Red Imps",
+   "away": "Inter D'Escaldes",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877829",
+   "kickoffUTC": "2026-07-07T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sabah FK",
+   "away": "The New Saints",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877832",
+   "kickoffUTC": "2026-07-07T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vardar",
+   "away": "KuPS Kuopio",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877826",
+   "kickoffUTC": "2026-07-07T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Floriana FC",
+   "away": "Shamrock Rovers",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877828",
+   "kickoffUTC": "2026-07-07T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Borac Banja Luka",
+   "away": "Levski Sofia",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877834",
+   "kickoffUTC": "2026-07-07T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Tre Fiori",
+   "away": "Larne",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877978",
+   "kickoffUTC": "2026-07-07T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KI Klaksvik",
+   "away": "FC Atert Bissen",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877827",
+   "kickoffUTC": "2026-07-07T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vikingur Reykjavik",
+   "away": "Györi ETO FC",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877824",
+   "kickoffUTC": "2026-07-08T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kairat Almaty",
+   "away": "FK Sutjeska",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877825",
+   "kickoffUTC": "2026-07-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Flora",
+   "away": "Iberia 1999",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401877979",
+   "kickoffUTC": "2026-07-08T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "ML Vitebsk",
+   "away": "Universitatea Craiova",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401877830",
+   "kickoffUTC": "2026-07-08T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Petrocub",
+   "away": "Egnatia",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877820",
+   "kickoffUTC": "2026-07-14T15:00Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "KuPS Kuopio",
+   "away": "Vardar",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401877813",
+   "kickoffUTC": "2026-07-14T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Iberia 1999",
+   "away": "Flora",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877811",
+   "kickoffUTC": "2026-07-14T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Inter D'Escaldes",
+   "away": "Lincoln Red Imps",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877815",
+   "kickoffUTC": "2026-07-14T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Györi ETO FC",
+   "away": "Vikingur Reykjavik",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877821",
+   "kickoffUTC": "2026-07-14T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Riga FC",
+   "away": "Ararat-Armenia",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877816",
+   "kickoffUTC": "2026-07-14T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Levski Sofia",
+   "away": "Borac Banja Luka",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877817",
+   "kickoffUTC": "2026-07-14T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "The New Saints",
+   "away": "Sabah FK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877819",
+   "kickoffUTC": "2026-07-14T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Drita Gjilan",
+   "away": "Kauno Zalgiris",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401877822",
+   "kickoffUTC": "2026-07-14T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Larne",
+   "away": "Tre Fiori",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877814",
+   "kickoffUTC": "2026-07-14T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Shamrock Rovers",
+   "away": "Floriana FC",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877976",
+   "kickoffUTC": "2026-07-15T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Universitatea Craiova",
+   "away": "ML Vitebsk",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877977",
+   "kickoffUTC": "2026-07-15T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "FC Atert Bissen",
+   "away": "KI Klaksvik",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877818",
+   "kickoffUTC": "2026-07-15T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Egnatia",
+   "away": "Petrocub",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877812",
+   "kickoffUTC": "2026-07-15T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "FK Sutjeska",
+   "away": "Kairat Almaty",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401891670",
+   "kickoffUTC": "2026-07-21T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Ararat-Armenia",
+   "away": "Shamrock Rovers",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891563",
+   "kickoffUTC": "2026-07-21T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Iberia 1999",
+   "away": "Slovan Bratislava",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401891564",
+   "kickoffUTC": "2026-07-21T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Mjällby AIF",
+   "away": "Lincoln Red Imps",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891587",
+   "kickoffUTC": "2026-07-21T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sabah FK",
+   "away": "KuPS Kuopio",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877837",
+   "kickoffUTC": "2026-07-21T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "AGF",
+   "away": "Lech Poznan",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401877769",
+   "kickoffUTC": "2026-07-21T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "FC Thun",
+   "away": "Dinamo Zagreb",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401877768",
+   "kickoffUTC": "2026-07-21T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fenerbahce",
+   "away": "Gornik Zabrze",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877836",
+   "kickoffUTC": "2026-07-21T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "Heart of Midlothian",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891845",
+   "kickoffUTC": "2026-07-21T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KI Klaksvik",
+   "away": "Kauno Zalgiris",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891687",
+   "kickoffUTC": "2026-07-21T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Larne",
+   "away": "Red Star Belgrade",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401891588",
+   "kickoffUTC": "2026-07-21T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Vikingur Reykjavik",
+   "away": "Hapoel Be'er",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401891884",
+   "kickoffUTC": "2026-07-22T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Omonia Nicosia",
+   "away": "Kairat Almaty",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891788",
+   "kickoffUTC": "2026-07-22T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Levski Sofia",
+   "away": "Universitatea Craiova",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891883",
+   "kickoffUTC": "2026-07-22T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Egnatia",
+   "away": "NK Celje",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401891534",
+   "kickoffUTC": "2026-07-28T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "KuPS Kuopio",
+   "away": "Sabah FK",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401891562",
+   "kickoffUTC": "2026-07-28T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lincoln Red Imps",
+   "away": "Mjällby AIF",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877835",
+   "kickoffUTC": "2026-07-28T18:00Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "Dinamo Zagreb",
+   "away": "FC Thun",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401891861",
+   "kickoffUTC": "2026-07-28T18:15Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "NK Celje",
+   "away": "Egnatia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401877765",
+   "kickoffUTC": "2026-07-28T18:45Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Heart of Midlothian",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401891668",
+   "kickoffUTC": "2026-07-28T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Shamrock Rovers",
+   "away": "Ararat-Armenia",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401891862",
+   "kickoffUTC": "2026-07-29T15:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Kairat Almaty",
+   "away": "Omonia Nicosia",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401891844",
+   "kickoffUTC": "2026-07-29T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kauno Zalgiris",
+   "away": "KI Klaksvik",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401877766",
+   "kickoffUTC": "2026-07-29T17:00Z",
+   "status": "STATUS_FINAL_PEN",
+   "home": "Lech Poznan",
+   "away": "AGF",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401891533",
+   "kickoffUTC": "2026-07-29T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hapoel Be'er",
+   "away": "Vikingur Reykjavik",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891787",
+   "kickoffUTC": "2026-07-29T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Universitatea Craiova",
+   "away": "Levski Sofia",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401877767",
+   "kickoffUTC": "2026-07-29T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Gornik Zabrze",
+   "away": "Fenerbahce",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401891667",
+   "kickoffUTC": "2026-07-29T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Red Star Belgrade",
+   "away": "Larne",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401891561",
+   "kickoffUTC": "2026-07-29T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Slovan Bratislava",
+   "away": "Iberia 1999",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401902564",
+   "kickoffUTC": "2026-08-04T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Ararat-Armenia",
+   "away": "NK Celje",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401902705",
+   "kickoffUTC": "2026-08-04T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Mjällby AIF",
+   "away": "Slovan Bratislava",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401902702",
+   "kickoffUTC": "2026-08-04T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hapoel Be'er",
+   "away": "Red Star Belgrade",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401902701",
+   "kickoffUTC": "2026-08-04T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Levski Sofia",
+   "away": "Kairat Almaty",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401902668",
+   "kickoffUTC": "2026-08-04T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Dinamo Zagreb",
+   "away": "Kauno Zalgiris",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401898019",
+   "kickoffUTC": "2026-08-04T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Olympiacos",
+   "away": "NEC Nijmegen",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401898023",
+   "kickoffUTC": "2026-08-04T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sparta Prague",
+   "away": "Lyon",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401898024",
+   "kickoffUTC": "2026-08-04T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Union St.-Gilloise",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401902678",
+   "kickoffUTC": "2026-08-05T17:10Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "AGF",
+   "away": "Sabah FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401902674",
+   "kickoffUTC": "2026-08-05T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fenerbahce",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401902671",
+   "kickoffUTC": "2026-08-11T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kairat Almaty",
+   "away": "Levski Sofia",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401898018",
+   "kickoffUTC": "2026-08-11T16:00Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "Bodo/Glimt",
+   "away": "Union St.-Gilloise",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401902676",
+   "kickoffUTC": "2026-08-11T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Sabah FK",
+   "away": "AGF",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401902666",
+   "kickoffUTC": "2026-08-11T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Kauno Zalgiris",
+   "away": "Dinamo Zagreb",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401898002",
+   "kickoffUTC": "2026-08-11T17:30Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "NEC Nijmegen",
+   "away": "Olympiacos",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401902670",
+   "kickoffUTC": "2026-08-11T18:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Red Star Belgrade",
+   "away": "Hapoel Be'er",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401902563",
+   "kickoffUTC": "2026-08-11T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "NK Celje",
+   "away": "Ararat-Armenia",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401902677",
+   "kickoffUTC": "2026-08-11T18:15Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Slovan Bratislava",
+   "away": "Mjällby AIF",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401902700",
+   "kickoffUTC": "2026-08-11T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "Fenerbahce",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401898000",
+   "kickoffUTC": "2026-08-11T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lyon",
+   "away": "Sparta Prague",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401909158",
+   "kickoffUTC": "2026-08-18T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Dinamo Zagreb",
+   "away": "Viking FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401909204",
+   "kickoffUTC": "2026-08-18T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Fenerbahce",
+   "away": "Lyon",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401909156",
+   "kickoffUTC": "2026-08-18T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Levski Sofia",
+   "away": "AEK Athens",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401903528",
+   "kickoffUTC": "2026-08-19T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Celtic",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401909193",
+   "kickoffUTC": "2026-08-19T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Hapoel Be'er",
+   "away": "Sabah FK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401909197",
+   "kickoffUTC": "2026-08-19T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "NEC Nijmegen",
+   "away": "Bodo/Glimt",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401909195",
+   "kickoffUTC": "2026-08-19T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Slovan Bratislava",
+   "away": "NK Celje",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401909192",
+   "kickoffUTC": "2026-08-25T16:45Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "Sabah FK",
+   "away": "Hapoel Be'er",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401909196",
+   "kickoffUTC": "2026-08-25T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Bodo/Glimt",
+   "away": "NEC Nijmegen",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401903707",
+   "kickoffUTC": "2026-08-25T19:00Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "LASK Linz",
+   "away": "Celtic",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401909181",
+   "kickoffUTC": "2026-08-26T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "AEK Athens",
+   "away": "Levski Sofia",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401909203",
+   "kickoffUTC": "2026-08-26T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Lyon",
+   "away": "Fenerbahce",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401909194",
+   "kickoffUTC": "2026-08-26T19:00Z",
+   "status": "STATUS_FINAL_AET",
+   "home": "NK Celje",
+   "away": "Slovan Bratislava",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401909157",
+   "kickoffUTC": "2026-08-26T19:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Viking FK",
+   "away": "Dinamo Zagreb",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  }
+ ]
+}

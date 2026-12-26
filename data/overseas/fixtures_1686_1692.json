@@ -1,0 +1,810 @@
+{
+ "updatedAt": "2026-12-26",
+ "source": "https://toto.rakuten.co.jp/toto/schedule/<回>/",
+ "note": "1686・1687はtoto13なし（mini A=1〜5、mini B=6〜10。1687はA組5とB組1が同じ試合）。1688〜1692はtoto13あり。mini・GOAL3はこの番号で示す。全試合を海外側の日程データと照合済み",
+ "rounds": {
+  "1686": {
+   "deadlineJST": "2027-01-01T19:00:00+09:00",
+   "products": [
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "goal3": [
+    2,
+    3,
+    5
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/02",
+     "home_jp": "リーズ ユナイテッド",
+     "away_jp": "エヴァートン",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/02",
+     "home_jp": "ブライトンアンドホーヴアルビオ",
+     "away_jp": "マンチェスター ユナイテッド",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/03",
+     "home_jp": "リヴァプール",
+     "away_jp": "コヴェントリー シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/03",
+     "home_jp": "サンダーランド",
+     "away_jp": "ハル シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/04",
+     "home_jp": "マンチェスター シティ",
+     "away_jp": "トテナム ホットスパー",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/03",
+     "home_jp": "アーセナル",
+     "away_jp": "イプスウィッチ タウン",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/03",
+     "home_jp": "ブレントフォード",
+     "away_jp": "クリスタル パレス",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/03",
+     "home_jp": "ＡＦＣボーンマウス",
+     "away_jp": "アストン ヴィラ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/03",
+     "home_jp": "チェルシー",
+     "away_jp": "ニューカッスル ユナイテッド",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/03",
+     "home_jp": "ノッティンガム フォレスト",
+     "away_jp": "フラム",
+     "competition": "Premier League"
+    }
+   ]
+  },
+  "1687": {
+   "deadlineJST": "2027-01-05T19:00:00+09:00",
+   "products": [
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "goal3": [
+    1,
+    3,
+    4
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/06",
+     "home_jp": "ブライトンアンドホーヴアルビオ",
+     "away_jp": "ＡＦＣボーンマウス",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/06",
+     "home_jp": "ノッティンガム フォレスト",
+     "away_jp": "ハル シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/06",
+     "home_jp": "サンダーランド",
+     "away_jp": "リヴァプール",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/07",
+     "home_jp": "イプスウィッチ タウン",
+     "away_jp": "コヴェントリー シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/07",
+     "home_jp": "リーズ ユナイテッド",
+     "away_jp": "マンチェスター シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/07",
+     "home_jp": "リーズ ユナイテッド",
+     "away_jp": "マンチェスター シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/06",
+     "home_jp": "アーセナル",
+     "away_jp": "ブレントフォード",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/06",
+     "home_jp": "エヴァートン",
+     "away_jp": "アストン ヴィラ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/07",
+     "home_jp": "クリスタル パレス",
+     "away_jp": "チェルシー",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/07",
+     "home_jp": "フラム",
+     "away_jp": "トテナム ホットスパー",
+     "competition": "Premier League"
+    }
+   ]
+  },
+  "1688": {
+   "deadlineJST": "2027-01-09T19:00:00+09:00",
+   "products": [
+    "toto",
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "goal3": [
+    1,
+    2,
+    5
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/09",
+     "home_jp": "アイントラハト フランクフルト",
+     "away_jp": "シャルケ０４",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/09",
+     "home_jp": "１．ＦＣケルン",
+     "away_jp": "ＳＣフライブルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/09",
+     "home_jp": "ホッフェンハイム",
+     "away_jp": "エルフェアスベルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/09",
+     "home_jp": "ＳＣパーダーボルン",
+     "away_jp": "ＲＢライプツィヒ",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/10",
+     "home_jp": "ボルシア メンヘングラードバッ",
+     "away_jp": "バイエルン ミュンヘン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/09",
+     "home_jp": "シュツットガルト",
+     "away_jp": "ＦＣアウグスブルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/09",
+     "home_jp": "ボルトン ワンダラーズ",
+     "away_jp": "バーンリーＦＣ",
+     "competition": "FA Cup"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/10",
+     "home_jp": "イプスウィッチ タウン",
+     "away_jp": "ＡＦＣボーンマウス",
+     "competition": "FA Cup"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/10",
+     "home_jp": "リーズ ユナイテッド",
+     "away_jp": "クリスタル パレス",
+     "competition": "FA Cup"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/10",
+     "home_jp": "フラム",
+     "away_jp": "ブライトンアンドホーヴアルビオ",
+     "competition": "FA Cup"
+    },
+    {
+     "matchNumber": 11,
+     "date": "01/10",
+     "home_jp": "ノッティンガム フォレスト",
+     "away_jp": "リヴァプール",
+     "competition": "FA Cup"
+    },
+    {
+     "matchNumber": 12,
+     "date": "01/10",
+     "home_jp": "アストン ヴィラ",
+     "away_jp": "ブリストル シティー",
+     "competition": "FA Cup"
+    },
+    {
+     "matchNumber": 13,
+     "date": "01/09",
+     "home_jp": "サンダーランド",
+     "away_jp": "ミドルスブラ",
+     "competition": "FA Cup"
+    }
+   ]
+  },
+  "1689": {
+   "deadlineJST": "2027-01-16T19:00:00+09:00",
+   "products": [
+    "toto",
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "goal3": [
+    1,
+    4,
+    5
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/16",
+     "home_jp": "ボルシア ドルトムント",
+     "away_jp": "ＳＣフライブルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/16",
+     "home_jp": "ホッフェンハイム",
+     "away_jp": "ＲＢライプツィヒ",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/16",
+     "home_jp": "ボルシア メンヘングラードバッ",
+     "away_jp": "ウニオン ベルリン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/17",
+     "home_jp": "アイントラハト フランクフルト",
+     "away_jp": "バイエルン ミュンヘン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/18",
+     "home_jp": "バイヤー レヴァークーゼン",
+     "away_jp": "シャルケ０４",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/16",
+     "home_jp": "ハンブルガー",
+     "away_jp": "ＦＣアウグスブルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/16",
+     "home_jp": "ＳＣパーダーボルン",
+     "away_jp": "１．ＦＣケルン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/17",
+     "home_jp": "ヴェルダー ブレーメン",
+     "away_jp": "エルフェアスベルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/17",
+     "home_jp": "リヴァプール",
+     "away_jp": "クリスタル パレス",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/17",
+     "home_jp": "ハル シティ",
+     "away_jp": "アーセナル",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 11,
+     "date": "01/18",
+     "home_jp": "トテナム ホットスパー",
+     "away_jp": "リーズ ユナイテッド",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 12,
+     "date": "01/17",
+     "home_jp": "アストン ヴィラ",
+     "away_jp": "マンチェスター ユナイテッド",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 13,
+     "date": "01/16",
+     "home_jp": "コヴェントリー シティ",
+     "away_jp": "エヴァートン",
+     "competition": "Premier League"
+    }
+   ]
+  },
+  "1690": {
+   "deadlineJST": "2027-01-19T19:00:00+09:00",
+   "products": [
+    "toto",
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "goal3": [
+    1,
+    2,
+    4
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/20",
+     "home_jp": "インテル ミラノ",
+     "away_jp": "リヴァプール",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/20",
+     "home_jp": "リール",
+     "away_jp": "スロヴァン ブラティスラヴァ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/20",
+     "home_jp": "アストン ヴィラ",
+     "away_jp": "ボルシア ドルトムント",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/21",
+     "home_jp": "マンチェスター ユナイテッド",
+     "away_jp": "バイエルン ミュンヘン",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/21",
+     "home_jp": "バイキングFK",
+     "away_jp": "PSVアイントホーフェン",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/20",
+     "home_jp": "ボデ グリムト",
+     "away_jp": "アトレティコ マドリード",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/21",
+     "home_jp": "スポルティングCP",
+     "away_jp": "バルセロナ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/21",
+     "home_jp": "ベティス",
+     "away_jp": "アーセナル",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/21",
+     "home_jp": "ランス",
+     "away_jp": "マンチェスター シティ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/20",
+     "home_jp": "レアル マドリード",
+     "away_jp": "LASK",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 11,
+     "date": "01/21",
+     "home_jp": "コモ",
+     "away_jp": "パリ サンジェルマン",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 12,
+     "date": "01/20",
+     "home_jp": "ポルト",
+     "away_jp": "スラヴィアプラハ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 13,
+     "date": "01/20",
+     "home_jp": "シュツットガルト",
+     "away_jp": "クルブ ブルッヘ",
+     "competition": "UCL"
+    }
+   ]
+  },
+  "1691": {
+   "deadlineJST": "2027-01-23T19:00:00+09:00",
+   "products": [
+    "toto",
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "goal3": [
+    1,
+    2,
+    4
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/23",
+     "home_jp": "シュツットガルト",
+     "away_jp": "バイエルン ミュンヘン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/23",
+     "home_jp": "ＳＣパーダーボルン",
+     "away_jp": "ＦＳＶマインツ０５",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/23",
+     "home_jp": "シャルケ０４",
+     "away_jp": "ＦＣアウグスブルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/24",
+     "home_jp": "アイントラハト フランクフルト",
+     "away_jp": "ウニオン ベルリン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/25",
+     "home_jp": "ホッフェンハイム",
+     "away_jp": "１．ＦＣケルン",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/23",
+     "home_jp": "ボルシア メンヘングラードバッ",
+     "away_jp": "ＲＢライプツィヒ",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/24",
+     "home_jp": "ハンブルガー",
+     "away_jp": "ボルシア ドルトムント",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/25",
+     "home_jp": "バイヤー レヴァークーゼン",
+     "away_jp": "エルフェアスベルク",
+     "competition": "Bundesliga"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/24",
+     "home_jp": "イプスウィッチ タウン",
+     "away_jp": "ハル シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/24",
+     "home_jp": "ブライトンアンドホーヴアルビオ",
+     "away_jp": "マンチェスター シティ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 11,
+     "date": "01/25",
+     "home_jp": "マンチェスター ユナイテッド",
+     "away_jp": "リヴァプール",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 12,
+     "date": "01/24",
+     "home_jp": "フラム",
+     "away_jp": "アストン ヴィラ",
+     "competition": "Premier League"
+    },
+    {
+     "matchNumber": 13,
+     "date": "01/24",
+     "home_jp": "サンダーランド",
+     "away_jp": "コヴェントリー シティ",
+     "competition": "Premier League"
+    }
+   ]
+  },
+  "1692": {
+   "deadlineJST": "2027-01-27T19:00:00+09:00",
+   "products": [
+    "toto",
+    "mini toto A組",
+    "mini toto B組",
+    "totoGOAL3"
+   ],
+   "miniA": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "miniB": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "goal3": [
+    1,
+    2,
+    3
+   ],
+   "matches": [
+    {
+     "matchNumber": 1,
+     "date": "01/28",
+     "home_jp": "バイエルン ミュンヘン",
+     "away_jp": "ベティス",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 2,
+     "date": "01/28",
+     "home_jp": "リヴァプール",
+     "away_jp": "ランス",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 3,
+     "date": "01/28",
+     "home_jp": "スラヴィアプラハ",
+     "away_jp": "アストン ヴィラ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 4,
+     "date": "01/28",
+     "home_jp": "ローマ",
+     "away_jp": "リール",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 5,
+     "date": "01/28",
+     "home_jp": "PSVアイントホーフェン",
+     "away_jp": "シュツットガルト",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 6,
+     "date": "01/28",
+     "home_jp": "マンチェスター シティ",
+     "away_jp": "スポルティングCP",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 7,
+     "date": "01/28",
+     "home_jp": "バルセロナ",
+     "away_jp": "コモ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 8,
+     "date": "01/28",
+     "home_jp": "フェイエノールト",
+     "away_jp": "ＲＢライプツィヒ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 9,
+     "date": "01/28",
+     "home_jp": "スロヴァン ブラティスラヴァ",
+     "away_jp": "インテル ミラノ",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 10,
+     "date": "01/28",
+     "home_jp": "ビジャレアル",
+     "away_jp": "マンチェスター ユナイテッド",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 11,
+     "date": "01/28",
+     "home_jp": "LASK",
+     "away_jp": "ポルト",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 12,
+     "date": "01/28",
+     "home_jp": "クルブ ブルッヘ",
+     "away_jp": "ボデ グリムト",
+     "competition": "UCL"
+    },
+    {
+     "matchNumber": 13,
+     "date": "01/28",
+     "home_jp": "ナポリ",
+     "away_jp": "バイキングFK",
+     "competition": "UCL"
+    }
+   ]
+  }
+ }
+}

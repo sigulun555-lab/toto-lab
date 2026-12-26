@@ -1,0 +1,1327 @@
+{
+ "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/aut.1/scoreboard?dates=202607-202705",
+ "competition": "Austrian Bundesliga",
+ "note": "90分の得点。延長・PKの試合は得点なし(null)にして計算に使わない。",
+ "matches": [
+  {
+   "eventID": "401881821",
+   "kickoffUTC": "2026-07-31T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881820",
+   "kickoffUTC": "2026-08-01T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881819",
+   "kickoffUTC": "2026-08-01T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881817",
+   "kickoffUTC": "2026-08-02T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881818",
+   "kickoffUTC": "2026-08-02T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881816",
+   "kickoffUTC": "2026-08-02T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881815",
+   "kickoffUTC": "2026-08-07T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881814",
+   "kickoffUTC": "2026-08-08T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881813",
+   "kickoffUTC": "2026-08-08T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881812",
+   "kickoffUTC": "2026-08-09T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881811",
+   "kickoffUTC": "2026-08-09T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881810",
+   "kickoffUTC": "2026-08-09T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881809",
+   "kickoffUTC": "2026-08-14T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881808",
+   "kickoffUTC": "2026-08-15T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881807",
+   "kickoffUTC": "2026-08-15T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881806",
+   "kickoffUTC": "2026-08-16T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881805",
+   "kickoffUTC": "2026-08-16T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881804",
+   "kickoffUTC": "2026-08-16T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 8,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881803",
+   "kickoffUTC": "2026-08-21T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881801",
+   "kickoffUTC": "2026-08-22T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881802",
+   "kickoffUTC": "2026-08-22T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881797",
+   "kickoffUTC": "2026-08-28T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401881796",
+   "kickoffUTC": "2026-08-29T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881795",
+   "kickoffUTC": "2026-08-29T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881794",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881793",
+   "kickoffUTC": "2026-08-30T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881792",
+   "kickoffUTC": "2026-08-30T17:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881800",
+   "kickoffUTC": "2026-09-01T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881799",
+   "kickoffUTC": "2026-09-02T16:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881798",
+   "kickoffUTC": "2026-09-02T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881790",
+   "kickoffUTC": "2026-09-11T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881787",
+   "kickoffUTC": "2026-09-12T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881789",
+   "kickoffUTC": "2026-09-12T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881788",
+   "kickoffUTC": "2026-09-13T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881786",
+   "kickoffUTC": "2026-09-13T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881791",
+   "kickoffUTC": "2026-09-13T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881784",
+   "kickoffUTC": "2026-09-18T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881780",
+   "kickoffUTC": "2026-09-19T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881781",
+   "kickoffUTC": "2026-09-19T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881782",
+   "kickoffUTC": "2026-09-20T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881783",
+   "kickoffUTC": "2026-09-20T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881785",
+   "kickoffUTC": "2026-09-20T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881776",
+   "kickoffUTC": "2026-10-10T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881774",
+   "kickoffUTC": "2026-10-10T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881777",
+   "kickoffUTC": "2026-10-10T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881775",
+   "kickoffUTC": "2026-10-11T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881778",
+   "kickoffUTC": "2026-10-11T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881779",
+   "kickoffUTC": "2026-10-11T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881771",
+   "kickoffUTC": "2026-10-16T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881768",
+   "kickoffUTC": "2026-10-17T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401881770",
+   "kickoffUTC": "2026-10-17T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881772",
+   "kickoffUTC": "2026-10-18T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881769",
+   "kickoffUTC": "2026-10-18T12:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881773",
+   "kickoffUTC": "2026-10-18T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881763",
+   "kickoffUTC": "2026-10-23T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881764",
+   "kickoffUTC": "2026-10-24T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881762",
+   "kickoffUTC": "2026-10-24T15:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881765",
+   "kickoffUTC": "2026-10-24T17:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881767",
+   "kickoffUTC": "2026-10-25T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881766",
+   "kickoffUTC": "2026-10-25T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881757",
+   "kickoffUTC": "2026-10-30T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401881756",
+   "kickoffUTC": "2026-10-31T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881760",
+   "kickoffUTC": "2026-10-31T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881761",
+   "kickoffUTC": "2026-11-01T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881759",
+   "kickoffUTC": "2026-11-01T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881758",
+   "kickoffUTC": "2026-11-01T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881754",
+   "kickoffUTC": "2026-11-06T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 6,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881750",
+   "kickoffUTC": "2026-11-07T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881752",
+   "kickoffUTC": "2026-11-07T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401881753",
+   "kickoffUTC": "2026-11-08T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881751",
+   "kickoffUTC": "2026-11-08T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881755",
+   "kickoffUTC": "2026-11-08T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
+  },
+  {
+   "eventID": "401881749",
+   "kickoffUTC": "2026-11-21T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881744",
+   "kickoffUTC": "2026-11-21T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881746",
+   "kickoffUTC": "2026-11-21T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881745",
+   "kickoffUTC": "2026-11-22T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881748",
+   "kickoffUTC": "2026-11-22T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881747",
+   "kickoffUTC": "2026-11-22T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881739",
+   "kickoffUTC": "2026-11-27T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881740",
+   "kickoffUTC": "2026-11-28T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Vienna",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881738",
+   "kickoffUTC": "2026-11-28T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "Rapid Vienna",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881743",
+   "kickoffUTC": "2026-11-29T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881741",
+   "kickoffUTC": "2026-11-29T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881742",
+   "kickoffUTC": "2026-11-29T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881732",
+   "kickoffUTC": "2026-12-04T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SC Rheindorf Altach",
+   "away": "RB Salzburg",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 6
+  },
+  {
+   "eventID": "401881735",
+   "kickoffUTC": "2026-12-05T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "TSV Hartberg",
+   "away": "Grazer AK",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881736",
+   "kickoffUTC": "2026-12-05T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "LASK Linz",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881734",
+   "kickoffUTC": "2026-12-06T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SV Josko Ried",
+   "away": "WSG Swarovski Tirol",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881733",
+   "kickoffUTC": "2026-12-06T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Wolfsberger",
+   "away": "Austria Lustenau",
+   "finished": true,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881737",
+   "kickoffUTC": "2026-12-06T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "SK Sturm Graz",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881726",
+   "kickoffUTC": "2026-12-11T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Austria Lustenau",
+   "away": "TSV Hartberg",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
+  },
+  {
+   "eventID": "401881727",
+   "kickoffUTC": "2026-12-12T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "WSG Swarovski Tirol",
+   "away": "SC Rheindorf Altach",
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881729",
+   "kickoffUTC": "2026-12-12T18:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Rapid Vienna",
+   "away": "SV Josko Ried",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "eventID": "401881728",
+   "kickoffUTC": "2026-12-13T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "Grazer AK",
+   "away": "SK Sturm Graz",
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "eventID": "401881731",
+   "kickoffUTC": "2026-12-13T13:30Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "RB Salzburg",
+   "away": "Wolfsberger",
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "eventID": "401881730",
+   "kickoffUTC": "2026-12-13T16:00Z",
+   "status": "STATUS_FULL_TIME",
+   "home": "LASK Linz",
+   "away": "Austria Vienna",
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "eventID": "401881203",
+   "kickoffUTC": "2027-01-22T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Vienna",
+   "away": "Grazer AK",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881204",
+   "kickoffUTC": "2027-01-23T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SV Josko Ried",
+   "away": "SC Rheindorf Altach",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881202",
+   "kickoffUTC": "2027-01-23T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "WSG Swarovski Tirol",
+   "away": "LASK Linz",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881201",
+   "kickoffUTC": "2027-01-24T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Lustenau",
+   "away": "RB Salzburg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881725",
+   "kickoffUTC": "2027-01-24T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SK Sturm Graz",
+   "away": "Wolfsberger",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881205",
+   "kickoffUTC": "2027-01-24T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "TSV Hartberg",
+   "away": "Rapid Vienna",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881197",
+   "kickoffUTC": "2027-01-29T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Wolfsberger",
+   "away": "TSV Hartberg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881195",
+   "kickoffUTC": "2027-01-30T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SC Rheindorf Altach",
+   "away": "Austria Lustenau",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881196",
+   "kickoffUTC": "2027-01-30T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Grazer AK",
+   "away": "WSG Swarovski Tirol",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881199",
+   "kickoffUTC": "2027-01-31T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "LASK Linz",
+   "away": "SK Sturm Graz",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881200",
+   "kickoffUTC": "2027-01-31T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "RB Salzburg",
+   "away": "SV Josko Ried",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881198",
+   "kickoffUTC": "2027-01-31T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Rapid Vienna",
+   "away": "Austria Vienna",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881192",
+   "kickoffUTC": "2027-02-05T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Vienna",
+   "away": "SC Rheindorf Altach",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881190",
+   "kickoffUTC": "2027-02-06T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "WSG Swarovski Tirol",
+   "away": "Rapid Vienna",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881189",
+   "kickoffUTC": "2027-02-06T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Lustenau",
+   "away": "SK Sturm Graz",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881191",
+   "kickoffUTC": "2027-02-07T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Grazer AK",
+   "away": "SV Josko Ried",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881193",
+   "kickoffUTC": "2027-02-07T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "TSV Hartberg",
+   "away": "RB Salzburg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881194",
+   "kickoffUTC": "2027-02-07T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "LASK Linz",
+   "away": "Wolfsberger",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881185",
+   "kickoffUTC": "2027-02-12T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Wolfsberger",
+   "away": "Grazer AK",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881184",
+   "kickoffUTC": "2027-02-13T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Vienna",
+   "away": "TSV Hartberg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881183",
+   "kickoffUTC": "2027-02-13T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SC Rheindorf Altach",
+   "away": "LASK Linz",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881187",
+   "kickoffUTC": "2027-02-13T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "RB Salzburg",
+   "away": "WSG Swarovski Tirol",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881186",
+   "kickoffUTC": "2027-02-14T13:30Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SV Josko Ried",
+   "away": "Austria Lustenau",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881188",
+   "kickoffUTC": "2027-02-14T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SK Sturm Graz",
+   "away": "Rapid Vienna",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881177",
+   "kickoffUTC": "2027-02-21T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Lustenau",
+   "away": "Austria Vienna",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881178",
+   "kickoffUTC": "2027-02-21T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Grazer AK",
+   "away": "LASK Linz",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881182",
+   "kickoffUTC": "2027-02-21T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Rapid Vienna",
+   "away": "RB Salzburg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881180",
+   "kickoffUTC": "2027-02-21T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SV Josko Ried",
+   "away": "SK Sturm Graz",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881181",
+   "kickoffUTC": "2027-02-21T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "TSV Hartberg",
+   "away": "WSG Swarovski Tirol",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881179",
+   "kickoffUTC": "2027-02-21T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Wolfsberger",
+   "away": "SC Rheindorf Altach",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881173",
+   "kickoffUTC": "2027-02-28T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "Austria Vienna",
+   "away": "SV Josko Ried",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881174",
+   "kickoffUTC": "2027-02-28T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "LASK Linz",
+   "away": "Austria Lustenau",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881175",
+   "kickoffUTC": "2027-02-28T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "RB Salzburg",
+   "away": "Grazer AK",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881172",
+   "kickoffUTC": "2027-02-28T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SC Rheindorf Altach",
+   "away": "Rapid Vienna",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881176",
+   "kickoffUTC": "2027-02-28T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "SK Sturm Graz",
+   "away": "TSV Hartberg",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  },
+  {
+   "eventID": "401881171",
+   "kickoffUTC": "2027-02-28T16:00Z",
+   "status": "STATUS_SCHEDULED",
+   "home": "WSG Swarovski Tirol",
+   "away": "Wolfsberger",
+   "finished": false,
+   "homeGoals": null,
+   "awayGoals": null
+  }
+ ]
+}

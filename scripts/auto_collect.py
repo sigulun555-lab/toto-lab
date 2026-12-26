@@ -297,7 +297,7 @@ def score(root):
                 if p['status'] == 'ok' and dt.datetime.fromisoformat(p['fetchedAtUTC']) < dt.datetime.fromisoformat(p['deadline']):
                     for m in p['matches']:
                         if 'shadows' in m:
-                            m['shadows']['vote_fix'] = vote_fix([x / sum(m['pct']) for x in m['pct']])
+                            m['shadows']['vote_fix'] = vote_fix(m['shadows']['vote'])
                             last[(key(m['home']), key(m['away']))] = (m, s)
         for k, (m, s) in last.items():
             if k in g:

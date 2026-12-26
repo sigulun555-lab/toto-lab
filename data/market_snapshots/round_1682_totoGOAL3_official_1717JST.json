@@ -1,0 +1,83 @@
+{
+  "round": 1682,
+  "product": "totoGOAL3",
+  "capturedAt": "2026-12-19T17:17:00+09:00",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=E&holdCntId=1682",
+  "source": "Sports Promotion official totoGOAL3 vote situation",
+  "type": "goal_bucket_vote_share_pct",
+  "outcomes": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "teams": [
+    {
+      "matchNumber": 1,
+      "team": "バイヤー・レヴァークーゼン",
+      "isHome": true,
+      "voteSharePct": {
+        "0": 8.65,
+        "1": 15.6,
+        "2": 31.81,
+        "3+": 43.94
+      }
+    },
+    {
+      "matchNumber": 1,
+      "team": "アイントラハト・フランクフルト",
+      "isHome": false,
+      "voteSharePct": {
+        "0": 21.83,
+        "1": 40.37,
+        "2": 25.19,
+        "3+": 12.61
+      }
+    },
+    {
+      "matchNumber": 2,
+      "team": "ＳＣフライブルク",
+      "isHome": true,
+      "voteSharePct": {
+        "0": 11.41,
+        "1": 24.53,
+        "2": 34.24,
+        "3+": 29.82
+      }
+    },
+    {
+      "matchNumber": 2,
+      "team": "シュツットガルト",
+      "isHome": false,
+      "voteSharePct": {
+        "0": 22.4,
+        "1": 39.69,
+        "2": 25.47,
+        "3+": 12.44
+      }
+    },
+    {
+      "matchNumber": 3,
+      "team": "シャルケ０４",
+      "isHome": true,
+      "voteSharePct": {
+        "0": 22.97,
+        "1": 34.59,
+        "2": 26.16,
+        "3+": 16.28
+      }
+    },
+    {
+      "matchNumber": 3,
+      "team": "ボルシア・メンヘングラードバッハ",
+      "isHome": false,
+      "voteSharePct": {
+        "0": 23.07,
+        "1": 35.63,
+        "2": 25.09,
+        "3+": 16.21
+      }
+    }
+  ],
+  "note": "Official page display timestamp 17:17 JST. Vote share is not scoring probability."
+}

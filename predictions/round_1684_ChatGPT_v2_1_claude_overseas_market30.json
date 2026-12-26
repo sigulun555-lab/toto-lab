@@ -243,7 +243,7 @@
       "blendedProbabilityPct": [
         30.08,
         19.93,
-        49.98
+        49.99
       ],
       "pick": "2"
     },
@@ -476,10 +476,16 @@
   "notes": [
     "Claudeの海外データを使用し、別データに置き換えていない。",
     "Claude側の汎用予測スクリプトのデータ設計を参照し、計算は独立実装。",
-    "市場投票率は検証可能な1684回スナップショットがないため混合していない。",
     "対象はfixtures_1682_1685.jsonにあるmini toto A/B各5試合。",
     "未消化試合数がないチームはリーグ平均を事前分布として使用。",
-    "市場30%は2026-12-26 17:32 JSTの公式投票率スナップショットを使用。モデル70%＋市場30%。"
+    "市場30%は2026-12-26 17:32 JSTの公式投票率スナップショットを使用。モデル70%＋市場30%。",
+    "混合前にモデル確率を100%へ正規化し、モデル70%＋公式投票率30%で計算。小数第2位へ丸めた後、丸め差分を最大確率項目へ加えて各試合の合計を100.00%に統一。",
+    "公式投票率は投票シェアであり、校正済みの真の勝率ではない。"
   ],
-  "formula": "70% Claude-overseas-data independent Poisson model + 30% official toto vote share"
+  "formula": "70% Claude-overseas-data independent Poisson model + 30% official toto vote share",
+  "rounding": {
+    "method": "Normalize displayed model probabilities to 100%; blend 70% model + 30% official vote shares; round to 2 decimals; apply rounding residual to largest blended outcome.",
+    "targetTotalPct": 100,
+    "verifiedAllMatches": true
+  }
 }

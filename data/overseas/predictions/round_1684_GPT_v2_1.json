@@ -1,0 +1,491 @@
+{
+  "round": 1684,
+  "version": "GPT V2.1 independent overseas + market blend",
+  "generatedAtJST": "2026-12-26",
+  "dataBranch": "gpt/overseas-round-1682-v1",
+  "dataSources": [
+    "Claude curated data/overseas/teams_overseas.json",
+    "Claude curated data/overseas/results/pl_2026.json",
+    "Claude curated data/overseas/fixtures_1682_1685.json"
+  ],
+  "method": "Independent weighted home/away goals-rate Poisson model. 240-day half-life. Finished 2026/27 Premier League results before 2026-12-26 only. Probabilities normalized to 100%. Teams without completed results use league-average prior.",
+  "market": {
+    "status": "included",
+    "source": "official Sports Lottery vote pages",
+    "capturedAt": "2026-12-26T17:32:00+09:00",
+    "type": "vote shares, not calibrated event probabilities",
+    "weight": 0.3
+  },
+  "matchesUsed": 149,
+  "leagueAverages": {
+    "home": 1.549,
+    "away": 1.245
+  },
+  "matches": [
+    {
+      "matchNumber": 1,
+      "date": "12/26",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "expectedGoals": {
+        "home": 0.93,
+        "away": 0.772
+      },
+      "model": {
+        "home": 37.48,
+        "draw": 33.86,
+        "away": 28.66
+      },
+      "goal3": {
+        "home": [
+          39.44,
+          36.69,
+          17.07,
+          6.79
+        ],
+        "away": [
+          46.2,
+          35.68,
+          13.78,
+          4.35
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 8,
+        "awayTeamMatches": 8,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        44.05,
+        31.6,
+        24.35
+      ],
+      "blendedProbabilityPct": [
+        39.45,
+        33.18,
+        27.37
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 2,
+      "date": "12/27",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "expectedGoals": {
+        "home": 0.657,
+        "away": 1.338
+      },
+      "model": {
+        "home": 18.32,
+        "draw": 28.46,
+        "away": 53.22
+      },
+      "goal3": {
+        "home": [
+          51.85,
+          34.05,
+          11.18,
+          2.91
+        ],
+        "away": [
+          26.24,
+          35.11,
+          23.48,
+          15.17
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 8,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        16.32,
+        22.46,
+        61.22
+      ],
+      "blendedProbabilityPct": [
+        17.72,
+        26.66,
+        55.62
+      ],
+      "pick": "2"
+    },
+    {
+      "matchNumber": 3,
+      "date": "12/27",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "expectedGoals": {
+        "home": 1.127,
+        "away": 1.418
+      },
+      "model": {
+        "home": 29.94,
+        "draw": 26.38,
+        "away": 43.68
+      },
+      "goal3": {
+        "home": [
+          32.41,
+          36.52,
+          20.57,
+          10.5
+        ],
+        "away": [
+          24.21,
+          34.34,
+          24.35,
+          17.09
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 0,
+        "usedLeagueAveragePrior": true
+      },
+      "officialVoteSharePct": [
+        14.86,
+        24.32,
+        60.82
+      ],
+      "blendedProbabilityPct": [
+        25.42,
+        25.76,
+        48.82
+      ],
+      "pick": "2"
+    },
+    {
+      "matchNumber": 4,
+      "date": "12/27",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "expectedGoals": {
+        "home": 1.108,
+        "away": 0.872
+      },
+      "model": {
+        "home": 40.83,
+        "draw": 30.73,
+        "away": 28.44
+      },
+      "goal3": {
+        "home": [
+          33.01,
+          36.59,
+          20.28,
+          10.13
+        ],
+        "away": [
+          41.81,
+          36.46,
+          15.9,
+          5.83
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 7,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        20.99,
+        26,
+        53.01
+      ],
+      "blendedProbabilityPct": [
+        34.88,
+        29.31,
+        35.81
+      ],
+      "pick": "2"
+    },
+    {
+      "matchNumber": 5,
+      "date": "12/27",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "expectedGoals": {
+        "home": 2.005,
+        "away": 2.218
+      },
+      "model": {
+        "home": 36,
+        "draw": 20.01,
+        "away": 44
+      },
+      "goal3": {
+        "home": [
+          13.47,
+          27,
+          27.07,
+          32.46
+        ],
+        "away": [
+          10.89,
+          24.14,
+          26.77,
+          38.2
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 8,
+        "awayTeamMatches": 7,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        16.28,
+        19.76,
+        63.96
+      ],
+      "blendedProbabilityPct": [
+        30.08,
+        19.93,
+        49.99
+      ],
+      "pick": "2"
+    },
+    {
+      "matchNumber": 6,
+      "date": "12/27",
+      "home": "Everton",
+      "away": "Sunderland",
+      "expectedGoals": {
+        "home": 1.831,
+        "away": 0.738
+      },
+      "model": {
+        "home": 63.42,
+        "draw": 22.09,
+        "away": 14.49
+      },
+      "goal3": {
+        "home": [
+          16.03,
+          29.34,
+          26.86,
+          27.76
+        ],
+        "away": [
+          47.81,
+          35.28,
+          13.02,
+          3.89
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 8,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        48.08,
+        31.17,
+        20.75
+      ],
+      "blendedProbabilityPct": [
+        58.82,
+        24.81,
+        16.37
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 7,
+      "date": "12/27",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "expectedGoals": {
+        "home": 1.949,
+        "away": 1.064
+      },
+      "model": {
+        "home": 57.96,
+        "draw": 21.78,
+        "away": 20.27
+      },
+      "goal3": {
+        "home": [
+          14.24,
+          27.75,
+          27.05,
+          30.96
+        ],
+        "away": [
+          34.5,
+          36.72,
+          19.54,
+          9.25
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 8,
+        "awayTeamMatches": 7,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        44.13,
+        30.6,
+        25.27
+      ],
+      "blendedProbabilityPct": [
+        53.81,
+        24.42,
+        21.77
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 8,
+      "date": "12/27",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "expectedGoals": {
+        "home": 1.043,
+        "away": 1.569
+      },
+      "model": {
+        "home": 25.23,
+        "draw": 25.25,
+        "away": 49.52
+      },
+      "goal3": {
+        "home": [
+          35.23,
+          36.75,
+          19.17,
+          8.84
+        ],
+        "away": [
+          20.83,
+          32.68,
+          25.63,
+          20.86
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 8,
+        "awayTeamMatches": 7,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        17.21,
+        23.5,
+        59.29
+      ],
+      "blendedProbabilityPct": [
+        22.82,
+        24.73,
+        52.45
+      ],
+      "pick": "2"
+    },
+    {
+      "matchNumber": 9,
+      "date": "12/28",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "expectedGoals": {
+        "home": 0.911,
+        "away": 1.736
+      },
+      "model": {
+        "home": 19.57,
+        "draw": 23.58,
+        "away": 56.85
+      },
+      "goal3": {
+        "home": [
+          40.21,
+          36.63,
+          16.69,
+          6.47
+        ],
+        "away": [
+          17.62,
+          30.59,
+          26.56,
+          25.24
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 8,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        8.76,
+        15.95,
+        75.29
+      ],
+      "blendedProbabilityPct": [
+        16.33,
+        21.29,
+        62.38
+      ],
+      "pick": "2"
+    },
+    {
+      "matchNumber": 10,
+      "date": "12/28",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "expectedGoals": {
+        "home": 2.065,
+        "away": 1.652
+      },
+      "model": {
+        "home": 47.63,
+        "draw": 21.13,
+        "away": 31.24
+      },
+      "goal3": {
+        "home": [
+          12.68,
+          26.18,
+          27.04,
+          34.1
+        ],
+        "away": [
+          19.16,
+          31.66,
+          26.16,
+          23.03
+        ]
+      },
+      "sourceStats": {
+        "homeTeamMatches": 7,
+        "awayTeamMatches": 8,
+        "usedLeagueAveragePrior": false
+      },
+      "officialVoteSharePct": [
+        40.63,
+        29.77,
+        29.6
+      ],
+      "blendedProbabilityPct": [
+        45.53,
+        23.72,
+        30.75
+      ],
+      "pick": "1"
+    }
+  ],
+  "notes": [
+    "Claudeの海外データを使用し、別データに置き換えていない。",
+    "Claude側の汎用予測スクリプトのデータ設計を参照し、計算は独立実装。",
+    "対象はfixtures_1682_1685.jsonにあるmini toto A/B各5試合。",
+    "未消化試合数がないチームはリーグ平均を事前分布として使用。",
+    "市場30%は2026-12-26 17:32 JSTの公式投票率スナップショットを使用。モデル70%＋市場30%。",
+    "混合前にモデル確率を100%へ正規化し、モデル70%＋公式投票率30%で計算。小数第2位へ丸めた後、丸め差分を最大確率項目へ加えて各試合の合計を100.00%に統一。",
+    "公式投票率は投票シェアであり、校正済みの真の勝率ではない。"
+  ],
+  "formula": "70% Claude-overseas-data independent Poisson model + 30% official toto vote share",
+  "rounding": {
+    "method": "Normalize displayed model probabilities to 100%; blend 70% model + 30% official vote shares; round to 2 decimals; apply rounding residual to largest blended outcome.",
+    "targetTotalPct": 100,
+    "verifiedAllMatches": true
+  }
+}

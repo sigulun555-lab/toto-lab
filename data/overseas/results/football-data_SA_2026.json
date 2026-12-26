@@ -2025,11 +2025,11 @@
    "awayGoals": null
   },
   {
-   "matchID": 558436,
+   "matchID": 558432,
    "kickoffUTC": "2027-01-23T14:00:00Z",
    "matchday": 21,
-   "home": "Genoa CFC",
-   "away": "Parma Calcio 1913",
+   "home": "ACF Fiorentina",
+   "away": "US Sassuolo Calcio",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null
@@ -2055,11 +2055,11 @@
    "awayGoals": null
   },
   {
-   "matchID": 558432,
+   "matchID": 558436,
    "kickoffUTC": "2027-01-24T11:30:00Z",
    "matchday": 21,
-   "home": "ACF Fiorentina",
-   "away": "US Sassuolo Calcio",
+   "home": "Genoa CFC",
+   "away": "Parma Calcio 1913",
    "finished": false,
    "homeGoals": null,
    "awayGoals": null

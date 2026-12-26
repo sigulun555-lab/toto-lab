@@ -1,0 +1,27 @@
+{
+  "round": 1678,
+  "holdDates": ["2026-12-09", "2026-12-10"],
+  "matches": [
+    { "matchNumber": 1, "homeTeam": "バイエルン・ミュンヘン", "awayTeam": "スラヴィア・プラハ" },
+    { "matchNumber": 2, "homeTeam": "アストン・ヴィラ", "awayTeam": "パリ・サンジェルマン" },
+    { "matchNumber": 3, "homeTeam": "リヴァプール", "awayTeam": "FCポルト" },
+    { "matchNumber": 4, "homeTeam": "PSVアイントホーフェン", "awayTeam": "アトレティコ・マドリード" },
+    { "matchNumber": 5, "homeTeam": "シュツットガルト", "awayTeam": "リール" },
+    { "matchNumber": 6, "homeTeam": "ヴァイキングFK", "awayTeam": "フェイエノールト" },
+    { "matchNumber": 7, "homeTeam": "バルセロナ", "awayTeam": "マンチェスター・シティ" },
+    { "matchNumber": 8, "homeTeam": "アーセナル", "awayTeam": "レアル・マドリード" },
+    { "matchNumber": 9, "homeTeam": "ボルシア・ドルトムント", "awayTeam": "インテル・ミラノ" },
+    { "matchNumber": 10, "homeTeam": "マンチェスター・ユナイテッド", "awayTeam": "RBライプツィヒ" },
+    { "matchNumber": 11, "homeTeam": "ASローマ", "awayTeam": "スポルティングCP" },
+    { "matchNumber": 12, "homeTeam": "レアル・ベティス", "awayTeam": "コモ1907" },
+    { "matchNumber": 13, "homeTeam": "ナポリ", "awayTeam": "クルブ・ブルッヘ" }
+  ],
+  "miniTotoA": [1, 2, 3, 4, 5],
+  "miniTotoB": [6, 7, 8, 9, 10],
+  "sources": [
+    "https://toto.rakuten.co.jp/toto/schedule/1678/",
+    "http://ukiukitotoyosou.jp/blog-entry-1867.html",
+    "https://www.jibunbank.co.jp/entertainment/toto/schedule/"
+  ],
+  "retrievedAt": "2026-12-08T00:00:00Z"
+}

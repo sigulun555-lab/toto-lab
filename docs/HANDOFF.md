@@ -72,6 +72,8 @@
 | 12/28 22:00 | 1685 v1 | trig_01YMBcjJrYxkBH2jpc781YE9 |
 | 12/29 17:30 | 1685 v2 | trig_01LvxKHrUkWhjyd5fQQySoai |
 
+12/26 16:09に、くり返しの予約5つを停止した（ユーザーの指示。削除はしていない）: 毎時#147確認 trig_018ab1s6esbVNbNZUBiSjR9i、週次確認 trig_01DrYedzHGAJaBwfjLsqPXB4、21:37件数確認 trig_01Ku1A4opWtMW1cZJmrPLRit、22:00配信 trig_011pib5eCPwZ97gaCQ2hbENB、0:14新しい回の確認 trig_014BehDymYPYjbTCXGExMRPm。1686回以降の検知は1685の結果確認のときに手で行う。
+
 毎週月曜の結果確認（trig_01TNE2foXc1dn6dr4sUuGUsM）も今のセッションに届いている。移行時に届け先を確認する。
 1684・1685の古い自動実行4本は停止中（詳しい手順の文面として残してある）。12/20の試運転では、1685 v1 だけが toto-lab への保存まで成功、1684 v1 は画面のみ更新。原因は未特定。
 

@@ -1,0 +1,429 @@
+{
+ "round": 1689,
+ "kind": "research (not official prediction)",
+ "generatedAtUTC": "2026-12-26T09:49:15+00:00",
+ "notes": [
+  "負傷・出場停止・先発は未反映（プレミアの負傷は injuries/ に別保存）",
+  "xGは未使用"
+ ],
+ "matches": [
+  {
+   "matchNumber": 1,
+   "home_jp": "ボルシア ドルトムント",
+   "away_jp": "ＳＣフライブルク",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "Borussia Dortmund",
+   "away_en": "SC Freiburg",
+   "expectedGoals": {
+    "home": 1.91,
+    "away": 1.13
+   },
+   "model": {
+    "home": 0.5556,
+    "draw": 0.2225,
+    "away": 0.2219
+   },
+   "goal3": {
+    "home": [
+     0.1487,
+     0.2834,
+     0.27,
+     0.2978
+    ],
+    "away": [
+     0.3246,
+     0.3652,
+     0.2054,
+     0.1047
+    ]
+   }
+  },
+  {
+   "matchNumber": 2,
+   "home_jp": "ホッフェンハイム",
+   "away_jp": "ＲＢライプツィヒ",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "TSG Hoffenheim",
+   "away_en": "RB Leipzig",
+   "expectedGoals": {
+    "home": 1.97,
+    "away": 2.03
+   },
+   "model": {
+    "home": 0.3851,
+    "draw": 0.2068,
+    "away": 0.4081
+   },
+   "goal3": {
+    "home": [
+     0.1389,
+     0.2742,
+     0.2706,
+     0.3163
+    ],
+    "away": [
+     0.1309,
+     0.2661,
+     0.2706,
+     0.3324
+    ]
+   }
+  },
+  {
+   "matchNumber": 3,
+   "home_jp": "ボルシア メンヘングラードバッ",
+   "away_jp": "ウニオン ベルリン",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "Borussia Mönchengladbach",
+   "away_en": "1. FC Union Berlin",
+   "expectedGoals": {
+    "home": 1.81,
+    "away": 1.3
+   },
+   "model": {
+    "home": 0.4955,
+    "draw": 0.2299,
+    "away": 0.2746
+   },
+   "goal3": {
+    "home": [
+     0.1631,
+     0.2958,
+     0.2682,
+     0.2729
+    ],
+    "away": [
+     0.2732,
+     0.3545,
+     0.23,
+     0.1423
+    ]
+   }
+  },
+  {
+   "matchNumber": 4,
+   "home_jp": "アイントラハト フランクフルト",
+   "away_jp": "バイエルン ミュンヘン",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "Eintracht Frankfurt",
+   "away_en": "Bayern Munich",
+   "expectedGoals": {
+    "home": 1.39,
+    "away": 3.64
+   },
+   "model": {
+    "home": 0.1024,
+    "draw": 0.1156,
+    "away": 0.782
+   },
+   "goal3": {
+    "home": [
+     0.2492,
+     0.3463,
+     0.2406,
+     0.164
+    ],
+    "away": [
+     0.0263,
+     0.0956,
+     0.174,
+     0.7042
+    ]
+   }
+  },
+  {
+   "matchNumber": 5,
+   "home_jp": "バイヤー レヴァークーゼン",
+   "away_jp": "シャルケ０４",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "Bayer 04 Leverkusen",
+   "away_en": "FC Schalke 04",
+   "expectedGoals": {
+    "home": 2.15,
+    "away": 0.75
+   },
+   "model": {
+    "home": 0.6953,
+    "draw": 0.1868,
+    "away": 0.118
+   },
+   "goal3": {
+    "home": [
+     0.1163,
+     0.2503,
+     0.2692,
+     0.3642
+    ],
+    "away": [
+     0.4706,
+     0.3547,
+     0.1337,
+     0.041
+    ]
+   }
+  },
+  {
+   "matchNumber": 6,
+   "home_jp": "ハンブルガー",
+   "away_jp": "ＦＣアウグスブルク",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "Hamburger SV",
+   "away_en": "FC Augsburg",
+   "expectedGoals": {
+    "home": 1.47,
+    "away": 1.75
+   },
+   "model": {
+    "home": 0.3235,
+    "draw": 0.2311,
+    "away": 0.4454
+   },
+   "goal3": {
+    "home": [
+     0.231,
+     0.3385,
+     0.248,
+     0.1825
+    ],
+    "away": [
+     0.1734,
+     0.3038,
+     0.2662,
+     0.2566
+    ]
+   }
+  },
+  {
+   "matchNumber": 7,
+   "home_jp": "ＳＣパーダーボルン",
+   "away_jp": "１．ＦＣケルン",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "SC Paderborn 07",
+   "away_en": "1. FC Köln",
+   "expectedGoals": {
+    "home": 1.61,
+    "away": 1.35
+   },
+   "model": {
+    "home": 0.4346,
+    "draw": 0.2428,
+    "away": 0.3226
+   },
+   "goal3": {
+    "home": [
+     0.2006,
+     0.3222,
+     0.2589,
+     0.2184
+    ],
+    "away": [
+     0.2585,
+     0.3497,
+     0.2366,
+     0.1552
+    ]
+   }
+  },
+  {
+   "matchNumber": 8,
+   "home_jp": "ヴェルダー ブレーメン",
+   "away_jp": "エルフェアスベルク",
+   "competition": "Bundesliga",
+   "data": "従来",
+   "home_en": "SV Werder Bremen",
+   "away_en": "SV Elversberg",
+   "expectedGoals": {
+    "home": 1.75,
+    "away": 1.83
+   },
+   "model": {
+    "home": 0.374,
+    "draw": 0.2198,
+    "away": 0.4062
+   },
+   "goal3": {
+    "home": [
+     0.1735,
+     0.3039,
+     0.2661,
+     0.2564
+    ],
+    "away": [
+     0.1603,
+     0.2934,
+     0.2686,
+     0.2777
+    ]
+   }
+  },
+  {
+   "matchNumber": 9,
+   "home_jp": "リヴァプール",
+   "away_jp": "クリスタル パレス",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Liverpool",
+   "away_en": "Crystal Palace",
+   "expectedGoals": {
+    "home": 2.92,
+    "away": 0.99
+   },
+   "model": {
+    "home": 0.767,
+    "draw": 0.1359,
+    "away": 0.0971
+   },
+   "goal3": {
+    "home": [
+     0.0537,
+     0.157,
+     0.2296,
+     0.5596
+    ],
+    "away": [
+     0.3733,
+     0.3678,
+     0.1812,
+     0.0776
+    ]
+   }
+  },
+  {
+   "matchNumber": 10,
+   "home_jp": "ハル シティ",
+   "away_jp": "アーセナル",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Hull City",
+   "away_en": "Arsenal",
+   "expectedGoals": {
+    "home": 0.82,
+    "away": 1.24
+   },
+   "model": {
+    "home": 0.2465,
+    "draw": 0.2941,
+    "away": 0.4594
+   },
+   "goal3": {
+    "home": [
+     0.4391,
+     0.3614,
+     0.1487,
+     0.0508
+    ],
+    "away": [
+     0.29,
+     0.359,
+     0.2222,
+     0.1288
+    ]
+   }
+  },
+  {
+   "matchNumber": 11,
+   "home_jp": "トテナム ホットスパー",
+   "away_jp": "リーズ ユナイテッド",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Tottenham Hotspur",
+   "away_en": "Leeds United",
+   "expectedGoals": {
+    "home": 0.87,
+    "away": 0.99
+   },
+   "model": {
+    "home": 0.3069,
+    "draw": 0.3214,
+    "away": 0.3716
+   },
+   "goal3": {
+    "home": [
+     0.4188,
+     0.3645,
+     0.1586,
+     0.0581
+    ],
+    "away": [
+     0.3714,
+     0.3679,
+     0.1822,
+     0.0786
+    ]
+   }
+  },
+  {
+   "matchNumber": 12,
+   "home_jp": "アストン ヴィラ",
+   "away_jp": "マンチェスター ユナイテッド",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Aston Villa",
+   "away_en": "Manchester United",
+   "expectedGoals": {
+    "home": 2.54,
+    "away": 1.13
+   },
+   "model": {
+    "home": 0.6785,
+    "draw": 0.1713,
+    "away": 0.1501
+   },
+   "goal3": {
+    "home": [
+     0.0787,
+     0.2,
+     0.2543,
+     0.467
+    ],
+    "away": [
+     0.3222,
+     0.3649,
+     0.2066,
+     0.1062
+    ]
+   }
+  },
+  {
+   "matchNumber": 13,
+   "home_jp": "コヴェントリー シティ",
+   "away_jp": "エヴァートン",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Coventry City",
+   "away_en": "Everton",
+   "expectedGoals": {
+    "home": 1.21,
+    "away": 1.52
+   },
+   "model": {
+    "home": 0.3032,
+    "draw": 0.2529,
+    "away": 0.4439
+   },
+   "goal3": {
+    "home": [
+     0.2974,
+     0.3607,
+     0.2187,
+     0.1233
+    ],
+    "away": [
+     0.2185,
+     0.3323,
+     0.2527,
+     0.1964
+    ]
+   }
+  }
+ ],
+ "status": "provisional（投票率なしの仮予想。v1ではない）",
+ "version": "provisional-20261226"
+}

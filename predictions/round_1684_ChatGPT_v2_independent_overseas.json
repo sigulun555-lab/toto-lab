@@ -1,0 +1,466 @@
+{
+  "round": 1684,
+  "generatedAt": "2026-12-26T17:32:00+09:00",
+  "status": "provisional_v2_saved_for_review",
+  "model": "Independent overseas Poisson approximation (not canonical GPT production predictor)",
+  "formula": "V2 = 0.70 * independent GPT Poisson probabilities + 0.30 * official toto vote shares",
+  "trainingBasis": {
+    "league": "Premier League 2026/27",
+    "matchesPerClub": 16,
+    "leagueGoalsFor": 453,
+    "leagueGoalsAgainst": 453,
+    "clubs": 20,
+    "source": "current table through 2026-12-21",
+    "note": "The overseas data package used for round 1682 established the independent Poisson workflow; this round's reproducible calculation uses the current 2026/27 league table goals for/against because the historical raw JSON files were not retrievable in this execution."
+  },
+  "modelParameters": {
+    "averageGoalsPerTeamPerMatch": 1.41562,
+    "homeBaseline": 1.5,
+    "awayBaseline": 1.33,
+    "homeLambda": "1.5*(home GF/16 / league avg)*(away GA/16 / league avg)",
+    "awayLambda": "1.33*(away GF/16 / league avg)*(home GA/16 / league avg)",
+    "scoreDistribution": "independent Poisson; 1X2 from score matrix 0..8; GOAL3 buckets 0/1/2/3+"
+  },
+  "weights": {
+    "model": 0.7,
+    "officialMarket": 0.3
+  },
+  "marketSnapshot": {
+    "source": "official Sports Lottery vote pages",
+    "capturedAt": "2026-12-26T17:32:00+09:00",
+    "type": "vote shares, not calibrated event probabilities"
+  },
+  "miniTotoA": [
+    {
+      "id": "A1",
+      "product": "miniA",
+      "matchNumber": 1,
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "expectedGoals": {
+        "home": 1.017,
+        "away": 1.312
+      },
+      "modelProbabilityPct": [
+        28.9,
+        27.8,
+        43.3
+      ],
+      "officialVoteSharePct": [
+        44.05,
+        31.6,
+        24.35
+      ],
+      "v2ProbabilityPct": [
+        33.5,
+        28.9,
+        37.6
+      ],
+      "pick": "2"
+    },
+    {
+      "id": "A2",
+      "product": "miniA",
+      "matchNumber": 2,
+      "home": "Fulham",
+      "away": "Brighton",
+      "expectedGoals": {
+        "home": 0.482,
+        "away": 1.908
+      },
+      "modelProbabilityPct": [
+        8.5,
+        19.7,
+        71.8
+      ],
+      "officialVoteSharePct": [
+        16.32,
+        22.46,
+        61.22
+      ],
+      "v2ProbabilityPct": [
+        10.8,
+        20.6,
+        68.6
+      ],
+      "pick": "2"
+    },
+    {
+      "id": "A3",
+      "product": "miniA",
+      "matchNumber": 3,
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "expectedGoals": {
+        "home": 0.895,
+        "away": 2.631
+      },
+      "modelProbabilityPct": [
+        10.4,
+        15.2,
+        74.4
+      ],
+      "officialVoteSharePct": [
+        14.86,
+        24.32,
+        60.82
+      ],
+      "v2ProbabilityPct": [
+        11.7,
+        17.9,
+        70.4
+      ],
+      "pick": "2"
+    },
+    {
+      "id": "A4",
+      "product": "miniA",
+      "matchNumber": 4,
+      "home": "Hull City",
+      "away": "Liverpool",
+      "expectedGoals": {
+        "home": 1.029,
+        "away": 0.954
+      },
+      "modelProbabilityPct": [
+        36.5,
+        31,
+        32.5
+      ],
+      "officialVoteSharePct": [
+        20.99,
+        26,
+        53.01
+      ],
+      "v2ProbabilityPct": [
+        31.8,
+        29.5,
+        38.7
+      ],
+      "pick": "2"
+    },
+    {
+      "id": "A5",
+      "product": "miniA",
+      "matchNumber": 5,
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "expectedGoals": {
+        "home": 1.441,
+        "away": 2.644
+      },
+      "modelProbabilityPct": [
+        19.3,
+        17.5,
+        63.2
+      ],
+      "officialVoteSharePct": [
+        16.28,
+        19.76,
+        63.96
+      ],
+      "v2ProbabilityPct": [
+        18.4,
+        18.2,
+        63.4
+      ],
+      "pick": "2"
+    }
+  ],
+  "miniTotoB": [
+    {
+      "id": "B1",
+      "product": "miniB",
+      "matchNumber": 1,
+      "home": "Everton",
+      "away": "Sunderland",
+      "expectedGoals": {
+        "home": 1.316,
+        "away": 0.835
+      },
+      "modelProbabilityPct": [
+        47.9,
+        28.4,
+        23.7
+      ],
+      "officialVoteSharePct": [
+        48.08,
+        31.17,
+        20.75
+      ],
+      "v2ProbabilityPct": [
+        47.9,
+        29.2,
+        22.9
+      ],
+      "pick": "1"
+    },
+    {
+      "id": "B2",
+      "product": "miniB",
+      "matchNumber": 2,
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "expectedGoals": {
+        "home": 1.094,
+        "away": 0.97
+      },
+      "modelProbabilityPct": [
+        38.1,
+        30.2,
+        31.7
+      ],
+      "officialVoteSharePct": [
+        44.13,
+        30.6,
+        25.27
+      ],
+      "v2ProbabilityPct": [
+        39.9,
+        30.3,
+        29.8
+      ],
+      "pick": "1"
+    },
+    {
+      "id": "B3",
+      "product": "miniB",
+      "matchNumber": 3,
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "expectedGoals": {
+        "home": 1.535,
+        "away": 1.742
+      },
+      "modelProbabilityPct": [
+        34.1,
+        23,
+        42.9
+      ],
+      "officialVoteSharePct": [
+        17.21,
+        23.5,
+        59.29
+      ],
+      "v2ProbabilityPct": [
+        29.1,
+        23.1,
+        47.8
+      ],
+      "pick": "2"
+    },
+    {
+      "id": "B4",
+      "product": "miniB",
+      "matchNumber": 4,
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "expectedGoals": {
+        "home": 0.901,
+        "away": 2.758
+      },
+      "modelProbabilityPct": [
+        9.6,
+        14.2,
+        76.2
+      ],
+      "officialVoteSharePct": [
+        8.76,
+        15.95,
+        75.29
+      ],
+      "v2ProbabilityPct": [
+        9.3,
+        14.7,
+        76
+      ],
+      "pick": "2"
+    },
+    {
+      "id": "B5",
+      "product": "miniB",
+      "matchNumber": 5,
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "expectedGoals": {
+        "home": 1.289,
+        "away": 1.543
+      },
+      "modelProbabilityPct": [
+        31.9,
+        24.9,
+        43.2
+      ],
+      "officialVoteSharePct": [
+        40.63,
+        29.77,
+        29.6
+      ],
+      "v2ProbabilityPct": [
+        34.5,
+        26.4,
+        39.1
+      ],
+      "pick": "2"
+    }
+  ],
+  "totoGOAL3": [
+    {
+      "matchNumber": 1,
+      "team": "Aston Villa",
+      "side": "home",
+      "expectedGoals": 1.017,
+      "modelProbabilityPct": [
+        36.1,
+        36.8,
+        18.7,
+        8.4
+      ],
+      "officialVoteSharePct": [
+        15.76,
+        32.25,
+        32.94,
+        19.05
+      ],
+      "v2ProbabilityPct": [
+        30,
+        35.4,
+        23,
+        11.6
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 1,
+      "team": "Leeds United",
+      "side": "away",
+      "expectedGoals": 1.312,
+      "modelProbabilityPct": [
+        26.9,
+        35.3,
+        23.2,
+        14.6
+      ],
+      "officialVoteSharePct": [
+        26.65,
+        39.18,
+        23.3,
+        10.87
+      ],
+      "v2ProbabilityPct": [
+        26.8,
+        36.5,
+        23.2,
+        13.5
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 2,
+      "team": "Hull City",
+      "side": "home",
+      "expectedGoals": 1.029,
+      "modelProbabilityPct": [
+        35.7,
+        36.8,
+        18.9,
+        8.6
+      ],
+      "officialVoteSharePct": [
+        25.49,
+        39.28,
+        25.51,
+        9.72
+      ],
+      "v2ProbabilityPct": [
+        32.7,
+        37.5,
+        20.9,
+        8.9
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 2,
+      "team": "Liverpool",
+      "side": "away",
+      "expectedGoals": 0.954,
+      "modelProbabilityPct": [
+        38.5,
+        36.7,
+        17.5,
+        7.2
+      ],
+      "officialVoteSharePct": [
+        16.55,
+        29.03,
+        32.86,
+        21.56
+      ],
+      "v2ProbabilityPct": [
+        31.9,
+        34.4,
+        22.1,
+        11.6
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 3,
+      "team": "Coventry City",
+      "side": "home",
+      "expectedGoals": 1.441,
+      "modelProbabilityPct": [
+        23.7,
+        34.1,
+        24.6,
+        17.7
+      ],
+      "officialVoteSharePct": [
+        32.91,
+        39.54,
+        18.51,
+        9.04
+      ],
+      "v2ProbabilityPct": [
+        26.4,
+        35.7,
+        22.8,
+        15.1
+      ],
+      "pick": "1"
+    },
+    {
+      "matchNumber": 3,
+      "team": "Chelsea",
+      "side": "away",
+      "expectedGoals": 2.644,
+      "modelProbabilityPct": [
+        7.1,
+        18.8,
+        24.8,
+        49.3
+      ],
+      "officialVoteSharePct": [
+        9.46,
+        19.83,
+        33.53,
+        37.18
+      ],
+      "v2ProbabilityPct": [
+        7.8,
+        19.1,
+        27.4,
+        45.7
+      ],
+      "pick": "3+"
+    }
+  ],
+  "limitations": [
+    "Claude predictions and Claude probabilities were not used.",
+    "No injury, suspension or confirmed lineup adjustment.",
+    "League totals used rather than home/away split data; this is a transparent baseline approximation, not the exact round-1682 training pipeline.",
+    "Market vote shares are participation shares, not true probabilities.",
+    "Probabilities are not independently calibrated; use as research forecast, not guarantee."
+  ]
+}

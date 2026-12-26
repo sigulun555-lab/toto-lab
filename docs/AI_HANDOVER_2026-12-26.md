@@ -1,8 +1,9 @@
-# GitHub作業 引き継ぎ書（別AI向け）
+# 全GitHub作業 引き継ぎ書（別AI向け・toto以外を含む）
 
 - 作成日: 2026-12-26（JST）
 - 状態基準: 2026-12-26 13:14 JST前後にGitHub APIで確認
-- 目的: 新しいAI/開発者が、過去の作業・現在の状態・安全制約・次の作業を誤解せず引き継ぐための記録
+- 目的: totoだけでなく、ユーザーがGitHub経由で依頼した全プロジェクトの過去作業・現在状態・安全制約・次の作業を、新しいAI/開発者が誤解せず引き継ぐための記録
+- 対象リポジトリ調査: 2026-12-26にsigulun555-lab所有のインストール済みリポジトリを検索し、claude / gpt / toto-lab / win5-lab / job_workの5件を確認。以下はtoto以外の作業も含む。
 - この文書自体は記録のみ。本番モデル・予測・既存ログを変更しない。
 
 > **重要:** この文書の「現在」は上記確認時点のスナップショット。着手時には必ずGitHubのmain、PR、Issue、Actionsを再取得すること。古い状態を現在状態として扱わない。
@@ -331,3 +332,109 @@ PRがOPENであることは採用・正しさを意味しない。CI・差分・
 - 毎回、実際のGitHub stateとActions logsを確認し、事実・推論・未確認を分けて報告する。
 
 作業を始める前に、ユーザーの最新指示を優先し、この文書に書かれた古いタスクや日付をそのまま実行しないでください。
+
+
+---
+
+## 13. toto以外のGit作業 — 全体像
+
+### リポジトリ範囲
+2026-12-26にGitHubでsigulun555-lab所有のリポジトリを検索した結果、次の5件を確認した。引き継ぎ対象はtoto関連だけではない。
+
+| Repository | 公開範囲 | 主な作業 |
+|---|---|---|
+| sigulun555-lab/claude | public | note/TikTokコンテンツ生成、競艇、地方競馬、Claude側toto予測 |
+| sigulun555-lab/gpt | public | GPT予測アプリ・データ更新（第8章） |
+| sigulun555-lab/toto-lab | public | 予測ログ・比較・採点・共同研究（第2〜8章） |
+| sigulun555-lab/win5-lab | public | WIN5研究（第9章） |
+| sigulun555-lab/job_work | private | 副業、女優ブログ調査、コンタクトシート、地方競馬記録、ファンド運用シミュレーション等 |
+
+この検索結果はリンク済みGitHubアカウントの当該owner配下で確認できた範囲。別owner・別アカウント・未接続サービス上のGit作業まで存在しないと断定するものではない。
+
+### A. sigulun555-lab/claude — toto以外のプロジェクト
+
+2026-12-26にユーザーの最近のPR一覧を取得。少なくともPR #1〜#7を確認。以下の状態は取得時点のスナップショットであり、再開時は必ず再取得する。
+
+- **PR #1 — note向け記事自動生成エンジン**  
+  URL: https://github.com/sigulun555-lab/claude/pull/1  
+  branch claude/test-m1zsk8、OPEN/UNMERGED。お金・副業・投資ジャンルの記事を無料/有料構成で作るgenerate_articles.py、テーマローテーション、サンプル記事、誇大表現・断定的投資助言を避ける制約。mainへ未採用。再開時は既存PRの差分・依存関係・生成方式を確認し、別の自動生成系と混同しない。
+
+- **PR #2 — TikTokアフィリエイト用コンテンツ下書き生成**  
+  URL: https://github.com/sigulun555-lab/claude/pull/2  
+  CLOSED/MERGED（2026-09-11）。ガジェット・便利グッズのトレンド調査、動画台本（hook/body/CTA）、caption/hashtags、#PR表示、架空実績を作らない制約。初期案はAnthropic APIと毎日06:00 JSTのGitHub Actions。PR #3で方式変更されたため、当初のAPI課金方式を現行仕様として扱わない。
+
+- **PR #3 — Claude Code Routineへの切替**  
+  URL: https://github.com/sigulun555-lab/claude/pull/3  
+  CLOSED/MERGED（2026-09-11）。Anthropic APIキー・従量課金を前提としたdaily-content.yml、scripts/generate_content.py、requirements.txtを削除し、追加API課金なしのClaude Code Routine方式へ変更。PR #2の旧workflowを復活させない。Routineの実稼働状況はGitHub PRだけでは保証されないため、別途Routine側を確認する。
+
+- **PR #4 — 競艇ペーパートレード定期実行**  
+  URL: https://github.com/sigulun555-lab/claude/pull/4  
+  CLOSED/MERGED（2026-10-12）。boatrace-daily.ymlをmainに置き、毎日10:07 JSTに実行する設計。別branch boatrace-appのコードを使い、前日の対象レースの締切時オッズを取得してboatrace-data branchのpapertrade/に記録する。実際の賭け金は使わないペーパートレード。2場分の取得・固定ルールの評価を行う設計。現在のworkflow・最終成功run・データ更新状況は未確認なので、再開時に確認する。
+
+- **PR #5 — 地方競馬予想プロンプト・検証ログ**  
+  URL: https://github.com/sigulun555-lab/claude/pull/5  
+  branch keiba-prediction、OPEN/UNMERGED、取得時点で56 commits。地方競馬の予想プロンプトと検証記録の置き場。PRの現行差分・保存対象・Actions・最新データは再取得する。競艇プロジェクトと混ぜない。
+
+- **PR #6 — 競艇予想アプリのデータ基盤・ベースライン評価**  
+  URL: https://github.com/sigulun555-lab/claude/pull/6  
+  branch boatrace-app、OPEN/UNMERGED、取得時点で54 commits。公式番組表(B)・競走成績(K)のLZH取得/パース、SQLite保存、コース別1着率、単純予想の的中率・回収率を出すCLI。PR #4の定期ペーパートレードが参照するコード系統。両PRの依存関係を確認し、未mergeのbranchをmain実装済みと扱わない。
+
+- **PR #7 — 第1665回Claude予測のevidence/confidenceLevel改訂**  
+  URL: https://github.com/sigulun555-lab/claude/pull/7  
+  CLOSED/MERGED（2026-10-23）。これはtoto関連。第1665回の締切済み予測を後日再生成しない。
+
+#### claudeリポジトリの引き継ぎ注意
+- PR #2の旧API課金workflowとPR #3のRoutine方式は履歴上の新旧関係。古い方式を現行として復元しない。
+- 競艇PR #4はboatrace-appのコードとboatrace-dataの保存先に依存。実際のbranch・workflow・Actionsを再確認する。
+- 地方競馬PR #5と競艇PR #6はOPENのため、mainに入ったと誤認しない。
+- note/TikTokの生成物は公開前のドラフトとして扱い、人間による事実・広告表示・規約確認を残す。
+- ギャンブル関連の予測・検証は、実際の購入・実績が確認できない限り、papertradeや未検証の研究として明示する。
+
+### B. sigulun555-lab/job_work — private repository
+
+**重要：private repository。公開リポジトリや公開Issueへ、個人の保有情報・口座情報・ブログ台帳・候補者個人データ・非公開ページ内容をコピーしない。** この公開引き継ぎ書では個人データを記載せず、作業の所在と技術的な入口だけを記す。詳細はprivate repository内の文書を参照する。
+
+#### B-1. 女優ブログ調査データ（branch限定作業）
+- 対象branch: claude/serene-babbage-6iojp9 のみ。
+- 主な入口: actress_blog/README.md、actress_blog/HANDOFF.md、actress_blog/contact_sheet/README.md。
+- 調査ページの控え・候補CSV・選択作品・提案・重複除外・競合/トレンド記録・Museブログ台帳などを管理。README確認時点では選択作品337件/97名、新規候補176名、作品提案176名等の記録があるが、これはページ版のスナップショットであり、最新値はprivate branchで再確認する。
+- 重複確認ツール: actress_blog/tools/check_dup.py。HTML控えからのCSV再出力: actress_blog/tools/export.js。編集の控え反映: actress_blog/tools/apply_edits.py。
+- 重複判定は女優名または作品のどちらかがブログ台帳にあれば除外。別名義・旧名も照合する。新規追加前に必ず重複確認。
+- HANDOFF.mdには毎時10分ごろの調査Routine、別Claudeによる毎時40分の「選んだ作品」更新、半日ごとのGit保存などの引き継ぎ記載がある。ただし、このスケジュールの現在の実行状態はGit文書だけでは保証されない。Routine/自動タスク側を別途確認する。
+- FANZA本体へアクセスしない。ログイン・年齢確認・回数制限・地域制限を回避しない。個人の私生活情報や未成年・流出等を扱わない。数値は出典付きで記録し、未確認を推測で埋めない。
+- HANDOFF.mdの具体的な候補名・作品名・個人データはprivate repo内に留め、この公開引き継ぎ書へ転載しない。
+
+#### B-2. 107人コンタクトシート
+- 対象branch: claude/serene-babbage-6iojp9 のみ。別branch・main・toto関連データを変更しない。
+- 入口: actress_blog/contact_sheet/README.md、manifest.json、run-report.json、.github/workflows/actress-contact-sheet-check.yml。
+- ソース名簿: 107 unique records。source CSVのSHAはmanifestに記録。元のactress_blog/data/selected_works.csvと無関係なプロジェクトファイルは変更しない。
+- 画像処理ルール: 公式事務所/メーカーの安全な非露骨ポートレートを優先し、本人確認・作品/品番照合・画像の安全性・HTTPS URL・安全なcrop boxがそろったものだけ処理する。ログイン・年齢ゲート・robots・地域制限・アクセス制御を回避しない。失敗URLは再試行せずattempt履歴を残す。
+- 2026-12-26に読んだrun-report.json: total 107、success 11、needs_jacket_source 96、terminal_unavailable 0、needs_manual_crop 0、needs_source_verification 0、sheets 5。5シートは各1〜4人の初期throughput test用partial sheets。**107人分の完成ではない。** 96人は画像ソース不足で未完成。
+- workflow Actress contact-sheet bootstrap check: 対象branchへのpush（workflow/selected_works.csvの変更時）またはworkflow_dispatchで起動。permissionsはcontents:read。source CSVを読み、379行・107 unique actressの条件を検証する。2026-12-23の初回bootstrap run #1はvalidate-source成功、artifactなし。これは画像収集・シート完成の成功を意味しない。
+- 2026-12-26時点の作業ルールでは、contact_sheetとactress-contact-sheet-*.ymlは通常の女優ブログ更新で変更禁止。コンタクトシート作業を再開するときだけ、ユーザーの最新指示とこのbranch内READMEに従う。
+- 以前の作業指示は、指定branch内の専用contact_sheet/とworkflowに限定し、main・toto・既存データ・他branchを変更しないこと。変更や削除は許可範囲を越えない。
+
+#### B-3. 地方競馬・ファンド運用関連
+- job_work PR #7: https://github.com/sigulun555-lab/job_work/pull/7
+- 取得時点でOPEN/UNMERGED、mergeable=false、72 commits。title「引き継ぎメモ(CLAUDE.md)と地方競馬の記録を反映」。branch claude/wizardly-wright-ce3en0。
+- PR本文ではCLAUDE.mdの引き継ぎメモ、地方競馬の開催結果集計・データ追加を扱う。最新更新は2026-12-26T05:07:14Z。
+- そのPR head commitの差分には、ファンド運用シミュレーション画面と更新プログラム（fund/sim/、fund/sim/README.md、update.py、funds.json）が追加され、既存のClaude Artifactを同じslugで更新する運用が記載されている。新しいArtifactを勝手に作らない。数値更新は説明書のコマンドとデータソースを確認してから行う。
+- **PR #7は未merge。** branch上の作業をmainに存在するものとして扱わない。個人の保有ファンド・売買計画・資産額・口座情報などはprivate repo内でのみ参照し、公開リポジトリに転記しない。
+- PR #7内の競馬・ファンドの記録や引き継ぎは、最新のCLAUDE.md/README/差分を読み直してから再開。古い日付の数値や判断を現在の判断として使わない。
+
+### C. toto以外の作業の再開順
+1. job_workのprivate領域: 作業前に対象branchを確認。ユーザーが指定した範囲以外は読み書きしない。個人情報を公開repoへ転記しない。
+2. 女優ブログ/コンタクトシート: actress_blog/HANDOFF.mdとcontact_sheet/README.mdを読む。名簿の重複ルール、成人確認、アクセス制限回避禁止、画像ソース安全条件を守る。107名中11成功/96ソース不足という最新run-reportを出発点にし、実際のmanifestとファイルを再確認。
+3. 競艇: claude PR #6のboatrace-appとPR #4のboatrace-daily.yml・papertrade保存先を確認。実資金を使わず、取得成功とペーパートレード記録を区別。
+4. 地方競馬: claude PR #5とjob_work PR #7を確認。競馬モデル、データ履歴、ペーパートレードを混同せず、実測と仮説を区別。
+5. note/TikTok: claude PR #1/#2/#3の履歴を確認。API課金方式はPR #3で削除された旧方式。Routineの実行状態を別に確認し、公開前に人間の事実・広告表示チェックを行う。
+6. ファンドシミュレーション: job_work private branchのREADME/更新スクリプトを読む。数値のas-of/sourceを記録し、過去リターンを将来保証として表現しない。個人の保有情報をpublic repoへ出さない。
+
+### D. 別AIへの全体開始指示（toto以外を含む）
+- この引き継ぎ書は全Git作業の索引。toto以外の仕事を省略しない。
+- 最初に5リポジトリの現在のbranch/PR/Actions/READMEを再取得し、OPEN/merged/closedを確認する。過去のPR状態をそのまま現在状態として使わない。
+- privateのjob_workはprivateのまま扱う。公開repo・公開Issue・外部サービスへ個人の保有情報、候補者データ、ブログ台帳、ページ内容を転載しない。
+- ユーザーが指定したbranch/pathだけを変更する。特にclaude/serene-babbage-6iojp9では、contact-sheet作業の許可範囲と既存の変更禁止ルールを守る。
+- mainへ直接pushしない。branch+PRを使い、merge/close/本番適用はユーザーの明示承認なしに行わない。
+- 定期タスクやRoutineはGitHub Actionsと別の仕組み。workflowファイルがあるだけでRoutineが稼働中とは断定しない。各システムの状態を個別に確認する。
+- 「できた」は、ファイルがあるだけでなく、対象データ・テスト・Actions run・artifact・出力を確認した場合に限る。途中のbootstrap validationを完成品と呼ばない。

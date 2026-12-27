@@ -1,6 +1,6 @@
 {
 "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-"fetchedAtUTC": "2026-12-27T13:39:27+00:00",
+"fetchedAtUTC": "2026-12-27T22:29:14+00:00",
 "scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
 "players": [
 {
@@ -53,11 +53,11 @@
 },
 {
 "team": "Chelsea",
-"player": "Colwill",
-"status": "s",
-"chance_next_round": 0,
-"news": "Suspended until 30 Dec",
-"minutes": 1230
+"player": "João Pedro",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knee injury - 75% chance of playing",
+"minutes": 614
 },
 {
 "team": "Coventry City",
@@ -68,20 +68,12 @@
 "minutes": 487
 },
 {
-"team": "Crystal Palace",
-"player": "Mitchell",
-"status": "d",
-"chance_next_round": 50,
-"news": "Knee injury - 50% chance of playing",
-"minutes": 1098
-},
-{
-"team": "Crystal Palace",
-"player": "Strand Larsen",
-"status": "d",
-"chance_next_round": 75,
-"news": "Ankle injury - 75% chance of playing",
-"minutes": 712
+"team": "Coventry City",
+"player": "Yirenkyi",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 725
 },
 {
 "team": "Crystal Palace",
@@ -237,6 +229,14 @@
 },
 {
 "team": "Man Utd",
+"player": "Dorgu",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knock - 75% chance of playing",
+"minutes": 534
+},
+{
+"team": "Man Utd",
 "player": "Martinez",
 "status": "d",
 "chance_next_round": 50,
@@ -252,20 +252,20 @@
 "minutes": 630
 },
 {
+"team": "Man Utd",
+"player": "Cunha",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 883
+},
+{
 "team": "Newcastle",
 "player": "Thiaw",
 "status": "d",
 "chance_next_round": 75,
 "news": "Head injury - 75% chance of playing",
 "minutes": 1326
-},
-{
-"team": "Nott'm Forest",
-"player": "McAtee",
-"status": "d",
-"chance_next_round": 75,
-"news": "Hamstring injury - 75% chance of playing",
-"minutes": 995
 },
 {
 "team": "Sunderland",

@@ -90,7 +90,16 @@
 - 市場ページ: `https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=<id>&fromId=SSIN026&gameAssortment=1&holdCntId=<回>`（発売前はエラー画面になる）
 
 ## 6. 予約（重要）
-（新しいセッションに移行中。IDはこのあと記入）
+12/27に新しいセッション「toto予想（12/27〜）」（session_012J3Ucb8zqQ3Adq5vgCSVyT）へ移した。次に移すときも、同じ内容を新しいセッション宛てに作ってから、古いものを止める（両方残すと二重に動く）。
+
+| 時刻（JST） | 内容 | ID |
+|---|---|---|
+| 毎週月曜 9:04 | 結果の照合と、新しい回の確認 | trig_01HvyztAMNJrh3BWJFnDK3nC |
+| 12/28 22:00 | 1685 v1（投票率込み）と画面 | trig_01JFWsJSc6bR9WrS6qojxSN8 |
+| 12/29 17:30 | 1685 v2（最終）と画面 | trig_015CBhLsMMLDjA3hFDK6Fgm7 |
+| 毎日 13:41 | 予想精度の研究 | trig_01TVCZNeV6V4vAMpXBgftH7r |
+
+前のセッション宛ての同じ4つは、12/27に停止した。
 止めてある予約（削除していない）: 毎時#147確認、週次確認、21:37件数確認、22:00配信、0:14新しい回の確認、1684・1685の古い自動実行4本。新しい回（1693〜）の日程は、月曜の結果確認のときに手で見る。
 
 画面の更新手順と確認道具: `tools/screen/README.md`

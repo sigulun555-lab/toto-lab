@@ -15,7 +15,7 @@
 - 今すでに誰でも見られるもの: このリポジトリ（公開）と、claude.ai の画面の共有リンク（11/7の版）。非公開にするかをユーザーに確認中。変えられるのはユーザーだけ。
 - リポジトリを非公開にすると、自動収集の無料枠（月の上限）と、他のAIの読み書きの許可の見直しが要る。
 
-**画面のソースコードを納品した（12/27夜、ユーザー「データ入れ替えるだけで画面更新できていたアーティファクトのソースコードの納品で」）**: 1つのHTMLに予想データも入れたもの（`totoGOAL_screen.html`）、`rounds.json`、使い方の3つ。作り直すとき: `python3 tools/screen/make_single_file.py <保存先.html>` → `SendUserFile` で渡す。使い方は `tools/screen/SINGLE_FILE_GUIDE.md`。
+**画面のソースコードを納品した（12/27夜、ユーザー「データ入れ替えるだけで画面更新できていたアーティファクトのソースコードの納品で」）**: 1つのHTMLに予想データも入れたもの（`totoGOAL_screen.html`）、`rounds.json`、使い方の3つ。作り直すとき: `python3 tools/screen/make_single_file.py <保存先.html>` → `SendUserFile` で渡す。使い方は `tools/screen/SINGLE_FILE_GUIDE.md`。ユーザーの依頼で、同じ3つを `screen_source/` にも保存した（12/27時点のデータの写し。自動では更新されない）。
 
 **済み**: 画面の上の「最高精度AI | 目標的中確率 85-92%」は、ユーザーの承認で12/27 20:13に消した（HTMLの1行だけ。`rounds.json` は変えていない）。続けてユーザーの指示で第1684回も画面から外した（記録は `data/screen_archive/screen_round_1684_v2_final.txt`）。**12/28 22:00の予約にある「1684回を外す」は済んでいるので不要。** 1684回の結果照合は、月曜の予約で行う。
 

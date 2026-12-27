@@ -1,0 +1,966 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2024050302",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "横浜Ｆ・マリノス",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "日産ス"
+},
+{
+"id": "2024050303",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "アルビレックス新潟",
+"away": "サンフレッチェ広島",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2024050304",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "15:03",
+"section": "第11節",
+"home": "鹿島アントラーズ",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2024050305",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "15:03",
+"section": "第11節",
+"home": "ＦＣ東京",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024050306",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "15:03",
+"section": "第11節",
+"home": "ＦＣ町田ゼルビア",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2024050307",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "15:03",
+"section": "第11節",
+"home": "セレッソ大阪",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2024050308",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "15:04",
+"section": "第11節",
+"home": "サガン鳥栖",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2024050309",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "16:03",
+"section": "第11節",
+"home": "川崎フロンターレ",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2024050310",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "16:03",
+"section": "第11節",
+"home": "アビスパ福岡",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2024050311",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-03",
+"time": "19:03",
+"section": "第11節",
+"home": "名古屋グランパス",
+"away": "ヴィッセル神戸",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2024050601",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "13:03",
+"section": "第12節",
+"home": "東京ヴェルディ",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024050602",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "13:03",
+"section": "第12節",
+"home": "ヴィッセル神戸",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2024050603",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "13:07",
+"section": "第12節",
+"home": "ガンバ大阪",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2024050604",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "北海道コンサドーレ札幌",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "プレド"
+},
+{
+"id": "2024050605",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "京都サンガF.C.",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2024050606",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "アビスパ福岡",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2024050607",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "15:03",
+"section": "第12節",
+"home": "サンフレッチェ広島",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2024050608",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "16:03",
+"section": "第12節",
+"home": "柏レイソル",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2024050609",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "16:04",
+"section": "第12節",
+"home": "湘南ベルマーレ",
+"away": "サガン鳥栖",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2024050610",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-06",
+"time": "17:03",
+"section": "第12節",
+"home": "浦和レッズ",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "埼玉"
+},
+{
+"id": "2024051101",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "14:03",
+"section": "第13節",
+"home": "アルビレックス新潟",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+2,
+4
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2024051102",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "14:03",
+"section": "第13節",
+"home": "ジュビロ磐田",
+"away": "サガン鳥栖",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2024051103",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "14:03",
+"section": "第13節",
+"home": "京都サンガF.C.",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2024051104",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "17:03",
+"section": "第13節",
+"home": "ＦＣ東京",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+3,
+3
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024051105",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "15:04",
+"section": "第13節",
+"home": "川崎フロンターレ",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2024051106",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "15:03",
+"section": "第13節",
+"home": "湘南ベルマーレ",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2024051107",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "16:03",
+"section": "第13節",
+"home": "名古屋グランパス",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2024051108",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-11",
+"time": "16:03",
+"section": "第13節",
+"home": "セレッソ大阪",
+"away": "ヴィッセル神戸",
+"state": "game-over",
+"score": [
+1,
+4
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2024051201",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-12",
+"time": "13:10",
+"section": "第13節",
+"home": "鹿島アントラーズ",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+3,
+3
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2024051501",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "北海道コンサドーレ札幌",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "プレド"
+},
+{
+"id": "2024051502",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "柏レイソル",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2024051503",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "東京ヴェルディ",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024051504",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "ＦＣ町田ゼルビア",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2024051505",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "アルビレックス新潟",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2024051506",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "名古屋グランパス",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2024051507",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "ヴィッセル神戸",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2024051508",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "サンフレッチェ広島",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2024051509",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:03",
+"section": "第14節",
+"home": "サガン鳥栖",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+5,
+2
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2024051510",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-15",
+"time": "19:33",
+"section": "第14節",
+"home": "浦和レッズ",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "埼玉"
+},
+{
+"id": "2024051801",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-18",
+"time": "16:03",
+"section": "第15節",
+"home": "アビスパ福岡",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2024051802",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-18",
+"time": "19:04",
+"section": "第15節",
+"home": "サガン鳥栖",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2024051901",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "14:03",
+"section": "第15節",
+"home": "ＦＣ町田ゼルビア",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+5,
+0
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2024051902",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "14:03",
+"section": "第15節",
+"home": "ジュビロ磐田",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "エコパ"
+},
+{
+"id": "2024051903",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "14:03",
+"section": "第15節",
+"home": "京都サンガF.C.",
+"away": "サンフレッチェ広島",
+"state": "game-over",
+"score": [
+0,
+5
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2024051904",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "15:03",
+"section": "第15節",
+"home": "鹿島アントラーズ",
+"away": "ヴィッセル神戸",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2024051905",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "15:03",
+"section": "第15節",
+"home": "ＦＣ東京",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024051906",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "15:03",
+"section": "第15節",
+"home": "ガンバ大阪",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2024051907",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "16:03",
+"section": "第15節",
+"home": "柏レイソル",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2024051908",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-19",
+"time": "16:03",
+"section": "第15節",
+"home": "湘南ベルマーレ",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2024052501",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-25",
+"time": "14:03",
+"section": "第16節",
+"home": "北海道コンサドーレ札幌",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "プレド"
+},
+{
+"id": "2024052502",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-25",
+"time": "14:03",
+"section": "第16節",
+"home": "ジュビロ磐田",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2024052503",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-25",
+"time": "16:03",
+"section": "第16節",
+"home": "川崎フロンターレ",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2024052505",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-25",
+"time": "16:03",
+"section": "第16節",
+"home": "アルビレックス新潟",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2024052601",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-26",
+"time": "14:03",
+"section": "第16節",
+"home": "ヴィッセル神戸",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2024052602",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-26",
+"time": "15:03",
+"section": "第16節",
+"home": "ＦＣ東京",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024052603",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-26",
+"time": "15:03",
+"section": "第16節",
+"home": "名古屋グランパス",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2024052604",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-26",
+"time": "15:03",
+"section": "第16節",
+"home": "セレッソ大阪",
+"away": "サンフレッチェ広島",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2024052605",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-26",
+"time": "16:03",
+"section": "第16節",
+"home": "浦和レッズ",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "埼玉"
+},
+{
+"id": "2024052901",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-29",
+"time": "19:03",
+"section": "第9節",
+"home": "横浜Ｆ・マリノス",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "日産ス"
+},
+{
+"id": "2024053101",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-05-31",
+"time": "19:04",
+"section": "第17節",
+"home": "サガン鳥栖",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "駅スタ"
+}
+]
+}

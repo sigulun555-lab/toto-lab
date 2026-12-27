@@ -1,0 +1,166 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2024022408",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-24",
+"time": "14:03",
+"section": "第1節",
+"home": "水戸ホーリーホック",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "Ｋｓスタ"
+},
+{
+"id": "2024022409",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-24",
+"time": "14:03",
+"section": "第1節",
+"home": "横浜ＦＣ",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2024022410",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-24",
+"time": "14:03",
+"section": "第1節",
+"home": "藤枝ＭＹＦＣ",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2024022503",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "12:53",
+"section": "第1節",
+"home": "愛媛ＦＣ",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2024022504",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "13:04",
+"section": "第1節",
+"home": "ファジアーノ岡山",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2024022505",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "13:03",
+"section": "第1節",
+"home": "ロアッソ熊本",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2024022506",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "14:03",
+"section": "第1節",
+"home": "ザスパ群馬",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2024022507",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "13:05",
+"section": "第1節",
+"home": "ジェフユナイテッド千葉",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2024022508",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "14:03",
+"section": "第1節",
+"home": "徳島ヴォルティス",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+1,
+5
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2024022509",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-02-25",
+"time": "14:05",
+"section": "第1節",
+"home": "大分トリニータ",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "クラド"
+}
+]
+}

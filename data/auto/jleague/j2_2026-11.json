@@ -1,0 +1,966 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2026110307",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "13:55",
+"section": "第15節",
+"home": "カターレ富山",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "富山"
+},
+{
+"id": "2026110308",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "モンテディオ山形",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＮＤスタ"
+},
+{
+"id": "2026110309",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2026110310",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "横浜ＦＣ",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2026110311",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "湘南ベルマーレ",
+"away": "サガン鳥栖",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2026110312",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "ヴァンフォーレ甲府",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2026110313",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "藤枝ＭＹＦＣ",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2026110314",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "大分トリニータ",
+"away": "ヴァンラーレ八戸",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "クラド"
+},
+{
+"id": "2026110315",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "テゲバジャーロ宮崎",
+"away": "栃木シティ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "いちご"
+},
+{
+"id": "2026110316",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-03",
+"time": "14:50",
+"section": "第15節",
+"home": "ＦＣ今治",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+0,
+4
+],
+"stadium": "アシさと"
+},
+{
+"id": "2026110712",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "ブラウブリッツ秋田",
+"away": "大分トリニータ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2026110713",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "いわきＦＣ",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2026110714",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "横浜ＦＣ",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2026110715",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "アルビレックス新潟",
+"away": "ＦＣ今治",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2026110716",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "徳島ヴォルティス",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2026110717",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "サガン鳥栖",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2026110806",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-08",
+"time": "13:00",
+"section": "第16節",
+"home": "ヴァンラーレ八戸",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2026110807",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-08",
+"time": "14:00",
+"section": "第16節",
+"home": "栃木シティ",
+"away": "ＲＢ大宮アルディージャ",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2026110808",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-08",
+"time": "14:00",
+"section": "第16節",
+"home": "ジュビロ磐田",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2026110809",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-08",
+"time": "15:00",
+"section": "第16節",
+"home": "ベガルタ仙台",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+5,
+1
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2026111401",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2026111402",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "湘南ベルマーレ",
+"away": "横浜ＦＣ",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2026111403",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "アルビレックス新潟",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2026111404",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "藤枝ＭＹＦＣ",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2026111405",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "大分トリニータ",
+"away": "栃木シティ",
+"state": "game-over",
+"score": [
+1,
+6
+],
+"stadium": "クラド"
+},
+{
+"id": "2026111505",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-15",
+"time": "13:00",
+"section": "第17節",
+"home": "北海道コンサドーレ札幌",
+"away": "サガン鳥栖",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "札幌厚別"
+},
+{
+"id": "2026111506",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-15",
+"time": "13:00",
+"section": "第17節",
+"home": "ヴァンラーレ八戸",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2026111507",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-15",
+"time": "13:05",
+"section": "第17節",
+"home": "ベガルタ仙台",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2026111508",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-15",
+"time": "14:00",
+"section": "第17節",
+"home": "カターレ富山",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "富山"
+},
+{
+"id": "2026111509",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-15",
+"time": "14:00",
+"section": "第17節",
+"home": "ＦＣ今治",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "アシさと"
+},
+{
+"id": "2026112110",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "ブラウブリッツ秋田",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2026112111",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "栃木シティ",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2026112112",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "横浜ＦＣ",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2026112113",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "ヴァンフォーレ甲府",
+"away": "ヴァンラーレ八戸",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2026112114",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "カターレ富山",
+"away": "大分トリニータ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "富山"
+},
+{
+"id": "2026112115",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "ジュビロ磐田",
+"away": "ＲＢ大宮アルディージャ",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2026112116",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "藤枝ＭＹＦＣ",
+"away": "ＦＣ今治",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2026112117",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "サガン鳥栖",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2026112118",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "テゲバジャーロ宮崎",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "いちご"
+},
+{
+"id": "2026112202",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-22",
+"time": "14:00",
+"section": "第18節",
+"home": "徳島ヴォルティス",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2026112508",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "18:30",
+"section": "第19節",
+"home": "ヴァンラーレ八戸",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2026112509",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "18:30",
+"section": "第19節",
+"home": "ＦＣ今治",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "アシさと"
+},
+{
+"id": "2026112510",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "北海道コンサドーレ札幌",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "プレド"
+},
+{
+"id": "2026112511",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "モンテディオ山形",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＮＤスタ"
+},
+{
+"id": "2026112512",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "いわきＦＣ",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2026112513",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "栃木シティ",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2026112514",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2026112515",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "横浜ＦＣ",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2026112516",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "湘南ベルマーレ",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2026112517",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "サガン鳥栖",
+"away": "大分トリニータ",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2026112809",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-28",
+"time": "14:00",
+"section": "第20節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "ＦＣ今治",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2026112905",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "13:00",
+"section": "第20節",
+"home": "ヴァンラーレ八戸",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2026112906",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "ベガルタ仙台",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2026112907",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "ブラウブリッツ秋田",
+"away": "横浜ＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2026112908",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "湘南ベルマーレ",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2026112909",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "アルビレックス新潟",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+5,
+3
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2026112910",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "ジュビロ磐田",
+"away": "栃木シティ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2026112911",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "大分トリニータ",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "クラド"
+},
+{
+"id": "2026112912",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "テゲバジャーロ宮崎",
+"away": "サガン鳥栖",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "クロスタ"
+},
+{
+"id": "2026112913",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2026-11-29",
+"time": "15:00",
+"section": "第20節",
+"home": "いわきＦＣ",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "ハワスタ"
+}
+]
+}

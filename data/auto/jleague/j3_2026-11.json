@@ -1,0 +1,966 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2026110317",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "栃木ＳＣ",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "カンセキ"
+},
+{
+"id": "2026110318",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "ツエーゲン金沢",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2026110319",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "奈良クラブ",
+"away": "ザスパ群馬",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2026110320",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "ガイナーレ鳥取",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2026110321",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "レノファ山口ＦＣ",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2026110322",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "高知ユナイテッドＳＣ",
+"away": "愛媛ＦＣ",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "ギケンス"
+},
+{
+"id": "2026110323",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "ギラヴァンツ北九州",
+"away": "レイラック滋賀ＦＣ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2026110324",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "16:00",
+"section": "第15節",
+"home": "ＦＣ琉球",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2026110326",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-03",
+"time": "14:00",
+"section": "第15節",
+"home": "カマタマーレ讃岐",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "レクザム"
+},
+{
+"id": "2026110411",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-04",
+"time": "14:00",
+"section": "第15節",
+"home": "ＦＣ大阪",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "万博"
+},
+{
+"id": "2026110718",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ＦＣ琉球",
+"state": "game-over",
+"score": [
+4,
+1
+],
+"stadium": "とうスタ"
+},
+{
+"id": "2026110719",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "ザスパ群馬",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2026110720",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "ＦＣ岐阜",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2026110721",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-07",
+"time": "14:00",
+"section": "第16節",
+"home": "奈良クラブ",
+"away": "高知ユナイテッドＳＣ",
+"state": "game-over",
+"score": [
+5,
+0
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2026110722",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-07",
+"time": "14:30",
+"section": "第16節",
+"home": "松本山雅ＦＣ",
+"away": "ツエーゲン金沢",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "サンアル"
+},
+{
+"id": "2026110723",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-07",
+"time": "16:00",
+"section": "第16節",
+"home": "愛媛ＦＣ",
+"away": "レイラック滋賀ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2026110810",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-08",
+"time": "13:00",
+"section": "第16節",
+"home": "ロアッソ熊本",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2026110811",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-08",
+"time": "14:00",
+"section": "第16節",
+"home": "ＳＣ相模原",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2026110812",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-08",
+"time": "14:00",
+"section": "第16節",
+"home": "ＡＣ長野パルセイロ",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2026110813",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-08",
+"time": "14:00",
+"section": "第16節",
+"home": "ガイナーレ鳥取",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2026111406",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "とうスタ"
+},
+{
+"id": "2026111407",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "ＦＣ岐阜",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2026111408",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-14",
+"time": "14:00",
+"section": "第17節",
+"home": "ギラヴァンツ北九州",
+"away": "ザスパ群馬",
+"state": "game-over",
+"score": [
+4,
+3
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2026111510",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "13:00",
+"section": "第17節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2026111511",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "14:00",
+"section": "第17節",
+"home": "栃木ＳＣ",
+"away": "奈良クラブ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "カンセキ"
+},
+{
+"id": "2026111512",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "14:00",
+"section": "第17節",
+"home": "ＡＣ長野パルセイロ",
+"away": "愛媛ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2026111513",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "14:00",
+"section": "第17節",
+"home": "ツエーゲン金沢",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2026111514",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "14:00",
+"section": "第17節",
+"home": "カマタマーレ讃岐",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "メグスタ"
+},
+{
+"id": "2026111515",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "16:00",
+"section": "第17節",
+"home": "ＦＣ琉球",
+"away": "高知ユナイテッドＳＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2026111516",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-15",
+"time": "18:00",
+"section": "第17節",
+"home": "レイラック滋賀ＦＣ",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ハトスタ"
+},
+{
+"id": "2026112119",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "ザスパ群馬",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2026112120",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "松本山雅ＦＣ",
+"away": "ＦＣ琉球",
+"state": "game-over",
+"score": [
+1,
+5
+],
+"stadium": "サンアル"
+},
+{
+"id": "2026112121",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "ツエーゲン金沢",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2026112122",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "奈良クラブ",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+0,
+4
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2026112123",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "ガイナーレ鳥取",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2026112124",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "愛媛ＦＣ",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2026112125",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-21",
+"time": "14:00",
+"section": "第18節",
+"home": "高知ユナイテッドＳＣ",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+3,
+3
+],
+"stadium": "ギケンス"
+},
+{
+"id": "2026112203",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-22",
+"time": "13:00",
+"section": "第18節",
+"home": "ロアッソ熊本",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2026112204",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-22",
+"time": "14:00",
+"section": "第18節",
+"home": "レノファ山口ＦＣ",
+"away": "レイラック滋賀ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2026112205",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-22",
+"time": "15:00",
+"section": "第18節",
+"home": "ＦＣ大阪",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "花園"
+},
+{
+"id": "2026112518",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "12:00",
+"section": "第19節",
+"home": "ＦＣ琉球",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2026112519",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "14:00",
+"section": "第19節",
+"home": "ギラヴァンツ北九州",
+"away": "ツエーゲン金沢",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2026112520",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "18:00",
+"section": "第19節",
+"home": "レイラック滋賀ＦＣ",
+"away": "高知ユナイテッドＳＣ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ハトスタ"
+},
+{
+"id": "2026112521",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "18:30",
+"section": "第19節",
+"home": "ＳＣ相模原",
+"away": "愛媛ＦＣ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2026112522",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "ＡＣ長野パルセイロ",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2026112523",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "ＦＣ岐阜",
+"away": "ザスパ群馬",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2026112524",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "ＦＣ大阪",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "花園"
+},
+{
+"id": "2026112525",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "奈良クラブ",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2026112526",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "レノファ山口ＦＣ",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2026112527",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-25",
+"time": "19:00",
+"section": "第19節",
+"home": "カマタマーレ讃岐",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "メグスタ"
+},
+{
+"id": "2026112810",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-28",
+"time": "14:00",
+"section": "第20節",
+"home": "高知ユナイテッドＳＣ",
+"away": "奈良クラブ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ギケンス"
+},
+{
+"id": "2026112914",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "13:00",
+"section": "第20節",
+"home": "ロアッソ熊本",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2026112915",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "とうスタ"
+},
+{
+"id": "2026112916",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "栃木ＳＣ",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "カンセキ"
+},
+{
+"id": "2026112917",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "ザスパ群馬",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2026112918",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "ＡＣ長野パルセイロ",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2026112919",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "ツエーゲン金沢",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2026112920",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "レイラック滋賀ＦＣ",
+"away": "愛媛ＦＣ",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "ハトスタ"
+},
+{
+"id": "2026112921",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "14:00",
+"section": "第20節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+4,
+2
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2026112922",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2026-11-29",
+"time": "15:00",
+"section": "第20節",
+"home": "ＦＣ琉球",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "沖縄県陸"
+}
+]
+}

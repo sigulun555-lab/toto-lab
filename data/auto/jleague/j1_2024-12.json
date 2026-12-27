@@ -1,0 +1,182 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2024120110",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-01",
+"time": "14:03",
+"section": "第37節",
+"home": "サンフレッチェ広島",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+5,
+1
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2024120801",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "北海道コンサドーレ札幌",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "プレド"
+},
+{
+"id": "2024120802",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "鹿島アントラーズ",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2024120803",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:04",
+"section": "第38節",
+"home": "浦和レッズ",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "埼玉"
+},
+{
+"id": "2024120804",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "ＦＣ東京",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "味スタ"
+},
+{
+"id": "2024120805",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "川崎フロンターレ",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2024120806",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "横浜Ｆ・マリノス",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "日産ス"
+},
+{
+"id": "2024120807",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "京都サンガF.C.",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2024120808",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "ガンバ大阪",
+"away": "サンフレッチェ広島",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2024120809",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:04",
+"section": "第38節",
+"home": "ヴィッセル神戸",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2024120810",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2024-12-08",
+"time": "14:03",
+"section": "第38節",
+"home": "サガン鳥栖",
+"away": "ジュビロ磐田",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "駅スタ"
+}
+]
+}

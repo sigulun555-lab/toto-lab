@@ -1,0 +1,790 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2026040101",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-01",
+"time": "19:00",
+"section": "地域リーグラウンド　EAST　第11節",
+"home": "ＦＣ町田ゼルビア",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2026040102",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-01",
+"time": "19:00",
+"section": "地域リーグラウンド　WEST　第11節",
+"home": "ヴィッセル神戸",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2026040401",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-04",
+"time": "13:00",
+"section": "地域リーグラウンド　EAST　第9節",
+"home": "ジェフユナイテッド千葉",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2026040402",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-04",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第9節",
+"home": "水戸ホーリーホック",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "Ｋｓスタ"
+},
+{
+"id": "2026040403",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-04",
+"time": "15:00",
+"section": "地域リーグラウンド　WEST　第9節",
+"home": "名古屋グランパス",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2026040404",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-04",
+"time": "16:00",
+"section": "地域リーグラウンド　WEST　第9節",
+"home": "ガンバ大阪",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2026040501",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-05",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第9節",
+"home": "柏レイソル",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2026040502",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-05",
+"time": "15:00",
+"section": "地域リーグラウンド　EAST　第9節",
+"home": "ＦＣ東京",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "味スタ"
+},
+{
+"id": "2026040503",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-05",
+"time": "16:00",
+"section": "地域リーグラウンド　EAST　第9節",
+"home": "川崎フロンターレ",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2026040504",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-05",
+"time": "13:00",
+"section": "地域リーグラウンド　WEST　第9節",
+"home": "Ｖ・ファーレン長崎",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "ピースタ"
+},
+{
+"id": "2026040505",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-05",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第9節",
+"home": "ファジアーノ岡山",
+"away": "ヴィッセル神戸",
+"state": "game-over",
+"score": [
+1,
+4
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2026040506",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-05",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第9節",
+"home": "サンフレッチェ広島",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2026041102",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "13:00",
+"section": "地域リーグラウンド　EAST　第10節",
+"home": "ジェフユナイテッド千葉",
+"away": "水戸ホーリーホック",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2026041103",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第10節",
+"home": "ＦＣ町田ゼルビア",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2026041104",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "15:00",
+"section": "地域リーグラウンド　EAST　第10節",
+"home": "横浜Ｆ・マリノス",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "日産ス"
+},
+{
+"id": "2026041105",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第10節",
+"home": "サンフレッチェ広島",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2026041106",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第10節",
+"home": "アビスパ福岡",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2026041107",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "15:00",
+"section": "地域リーグラウンド　WEST　第10節",
+"home": "ヴィッセル神戸",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2026041108",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "16:00",
+"section": "地域リーグラウンド　WEST　第10節",
+"home": "京都サンガF.C.",
+"away": "ファジアーノ岡山",
+"state": "game-over",
+"score": [
+5,
+1
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2026041109",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-11",
+"time": "16:00",
+"section": "地域リーグラウンド　WEST　第10節",
+"home": "ガンバ大阪",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2026041201",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-12",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第10節",
+"home": "浦和レッズ",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "埼玉"
+},
+{
+"id": "2026041202",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-12",
+"time": "16:00",
+"section": "地域リーグラウンド　EAST　第10節",
+"home": "川崎フロンターレ",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2026041802",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-18",
+"time": "13:00",
+"section": "地域リーグラウンド　EAST　第11節",
+"home": "横浜Ｆ・マリノス",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "日産ス"
+},
+{
+"id": "2026041803",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-18",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第11節",
+"home": "鹿島アントラーズ",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2026041805",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-18",
+"time": "15:00",
+"section": "地域リーグラウンド　EAST　第11節",
+"home": "東京ヴェルディ",
+"away": "ジェフユナイテッド千葉",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "味スタ"
+},
+{
+"id": "2026041806",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-18",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第11節",
+"home": "サンフレッチェ広島",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2026041807",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-18",
+"time": "16:00",
+"section": "地域リーグラウンド　WEST　第11節",
+"home": "セレッソ大阪",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2026041901",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-19",
+"time": "13:00",
+"section": "地域リーグラウンド　EAST　第11節",
+"home": "水戸ホーリーホック",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "Ｋｓスタ"
+},
+{
+"id": "2026041903",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-19",
+"time": "15:00",
+"section": "地域リーグラウンド　WEST　第11節",
+"home": "ガンバ大阪",
+"away": "ファジアーノ岡山",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2026041904",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-19",
+"time": "16:00",
+"section": "地域リーグラウンド　WEST　第11節",
+"home": "名古屋グランパス",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "パロ瑞穂"
+},
+{
+"id": "2026042201",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-22",
+"time": "19:00",
+"section": "地域リーグラウンド　WEST　第17節",
+"home": "ガンバ大阪",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2026042401",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-24",
+"time": "19:00",
+"section": "地域リーグラウンド　EAST　第12節",
+"home": "柏レイソル",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2026042402",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-24",
+"time": "19:00",
+"section": "地域リーグラウンド　EAST　第12節",
+"home": "ＦＣ東京",
+"away": "水戸ホーリーホック",
+"state": "game-over",
+"score": [
+5,
+2
+],
+"stadium": "味スタ"
+},
+{
+"id": "2026042501",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-25",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第12節",
+"home": "浦和レッズ",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "埼玉"
+},
+{
+"id": "2026042503",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-25",
+"time": "15:00",
+"section": "地域リーグラウンド　EAST　第12節",
+"home": "川崎フロンターレ",
+"away": "ジェフユナイテッド千葉",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2026042504",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-25",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第12節",
+"home": "清水エスパルス",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2026042505",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-25",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第12節",
+"home": "ファジアーノ岡山",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2026042506",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-25",
+"time": "16:00",
+"section": "地域リーグラウンド　WEST　第12節",
+"home": "サンフレッチェ広島",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2026042507",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-25",
+"time": "18:30",
+"section": "地域リーグラウンド　WEST　第12節",
+"home": "Ｖ・ファーレン長崎",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ピースタ"
+},
+{
+"id": "2026042902",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "13:00",
+"section": "地域リーグラウンド　EAST　第13節",
+"home": "東京ヴェルディ",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "味スタ"
+},
+{
+"id": "2026042903",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "14:00",
+"section": "地域リーグラウンド　EAST　第13節",
+"home": "ジェフユナイテッド千葉",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2026042904",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "15:00",
+"section": "地域リーグラウンド　EAST　第13節",
+"home": "浦和レッズ",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "埼玉"
+},
+{
+"id": "2026042905",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "16:00",
+"section": "地域リーグラウンド　EAST　第13節",
+"home": "水戸ホーリーホック",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "Ｋｓスタ"
+},
+{
+"id": "2026042906",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "16:00",
+"section": "地域リーグラウンド　EAST　第13節",
+"home": "柏レイソル",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2026042907",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "13:00",
+"section": "地域リーグラウンド　WEST　第13節",
+"home": "清水エスパルス",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2026042908",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第13節",
+"home": "ヴィッセル神戸",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2026042909",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "14:00",
+"section": "地域リーグラウンド　WEST　第13節",
+"home": "アビスパ福岡",
+"away": "サンフレッチェ広島",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2026042910",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "15:00",
+"section": "地域リーグラウンド　WEST　第13節",
+"home": "名古屋グランパス",
+"away": "ファジアーノ岡山",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "パロ瑞穂"
+},
+{
+"id": "2026042911",
+"league": "j1",
+"leagueName": "明治安田Ｊ１百年構想リーグ",
+"date": "2026-04-29",
+"time": "15:00",
+"section": "地域リーグラウンド　WEST　第13節",
+"home": "京都サンガF.C.",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "サンガＳ"
+}
+]
+}

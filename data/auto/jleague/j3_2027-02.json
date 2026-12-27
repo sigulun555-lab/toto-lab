@@ -1,0 +1,342 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:35:23+00:00",
+"matches": [
+{
+"id": "2027022022",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-20",
+"time": "15:00",
+"section": "第23節",
+"home": "ザスパ群馬",
+"away": "ＡＣ長野パルセイロ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2027022025",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-20",
+"time": "14:00",
+"section": "第23節",
+"home": "ＦＣ大阪",
+"away": "ギラヴァンツ北九州",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "花園"
+},
+{
+"id": "2027022026",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-20",
+"time": "14:00",
+"section": "第23節",
+"home": "奈良クラブ",
+"away": "カマタマーレ讃岐",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2027022029",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-20",
+"time": "14:00",
+"section": "第23節",
+"home": "ロアッソ熊本",
+"away": "ＦＣ琉球",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2027022108",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-21",
+"time": "14:00",
+"section": "第23節",
+"home": "栃木ＳＣ",
+"away": "ガイナーレ鳥取",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "カンセキ"
+},
+{
+"id": "2027022109",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-21",
+"time": "14:00",
+"section": "第23節",
+"home": "レイラック滋賀ＦＣ",
+"away": "福島ユナイテッドＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ハトスタ"
+},
+{
+"id": "2027022110",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-21",
+"time": "14:00",
+"section": "第23節",
+"home": "レノファ山口ＦＣ",
+"away": "ＦＣ岐阜",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2027022111",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-21",
+"time": "14:00",
+"section": "第23節",
+"home": "愛媛ＦＣ",
+"away": "高知ユナイテッドＳＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2027022112",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-21",
+"time": "14:00",
+"section": "第23節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "ツエーゲン金沢",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2027022113",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-21",
+"time": "15:30",
+"section": "第23節",
+"home": "ＳＣ相模原",
+"away": "松本山雅ＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2027022404",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-24",
+"time": "19:00",
+"section": "第21節",
+"home": "愛媛ＦＣ",
+"away": "ＦＣ琉球",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2027022721",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "18:30",
+"section": "第24節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ツエーゲン金沢",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "MUFG国立"
+},
+{
+"id": "2027022722",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "14:00",
+"section": "第24節",
+"home": "ザスパ群馬",
+"away": "奈良クラブ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2027022723",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "14:00",
+"section": "第24節",
+"home": "ＳＣ相模原",
+"away": "ガイナーレ鳥取",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2027022724",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "14:00",
+"section": "第24節",
+"home": "ＦＣ岐阜",
+"away": "ＡＣ長野パルセイロ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2027022728",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "14:00",
+"section": "第24節",
+"home": "高知ユナイテッドＳＣ",
+"away": "レイラック滋賀ＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ギケンス"
+},
+{
+"id": "2027022729",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "14:00",
+"section": "第24節",
+"home": "ギラヴァンツ北九州",
+"away": "ロアッソ熊本",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2027022730",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-27",
+"time": "15:00",
+"section": "第24節",
+"home": "ＦＣ琉球",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2027022812",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-28",
+"time": "13:30",
+"section": "第24節",
+"home": "愛媛ＦＣ",
+"away": "栃木ＳＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2027022813",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-28",
+"time": "14:00",
+"section": "第24節",
+"home": "レノファ山口ＦＣ",
+"away": "松本山雅ＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2027022814",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2027-02-28",
+"time": "14:00",
+"section": "第24節",
+"home": "カマタマーレ讃岐",
+"away": "ＦＣ大阪",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "メグスタ"
+}
+]
+}

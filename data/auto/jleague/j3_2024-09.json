@@ -1,0 +1,678 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2024090106",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-01",
+"time": "18:03",
+"section": "第26節",
+"home": "いわてグルージャ盛岡",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "いわスタ"
+},
+{
+"id": "2024090601",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-06",
+"time": "13:03",
+"section": "第27節",
+"home": "ヴァンラーレ八戸",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2024090709",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "18:03",
+"section": "第27節",
+"home": "Ｙ．Ｓ．Ｃ．Ｃ．横浜",
+"away": "ツエーゲン金沢",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2024090710",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "18:03",
+"section": "第27節",
+"home": "ＳＣ相模原",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2024090711",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "18:03",
+"section": "第27節",
+"home": "松本山雅ＦＣ",
+"away": "大宮アルディージャ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "サンアル"
+},
+{
+"id": "2024090712",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第27節",
+"home": "ＡＣ長野パルセイロ",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2024090713",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第27節",
+"home": "ガイナーレ鳥取",
+"away": "アスルクラロ沼津",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2024090714",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "18:03",
+"section": "第27節",
+"home": "ギラヴァンツ北九州",
+"away": "ＦＣ今治",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2024090715",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-07",
+"time": "18:03",
+"section": "第27節",
+"home": "ＦＣ琉球",
+"away": "いわてグルージャ盛岡",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2024090802",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-08",
+"time": "18:03",
+"section": "第27節",
+"home": "奈良クラブ",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2024090803",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-08",
+"time": "18:03",
+"section": "第27節",
+"home": "カマタマーレ讃岐",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "メグスタ"
+},
+{
+"id": "2024091107",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-11",
+"time": "19:03",
+"section": "第25節",
+"home": "ＡＣ長野パルセイロ",
+"away": "大宮アルディージャ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2024091418",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "14:06",
+"section": "第28節",
+"home": "いわてグルージャ盛岡",
+"away": "ヴァンラーレ八戸",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "いわスタ"
+},
+{
+"id": "2024091419",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "19:05",
+"section": "第28節",
+"home": "大宮アルディージャ",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2024091420",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "19:04",
+"section": "第28節",
+"home": "ＡＣ長野パルセイロ",
+"away": "奈良クラブ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2024091421",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "18:03",
+"section": "第28節",
+"home": "カターレ富山",
+"away": "Ｙ．Ｓ．Ｃ．Ｃ．横浜",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "富山"
+},
+{
+"id": "2024091422",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "18:05",
+"section": "第28節",
+"home": "ツエーゲン金沢",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2024091423",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "15:05",
+"section": "第28節",
+"home": "ＦＣ岐阜",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2024091424",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-14",
+"time": "19:05",
+"section": "第28節",
+"home": "ＦＣ今治",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "アシさと"
+},
+{
+"id": "2024091504",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-15",
+"time": "18:05",
+"section": "第28節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "とうスタ"
+},
+{
+"id": "2024091505",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-15",
+"time": "18:05",
+"section": "第28節",
+"home": "アスルクラロ沼津",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "愛鷹"
+},
+{
+"id": "2024091506",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-15",
+"time": "19:04",
+"section": "第28節",
+"home": "テゲバジャーロ宮崎",
+"away": "ＦＣ琉球",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "いちご"
+},
+{
+"id": "2024092116",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第29節",
+"home": "ヴァンラーレ八戸",
+"away": "大宮アルディージャ",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2024092117",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第29節",
+"home": "ＳＣ相模原",
+"away": "ＦＣ今治",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2024092118",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-21",
+"time": "19:03",
+"section": "第29節",
+"home": "ガイナーレ鳥取",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2024092119",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第29節",
+"home": "ギラヴァンツ北九州",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2024092120",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第29節",
+"home": "ＦＣ琉球",
+"away": "アスルクラロ沼津",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2024092206",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-22",
+"time": "14:03",
+"section": "第29節",
+"home": "Ｙ．Ｓ．Ｃ．Ｃ．横浜",
+"away": "いわてグルージャ盛岡",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2024092207",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-22",
+"time": "14:03",
+"section": "第29節",
+"home": "ツエーゲン金沢",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2024092208",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-22",
+"time": "18:04",
+"section": "第29節",
+"home": "奈良クラブ",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2024092209",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-22",
+"time": "15:03",
+"section": "第29節",
+"home": "カマタマーレ讃岐",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+1,
+4
+],
+"stadium": "メグスタ"
+},
+{
+"id": "2024092301",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-23",
+"time": "14:03",
+"section": "第29節",
+"home": "ＦＣ大阪",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "花園"
+},
+{
+"id": "2024092815",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-28",
+"time": "14:03",
+"section": "第30節",
+"home": "大宮アルディージャ",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+4,
+1
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2024092816",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-28",
+"time": "15:03",
+"section": "第30節",
+"home": "ＦＣ岐阜",
+"away": "ツエーゲン金沢",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2024092817",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-28",
+"time": "18:04",
+"section": "第30節",
+"home": "ＦＣ今治",
+"away": "ヴァンラーレ八戸",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "アシさと"
+},
+{
+"id": "2024092818",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-28",
+"time": "18:03",
+"section": "第30節",
+"home": "ＦＣ琉球",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2024092907",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-29",
+"time": "14:03",
+"section": "第30節",
+"home": "いわてグルージャ盛岡",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "いわスタ"
+},
+{
+"id": "2024092908",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-29",
+"time": "13:03",
+"section": "第30節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "とうスタ"
+},
+{
+"id": "2024092909",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-29",
+"time": "14:03",
+"section": "第30節",
+"home": "松本山雅ＦＣ",
+"away": "奈良クラブ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "サンアル"
+},
+{
+"id": "2024092910",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-29",
+"time": "14:08",
+"section": "第30節",
+"home": "カターレ富山",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "富山"
+},
+{
+"id": "2024092911",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-29",
+"time": "14:03",
+"section": "第30節",
+"home": "アスルクラロ沼津",
+"away": "Ｙ．Ｓ．Ｃ．Ｃ．横浜",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "愛鷹"
+},
+{
+"id": "2024092912",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2024-09-29",
+"time": "18:04",
+"section": "第30節",
+"home": "テゲバジャーロ宮崎",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "いちご"
+}
+]
+}

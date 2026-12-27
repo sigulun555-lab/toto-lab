@@ -336,6 +336,11 @@ if __name__ == '__main__':
             print('RESEARCH', b)
     except Exception as e:
         print('RESEARCH', type(e).__name__, e)
+    try:
+        import collect_extra
+        collect_extra.run(a.root)  # 追加データ。失敗は知らせるだけ
+    except Exception as e:
+        print('EXTRA PROBLEM', type(e).__name__, e)
     for b in bad:
         print('PROBLEM', b)
     sys.exit(1 if bad else 0)

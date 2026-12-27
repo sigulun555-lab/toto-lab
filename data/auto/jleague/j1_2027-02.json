@@ -1,0 +1,534 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:35:23+00:00",
+"matches": [
+{
+"id": "2027021301",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "13:00",
+"section": "第21節",
+"home": "鹿島アントラーズ",
+"away": "水戸ホーリーホック",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2027021302",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "16:00",
+"section": "第21節",
+"home": "柏レイソル",
+"away": "清水エスパルス",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2027021304",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "14:00",
+"section": "第21節",
+"home": "名古屋グランパス",
+"away": "ＦＣ東京",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "パロ瑞穂"
+},
+{
+"id": "2027021305",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "13:00",
+"section": "第21節",
+"home": "京都サンガF.C.",
+"away": "横浜Ｆ・マリノス",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2027021306",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "13:45",
+"section": "第21節",
+"home": "セレッソ大阪",
+"away": "ガンバ大阪",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ヤンマー"
+},
+{
+"id": "2027021307",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "15:00",
+"section": "第21節",
+"home": "ヴィッセル神戸",
+"away": "川崎フロンターレ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2027021308",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "14:00",
+"section": "第21節",
+"home": "サンフレッチェ広島",
+"away": "ファジアーノ岡山",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2027021309",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-13",
+"time": "14:00",
+"section": "第21節",
+"home": "Ｖ・ファーレン長崎",
+"away": "アビスパ福岡",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ピースタ"
+},
+{
+"id": "2027021401",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-14",
+"time": "14:00",
+"section": "第21節",
+"home": "東京ヴェルディ",
+"away": "浦和レッズ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "MUFG国立"
+},
+{
+"id": "2027021408",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-14",
+"time": "16:00",
+"section": "第21節",
+"home": "ＦＣ町田ゼルビア",
+"away": "ジェフユナイテッド千葉",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2027022001",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "15:00",
+"section": "第22節",
+"home": "ＦＣ東京",
+"away": "Ｖ・ファーレン長崎",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "MUFG国立"
+},
+{
+"id": "2027022003",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "14:25",
+"section": "第22節",
+"home": "浦和レッズ",
+"away": "鹿島アントラーズ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "埼玉"
+},
+{
+"id": "2027022004",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "13:00",
+"section": "第22節",
+"home": "ジェフユナイテッド千葉",
+"away": "川崎フロンターレ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2027022006",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "14:00",
+"section": "第22節",
+"home": "清水エスパルス",
+"away": "京都サンガF.C.",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2027022007",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "14:00",
+"section": "第22節",
+"home": "セレッソ大阪",
+"away": "ヴィッセル神戸",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2027022008",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "12:55",
+"section": "第22節",
+"home": "ファジアーノ岡山",
+"away": "ガンバ大阪",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2027022009",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "15:00",
+"section": "第22節",
+"home": "サンフレッチェ広島",
+"away": "東京ヴェルディ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2027022010",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-20",
+"time": "14:00",
+"section": "第22節",
+"home": "アビスパ福岡",
+"away": "名古屋グランパス",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2027022101",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-21",
+"time": "14:00",
+"section": "第22節",
+"home": "横浜Ｆ・マリノス",
+"away": "ＦＣ町田ゼルビア",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "日産ス"
+},
+{
+"id": "2027022102",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-21",
+"time": "15:00",
+"section": "第22節",
+"home": "水戸ホーリーホック",
+"away": "柏レイソル",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "水戸信ス"
+},
+{
+"id": "2027022401",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-24",
+"time": "19:00",
+"section": "第25節",
+"home": "柏レイソル",
+"away": "京都サンガF.C.",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2027022402",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-24",
+"time": "19:00",
+"section": "第25節",
+"home": "ＦＣ町田ゼルビア",
+"away": "鹿島アントラーズ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2027022403",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-24",
+"time": "19:00",
+"section": "第25節",
+"home": "ヴィッセル神戸",
+"away": "ガンバ大阪",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2027022701",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-27",
+"time": "13:55",
+"section": "第23節",
+"home": "川崎フロンターレ",
+"away": "ＦＣ町田ゼルビア",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "MUFG国立"
+},
+{
+"id": "2027022703",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-27",
+"time": "14:00",
+"section": "第23節",
+"home": "ジェフユナイテッド千葉",
+"away": "ＦＣ東京",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2027022704",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-27",
+"time": "15:00",
+"section": "第23節",
+"home": "横浜Ｆ・マリノス",
+"away": "セレッソ大阪",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "日産ス"
+},
+{
+"id": "2027022705",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-27",
+"time": "14:30",
+"section": "第23節",
+"home": "清水エスパルス",
+"away": "サンフレッチェ広島",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2027022706",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-27",
+"time": "15:05",
+"section": "第23節",
+"home": "名古屋グランパス",
+"away": "浦和レッズ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2027022710",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-27",
+"time": "16:00",
+"section": "第23節",
+"home": "Ｖ・ファーレン長崎",
+"away": "柏レイソル",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ピースタ"
+},
+{
+"id": "2027022803",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-28",
+"time": "14:00",
+"section": "第23節",
+"home": "ファジアーノ岡山",
+"away": "鹿島アントラーズ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2027022804",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-28",
+"time": "15:00",
+"section": "第23節",
+"home": "水戸ホーリーホック",
+"away": "ヴィッセル神戸",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "水戸信ス"
+},
+{
+"id": "2027022805",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-28",
+"time": "15:00",
+"section": "第23節",
+"home": "京都サンガF.C.",
+"away": "東京ヴェルディ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2027022806",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2027-02-28",
+"time": "15:00",
+"section": "第23節",
+"home": "ガンバ大阪",
+"away": "アビスパ福岡",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "パナスタ"
+}
+]
+}

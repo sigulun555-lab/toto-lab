@@ -1,0 +1,598 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2025050318",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "栃木シティ",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2025050319",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "ザスパ群馬",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2025050320",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "アスルクラロ沼津",
+"away": "ヴァンラーレ八戸",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "愛鷹"
+},
+{
+"id": "2025050321",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "ガイナーレ鳥取",
+"away": "ＦＣ琉球",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2025050322",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "カマタマーレ讃岐",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "メグスタ"
+},
+{
+"id": "2025050323",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "ギラヴァンツ北九州",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2025050324",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "テゲバジャーロ宮崎",
+"away": "高知ユナイテッドＳＣ",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "いちご"
+},
+{
+"id": "2025050325",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "14:03",
+"section": "第11節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "奈良クラブ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2025050326",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "15:02",
+"section": "第11節",
+"home": "松本山雅ＦＣ",
+"away": "ツエーゲン金沢",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "サンアル"
+},
+{
+"id": "2025050327",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-03",
+"time": "18:03",
+"section": "第11節",
+"home": "ＡＣ長野パルセイロ",
+"away": "ＳＣ相模原",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2025050616",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "13:58",
+"section": "第12節",
+"home": "福島ユナイテッドＦＣ",
+"away": "ザスパ群馬",
+"state": "game-over",
+"score": [
+2,
+4
+],
+"stadium": "とうスタ"
+},
+{
+"id": "2025050617",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "ヴァンラーレ八戸",
+"away": "栃木シティ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2025050618",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "14:05",
+"section": "第12節",
+"home": "栃木ＳＣ",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "カンセキ"
+},
+{
+"id": "2025050619",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "ＳＣ相模原",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2025050620",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "ツエーゲン金沢",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ゴースタ"
+},
+{
+"id": "2025050621",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "奈良クラブ",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2025050622",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "14:03",
+"section": "第12節",
+"home": "高知ユナイテッドＳＣ",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ギケンス"
+},
+{
+"id": "2025050623",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "18:03",
+"section": "第12節",
+"home": "ＦＣ琉球",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2025050624",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-06",
+"time": "19:03",
+"section": "第12節",
+"home": "ＦＣ岐阜",
+"away": "アスルクラロ沼津",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ヒマスタ"
+},
+{
+"id": "2025050703",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-07",
+"time": "19:03",
+"section": "第12節",
+"home": "ＦＣ大阪",
+"away": "松本山雅ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "花園"
+},
+{
+"id": "2025051403",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-14",
+"time": "19:03",
+"section": "第5節",
+"home": "松本山雅ＦＣ",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "サンアル"
+},
+{
+"id": "2025051717",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-17",
+"time": "14:03",
+"section": "第13節",
+"home": "栃木シティ",
+"away": "ＦＣ岐阜",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2025051718",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-17",
+"time": "14:03",
+"section": "第13節",
+"home": "ザスパ群馬",
+"away": "高知ユナイテッドＳＣ",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2025051719",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-17",
+"time": "14:03",
+"section": "第13節",
+"home": "奈良クラブ",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ロートＦ"
+},
+{
+"id": "2025051720",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-17",
+"time": "14:03",
+"section": "第13節",
+"home": "テゲバジャーロ宮崎",
+"away": "ツエーゲン金沢",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "いちご"
+},
+{
+"id": "2025051721",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-17",
+"time": "14:03",
+"section": "第13節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "福島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+5,
+0
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2025051722",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-17",
+"time": "19:03",
+"section": "第13節",
+"home": "ＦＣ琉球",
+"away": "ギラヴァンツ北九州",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "沖縄県陸"
+},
+{
+"id": "2025051806",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-18",
+"time": "13:03",
+"section": "第13節",
+"home": "松本山雅ＦＣ",
+"away": "ガイナーレ鳥取",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "サンアル"
+},
+{
+"id": "2025051807",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-18",
+"time": "14:03",
+"section": "第13節",
+"home": "ＳＣ相模原",
+"away": "ＦＣ大阪",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ギオンス"
+},
+{
+"id": "2025051808",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-18",
+"time": "14:04",
+"section": "第13節",
+"home": "アスルクラロ沼津",
+"away": "ＡＣ長野パルセイロ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "愛鷹"
+},
+{
+"id": "2025051809",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-18",
+"time": "14:03",
+"section": "第13節",
+"home": "カマタマーレ讃岐",
+"away": "ヴァンラーレ八戸",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "メグスタ"
+},
+{
+"id": "2025053117",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-31",
+"time": "14:03",
+"section": "第14節",
+"home": "ザスパ群馬",
+"away": "アスルクラロ沼津",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2025053118",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-31",
+"time": "14:03",
+"section": "第14節",
+"home": "ＡＣ長野パルセイロ",
+"away": "奈良クラブ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "長野Ｕ"
+},
+{
+"id": "2025053119",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-31",
+"time": "14:03",
+"section": "第14節",
+"home": "ＦＣ大阪",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "花園"
+},
+{
+"id": "2025053120",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-31",
+"time": "14:03",
+"section": "第14節",
+"home": "ガイナーレ鳥取",
+"away": "栃木シティ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "Ａｘｉｓ"
+},
+{
+"id": "2025053121",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-31",
+"time": "14:03",
+"section": "第14節",
+"home": "ギラヴァンツ北九州",
+"away": "テゲバジャーロ宮崎",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ミクスタ"
+},
+{
+"id": "2025053122",
+"league": "j3",
+"leagueName": "明治安田Ｊ３リーグ",
+"date": "2025-05-31",
+"time": "19:03",
+"section": "第14節",
+"home": "栃木ＳＣ",
+"away": "カマタマーレ讃岐",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "カンセキ"
+}
+]
+}

@@ -1,0 +1,614 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2025030101",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-01",
+"time": "13:04",
+"section": "第4節",
+"home": "横浜Ｆ・マリノス",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "日産ス"
+},
+{
+"id": "2025030102",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-01",
+"time": "14:03",
+"section": "第4節",
+"home": "鹿島アントラーズ",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2025030103",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-01",
+"time": "15:03",
+"section": "第4節",
+"home": "川崎フロンターレ",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "Ｕ等々力"
+},
+{
+"id": "2025030104",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-01",
+"time": "15:03",
+"section": "第4節",
+"home": "ヴィッセル神戸",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ノエスタ"
+},
+{
+"id": "2025030201",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-02",
+"time": "14:03",
+"section": "第4節",
+"home": "東京ヴェルディ",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "味スタ"
+},
+{
+"id": "2025030202",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-02",
+"time": "14:03",
+"section": "第4節",
+"home": "アルビレックス新潟",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2025030203",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-02",
+"time": "14:03",
+"section": "第4節",
+"home": "名古屋グランパス",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2025030204",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-02",
+"time": "14:03",
+"section": "第4節",
+"home": "ファジアーノ岡山",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2025030205",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-02",
+"time": "14:31",
+"section": "第4節",
+"home": "サンフレッチェ広島",
+"away": "横浜ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2025030206",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-02",
+"time": "15:03",
+"section": "第4節",
+"home": "浦和レッズ",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "埼玉"
+},
+{
+"id": "2025030801",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "14:03",
+"section": "第5節",
+"home": "浦和レッズ",
+"away": "ファジアーノ岡山",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "埼玉"
+},
+{
+"id": "2025030802",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "16:03",
+"section": "第5節",
+"home": "柏レイソル",
+"away": "鹿島アントラーズ",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2025030803",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "16:03",
+"section": "第5節",
+"home": "横浜ＦＣ",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2025030804",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "14:08",
+"section": "第5節",
+"home": "アルビレックス新潟",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2025030805",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "16:03",
+"section": "第5節",
+"home": "ＦＣ東京",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "味スタ"
+},
+{
+"id": "2025030806",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "15:03",
+"section": "第5節",
+"home": "ガンバ大阪",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "パナスタ"
+},
+{
+"id": "2025030807",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-08",
+"time": "16:03",
+"section": "第5節",
+"home": "セレッソ大阪",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2025030901",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-09",
+"time": "14:03",
+"section": "第5節",
+"home": "京都サンガF.C.",
+"away": "アビスパ福岡",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2025031501",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-15",
+"time": "14:03",
+"section": "第6節",
+"home": "東京ヴェルディ",
+"away": "名古屋グランパス",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "味スタ"
+},
+{
+"id": "2025031502",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-15",
+"time": "14:03",
+"section": "第6節",
+"home": "ＦＣ町田ゼルビア",
+"away": "アルビレックス新潟",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "Ｇスタ"
+},
+{
+"id": "2025031503",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-15",
+"time": "14:03",
+"section": "第6節",
+"home": "横浜ＦＣ",
+"away": "セレッソ大阪",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2025031504",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-15",
+"time": "14:03",
+"section": "第6節",
+"home": "アビスパ福岡",
+"away": "ＦＣ東京",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2025031601",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-16",
+"time": "13:03",
+"section": "第6節",
+"home": "清水エスパルス",
+"away": "京都サンガF.C.",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2025031602",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-16",
+"time": "14:03",
+"section": "第6節",
+"home": "鹿島アントラーズ",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2025031603",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-16",
+"time": "14:03",
+"section": "第6節",
+"home": "横浜Ｆ・マリノス",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "日産ス"
+},
+{
+"id": "2025031604",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-16",
+"time": "14:03",
+"section": "第6節",
+"home": "ファジアーノ岡山",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2025031605",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-16",
+"time": "14:03",
+"section": "第6節",
+"home": "サンフレッチェ広島",
+"away": "柏レイソル",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "Ｅピース"
+},
+{
+"id": "2025031606",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-16",
+"time": "15:03",
+"section": "第6節",
+"home": "湘南ベルマーレ",
+"away": "ヴィッセル神戸",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2025032801",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-28",
+"time": "19:03",
+"section": "第7節",
+"home": "セレッソ大阪",
+"away": "浦和レッズ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ハナサカ"
+},
+{
+"id": "2025032901",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "13:00",
+"section": "第7節",
+"home": "ファジアーノ岡山",
+"away": "横浜Ｆ・マリノス",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2025032902",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "14:03",
+"section": "第7節",
+"home": "柏レイソル",
+"away": "東京ヴェルディ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "三協Ｆ柏"
+},
+{
+"id": "2025032903",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "14:03",
+"section": "第7節",
+"home": "アルビレックス新潟",
+"away": "ガンバ大阪",
+"state": "game-over",
+"score": [
+3,
+3
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2025032904",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "13:03",
+"section": "第7節",
+"home": "清水エスパルス",
+"away": "湘南ベルマーレ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2025032905",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "14:03",
+"section": "第7節",
+"home": "名古屋グランパス",
+"away": "横浜ＦＣ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "豊田ス"
+},
+{
+"id": "2025032906",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "14:03",
+"section": "第7節",
+"home": "京都サンガF.C.",
+"away": "サンフレッチェ広島",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "サンガＳ"
+},
+{
+"id": "2025032907",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "15:03",
+"section": "第7節",
+"home": "鹿島アントラーズ",
+"away": "ヴィッセル神戸",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "メルスタ"
+},
+{
+"id": "2025032908",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "15:04",
+"section": "第7節",
+"home": "アビスパ福岡",
+"away": "ＦＣ町田ゼルビア",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "ベススタ"
+},
+{
+"id": "2025032909",
+"league": "j1",
+"leagueName": "明治安田Ｊ１リーグ",
+"date": "2025-03-29",
+"time": "17:03",
+"section": "第7節",
+"home": "ＦＣ東京",
+"away": "川崎フロンターレ",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "味スタ"
+}
+]
+}

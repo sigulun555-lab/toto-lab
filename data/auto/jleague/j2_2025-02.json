@@ -1,0 +1,326 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2025021508",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "14:03",
+"section": "第1節",
+"home": "いわきＦＣ",
+"away": "ジェフユナイテッド千葉",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2025021509",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "14:03",
+"section": "第1節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2025021510",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "14:03",
+"section": "第1節",
+"home": "ヴァンフォーレ甲府",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2025021511",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "14:04",
+"section": "第1節",
+"home": "ジュビロ磐田",
+"away": "水戸ホーリーホック",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2025021512",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "14:03",
+"section": "第1節",
+"home": "藤枝ＭＹＦＣ",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2025021513",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "14:03",
+"section": "第1節",
+"home": "サガン鳥栖",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2025021514",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-15",
+"time": "19:03",
+"section": "第1節",
+"home": "Ｖ・ファーレン長崎",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+3,
+2
+],
+"stadium": "ピースタ"
+},
+{
+"id": "2025021603",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-16",
+"time": "12:53",
+"section": "第1節",
+"home": "愛媛ＦＣ",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2025021604",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-16",
+"time": "13:13",
+"section": "第1節",
+"home": "ＦＣ今治",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "アシさと"
+},
+{
+"id": "2025021605",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-16",
+"time": "14:03",
+"section": "第1節",
+"home": "大分トリニータ",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "クラド"
+},
+{
+"id": "2025022210",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-22",
+"time": "14:03",
+"section": "第2節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2025022211",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-22",
+"time": "14:03",
+"section": "第2節",
+"home": "ジェフユナイテッド千葉",
+"away": "カターレ富山",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2025022212",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-22",
+"time": "14:03",
+"section": "第2節",
+"home": "ジュビロ磐田",
+"away": "サガン鳥栖",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2025022304",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "13:03",
+"section": "第2節",
+"home": "レノファ山口ＦＣ",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2025022305",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "13:03",
+"section": "第2節",
+"home": "ロアッソ熊本",
+"away": "北海道コンサドーレ札幌",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2025022306",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "14:00",
+"section": "第2節",
+"home": "徳島ヴォルティス",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2025022307",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "14:03",
+"section": "第2節",
+"home": "水戸ホーリーホック",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "Ｋｓスタ"
+},
+{
+"id": "2025022308",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "14:03",
+"section": "第2節",
+"home": "ＦＣ今治",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "アシさと"
+},
+{
+"id": "2025022309",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "14:03",
+"section": "第2節",
+"home": "大分トリニータ",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "クラド"
+},
+{
+"id": "2025022310",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2025-02-23",
+"time": "15:03",
+"section": "第2節",
+"home": "愛媛ＦＣ",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ニンスタ"
+}
+]
+}

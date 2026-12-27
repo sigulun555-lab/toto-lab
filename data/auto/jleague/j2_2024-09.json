@@ -1,0 +1,710 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-27T07:34:09+00:00",
+"matches": [
+{
+"id": "2024090103",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-01",
+"time": "19:03",
+"section": "第29節",
+"home": "ザスパ群馬",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2024090104",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-01",
+"time": "19:03",
+"section": "第29節",
+"home": "ロアッソ熊本",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2024090105",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-01",
+"time": "19:03",
+"section": "第29節",
+"home": "大分トリニータ",
+"away": "ジェフユナイテッド千葉",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "クラド"
+},
+{
+"id": "2024090701",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "ザスパ群馬",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2024090702",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "ジェフユナイテッド千葉",
+"away": "水戸ホーリーホック",
+"state": "game-over",
+"score": [
+4,
+0
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2024090703",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "18:33",
+"section": "第30節",
+"home": "清水エスパルス",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2024090704",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "藤枝ＭＹＦＣ",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2024090705",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "レノファ山口ＦＣ",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ビジスタ"
+},
+{
+"id": "2024090706",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "愛媛ＦＣ",
+"away": "横浜ＦＣ",
+"state": "game-over",
+"score": [
+1,
+4
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2024090707",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "大分トリニータ",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+0,
+3
+],
+"stadium": "クラド"
+},
+{
+"id": "2024090708",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-07",
+"time": "19:03",
+"section": "第30節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2024090801",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-08",
+"time": "18:03",
+"section": "第30節",
+"home": "ファジアーノ岡山",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2024091411",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-14",
+"time": "18:05",
+"section": "第31節",
+"home": "ベガルタ仙台",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2024091412",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-14",
+"time": "19:05",
+"section": "第31節",
+"home": "ブラウブリッツ秋田",
+"away": "ジェフユナイテッド千葉",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2024091413",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-14",
+"time": "19:03",
+"section": "第31節",
+"home": "モンテディオ山形",
+"away": "ザスパ群馬",
+"state": "game-over",
+"score": [
+4,
+1
+],
+"stadium": "ＮＤスタ"
+},
+{
+"id": "2024091415",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-14",
+"time": "18:33",
+"section": "第31節",
+"home": "清水エスパルス",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+4,
+1
+],
+"stadium": "アイスタ"
+},
+{
+"id": "2024091416",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-14",
+"time": "19:04",
+"section": "第31節",
+"home": "ファジアーノ岡山",
+"away": "愛媛ＦＣ",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2024091417",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-14",
+"time": "19:06",
+"section": "第31節",
+"home": "徳島ヴォルティス",
+"away": "大分トリニータ",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2024091501",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-15",
+"time": "16:04",
+"section": "第31節",
+"home": "いわきＦＣ",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2024091502",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-15",
+"time": "19:03",
+"section": "第31節",
+"home": "栃木ＳＣ",
+"away": "水戸ホーリーホック",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "カンセキ"
+},
+{
+"id": "2024091503",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-15",
+"time": "18:04",
+"section": "第31節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+0,
+2
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2024091513",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-15",
+"time": "18:04",
+"section": "第31節",
+"home": "横浜ＦＣ",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2024091818",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-18",
+"time": "19:03",
+"section": "第29節",
+"home": "徳島ヴォルティス",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2024092111",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-21",
+"time": "18:04",
+"section": "第32節",
+"home": "ベガルタ仙台",
+"away": "ヴァンフォーレ甲府",
+"state": "game-over",
+"score": [
+2,
+2
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2024092112",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-21",
+"time": "19:03",
+"section": "第32節",
+"home": "ジェフユナイテッド千葉",
+"away": "レノファ山口ＦＣ",
+"state": "game-over",
+"score": [
+4,
+1
+],
+"stadium": "フクアリ"
+},
+{
+"id": "2024092113",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第32節",
+"home": "横浜ＦＣ",
+"away": "大分トリニータ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2024092114",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第32節",
+"home": "愛媛ＦＣ",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+1,
+3
+],
+"stadium": "ニンスタ"
+},
+{
+"id": "2024092115",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-21",
+"time": "18:03",
+"section": "第32節",
+"home": "ロアッソ熊本",
+"away": "ブラウブリッツ秋田",
+"state": "game-over",
+"score": [
+3,
+1
+],
+"stadium": "えがおＳ"
+},
+{
+"id": "2024092201",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-22",
+"time": "14:03",
+"section": "第32節",
+"home": "水戸ホーリーホック",
+"away": "ファジアーノ岡山",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "Ｋｓスタ"
+},
+{
+"id": "2024092202",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-22",
+"time": "19:03",
+"section": "第32節",
+"home": "栃木ＳＣ",
+"away": "鹿児島ユナイテッドＦＣ",
+"state": "game-over",
+"score": [
+2,
+1
+],
+"stadium": "グリスタ"
+},
+{
+"id": "2024092203",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-22",
+"time": "14:33",
+"section": "第32節",
+"home": "藤枝ＭＹＦＣ",
+"away": "清水エスパルス",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2024092204",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-22",
+"time": "18:04",
+"section": "第32節",
+"home": "徳島ヴォルティス",
+"away": "いわきＦＣ",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2024092205",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-22",
+"time": "14:03",
+"section": "第32節",
+"home": "Ｖ・ファーレン長崎",
+"away": "ザスパ群馬",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "トラスタ"
+},
+{
+"id": "2024092507",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-25",
+"time": "19:03",
+"section": "第30節",
+"home": "ヴァンフォーレ甲府",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+2,
+4
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2024092811",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-28",
+"time": "16:03",
+"section": "第33節",
+"home": "ヴァンフォーレ甲府",
+"away": "モンテディオ山形",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2024092812",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-28",
+"time": "18:03",
+"section": "第33節",
+"home": "清水エスパルス",
+"away": "横浜ＦＣ",
+"state": "game-over",
+"score": [
+1,
+1
+],
+"stadium": "MUFG国立"
+},
+{
+"id": "2024092813",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-28",
+"time": "19:03",
+"section": "第33節",
+"home": "大分トリニータ",
+"away": "藤枝ＭＹＦＣ",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "クラド"
+},
+{
+"id": "2024092814",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-28",
+"time": "18:03",
+"section": "第33節",
+"home": "鹿児島ユナイテッドＦＣ",
+"away": "水戸ホーリーホック",
+"state": "game-over",
+"score": [
+3,
+0
+],
+"stadium": "白波スタ"
+},
+{
+"id": "2024092901",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-29",
+"time": "14:03",
+"section": "第33節",
+"home": "ブラウブリッツ秋田",
+"away": "徳島ヴォルティス",
+"state": "game-over",
+"score": [
+2,
+0
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2024092902",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-29",
+"time": "15:33",
+"section": "第33節",
+"home": "いわきＦＣ",
+"away": "栃木ＳＣ",
+"state": "game-over",
+"score": [
+0,
+0
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2024092903",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-29",
+"time": "18:03",
+"section": "第33節",
+"home": "ザスパ群馬",
+"away": "ロアッソ熊本",
+"state": "game-over",
+"score": [
+2,
+3
+],
+"stadium": "正田スタ"
+},
+{
+"id": "2024092904",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-29",
+"time": "14:03",
+"section": "第33節",
+"home": "ファジアーノ岡山",
+"away": "Ｖ・ファーレン長崎",
+"state": "game-over",
+"score": [
+1,
+0
+],
+"stadium": "ＪＦＥス"
+},
+{
+"id": "2024092905",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-29",
+"time": "14:03",
+"section": "第33節",
+"home": "レノファ山口ＦＣ",
+"away": "ベガルタ仙台",
+"state": "game-over",
+"score": [
+0,
+1
+],
+"stadium": "ＳＶ下関"
+},
+{
+"id": "2024092906",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2024-09-29",
+"time": "18:03",
+"section": "第33節",
+"home": "愛媛ＦＣ",
+"away": "ジェフユナイテッド千葉",
+"state": "game-over",
+"score": [
+1,
+2
+],
+"stadium": "ニンスタ"
+}
+]
+}

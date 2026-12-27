@@ -5,9 +5,10 @@
   第1688回から、プレミアとブンデスの勝敗 = 締切前オッズ50% + 公式投票率50%
   それ以外（1687回まで、CL・FA杯・国内、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
 
-使い方: python3 scripts/make_round_forecast.py <回> <v1|v2> [--dry]
+使い方: python3 scripts/make_round_forecast.py <回> <v1|v2|v1_update_YYYYMMDD> [--dry]
+  v1 が保存済みの回を取り直すときは v1_update_YYYYMMDD（v1は書き換えない）
   --dry は保存せず表示だけ。保存は新規のみ（上書きしない）。締切後は作らない。"""
-import datetime as dt, json, os, subprocess, sys, tempfile
+import datetime as dt, json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import auto_collect as a
 
@@ -27,7 +28,7 @@ def production_mix(rnd, competition, model, market, odds):
 
 def main():
     rnd, ver, dry = sys.argv[1], sys.argv[2], '--dry' in sys.argv
-    assert ver in ('v1', 'v2')
+    assert re.fullmatch(r'v[12](_update_\d{8})?', ver), ver
     now = dt.datetime.now(dt.timezone.utc)
     sched = [p for p in a.parse_schedule(a.get(f'{a.RAK}/schedule/{rnd}/')) if p['product'] in a.PRODUCTS]
     assert sched and all(p['deadline'] and p['deadlineTimeKnown'] for p in sched), '日程か締切を読めない'

@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:844}});const e=[];p.on('pageerror',x=>e.push(x.message));await p.goto('file://'+process.cwd()+'/engine.html');await p.waitForTimeout(1200);await p.click('#mainTabBtn13cmp');
+console.log(e,await p.evaluate(()=>[document.getElementById('t13Title').innerText,document.getElementById('t13SummaryBar').innerText,document.getElementById('t13CostNote').innerText,document.documentElement.scrollWidth]));await b.close()})()

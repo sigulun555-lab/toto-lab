@@ -19,7 +19,9 @@ ESPN_NAME = {'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Bright
              'Manchester City': 'Man City', 'Manchester United': 'Man United', 'Newcastle United': 'Newcastle', 'Nottingham Forest': "Nott'm Forest", 'Tottenham Hotspur': 'Tottenham',
              'FC Cologne': 'FC Koln', '1. FC Union Berlin': 'Union Berlin', 'Bayer Leverkusen': 'Leverkusen', 'Borussia Dortmund': 'Dortmund', 'Borussia Mönchengladbach': "M'gladbach",
              'Eintracht Frankfurt': 'Ein Frankfurt', 'FC Augsburg': 'Augsburg', 'Hamburg SV': 'Hamburg', 'SC Freiburg': 'Freiburg', 'SC Paderborn 07': 'Paderborn', 'SV Elversberg': 'Elversberg',
-             'TSG Hoffenheim': 'Hoffenheim', 'VfB Stuttgart': 'Stuttgart'}
+             'TSG Hoffenheim': 'Hoffenheim', 'VfB Stuttgart': 'Stuttgart',
+             'Barcelona': 'FC Barcelona', 'Bodo/Glimt': 'Bodø/Glimt', 'Como': 'Como 1907', 'Feyenoord Rotterdam': 'Feyenoord', 'Internazionale': 'Inter Milan', 'LASK Linz': 'LASK', 'Lens': 'RC Lens',
+             'Lille': 'LOSC Lille', 'Napoli': 'SSC Napoli', 'Villarreal': 'Villarreal CF'}
 OLD, NEW, OUT = 'モデル30%+投票70%', 'オッズ50%+投票50%', 'data/overseas/predictions'
 
 
@@ -50,9 +52,9 @@ def espn(comps, now):
 
 def pick_odds(competition, pair, avg, single):
     """各社平均を優先し、無ければESPN。各社平均の表に無いFA杯は、同じ組み合わせのリーグ戦と取り違えないようESPNだけを見る。"""
-    if competition in ('Premier League', 'Bundesliga') and pair in avg:
-        return {'source': 'football-data', **avg[pair]}
     o = single.get((competition, *pair))
+    if competition in ('Premier League', 'Bundesliga') and pair in avg:
+        return {'source': 'football-data', **avg[pair], 'latestESPN_recordOnly': o}  # ESPNは取得時点の値。直前のけがなどの反映が早いかを比べるために残す
     return o and {'source': 'ESPN', **o}
 
 
@@ -73,7 +75,7 @@ def main():
         odds = a.load_odds(a.get(a.ODDS + 'fixtures.csv').lstrip('\ufeff'), now)
     except RuntimeError as e:
         ostat = f'取得失敗: {e}'
-    single, bad = espn({c for c, r0 in ODDS_FROM.items() if int(rnd) >= r0}, now)
+    single, bad = espn({c for c, r0 in ODDS_FROM.items() if int(rnd) >= r0} | {'UCL'}, now)  # CLは記録だけで、配合には使わない
     clubs, prods, raw, warn = a.club_map(), {}, {}, []
     for p in sched:
         c, w = a.PRODUCTS[p['product']]

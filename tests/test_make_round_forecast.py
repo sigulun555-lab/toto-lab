@@ -19,6 +19,10 @@ class T(unittest.TestCase):
         self.assertEqual(f.pick_odds('FA Cup', pair, avg, one)['prob'], [0, 0, 1])  # リーグ戦のオッズを使わない
         self.assertIsNone(f.pick_odds('FA Cup', pair, avg, {}))
 
+    def test_latest_espn_kept_next_to_average(self):
+        pair = ('Fulham', 'Brighton'); e = {'prob': [0, 1, 0]}
+        self.assertEqual(f.pick_odds('Premier League', pair, {pair: {'prob': [1, 0, 0]}}, {('Premier League', *pair): e})['latestESPN_recordOnly'], e)
+
     def test_espn_names_are_in_club_list(self):
         self.assertLessEqual(set(f.ESPN_NAME.values()), set(a.club_map().values()))
 

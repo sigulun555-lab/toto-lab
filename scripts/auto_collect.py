@@ -341,6 +341,11 @@ if __name__ == '__main__':
         collect_extra.run(a.root)  # 追加データ。失敗は知らせるだけ
     except Exception as e:
         print('EXTRA PROBLEM', type(e).__name__, e)
+    try:
+        import shadow_compare
+        print('SHADOW', len(shadow_compare.run(a.root)['matches']), '試合')  # 本番と別の方式の比較。失敗は知らせるだけ
+    except Exception as e:
+        print('SHADOW PROBLEM', type(e).__name__, e)
     for b in bad:
         print('PROBLEM', b)
     sys.exit(1 if bad else 0)

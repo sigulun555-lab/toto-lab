@@ -6,7 +6,7 @@ import datetime as dt, glob, json, math, os, random, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import auto_collect as a
 FIRST, PRED = 1685, 'data/overseas/predictions'
-NAMES = {'production': '本番', 'old': '従来（計算3＋票7）', 'odds50_vote50': 'オッズ5＋票5', 'odds': 'オッズだけ', 'vote': '投票だけ', 'model': '計算だけ', 'model30_votefix70': '計算3＋補正した票7', 'espn50_vote50': '直前のESPNオッズ5＋票5'}
+NAMES = {'production': '本番', 'old': '従来（計算3＋票7）', 'odds50_vote50': 'オッズ5＋票5', 'odds50_votefix50': 'オッズ5＋補正した票5', 'odds70_vote30': 'オッズ7＋票3', 'odds': 'オッズだけ', 'vote': '投票だけ', 'model': '計算だけ', 'model30_votefix70': '計算3＋補正した票7', 'espn50_vote50': '直前のESPNオッズ5＋票5'}
 
 
 def methods(m):
@@ -14,7 +14,7 @@ def methods(m):
     out = {'production': m['claude'], 'old': m['previousMix_recordOnly'], 'vote': k, 'model': mo, 'model30_votefix70': a.mix(mo, a.vote_fix(k), .3)}
     o = m.get('bookmakerOdds')
     if o:
-        out.update(odds=o['prob'], odds50_vote50=a.mix(o['prob'], k, .5))
+        out.update(odds=o['prob'], odds50_vote50=a.mix(o['prob'], k, .5), odds50_votefix50=a.mix(o['prob'], a.vote_fix(k), .5), odds70_vote30=a.mix(o['prob'], k, .7))
         e = o if o['source'] == 'ESPN' else o.get('latestESPN_recordOnly')
         if e:
             out['espn50_vote50'] = a.mix(e['prob'], k, .5)

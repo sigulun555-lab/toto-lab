@@ -130,14 +130,14 @@
 - 市場ページ: `https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=<id>&fromId=SSIN026&gameAssortment=1&holdCntId=<回>`（発売前はエラー画面になる）
 
 ## 6. 予約（重要）
-12/27 21:45ごろ、新しいセッション「toto予想（12/27夜〜 その4）」（session_012J3UcaPPkEsrcYjKdzZqQY）へ移した。次に移すときも、同じ内容を新しいセッション宛てに作ってから、古いものを止める（両方残すと二重に動く）。
+12/27 22:30ごろ、新しいセッション「toto予想（12/27夜〜 その5）」（session_012J3Ucagnk8mcBpbdY1J3uN）へ移した。次に移すときも、同じ内容を新しいセッション宛てに作ってから、古いものを止める（両方残すと二重に動く）。
 
 | 時刻（JST） | 内容 | ID |
 |---|---|---|
-| 毎週月曜 9:04 | 結果の照合と、新しい回の確認 | trig_01Hb5igLveRYScDUTEVhj8wj |
-| 12/28 22:00 | 1685 v1（投票率込み）と画面 | trig_017nmQ38x6LaSVc4SmnH9Vjr |
-| 12/29 17:30 | 1685 v2（最終）と画面 | trig_01Qs3hYg2SdBJ4C5hQUaaNYT |
-| 毎日 13:41 | 予想精度の研究 | trig_013dH4i51FsCMGKLpbbs1jTz |
+| 毎週月曜 9:04 | 結果の照合と、新しい回の確認 | trig_01FNhQ32UVu3r2ecBBwSc2Cn |
+| 12/28 22:00 | 1685 v1（投票率込み）と画面 | trig_019MPsbnVXRKj8fDbqEQdmPe |
+| 12/29 17:30 | 1685 v2（最終）と画面 | trig_01CSP1DZrMJ9uEUKnt1pcSwd |
+| 毎日 13:41 | 予想精度の研究 | trig_017PFzYdW6ZuG46tZKPiaz2a |
 
 前のセッション宛ての同じ予約は、どれも12/27に停止した。
 止めてある予約（削除していない）: 毎時#147確認、週次確認、21:37件数確認、22:00配信、0:14新しい回の確認、1684・1685の古い自動実行4本。新しい回（1693〜）の日程は、月曜の結果確認のときに手で見る。

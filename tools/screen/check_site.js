@@ -3,8 +3,7 @@
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '../..'), html = fs.readFileSync(path.join(root, 'docs/index.html'));
 const json = fs.readFileSync(path.join(root, 'data/auto/screen/rounds.json')), rounds = JSON.parse(json).rounds;
-const URL = 'https://sigulun555-lab.github.io/toto-lab/';
-const RAW = 'https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/auto/screen/rounds.json';
+const URL = 'https://screen.test/', RAW = URL + 'rounds.json';
 const bad = [], ok = (c, m) => { if (!c) bad.push(m); };
 (async () => {
     const b = await chromium.launch();

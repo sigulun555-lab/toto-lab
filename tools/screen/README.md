@@ -6,8 +6,9 @@
 | GitHub に置いた画面（**GitHub Pages では公開しない。12/27 ユーザーの指示**） | `docs/index.html` | どのAIでも |
 | claude.ai（今使っている画面） | 下の「claude.ai の画面」 | ユーザーのClaudeだけ |
 
-## GitHub Pages の画面
-- **予想の数字**: `data/screen/forecasts/` にファイルを置くだけ（[`data/screen/README.md`](../../data/screen/README.md)）。画面は `data/auto/screen/rounds.json` を直接読むので、HTMLは触らない。自動収集（1日8回）のあと、数分で出る。急ぐときは `python3 scripts/build_screen_rounds.py` を動かして commit・push する。
+## GitHub に置いた画面（`docs/index.html`）
+- **1つのファイルで渡す**: `python3 tools/screen/make_single_file.py <保存先.html>`（予想データ入り。使い方は [`SINGLE_FILE_GUIDE.md`](SINGLE_FILE_GUIDE.md)）。
+- **予想の数字**: `data/screen/forecasts/` にファイルを置き（[`data/screen/README.md`](../../data/screen/README.md)）、`python3 scripts/build_screen_rounds.py` のあとに上のコマンドで作り直す。HTMLは触らない。
 - **デザイン**: `docs/index.html` を直す。
   1. このブランチ（`claude/overseas-teams-schedule`）から新しいブランチを作り、`docs/index.html` だけを直して、このブランチ向きのPRを出す（PRを出せないときは Issue #147 に直したい所を書く）。
   2. 確認: `NODE_PATH=$(npm root -g) node tools/screen/check_site.js`（要 Playwright）。PRでは自動で動く。全部の回が両方のタブに出るか、エラーやおかしな値が無いか、スマホの幅（390）で横にはみ出さないかを見る。

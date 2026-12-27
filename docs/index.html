@@ -1726,12 +1726,17 @@
             (async () => {
                 let rounds = {}, bad = [];
                 try {
-                    // GitHub Pages では、リポジトリの最新のデータを直接読む（予想ファイルを置けば自動で変わる）。claude.ai と手元では、隣の rounds.json を読む。
-                    const src = location.hostname.endsWith('.github.io') ? 'https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/auto/screen/rounds.json' : 'rounds.json';
-                    const res = await fetch(src, { cache: 'no-cache' });
-                    if (!res.ok) throw new Error(res.status);
-                    rounds = (await res.json()).rounds;
+                    // HTMLの中に「予想データ」（id="roundsData"）があればそれを、無ければ隣の rounds.json を使う。
+                    const inside = document.getElementById('roundsData');
+                    if (inside) rounds = JSON.parse(inside.textContent).rounds;
+                    else {
+                        const res = await fetch('rounds.json', { cache: 'no-cache' });
+                        if (!res.ok) throw new Error(res.status);
+                        rounds = (await res.json()).rounds;
+                    }
                 } catch (e) { say('最新のデータを読み込めませんでした。古い数字の可能性があります。ページを開き直してください。'); }
+                // データを読めたら、HTMLに残っている控えの回は消す（データにある回だけを出す）。
+                if (Object.keys(rounds).length) for (const R of [S.t13Rounds, S.g3Rounds]) for (const no of Object.keys(R)) if (!rounds[no]) delete R[no];
                 for (const no of Object.keys(rounds)) { try { add(no, rounds[no]); } catch (e) { bad.push(no); } }
                 if (bad.length) say(`第${bad.join('・')}回のデータに誤りがあり、表示できません。`);
                 // 締切前でいちばん近い回を最初に出す。

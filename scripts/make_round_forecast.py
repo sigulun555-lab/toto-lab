@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""本番（Claude）の予想を作る共通スクリプト。配合の決まりはここだけに置く。
+
+配合（12/27 ユーザー承認）:
+  第1688回から、プレミアとブンデスの勝敗 = 締切前オッズ50% + 公式投票率50%
+  それ以外（1687回まで、CL・FA杯・国内、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
+
+使い方: python3 scripts/make_round_forecast.py <回> <v1|v2> [--dry]
+  --dry は保存せず表示だけ。保存は新規のみ（上書きしない）。締切後は作らない。"""
+import datetime as dt, json, os, subprocess, sys, tempfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import auto_collect as a
+
+ODDS_FROM, ODDS_COMP = 1688, {'Premier League', 'Bundesliga'}
+OLD, NEW, OUT = 'モデル30%+投票70%', 'オッズ50%+投票50%', 'data/overseas/predictions'
+
+
+def production_mix(rnd, competition, model, market, odds):
+    """(確率, 使った配合, 注意) を返す。odds は勝・分・負の確率か None。"""
+    target = int(rnd) >= ODDS_FROM and competition in ODDS_COMP
+    if target and odds:
+        p, how, note = [.5 * o + .5 * v for o, v in zip(odds, market)], NEW, None
+    else:
+        p, how, note = [.3 * m + .7 * v for m, v in zip(model, market)], OLD, 'オッズが取れず従来の配合' if target else None
+    return [round(x / sum(p), 4) for x in p], how, note
+
+
+def main():
+    rnd, ver, dry = sys.argv[1], sys.argv[2], '--dry' in sys.argv
+    assert ver in ('v1', 'v2')
+    now = dt.datetime.now(dt.timezone.utc)
+    sched = [p for p in a.parse_schedule(a.get(f'{a.RAK}/schedule/{rnd}/')) if p['product'] in a.PRODUCTS]
+    assert sched and all(p['deadline'] and p['deadlineTimeKnown'] for p in sched), '日程か締切を読めない'
+    dl = min(p['deadline'] for p in sched)
+    assert now < dl, f'締切後（{dl}）なので作らない'
+    with tempfile.TemporaryDirectory() as t:
+        f = os.path.join(t, 'm.json')
+        subprocess.run([sys.executable, 'scripts/overseas_predict_round.py', rnd, f], check=True, stdout=subprocess.DEVNULL)
+        M = {(a.key(m['home_jp']), a.key(m['away_jp'])): m for m in json.load(open(f, encoding='utf-8'))['matches']}
+    odds, ostat = {}, 'ok'
+    try:
+        odds = a.load_odds(a.get(a.ODDS + 'fixtures.csv').lstrip('\ufeff'), now)
+    except RuntimeError as e:
+        ostat = f'取得失敗: {e}'
+    clubs, prods, raw, warn = a.club_map(), {}, {}, []
+    for p in sched:
+        c, w = a.PRODUCTS[p['product']]
+        rows, at, issues = a.parse_votes(a.get(a.VOTE.format(c=c, r=rnd)), w)
+        assert rows and not issues and len(rows) == len(p['matches']) * (1 if w == 3 else 2), (p['product'], '投票率を読めない', issues)
+        assert all(sum(x['votes']) > 0 for x in rows), (p['product'], '0票の試合がある')
+        raw[p['product']] = {'displayed': at, 'votes': [x['votes'] for x in rows]}
+        out = []
+        for i, m in enumerate(p['matches']):
+            k = (a.key(m['home']), a.key(m['away'])); q = M[k]
+            r = {'no': m['no'], 'home_jp': m['home'], 'away_jp': m['away'], 'competition': q.get('competition')}
+            if w == 4:
+                for j, s in enumerate(('home', 'away')):
+                    v = rows[2 * i + j]['votes']; mk = [x / sum(v) for x in v]; b = [.3 * x + .7 * y for x, y in zip(q['goal3'][s], mk)]
+                    r[s] = {'model': q['goal3'][s], 'votes': v, 'market': [round(x, 4) for x in mk], 'claude': [round(x / sum(b), 4) for x in b]}
+            else:
+                v = rows[i]['votes']; mk = [x / sum(v) for x in v]; mo = [q['model'][z] for z in ('home', 'draw', 'away')]
+                o = odds.get((clubs.get(k[0]), clubs.get(k[1])))
+                pr, how, note = production_mix(rnd, r['competition'], mo, mk, o and o['prob'])
+                r.update(model=dict(zip(('home', 'draw', 'away'), mo)), votes=v, market=[round(x, 4) for x in mk], bookmakerOdds=o, claude=pr, mix=how)
+                r['previousMix_recordOnly'] = production_mix(0, None, mo, mk, None)[0]
+                if note:
+                    r['note'] = note; warn.append(f"{p['product']} {m['no']} {m['home']}: {note}")
+            out.append(r)
+        prods[p['product']] = out
+    main_p = prods.get('toto') or [dict(x) for n in ('mini toto A組', 'mini toto B組') for x in prods.get(n, [])]
+    doc = {'round': int(rnd), 'version': ver, 'deadlineJST': dl.astimezone(a.JST).strftime('%Y-%m-%d %H:%M'), 'author': 'Claude',
+           'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': a.ODDS, 'oddsStatus': ostat,
+           'method': f'第{ODDS_FROM}回からプレミア・ブンデスの勝敗は{NEW}、それ以外とGOAL3は{OLD}。試合ごとの配合は mix', 'warnings': warn,
+           'matches': [{'matchNumber': i + 1, **x} for i, x in enumerate(main_p)], 'products': prods}
+    for n, ms in prods.items():
+        print('##', n)
+        for m in ms:
+            print(m['no'], m['home_jp'], m['away_jp'], *([m['claude'], m['mix'], m.get('note', '')] if 'claude' in m else [m['home']['claude'], m['away']['claude']]))
+    print('注意', warn or 'なし')
+    if not dry:
+        json.dump({'round': int(rnd), 'fetchedAtUTC': doc['savedAt'], 'products': raw}, open(f'data/overseas/market/round_{rnd}_{ver}_{now:%Y%m%dT%H%MZ}.json', 'x', encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump(doc, open(f'{OUT}/round_{rnd}_Claude_{ver}.json', 'x', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('保存', f'{OUT}/round_{rnd}_Claude_{ver}.json')
+
+
+if __name__ == '__main__':
+    main()

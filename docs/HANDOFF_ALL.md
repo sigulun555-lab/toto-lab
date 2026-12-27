@@ -81,7 +81,7 @@ python3 scripts/overseas_predict_round.py <回> <出力> <市場JSON>    # モ�
 - 対戦表は `data/overseas/fixtures_1682_1685.json`。新しい回は同じ形で足す。
 
 ### 国内の回
-`python3 scripts/make_round_forecast.py <回> <v1|v2>`（海外と同じコマンド。計算は `scripts/domestic_model.py`）。J1のリーグ戦は「オッズ50%＋投票50%」、J2・J3とGOAL3は「計算30%＋投票70%」（12/27 ユーザー承認、第1693回以降）。画面の `predictScore()` はもう使わない。J1の再開は2/13、J2・J3は2/20。
+`python3 scripts/make_round_forecast.py <回> <v1|v2>`（海外と同じコマンド。計算は `scripts/domestic_model.py`）。J1〜J3のリーグ戦は「オッズ50%＋投票50%」、カップ戦とGOAL3は「計算30%＋投票70%」（12/27 ユーザー承認、第1693回以降）。J2・J3のオッズは自動で取れないので、`--jodds` で渡す（手順は `HANDOFF.md` の「0」）。画面の `predictScore()` はもう使わない。J1の再開は2/13、J2・J3は2/20。
 
 ### 情報の取り先（すべて無料）
 | 内容 | 場所 |

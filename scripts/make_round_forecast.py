@@ -3,20 +3,21 @@
 
 配合（12/27 ユーザー承認）:
   勝敗 = 締切前オッズ50% + 公式投票率50% … プレミアは第1685回から、ブンデスとFA杯は第1688回から
-                                            J1のリーグ戦は国内の再開後（第1693回以降）
-  それ以外（上より前の回、CL・J2・J3、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
+                                            J1〜J3のリーグ戦は国内の再開後（第1693回以降）
+  それ以外（上より前の回、CL・国内のカップ戦、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
 オッズ: football-data.co.uk の各社平均。無ければ ESPN（1社）。FA杯とJ1は ESPN だけ。
+  J2・J3は FootyStats（1社。自動では取れないので、scripts/footystats_odds.py の説明どおりに取ったJSONを --jodds で渡す。渡さなければ従来の配合になり、注意が出る）。
 国内の回（全試合がJリーグのクラブ）は自動で見分け、計算は scripts/domestic_model.py（単純ポアソン）を使う。
   保存先は data/domestic/round_<回>/、画面用の対戦表は data/domestic/fixtures/round_<回>.json（無ければ作る）。
 
-使い方: python3 scripts/make_round_forecast.py <回> <v1|v2|v1_update_YYYYMMDD> [--dry]
+使い方: python3 scripts/make_round_forecast.py <回> <v1|v2|v1_update_YYYYMMDD> [--dry] [--jodds <JSON>[,<JSON>]]
   v1 が保存済みの回を取り直すときは v1_update_YYYYMMDD（v1は書き換えない）
   --dry は保存せず表示だけ。保存は新規のみ（上書きしない）。締切後は作らない。"""
 import datetime as dt, json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import auto_collect as a, collect_extra as x, domestic_model as dom
+import auto_collect as a, collect_extra as x, domestic_model as dom, footystats_odds as fs
 
-ODDS_FROM = {'Premier League': 1685, 'Bundesliga': 1688, 'FA Cup': 1688, 'J1': 1693}
+ODDS_FROM = {'Premier League': 1685, 'Bundesliga': 1688, 'FA Cup': 1688, 'J1': 1693, 'J2': 1693, 'J3': 1693}
 # ESPNの表記 → 名簿（auto_collect.club_map）の表記。同じものは書かない
 ESPN_NAME = {'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Brighton', 'Coventry City': 'Coventry', 'Hull City': 'Hull', 'Ipswich Town': 'Ipswich', 'Leeds United': 'Leeds',
              'Manchester City': 'Man City', 'Manchester United': 'Man United', 'Newcastle United': 'Newcastle', 'Nottingham Forest': "Nott'm Forest", 'Tottenham Hotspur': 'Tottenham',
@@ -70,7 +71,7 @@ def pick_odds(competition, pair, avg, single):
     o = single.get((competition, *pair))
     if competition in ('Premier League', 'Bundesliga') and pair in avg:
         return {'source': 'football-data', **avg[pair], 'latestESPN_recordOnly': o}  # ESPNは取得時点の値。直前のけがなどの反映が早いかを比べるために残す
-    return o and {'source': 'ESPN', **o}
+    return o and {'source': 'ESPN', **o}  # FootyStats の値は自分の source を持つ
 
 
 def fixture_table(sched, dl):
@@ -103,7 +104,11 @@ def main():
         odds = a.load_odds(a.get(a.ODDS + 'fixtures.csv').lstrip('\ufeff'), now)
     except RuntimeError as e:
         ostat = f'取得失敗: {e}'
-    single, bad = espn({'J1'} if domestic else {c for c, r0 in ODDS_FROM.items() if int(rnd) >= r0 and c != 'J1'} | {'UCL'}, now)  # CLは記録だけで、配合には使わない
+    single, bad = espn({'J1'} if domestic else {c for c, r0 in ODDS_FROM.items() if int(rnd) >= r0 and c not in ('J1', 'J2', 'J3')} | {'UCL'}, now)  # CLは記録だけで、配合には使わない
+    if '--jodds' in sys.argv:
+        for f in sys.argv[sys.argv.index('--jodds') + 1].split(','):
+            o, w = fs.parse(json.load(open(f, encoding='utf-8')), now.astimezone(a.JST).date())
+            single.update(o); warn += w
     clubs, prods, raw = a.club_map(), {}, {}
     for p in sched:
         c, w = a.PRODUCTS[p['product']]
@@ -131,8 +136,8 @@ def main():
         prods[p['product']] = out
     main_p = prods.get('toto') or [dict(x) for n in ('mini toto A組', 'mini toto B組') for x in prods.get(n, [])]
     doc = {'round': int(rnd), 'version': ver, 'deadlineJST': dl.astimezone(a.JST).strftime('%Y-%m-%d %H:%M'), 'author': 'Claude',
-           'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': [a.ODDS, 'site.api.espn.com'], 'oddsStatus': {'football-data': ostat, 'ESPN': bad or 'ok'},
-           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）が{NEW}、それ以外とGOAL3は{OLD}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1のリーグ戦が{NEW}、J2・J3とGOAL3は{OLD}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
+           'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': [a.ODDS, 'site.api.espn.com', 'footystats.org（J2・J3）'], 'oddsStatus': {'football-data': ostat, 'ESPN': bad or 'ok'},
+           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）が{NEW}、それ以外とGOAL3は{OLD}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦が{NEW}、カップ戦・オッズの無い試合・GOAL3は{OLD}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
            'matches': [{'matchNumber': i + 1, **x} for i, x in enumerate(main_p)], 'products': prods}
     for n, ms in prods.items():
         print('##', n)

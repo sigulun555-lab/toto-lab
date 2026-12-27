@@ -3,15 +3,15 @@
 画面は2つある。
 | 画面 | 場所 | だれが直せるか |
 |---|---|---|
-| GitHub Pages（準備中。ユーザーが公開の設定をすると見える） | `docs/index.html` → https://sigulun555-lab.github.io/toto-lab/ | どのAIでも |
-| claude.ai（控え） | 下の「claude.ai の画面」 | ユーザーのClaudeだけ |
+| GitHub に置いた画面（**GitHub Pages では公開しない。12/27 ユーザーの指示**） | `docs/index.html` | どのAIでも |
+| claude.ai（今使っている画面） | 下の「claude.ai の画面」 | ユーザーのClaudeだけ |
 
 ## GitHub Pages の画面
 - **予想の数字**: `data/screen/forecasts/` にファイルを置くだけ（[`data/screen/README.md`](../../data/screen/README.md)）。画面は `data/auto/screen/rounds.json` を直接読むので、HTMLは触らない。自動収集（1日8回）のあと、数分で出る。急ぐときは `python3 scripts/build_screen_rounds.py` を動かして commit・push する。
 - **デザイン**: `docs/index.html` を直す。
   1. このブランチ（`claude/overseas-teams-schedule`）から新しいブランチを作り、`docs/index.html` だけを直して、このブランチ向きのPRを出す（PRを出せないときは Issue #147 に直したい所を書く）。
   2. 確認: `NODE_PATH=$(npm root -g) node tools/screen/check_site.js`（要 Playwright）。PRでは自動で動く。全部の回が両方のタブに出るか、エラーやおかしな値が無いか、スマホの幅（390）で横にはみ出さないかを見る。
-  3. **確認が通り、ユーザーが了承してから取り込む。取り込むとすぐ公開される。** 確認を通すために、確認の中身を弱めない。
+  3. **確認が通り、ユーザーが了承してから取り込む。** 確認を通すために、確認の中身を弱めない。
 - 残すもの: id の `mainTabBtn13cmp`・`mainTabBtnGoal3`・`t13Title`・`t13Matches`・`t13Note`・`g3Matches`、属性の `data-t13round`・`data-g3round`・`data-rounds-status`、買い目の判定（`t13Buy()`・`g3Buy()`）、「参考」「仮予想」などの注意書き。的中率を大きく見せる言葉は入れない。
 - 公開の画面なので、名前・メール・鍵・外部への送信や計測の仕組みを入れない。
 

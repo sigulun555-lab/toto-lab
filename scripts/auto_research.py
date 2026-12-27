@@ -13,6 +13,7 @@ import auto_collect as a
 
 HIST = 'data/history/official_votes_results.jsonl'
 PER_RUN, PAUSE, CUT = 25, 2, 1529
+ENOUGH = 100  # 配当は公式の投票数から計算できると確認済み（2026-12-27）。照合用はこれで足りるので、それ以上は集めない
 SEASONS = ['1920', '2021', '2122', '2223', '2324', '2425', '2526', '2627']
 LEAGUES = {'E0': 'プレミア', 'D1': 'ブンデス'}
 
@@ -45,7 +46,7 @@ def collect_payouts(d, limit=PER_RUN):
     have = {x['round'] for x in read_jsonl(f)}
     todo = sorted((x['round'] for x in read_jsonl(HIST) if x['round'] not in have), reverse=True)
     n = 0
-    for r in todo[:limit]:
+    for r in todo[:max(0, min(limit, ENOUGH - len(have)))]:
         page = a.get(f'{a.RAK}/result/{r}/')  # 拒否されたら例外でそのまま終わる
         res, pay = a.parse_results(page), parse_payouts(page)
         ok = len(res) == len(pay) and all(p and (len(x) != 5 or len(p) == 1) for x, p in zip(res, pay))  # mini は1等だけ
@@ -54,7 +55,7 @@ def collect_payouts(d, limit=PER_RUN):
             o.write(json.dumps({'round': r, 'ok': ok, 'products': prods}, ensure_ascii=False) + '\n')
         n += 1
         time.sleep(PAUSE)
-    return {'collected': len(have) + n, 'remaining': len(todo) - n}
+    return {'collected': len(have) + n, 'remaining': max(0, ENOUGH - len(have) - n)}
 
 
 def ci(groups, stat, n=2000):

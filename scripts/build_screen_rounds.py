@@ -49,7 +49,7 @@ def check(d, rnd, ai, ver, info):
     for m in d.get('matches') or []:
         assert m['no'] not in M, f"{m['no']}番が2回ある"
         M[m['no']] = probs(m['p'], 3)
-    assert set(M) in (set(), set(range(1, len(info['matches']) + 1))), f"matches は1〜{len(info['matches'])}番を全部入れる"
+    assert set(M) in (set(), {m['matchNumber'] for m in info['matches'] if not m.get('goal3Only')}), f"matches は1〜{sum(not m.get('goal3Only') for m in info['matches'])}番を全部入れる"
     for g in d.get('goal3') or []:
         assert g['no'] not in G, f"GOAL3の{g['no']}番が2回ある"
         G[g['no']] = [probs(g['home'], 4), probs(g['away'], 4)]
@@ -61,7 +61,7 @@ def check(d, rnd, ai, ver, info):
 def claude(rnd, root, info):
     """Claudeの一番新しい版。v0・古いv1は計算だけ、make_round_forecast.py の版は投票率と配合も入る。"""
     c = []
-    for f in glob.glob(f'{root}/data/overseas/predictions/round_{rnd}_Claude_v*.json'):
+    for f in glob.glob(f'{root}/data/overseas/predictions/round_{rnd}_Claude_v*.json') + glob.glob(f'{root}/data/domestic/round_{rnd}/round_{rnd}_Claude_v*.json'):
         m = re.fullmatch(rf'round_{rnd}_Claude_(v[012](?:_update_\d{{8}})?)\.json', os.path.basename(f))
         if m:
             c.append((version_key(m[1]), m[1], json.load(open(f, encoding='utf-8'))))
@@ -92,6 +92,8 @@ def fixtures(root):
             x = x if isinstance(x, dict) else {'matches': x}
             if int(r) >= FIRST:
                 R[int(r)] = {**x, **EXTRA.get(int(r), {})}
+    for f in glob.glob(f'{root}/data/domestic/fixtures/round_*.json'):  # 国内の回（make_round_forecast.py が作る）
+        R[int(re.search(r'(\d+)\.json$', f)[1])] = json.load(open(f, encoding='utf-8'))
     return R
 
 
@@ -112,8 +114,9 @@ def build(root='.'):
             continue
         ex = list(best.values()); row = lambda x, p: {'ai': x['ai'], 'version': x['version'], 'vote': x['vote'], 'usedMarket': x['usedMarket'], 'p': p}
         ms = [{'no': m['matchNumber'], 'home': short(m['home_jp']), 'away': short(m['away_jp']), 'competition': m.get('competition') or 'Premier League', **(c['M'].get(m['matchNumber'], {}) if c else {}),
-               'extra': [row(x, x['M'][m['matchNumber']]) for x in ex if x['M']]} for m in info['matches']]
+               'extra': [row(x, x['M'][m['matchNumber']]) for x in ex if x['M'] and m['matchNumber'] in x['M']]} for m in info['matches']]
         g3 = [{'no': n, 'home': ms[n - 1]['home'], 'away': ms[n - 1]['away'], 'sides': [{**(c['G'][n][i] if c and n in c['G'] else {}), 'extra': [row(x, x['G'][n][i]) for x in ex if x['G']]} for i in (0, 1)]} for n in info['goal3']]
+        ms = [x for x, m in zip(ms, info['matches']) if not m.get('goal3Only')]  # toto・miniに無いGOAL3だけの試合は、勝敗の表に出さない
         out[str(rnd)] = {'deadlineJST': info['deadlineJST'], 'toto13': len(ms) == 13, 'miniA': info['miniA'], 'miniB': info['miniB'],
                          'claude': c and {k: c[k] for k in ('version', 'savedAt', 'method', 'marketDisplayed')}, 'others': [{k: x[k] for k in ('ai', 'version', 'createdAt', 'vote', 'usedMarket', 'method')} for x in ex], 'matches': ms, 'goal3': g3}
     return {'rounds': out, 'problems': bad}

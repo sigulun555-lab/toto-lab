@@ -160,8 +160,8 @@ def vote_fix(pct):
 def claude_model(rnd):
     """保存済みのClaudeモデルのみの確率（v2優先）。mini A/B は通し番号 1-10。"""
     for v in ('v2', 'v1'):
-        f = f'data/overseas/predictions/round_{rnd}_Claude_{v}.json'
-        if os.path.exists(f):
+        f = next((x for x in (f'data/overseas/predictions/round_{rnd}_Claude_{v}.json', f'data/domestic/round_{rnd}/round_{rnd}_Claude_{v}.json') if os.path.exists(x)), None)
+        if f:
             d = json.load(open(f, encoding='utf-8'))
             o = {(key(m['home_jp']), key(m['away_jp'])): [m['model'][k] for k in ('home', 'draw', 'away')]
                  for m in d.get('matches', []) if isinstance(m.get('model'), dict) and 'home_jp' in m}

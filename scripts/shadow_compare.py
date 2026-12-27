@@ -21,10 +21,10 @@ def methods(m):
     return out
 
 
-def latest(rnd, pred=PRED):
+def latest(rnd, pred=PRED, dom='data/domestic'):
     """締切前に保存した最後の版（v2 → v1の取り直し → v1）。投票率込みの新しい形式だけ。"""
     c = []
-    for f in glob.glob(f'{pred}/round_{rnd}_Claude_v*.json'):
+    for f in glob.glob(f'{pred}/round_{rnd}_Claude_v*.json') + glob.glob(f'{dom}/round_{rnd}/round_{rnd}_Claude_v*.json'):
         v = re.fullmatch(rf'round_{rnd}_Claude_(v[12](?:_update_\d{{8}})?)\.json', os.path.basename(f))
         if not v:
             continue
@@ -46,10 +46,10 @@ def compare(rows, x, y):
     return {'n': len(d), 'gain': round(sum(d) / len(d), 4), 'ci95': [round(b[50], 4), round(b[1949], 4)]}
 
 
-def run(root='data/auto', pred=PRED):
+def run(root='data/auto', pred=PRED, dom='data/domestic'):
     rows = []
     for f in sorted(glob.glob(f'{root}/results/round_*.json')):
-        res = json.load(open(f, encoding='utf-8')); rnd = res['round']; got = latest(rnd, pred) if rnd >= FIRST else None
+        res = json.load(open(f, encoding='utf-8')); rnd = res['round']; got = latest(rnd, pred, dom) if rnd >= FIRST else None
         if not got:
             continue
         goals = {(a.key(m['home']), a.key(m['away'])): m['goals'] for p in res['products'] for m in p if 'home' in m}; seen = set()
@@ -62,7 +62,7 @@ def run(root='data/auto', pred=PRED):
                          'll': {n: round(-math.log(max(p[y], 1e-9)), 5) for n, p in P.items()}, 'hit': {n: int(max(range(3), key=p.__getitem__) == y) for n, p in P.items()}})
     L = ['# シャドー比較（本番と別の方式を、同じ試合で採点）', '', '自動で作成。締切前に保存した予想だけを使う。本番は変えない。採用はユーザーが決める。', '対数損失は小さいほど良い。改善はプラスが良い。[ ] は95%区間。',
          '**見方**: 過去の検証の大きさ（+0.013）の改善を確かめるには、160〜300試合ほど必要。それより少ないうちは参考。', '']
-    groups = {'プレミア・ブンデス・FA杯': {'Premier League', 'Bundesliga', 'FA Cup'}, 'CL': {'UCL'}}
+    groups = {'プレミア・ブンデス・FA杯': {'Premier League', 'Bundesliga', 'FA Cup'}, 'CL': {'UCL'}, 'J1': {'J1'}, 'J2・J3': {'J2', 'J3'}}
     out = {'matches': rows, 'groups': {}}
     for g, comps in groups.items():
         z = [r for r in rows if r['competition'] in comps]; L.append(f'## {g}（{len(z)}試合）')

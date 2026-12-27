@@ -21,7 +21,7 @@
 
 - `matches`: 勝敗。`p` は［ホーム勝ち, 引き分け, アウェイ勝ち］。**その回の全試合**を入れる（上の例は1試合だけの見本）。勝敗を出さないなら省く。
 - `goal3`: GOAL3の3試合。90分の［0点, 1点, 2点, 3点以上］。出さないなら省く。
-- 番号と対戦: `data/overseas/fixtures_1686_1692.json`（`matchNumber` と `goal3`）。1685回は `fixtures_1682_1685.json`、GOAL3は1・2・4番。
+- 番号と対戦: `data/overseas/fixtures_1686_1692.json`（`matchNumber` と `goal3`）。国内の回は `data/domestic/fixtures/round_<回>.json`（`goal3Only` の試合は `matches` に入れない）。1685回は `fixtures_1682_1685.json`、GOAL3は1・2・4番。
 - 確率の合計は1。`createdAt` は本当に作った日時（締切後のものは使わない）。
 - `independent`: 他のAIの予想や計算モデルを使わず、自分で計算したら `true`。
 - `usedMarket`: 公式投票率を混ぜたら `true`。

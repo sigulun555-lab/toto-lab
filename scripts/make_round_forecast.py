@@ -2,28 +2,58 @@
 """本番（Claude）の予想を作る共通スクリプト。配合の決まりはここだけに置く。
 
 配合（12/27 ユーザー承認）:
-  第1688回から、プレミアとブンデスの勝敗 = 締切前オッズ50% + 公式投票率50%
-  それ以外（1687回まで、CL・FA杯・国内、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
+  勝敗 = 締切前オッズ50% + 公式投票率50% … プレミアは第1685回から、ブンデスとFA杯は第1688回から
+  それ以外（上より前の回、CL・国内、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
+オッズ: football-data.co.uk の各社平均。無ければ ESPN（1社）。FA杯は ESPN だけ。
 
 使い方: python3 scripts/make_round_forecast.py <回> <v1|v2|v1_update_YYYYMMDD> [--dry]
   v1 が保存済みの回を取り直すときは v1_update_YYYYMMDD（v1は書き換えない）
   --dry は保存せず表示だけ。保存は新規のみ（上書きしない）。締切後は作らない。"""
 import datetime as dt, json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import auto_collect as a
+import auto_collect as a, collect_extra as x
 
-ODDS_FROM, ODDS_COMP = 1688, {'Premier League', 'Bundesliga'}
+ODDS_FROM = {'Premier League': 1685, 'Bundesliga': 1688, 'FA Cup': 1688}
+# ESPNの表記 → 名簿（auto_collect.club_map）の表記。同じものは書かない
+ESPN_NAME = {'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Brighton', 'Coventry City': 'Coventry', 'Hull City': 'Hull', 'Ipswich Town': 'Ipswich', 'Leeds United': 'Leeds',
+             'Manchester City': 'Man City', 'Manchester United': 'Man United', 'Newcastle United': 'Newcastle', 'Nottingham Forest': "Nott'm Forest", 'Tottenham Hotspur': 'Tottenham',
+             'FC Cologne': 'FC Koln', '1. FC Union Berlin': 'Union Berlin', 'Bayer Leverkusen': 'Leverkusen', 'Borussia Dortmund': 'Dortmund', 'Borussia Mönchengladbach': "M'gladbach",
+             'Eintracht Frankfurt': 'Ein Frankfurt', 'FC Augsburg': 'Augsburg', 'Hamburg SV': 'Hamburg', 'SC Freiburg': 'Freiburg', 'SC Paderborn 07': 'Paderborn', 'SV Elversberg': 'Elversberg',
+             'TSG Hoffenheim': 'Hoffenheim', 'VfB Stuttgart': 'Stuttgart'}
 OLD, NEW, OUT = 'モデル30%+投票70%', 'オッズ50%+投票50%', 'data/overseas/predictions'
 
 
 def production_mix(rnd, competition, model, market, odds):
     """(確率, 使った配合, 注意) を返す。odds は勝・分・負の確率か None。"""
-    target = int(rnd) >= ODDS_FROM and competition in ODDS_COMP
+    target = int(rnd) >= ODDS_FROM.get(competition, 10 ** 9)
     if target and odds:
         p, how, note = [.5 * o + .5 * v for o, v in zip(odds, market)], NEW, None
     else:
         p, how, note = [.3 * m + .7 * v for m, v in zip(model, market)], OLD, 'オッズが取れず従来の配合' if target else None
     return [round(x / sum(p), 4) for x in p], how, note
+
+
+def espn(comps, now):
+    """{(大会, ホーム, アウェイ): オッズ}。取れない大会は飛ばし、状態に書く。"""
+    out, bad = {}, []
+    for l, c in x.LEAGUES.items():
+        if c not in comps:
+            continue
+        try:
+            for y, m in x.months(now, now + dt.timedelta(days=10)):
+                for r in x.espn_odds(json.loads(a.get(x.ESPN.format(l=l, m=f'{y}{m:02}'))), c, now):
+                    out[(c, *(ESPN_NAME.get(r[k], r[k]) for k in ('home', 'away')))] = {'kickoffUTC': r['kickoffUTC'], 'provider': r['provider'], 'odds': r['odds'], 'prob': r['prob']}
+        except (RuntimeError, ValueError, KeyError) as e:
+            bad.append(f'{c} 取得失敗: {e}')
+    return out, bad
+
+
+def pick_odds(competition, pair, avg, single):
+    """各社平均を優先し、無ければESPN。各社平均の表に無いFA杯は、同じ組み合わせのリーグ戦と取り違えないようESPNだけを見る。"""
+    if competition in ('Premier League', 'Bundesliga') and pair in avg:
+        return {'source': 'football-data', **avg[pair]}
+    o = single.get((competition, *pair))
+    return o and {'source': 'ESPN', **o}
 
 
 def main():
@@ -43,6 +73,7 @@ def main():
         odds = a.load_odds(a.get(a.ODDS + 'fixtures.csv').lstrip('\ufeff'), now)
     except RuntimeError as e:
         ostat = f'取得失敗: {e}'
+    single, bad = espn({c for c, r0 in ODDS_FROM.items() if int(rnd) >= r0}, now)
     clubs, prods, raw, warn = a.club_map(), {}, {}, []
     for p in sched:
         c, w = a.PRODUCTS[p['product']]
@@ -53,14 +84,14 @@ def main():
         out = []
         for i, m in enumerate(p['matches']):
             k = (a.key(m['home']), a.key(m['away'])); q = M[k]
-            r = {'no': m['no'], 'home_jp': m['home'], 'away_jp': m['away'], 'competition': q.get('competition')}
+            r = {'no': m['no'], 'home_jp': m['home'], 'away_jp': m['away'], 'competition': q.get('competition') or ('Premier League' if int(rnd) == 1685 else None)}  # 1685回の対戦表には大会名が無い（全部プレミア）
             if w == 4:
                 for j, s in enumerate(('home', 'away')):
                     v = rows[2 * i + j]['votes']; mk = [x / sum(v) for x in v]; b = [.3 * x + .7 * y for x, y in zip(q['goal3'][s], mk)]
                     r[s] = {'model': q['goal3'][s], 'votes': v, 'market': [round(x, 4) for x in mk], 'claude': [round(x / sum(b), 4) for x in b]}
             else:
                 v = rows[i]['votes']; mk = [x / sum(v) for x in v]; mo = [q['model'][z] for z in ('home', 'draw', 'away')]
-                o = odds.get((clubs.get(k[0]), clubs.get(k[1])))
+                o = pick_odds(r['competition'], (clubs.get(k[0]), clubs.get(k[1])), odds, single)
                 pr, how, note = production_mix(rnd, r['competition'], mo, mk, o and o['prob'])
                 r.update(model=dict(zip(('home', 'draw', 'away'), mo)), votes=v, market=[round(x, 4) for x in mk], bookmakerOdds=o, claude=pr, mix=how)
                 r['previousMix_recordOnly'] = production_mix(0, None, mo, mk, None)[0]
@@ -70,13 +101,13 @@ def main():
         prods[p['product']] = out
     main_p = prods.get('toto') or [dict(x) for n in ('mini toto A組', 'mini toto B組') for x in prods.get(n, [])]
     doc = {'round': int(rnd), 'version': ver, 'deadlineJST': dl.astimezone(a.JST).strftime('%Y-%m-%d %H:%M'), 'author': 'Claude',
-           'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': a.ODDS, 'oddsStatus': ostat,
-           'method': f'第{ODDS_FROM}回からプレミア・ブンデスの勝敗は{NEW}、それ以外とGOAL3は{OLD}。試合ごとの配合は mix', 'warnings': warn,
+           'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': [a.ODDS, 'site.api.espn.com'], 'oddsStatus': {'football-data': ostat, 'ESPN': bad or 'ok'},
+           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）が{NEW}、それ以外とGOAL3は{OLD}。試合ごとの配合は mix', 'warnings': warn,
            'matches': [{'matchNumber': i + 1, **x} for i, x in enumerate(main_p)], 'products': prods}
     for n, ms in prods.items():
         print('##', n)
         for m in ms:
-            print(m['no'], m['home_jp'], m['away_jp'], *([m['claude'], m['mix'], m.get('note', '')] if 'claude' in m else [m['home']['claude'], m['away']['claude']]))
+            print(m['no'], m['home_jp'], m['away_jp'], *([m['claude'], m['mix'], (m['bookmakerOdds'] or {}).get('source', 'オッズなし'), '従来なら', m['previousMix_recordOnly'], m.get('note', '')] if 'claude' in m else [m['home']['claude'], m['away']['claude']]))
     print('注意', warn or 'なし')
     if not dry:
         json.dump({'round': int(rnd), 'fetchedAtUTC': doc['savedAt'], 'products': raw}, open(f'data/overseas/market/round_{rnd}_{ver}_{now:%Y%m%dT%H%MZ}.json', 'x', encoding='utf-8'), ensure_ascii=False, indent=1)

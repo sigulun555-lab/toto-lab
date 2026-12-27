@@ -36,3 +36,4 @@
 ## そのあとの流れ
 1. GitHub の自動収集（1日8回）が `scripts/build_screen_rounds.py` を動かし、正しい予想を `data/auto/screen/rounds.json` にまとめる。誤りのあるファイルは使わず、理由を同じファイルの `problems` に書く。手元で確かめるなら `python3 scripts/build_screen_rounds.py`。
 2. Claude（どのモデルでも）が `rounds.json` を画面に送る。手順は `tools/screen/README.md`。画面（claude.ai）はGitHubを直接読めないため、この1手だけはClaudeが要る。
+3. GitHub Pages の画面（準備中）は、1のファイルを直接読むので、2の手は要らない。**画面のデザインを直したいとき**は `tools/screen/README.md` の「GitHub Pages の画面」。

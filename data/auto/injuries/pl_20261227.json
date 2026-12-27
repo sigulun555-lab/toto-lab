@@ -1,6 +1,6 @@
 {
 "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-"fetchedAtUTC": "2026-12-27T10:08:11+00:00",
+"fetchedAtUTC": "2026-12-27T13:39:27+00:00",
 "scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
 "players": [
 {
@@ -58,14 +58,6 @@
 "chance_next_round": 0,
 "news": "Suspended until 30 Dec",
 "minutes": 1230
-},
-{
-"team": "Coventry City",
-"player": "Rudoni",
-"status": "d",
-"chance_next_round": 75,
-"news": "Shoulder injury - 75% chance of playing",
-"minutes": 1215
 },
 {
 "team": "Coventry City",

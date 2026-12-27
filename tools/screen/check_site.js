@@ -25,6 +25,7 @@ const bad = [], ok = (c, m) => { if (!c) bad.push(m); };
     await Promise.all([390, 1280].map(async width => {
         const p = await open(width, true), w = () => p.evaluate(() => document.documentElement.scrollWidth);
         ok(await p.evaluate(() => [...document.querySelectorAll('[data-rounds-status]')].every(e => e.hidden)), `幅${width}: rounds.json を読めていない`);
+        ok(await p.evaluate(() => [...document.querySelectorAll('[hidden]')].every(e => getComputedStyle(e).display === 'none')), `幅${width}: 隠すはずの部品が出ている`);
         for (const [no, r] of Object.entries(rounds)) {
             const at = `第${no}回 幅${width}`;
             await p.click('#mainTabBtn13cmp'); await p.click(`[data-t13round="${no}"]`);

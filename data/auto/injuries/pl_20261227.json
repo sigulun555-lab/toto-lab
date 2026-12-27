@@ -1,6 +1,6 @@
 {
 "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-"fetchedAtUTC": "2026-12-27T07:35:23+00:00",
+"fetchedAtUTC": "2026-12-27T10:08:11+00:00",
 "scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
 "players": [
 {
@@ -258,6 +258,14 @@
 "chance_next_round": 0,
 "news": "Hamstring injury - Unknown return date",
 "minutes": 630
+},
+{
+"team": "Newcastle",
+"player": "Thiaw",
+"status": "d",
+"chance_next_round": 75,
+"news": "Head injury - 75% chance of playing",
+"minutes": 1326
 },
 {
 "team": "Nott'm Forest",

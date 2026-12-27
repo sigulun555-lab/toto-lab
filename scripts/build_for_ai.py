@@ -36,6 +36,7 @@ open(f'{O}/README.md', 'w', encoding='utf-8').write(f'''# 他のAI向け: 第168
 3. プレミアのけが・出場停止（FPL公式）: {RAW}injuries/{inj}
 
 ## お願い
+- **予想ができたら、画面に載せるために `data/screen/README.md` の形で1ファイル置いてください**（https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/data/screen/README.md ）。
 - Claudeの予想（`data/overseas/predictions/`）は見ずに、独立して計算してください。
 - 勝敗は「ホーム勝ち・引き分け・アウェイ勝ち」、GOAL3（fixtures.csv の goal3=yes の試合）は各チームの「0点・1点・2点・3点以上」の確率を出してください。
 - 投票率を混ぜる場合は、混ぜる前の数字も別に残してください。

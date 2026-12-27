@@ -1610,9 +1610,9 @@
    "matchday": "17. Spieltag",
    "home": "Aston Villa",
    "away": "Leeds United",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 86692,
@@ -1620,9 +1620,9 @@
    "matchday": "17. Spieltag",
    "home": "Everton FC",
    "away": "Sunderland",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 86693,
@@ -1630,9 +1630,9 @@
    "matchday": "17. Spieltag",
    "home": "Fulham FC",
    "away": "Brighton & Hove Albion",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
   },
   {
    "matchID": 86695,
@@ -1640,9 +1640,9 @@
    "matchday": "17. Spieltag",
    "home": "Ipswich Town",
    "away": "Brentford F.C.",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 86698,
@@ -1650,9 +1650,9 @@
    "matchday": "17. Spieltag",
    "home": "Tottenham Hotspur FC",
    "away": "AFC Bournemouth",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 86694,
@@ -1660,9 +1660,9 @@
    "matchday": "17. Spieltag",
    "home": "Hull City",
    "away": "FC Liverpool",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 86697,
@@ -1670,9 +1670,9 @@
    "matchday": "17. Spieltag",
    "home": "Newcastle United FC",
    "away": "Manchester City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 86690,

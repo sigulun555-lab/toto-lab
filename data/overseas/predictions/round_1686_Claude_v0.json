@@ -1,0 +1,457 @@
+{
+ "round": 1686,
+ "version": "v0",
+ "author": "Claude",
+ "savedAt": "2026-12-27T10:20:22+00:00",
+ "deadlineJST": "2027-01-01 19:00",
+ "method": "試合結果だけのポアソン計算（投票率・けが・先発は入っていない）。ブックメーカーのオッズは参考の記録だけ",
+ "oddsStatus": "ok",
+ "notes": [
+  "負傷・出場停止・先発は未反映（プレミアの負傷は injuries/ に別保存）",
+  "xGは未使用"
+ ],
+ "matches": [
+  {
+   "matchNumber": 1,
+   "home_jp": "リーズ ユナイテッド",
+   "away_jp": "エヴァートン",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Leeds United",
+   "away_en": "Everton",
+   "expectedGoals": {
+    "home": 1.42,
+    "away": 0.63
+   },
+   "model": {
+    "home": 0.5622,
+    "draw": 0.2721,
+    "away": 0.1657
+   },
+   "goal3": {
+    "home": [
+     0.2413,
+     0.3431,
+     0.2439,
+     0.1717
+    ],
+    "away": [
+     0.5311,
+     0.3361,
+     0.1064,
+     0.0265
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-01T20:00:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.8696,
+     3.45,
+     4.2
+    ],
+    "prob": [
+     0.50326,
+     0.27272,
+     0.22402
+    ]
+   }
+  },
+  {
+   "matchNumber": 2,
+   "home_jp": "ブライトンアンドホーヴアルビオ",
+   "away_jp": "マンチェスター ユナイテッド",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Brighton & Hove Albion",
+   "away_en": "Manchester United",
+   "expectedGoals": {
+    "home": 2.87,
+    "away": 0.73
+   },
+   "model": {
+    "home": 0.8101,
+    "draw": 0.1227,
+    "away": 0.0671
+   },
+   "goal3": {
+    "home": [
+     0.0565,
+     0.1624,
+     0.2333,
+     0.5478
+    ],
+    "away": [
+     0.4813,
+     0.352,
+     0.1287,
+     0.0381
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T12:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.6061,
+     4.3,
+     4.9
+    ],
+    "prob": [
+     0.58779,
+     0.21955,
+     0.19266
+    ]
+   }
+  },
+  {
+   "matchNumber": 3,
+   "home_jp": "リヴァプール",
+   "away_jp": "コヴェントリー シティ",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Liverpool",
+   "away_en": "Coventry City",
+   "expectedGoals": {
+    "home": 2.68,
+    "away": 0.8
+   },
+   "model": {
+    "home": 0.7717,
+    "draw": 0.1419,
+    "away": 0.0865
+   },
+   "goal3": {
+    "home": [
+     0.0685,
+     0.1836,
+     0.2461,
+     0.5018
+    ],
+    "away": [
+     0.4506,
+     0.3592,
+     0.1432,
+     0.047
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T15:00:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.2632,
+     6.5,
+     9.0
+    ],
+    "prob": [
+     0.74924,
+     0.14561,
+     0.10516
+    ]
+   }
+  },
+  {
+   "matchNumber": 4,
+   "home_jp": "サンダーランド",
+   "away_jp": "ハル シティ",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Sunderland",
+   "away_en": "Hull City",
+   "expectedGoals": {
+    "home": 0.84,
+    "away": 1.22
+   },
+   "model": {
+    "home": 0.2544,
+    "draw": 0.2962,
+    "away": 0.4494
+   },
+   "goal3": {
+    "home": [
+     0.4328,
+     0.3625,
+     0.1518,
+     0.0529
+    ],
+    "away": [
+     0.2963,
+     0.3604,
+     0.2192,
+     0.1241
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T15:00:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     2.0,
+     3.3,
+     3.85
+    ],
+    "prob": [
+     0.47047,
+     0.28513,
+     0.2444
+    ]
+   }
+  },
+  {
+   "matchNumber": 5,
+   "home_jp": "マンチェスター シティ",
+   "away_jp": "トテナム ホットスパー",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Manchester City",
+   "away_en": "Tottenham Hotspur",
+   "expectedGoals": {
+    "home": 1.66,
+    "away": 1.03
+   },
+   "model": {
+    "home": 0.5196,
+    "draw": 0.2445,
+    "away": 0.2359
+   },
+   "goal3": {
+    "home": [
+     0.191,
+     0.3162,
+     0.2617,
+     0.2311
+    ],
+    "away": [
+     0.3565,
+     0.3677,
+     0.1896,
+     0.0861
+    ]
+   },
+   "bookmakerOdds": null
+  },
+  {
+   "matchNumber": 6,
+   "home_jp": "アーセナル",
+   "away_jp": "イプスウィッチ タウン",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Arsenal",
+   "away_en": "Ipswich Town",
+   "expectedGoals": {
+    "home": 2.75,
+    "away": 0.57
+   },
+   "model": {
+    "home": 0.8265,
+    "draw": 0.12,
+    "away": 0.0535
+   },
+   "goal3": {
+    "home": [
+     0.0641,
+     0.1762,
+     0.2419,
+     0.5178
+    ],
+    "away": [
+     0.5645,
+     0.3228,
+     0.0923,
+     0.0204
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T15:00:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.1905,
+     7.5,
+     12.0
+    ],
+    "prob": [
+     0.79495,
+     0.12618,
+     0.07887
+    ]
+   }
+  },
+  {
+   "matchNumber": 7,
+   "home_jp": "ブレントフォード",
+   "away_jp": "クリスタル パレス",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Brentford",
+   "away_en": "Crystal Palace",
+   "expectedGoals": {
+    "home": 3.0,
+    "away": 0.97
+   },
+   "model": {
+    "home": 0.7788,
+    "draw": 0.1303,
+    "away": 0.0909
+   },
+   "goal3": {
+    "home": [
+     0.05,
+     0.1498,
+     0.2244,
+     0.5759
+    ],
+    "away": [
+     0.3779,
+     0.3677,
+     0.1789,
+     0.0754
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T15:00:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.6061,
+     4.4,
+     4.9
+    ],
+    "prob": [
+     0.59074,
+     0.21563,
+     0.19363
+    ]
+   }
+  },
+  {
+   "matchNumber": 8,
+   "home_jp": "ＡＦＣボーンマウス",
+   "away_jp": "アストン ヴィラ",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "AFC Bournemouth",
+   "away_en": "Aston Villa",
+   "expectedGoals": {
+    "home": 1.24,
+    "away": 1.6
+   },
+   "model": {
+    "home": 0.2955,
+    "draw": 0.2464,
+    "away": 0.4581
+   },
+   "goal3": {
+    "home": [
+     0.2903,
+     0.3591,
+     0.222,
+     0.1286
+    ],
+    "away": [
+     0.2021,
+     0.3231,
+     0.2584,
+     0.2164
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T17:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     2.15,
+     3.7,
+     3.05
+    ],
+    "prob": [
+     0.43745,
+     0.25419,
+     0.30836
+    ]
+   }
+  },
+  {
+   "matchNumber": 9,
+   "home_jp": "チェルシー",
+   "away_jp": "ニューカッスル ユナイテッド",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Chelsea",
+   "away_en": "Newcastle United",
+   "expectedGoals": {
+    "home": 1.73,
+    "away": 1.81
+   },
+   "model": {
+    "home": 0.3714,
+    "draw": 0.2213,
+    "away": 0.4073
+   },
+   "goal3": {
+    "home": [
+     0.1781,
+     0.3073,
+     0.2651,
+     0.2496
+    ],
+    "away": [
+     0.1631,
+     0.2957,
+     0.2682,
+     0.273
+    ]
+   },
+   "bookmakerOdds": null
+  },
+  {
+   "matchNumber": 10,
+   "home_jp": "ノッティンガム フォレスト",
+   "away_jp": "フラム",
+   "competition": "Premier League",
+   "data": "従来",
+   "home_en": "Nottingham Forest",
+   "away_en": "Fulham",
+   "expectedGoals": {
+    "home": 1.37,
+    "away": 0.8
+   },
+   "model": {
+    "home": 0.5023,
+    "draw": 0.2779,
+    "away": 0.2198
+   },
+   "goal3": {
+    "home": [
+     0.2539,
+     0.348,
+     0.2386,
+     0.1595
+    ],
+    "away": [
+     0.4476,
+     0.3598,
+     0.1446,
+     0.048
+    ]
+   },
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2027-01-02T15:00:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.9091,
+     3.5,
+     4.0
+    ],
+    "prob": [
+     0.49438,
+     0.26966,
+     0.23596
+    ]
+   }
+  }
+ ]
+}

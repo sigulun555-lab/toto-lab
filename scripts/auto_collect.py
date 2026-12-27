@@ -346,6 +346,12 @@ if __name__ == '__main__':
         print('SHADOW', len(shadow_compare.run(a.root)['matches']), '試合')  # 本番と別の方式の比較。失敗は知らせるだけ
     except Exception as e:
         print('SHADOW PROBLEM', type(e).__name__, e)
+    try:
+        import build_screen_rounds
+        for b in build_screen_rounds.run()['problems']:  # 画面のデータ。使えない予想ファイルは知らせるだけ
+            print('SCREEN PROBLEM', b)
+    except Exception as e:
+        print('SCREEN PROBLEM', type(e).__name__, e)
     for b in bad:
         print('PROBLEM', b)
     sys.exit(1 if bad else 0)

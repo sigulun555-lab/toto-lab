@@ -16,6 +16,8 @@ ESPN = {'Avispa Fukuoka': 'アビスパ福岡', 'Cerezo Osaka': 'セレッソ大
         'Nagoya Grampus': '名古屋グランパス', 'Sanfrecce Hiroshima': 'サンフレッチェ広島', 'Shimizu S-Pulse': '清水エスパルス', 'Tokyo Verdy 1969': '東京ヴェルディ', 'Urawa Red Diamonds': '浦和レッズ',
         'V-Varen Nagasaki': 'V・ファーレン長崎', 'Vissel Kobe': 'ヴィッセル神戸', 'Yokohama F. Marinos': '横浜F・マリノス'}
 
+HIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data/history')
+
 
 def one(s):
     return RENAMED.get(a.key(s), a.key(s))
@@ -24,7 +26,8 @@ def one(s):
 def load(root='data/auto'):
     """日程と結果の全試合。名前は正式名（全角・空白をそろえた形）。"""
     out = []
-    for f in sorted(glob.glob(f'{root}/jleague/j*.json')):
+    # J2・J3百年構想リーグ（2026年2〜6月、400試合）は12/27にユーザー承認で追加。league は 'j2j3'
+    for f in sorted(glob.glob(f'{root}/jleague/j*.json')) + sorted(glob.glob(f'{HIST}/j2j3_100y/*.json')):
         for m in json.load(open(f, encoding='utf-8'))['matches']:
             out.append({**m, 'day': dt.date.fromisoformat(m['date']), 'home': one(m['home']), 'away': one(m['away'])})
     assert out, 'Jリーグの結果が無い'

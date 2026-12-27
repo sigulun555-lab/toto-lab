@@ -6,7 +6,7 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 sys.path.insert(0, 'scripts'); import auto_collect as a, auto_research as R, domestic_model as d
 def rows(ms): return [(m['day'], m['home'], m['away'], *m['score'], None, m['league'], m['section']) for m in ms if m['state'] == 'game-over' and None not in m['score']]
-BASE = rows(d.load())
+BASE = [m for m in rows(d.load()) if m[6] != 'j2j3']  # load() は12/27から400試合も含むので、ここで外す
 EX = rows([{**m, 'day': dt.date.fromisoformat(m['date']), 'home': d.one(m['home']), 'away': d.one(m['away'])} for f in sorted(glob.glob('data/history/j2j3_100y/*.json')) for m in json.load(open(f, encoding='utf-8'))['matches']])
 SETS = {'今': BASE, '足す': BASE + EX, '足す(順位決定戦を除く)': BASE + [m for m in EX if 'プレーオフ' not in m[7]]}
 TEST = [m for m in BASE if m[0] >= dt.date(2026, 8, 1)]

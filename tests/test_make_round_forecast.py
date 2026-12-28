@@ -7,8 +7,10 @@ MO, MK, OD = [.6, .2, .2], [.4, .3, .3], [.5, .3, .2]
 
 class T(unittest.TestCase):
     def test_new_mix_start_round_per_competition(self):
-        for r, c in ((1685, 'Premier League'), (1687, 'Premier League'), (1688, 'Bundesliga'), (1688, 'FA Cup'), (1693, 'J1'), (1693, 'J2'), (1693, 'J3')):
-            self.assertEqual(f.production_mix(r, c, MO, MK, OD), ([.45, .3, .25], f.NEW, None))
+        e8, e7, e5 = ([.48, .3, .22], 'オッズ80%+投票20%', None), ([.47, .3, .23], 'オッズ70%+投票30%', None), ([.45, .3, .25], 'オッズ50%+投票50%', None)
+        for r, c, e in ((1685, 'Premier League', e8), (1687, 'Premier League', e8), (1688, 'Bundesliga', e8), (1693, 'J1', e7),
+                        (1688, 'FA Cup', e5), (1693, 'J2', e5), (1693, 'J3', e5)):
+            self.assertEqual(f.production_mix(r, c, MO, MK, OD), e)
         for r, c in ((1684, 'Premier League'), (1687, 'Bundesliga'), (1687, 'FA Cup'), (1690, 'UCL'), (1692, 'J1'), (1692, 'J2'), (1700, '国内（リーグ戦以外）'), (1700, None)):
             self.assertEqual(f.production_mix(r, c, MO, MK, OD), ([.46, .27, .27], f.OLD, None))
 
@@ -47,7 +49,7 @@ class T(unittest.TestCase):
         self.assertEqual(list(o), [('J2', '横浜FC', '栃木シティ')]); self.assertEqual(w, [])
         q = f.pick_odds('J2', ('横浜FC', '栃木シティ'), {}, o)
         self.assertEqual(q['source'], 'FootyStats'); self.assertAlmostEqual(sum(q['prob']), 1, 4)
-        self.assertEqual(f.production_mix(1693, 'J2', MO, MK, q['prob'])[1], f.NEW)
+        self.assertEqual(f.production_mix(1693, 'J2', MO, MK, q['prob'])[1], 'オッズ50%+投票50%')
         self.assertEqual(fs.parse(self.page('February 18, 2027\n' + row), day)[0], {})  # もう始まった試合
         for body in ('Unfortunately, no future matches with odds were detected.', 'February 20, 2027\n[Yokohama vs Nowhere](u)\n1.7\n3.6\n4.2', 'February 20, 2027\n[Yokohama vs Tochigi](u)\n1.7\n3.6\nBTTS'):
             o, w = fs.parse(self.page(body), day); self.assertEqual(o, {}); self.assertTrue(w)

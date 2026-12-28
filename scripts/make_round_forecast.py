@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """本番（Claude）の予想を作る共通スクリプト。配合の決まりはここだけに置く。
 
-配合（12/27 ユーザー承認）:
-  勝敗 = 締切前オッズ50% + 公式投票率50% … プレミアは第1685回から、ブンデスとFA杯は第1688回から
-                                            J1〜J3のリーグ戦は国内の再開後（第1693回以降）
+配合（12/27・12/28 ユーザー承認）:
+  勝敗 = 締切前オッズ + 公式投票率
+    80% + 20% … プレミア（第1685回から）、ブンデス（第1688回から）
+    70% + 30% … J1のリーグ戦（第1693回以降）
+    50% + 50% … FA杯（第1688回から）、J2・J3のリーグ戦（第1693回以降）
   それ以外（上より前の回、CL・国内のカップ戦、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
 オッズ: football-data.co.uk の各社平均。無ければ ESPN（1社）。FA杯とJ1は ESPN だけ。
   J2・J3は FootyStats（1社。自動では取れないので、scripts/footystats_odds.py の説明どおりに取ったJSONを --jodds で渡す。渡さなければ従来の配合になり、注意が出る）。
@@ -27,8 +29,8 @@ ESPN_NAME = {'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Bright
              'Barcelona': 'FC Barcelona', 'Bodo/Glimt': 'Bodø/Glimt', 'Como': 'Como 1907', 'Feyenoord Rotterdam': 'Feyenoord', 'Internazionale': 'Inter Milan', 'LASK Linz': 'LASK', 'Lens': 'RC Lens',
              'Lille': 'LOSC Lille', 'Napoli': 'SSC Napoli', 'Villarreal': 'Villarreal CF'}
 ESPN_NAME.update(dom.ESPN)
-# オッズの割合（残りが投票）。国内と海外で別々に決める（12/28 ユーザーの希望）。数字を変えるのはユーザーの承認後だけ
-ODDS_WEIGHT = {'Premier League': .5, 'Bundesliga': .5, 'FA Cup': .5, 'J1': .5, 'J2': .5, 'J3': .5}
+# オッズの割合（残りが投票）。国内と海外で別々（12/28 ユーザー承認）。数字を変えるのはユーザーの承認後だけ
+ODDS_WEIGHT = {'Premier League': .8, 'Bundesliga': .8, 'FA Cup': .5, 'J1': .7, 'J2': .5, 'J3': .5}
 OLD, OUT = 'モデル30%+投票70%', 'data/overseas/predictions'
 
 

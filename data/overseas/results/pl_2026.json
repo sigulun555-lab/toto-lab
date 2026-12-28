@@ -1680,9 +1680,9 @@
    "matchday": "17. Spieltag",
    "home": "Coventry City",
    "away": "Chelsea FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 86696,
@@ -1690,9 +1690,9 @@
    "matchday": "17. Spieltag",
    "home": "Manchester United FC",
    "away": "Nottingham Forest",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 86691,
@@ -1700,9 +1700,9 @@
    "matchday": "17. Spieltag",
    "home": "Crystal Palace FC",
    "away": "FC Arsenal",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 86704,

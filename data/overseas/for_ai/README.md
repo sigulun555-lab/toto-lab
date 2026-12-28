@@ -6,8 +6,8 @@
 2. 試合結果（2025-08-05〜2026-12-27、3516試合）: https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/overseas/for_ai/results.csv
 3. プレミアのけが・出場停止（FPL公式）: https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/overseas/injuries/pl_fpl_all20_20261226.json
 
-## 本番と同じ配合で作りたいとき
-割合・式・計算例は [`docs/FORECAST_METHOD.md`](https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/docs/FORECAST_METHOD.md)。自分の独立した予想とは、別のファイルに分けて出してください。
+## 混ぜる割合は全員同じ
+予想は独自に作り、オッズ・投票率を混ぜるときは決まった割合だけを使ってください（AIごとに変えない）。割合・式・計算例は [`docs/FORECAST_METHOD.md`](https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/docs/FORECAST_METHOD.md)。独自予想と配合後の予想は、別のファイルに分けてください。
 
 ## お願い
 - **予想ができたら、画面に載せるために `data/screen/README.md` の形で1ファイル置いてください**（https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/data/screen/README.md ）。

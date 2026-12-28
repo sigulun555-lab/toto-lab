@@ -35,8 +35,8 @@ open(f'{O}/README.md', 'w', encoding='utf-8').write(f'''# 他のAI向け: 第168
 2. 試合結果（{rows[0][1].date()}〜{rows[-1][1].date()}、{len(rows)}試合）: {RAW}for_ai/results.csv
 3. プレミアのけが・出場停止（FPL公式）: {RAW}injuries/{inj}
 
-## 本番と同じ配合で作りたいとき
-割合・式・計算例は [`docs/FORECAST_METHOD.md`](https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/docs/FORECAST_METHOD.md)。自分の独立した予想とは、別のファイルに分けて出してください。
+## 混ぜる割合は全員同じ
+予想は独自に作り、オッズ・投票率を混ぜるときは決まった割合だけを使ってください（AIごとに変えない）。割合・式・計算例は [`docs/FORECAST_METHOD.md`](https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/docs/FORECAST_METHOD.md)。独自予想と配合後の予想は、別のファイルに分けてください。
 
 ## お願い
 - **予想ができたら、画面に載せるために `data/screen/README.md` の形で1ファイル置いてください**（https://github.com/sigulun555-lab/toto-lab/blob/claude/overseas-teams-schedule/data/screen/README.md ）。

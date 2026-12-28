@@ -8,8 +8,8 @@
     50% + 50% … FA杯（第1688回から）、J2・J3のリーグ戦（第1693回以降）
   それ以外（上より前の回、CL・国内のカップ戦、オッズが取れない試合） = モデル30% + 公式投票率70%
   GOAL3（12/28 ユーザー承認。割合は GOAL3_WEIGHT）
-    プレミア・ブンデス = 締切前オッズから出した得点60% + 公式投票率40%（scripts/odds_goals.py）
-    ほかの海外（CL・FA杯）とオッズが取れない海外の試合 = モデル60% + 投票40%、国内 = モデル50% + 投票50%
+    プレミア・ブンデスと、第1690・1692回のCL = 締切前オッズから出した得点60% + 公式投票率40%（scripts/odds_goals.py）
+    ほかの海外（FA杯、ほかの回のCL）とオッズが取れない海外の試合 = モデル60% + 投票40%、国内 = モデル50% + 投票50%
 オッズ: football-data.co.uk の各社平均。無ければ ESPN（1社）。FA杯とJ1は ESPN だけ。
   J2・J3は FootyStats（1社。自動では取れないので、scripts/footystats_odds.py の説明どおりに取ったJSONを --jodds で渡す。渡さなければ従来の配合になり、注意が出る）。
 国内の回（全試合がJリーグのクラブ）は自動で見分け、計算は scripts/domestic_model.py（単純ポアソン）を使う。
@@ -35,7 +35,7 @@ ESPN_NAME.update(dom.ESPN)
 # オッズの割合（残りが投票）。国内と海外で別々（12/28 ユーザー承認）。数字を変えるのはユーザーの承認後だけ
 ODDS_WEIGHT = {'Premier League': .8, 'Bundesliga': .8, 'FA Cup': .5, 'J1': .7, 'J2': .5, 'J3': .5}
 GOAL3_WEIGHT = {'海外': .6, '国内': .5}  # GOAL3の「オッズの得点」か「モデル」の割合（残りが投票）
-GOAL3_ODDS = ('Premier League', 'Bundesliga')  # GOAL3にオッズを使う大会（検証で良かった2つだけ。J1は上乗せが見えなかった）
+GOAL3_ODDS = {'Premier League': None, 'Bundesliga': None, 'UCL': (1690, 1692)}  # GOAL3にオッズを使う大会と回（None＝全部の回）。CLは2つの回だけ（12/28 ユーザー承認）。J1は上乗せが見えず、入れない
 OLD, OUT = 'モデル30%+投票70%', 'data/overseas/predictions'
 
 
@@ -50,9 +50,13 @@ def production_mix(rnd, competition, model, market, odds):
     return [round(x / sum(p), 4) for x in p], how, note
 
 
-def goal3_odds(competition, o):
+def uses_goal3_odds(rnd, competition):
+    return competition in GOAL3_ODDS and (GOAL3_ODDS[competition] is None or int(rnd) in GOAL3_ODDS[competition])
+
+
+def goal3_odds(rnd, competition, o):
     """オッズから出した各チームの得点（0/1/2/3点以上）。使えないときは None。1X2と合計点は同じ情報源のものを使う。"""
-    for s in (o, (o or {}).get('latestESPN_recordOnly')) if competition in GOAL3_ODDS else ():
+    for s in (o, (o or {}).get('latestESPN_recordOnly')) if uses_goal3_odds(rnd, competition) else ():
         t = (s or {}).get('total')
         if t:
             l = odds_goals.goals(s['prob'], t['over'], t['line'])
@@ -152,9 +156,9 @@ def main():
             r = {'no': m['no'], 'home_jp': m['home'], 'away_jp': m['away'], 'competition': q.get('competition') or ('Premier League' if int(rnd) == 1685 else None)}  # 1685回の対戦表には大会名が無い（全部プレミア）
             if w == 4:
                 o = pick_odds(r['competition'], (clubs.get(k[0]), clubs.get(k[1])), odds, single) if not domestic else None
-                og = goal3_odds(r['competition'], o)
+                og = goal3_odds(rnd, r['competition'], o)
                 r.update(oddsGoals=og, mix=gmix.replace('モデル', 'オッズの得点') if og else gmix)
-                if r['competition'] in GOAL3_ODDS and not og:
+                if uses_goal3_odds(rnd, r['competition']) and not og:
                     warn.append(f"GOAL3 {m['no']} {m['home']}: オッズの得点が作れず、モデルを使用")
                 for j, s in enumerate(('home', 'away')):
                     v = rows[2 * i + j]['votes']; mk = [x / sum(v) for x in v]; b = [gw * x + (1 - gw) * y for x, y in zip((og or q['goal3'])[s], mk)]
@@ -172,7 +176,7 @@ def main():
     main_p = prods.get('toto') or [dict(x) for n in ('mini toto A組', 'mini toto B組') for x in prods.get(n, [])]
     doc = {'round': int(rnd), 'version': ver, 'deadlineJST': dl.astimezone(a.JST).strftime('%Y-%m-%d %H:%M'), 'author': 'Claude',
            'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': [a.ODDS, 'site.api.espn.com', 'footystats.org（J2・J3）'], 'oddsStatus': {'football-data': ostat, 'ESPN': bad or 'ok'},
-           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）がオッズ＋投票（割合は mix）、それ以外は{OLD}。GOAL3は、プレミア・ブンデスがオッズから出した得点{gw:.0%}＋投票{1 - gw:.0%}、ほかは{gmix}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦がオッズ＋投票（割合は mix）、カップ戦・オッズの無い試合は{OLD}。GOAL3は{gmix}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
+           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）がオッズ＋投票（割合は mix）、それ以外は{OLD}。GOAL3は、プレミア・ブンデス（とCLの第1690・1692回）がオッズから出した得点{gw:.0%}＋投票{1 - gw:.0%}、ほかは{gmix}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦がオッズ＋投票（割合は mix）、カップ戦・オッズの無い試合は{OLD}。GOAL3は{gmix}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
            'matches': [{'matchNumber': i + 1, **x} for i, x in enumerate(main_p)], 'products': prods}
     for n, ms in prods.items():
         print('##', n)

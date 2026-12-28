@@ -1,0 +1,297 @@
+{
+ "note": "締切前の最後の記録だけで採点。小さいほど良い。採用の判定はここでは行わない。母集団が方式ごとに違う場合があるので、比較は samePairs を見る。",
+ "summary": {
+  "vote": {
+   "n": 10,
+   "logloss": 1.0174,
+   "hits": 6
+  },
+  "vote_pow090": {
+   "n": 10,
+   "logloss": 1.0141,
+   "hits": 6
+  },
+  "vote_fix": {
+   "n": 10,
+   "logloss": 1.0223,
+   "hits": 6
+  },
+  "current_model30_vote70": {
+   "n": 10,
+   "logloss": 1.0396,
+   "hits": 6
+  },
+  "odds": {
+   "n": 10,
+   "logloss": 1.0542,
+   "hits": 6
+  },
+  "odds30_vote70": {
+   "n": 10,
+   "logloss": 1.0265,
+   "hits": 6
+  },
+  "odds50_vote50": {
+   "n": 10,
+   "logloss": 1.0335,
+   "hits": 6
+  }
+ },
+ "samePairs": {
+  "n": 10,
+  "rounds": 1,
+  "gain_odds30_over_current": 0.0131
+ },
+ "matches": [
+  {
+   "round": 1684,
+   "home": "アストン ヴィラ",
+   "away": "リーズ ユナイテッド",
+   "outcome": "H",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 0.81939,
+    "vote_pow090": 0.84464,
+    "current_model30_vote70": 0.8536,
+    "odds": 0.83338,
+    "odds30_vote70": 0.82357,
+    "odds50_vote50": 0.82636,
+    "vote_fix": 0.86266
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "odds": 1,
+    "odds30_vote70": 1,
+    "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1684,
+   "home": "フラム",
+   "away": "ブライトンアンドホーヴアルビオ",
+   "outcome": "A",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 0.49119,
+    "vote_pow090": 0.53688,
+    "current_model30_vote70": 0.47939,
+    "odds": 0.69509,
+    "odds30_vote70": 0.54811,
+    "odds50_vote50": 0.58796,
+    "vote_fix": 0.73653
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "odds": 1,
+    "odds30_vote70": 1,
+    "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1684,
+   "home": "イプスウィッチ タウン",
+   "away": "ブレントフォード",
+   "outcome": "D",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 1.41346,
+    "vote_pow090": 1.36673,
+    "current_model30_vote70": 1.51486,
+    "odds": 1.4682,
+    "odds30_vote70": 1.42958,
+    "odds50_vote50": 1.44045,
+    "vote_fix": 1.27651
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "odds": 0,
+    "odds30_vote70": 0,
+    "odds50_vote50": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1684,
+   "home": "ハル シティ",
+   "away": "リヴァプール",
+   "outcome": "D",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 1.34477,
+    "vote_pow090": 1.31275,
+    "current_model30_vote70": 1.31651,
+    "odds": 1.55188,
+    "odds30_vote70": 1.40255,
+    "odds50_vote50": 1.44295,
+    "vote_fix": 1.26493
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "odds": 0,
+    "odds30_vote70": 0,
+    "odds50_vote50": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1684,
+   "home": "コヴェントリー シティ",
+   "away": "チェルシー",
+   "outcome": "A",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 0.44942,
+    "vote_pow090": 0.49671,
+    "current_model30_vote70": 0.47383,
+    "odds": 0.55075,
+    "odds30_vote70": 0.47875,
+    "odds50_vote50": 0.4988,
+    "vote_fix": 0.7067
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "odds": 1,
+    "odds30_vote70": 1,
+    "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1684,
+   "home": "エヴァートン",
+   "away": "サンダーランド",
+   "outcome": "A",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 1.57407,
+    "vote_pow090": 1.52138,
+    "current_model30_vote70": 1.50824,
+    "odds": 1.52124,
+    "odds30_vote70": 1.55794,
+    "odds50_vote50": 1.54731,
+    "vote_fix": 1.38806
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "odds": 0,
+    "odds30_vote70": 0,
+    "odds50_vote50": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1684,
+   "home": "トテナム ホットスパー",
+   "away": "ＡＦＣボーンマウス",
+   "outcome": "H",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 0.81939,
+    "vote_pow090": 0.84485,
+    "current_model30_vote70": 0.81654,
+    "odds": 0.86263,
+    "odds30_vote70": 0.83218,
+    "odds50_vote50": 0.84079,
+    "vote_fix": 0.86341
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "odds": 1,
+    "odds30_vote70": 1,
+    "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1684,
+   "home": "ニューカッスル ユナイテッド",
+   "away": "マンチェスター シティ",
+   "outcome": "A",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 0.52476,
+    "vote_pow090": 0.56913,
+    "current_model30_vote70": 0.65931,
+    "odds": 0.67378,
+    "odds30_vote70": 0.56718,
+    "odds50_vote50": 0.59649,
+    "vote_fix": 0.76151
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "odds": 1,
+    "odds30_vote70": 1,
+    "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1684,
+   "home": "クリスタル パレス",
+   "away": "アーセナル",
+   "outcome": "D",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 1.83508,
+    "vote_pow090": 1.7267,
+    "current_model30_vote70": 1.8554,
+    "odds": 1.62679,
+    "odds30_vote70": 1.76791,
+    "odds50_vote50": 1.72552,
+    "vote_fix": 1.45017
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "odds": 0,
+    "odds30_vote70": 0,
+    "odds50_vote50": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1684,
+   "home": "マンチェスター ユナイテッド",
+   "away": "ノッティンガム フォレスト",
+   "outcome": "H",
+   "snapshot": "20261226T085907Z.json",
+   "logloss": {
+    "vote": 0.90288,
+    "vote_pow090": 0.92143,
+    "current_model30_vote70": 0.91869,
+    "odds": 0.75856,
+    "odds30_vote70": 0.85736,
+    "odds50_vote50": 0.82812,
+    "vote_fix": 0.91202
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "odds": 1,
+    "odds30_vote70": 1,
+    "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  }
+ ]
+}

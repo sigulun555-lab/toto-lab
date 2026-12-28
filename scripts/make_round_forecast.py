@@ -27,14 +27,17 @@ ESPN_NAME = {'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Bright
              'Barcelona': 'FC Barcelona', 'Bodo/Glimt': 'Bodø/Glimt', 'Como': 'Como 1907', 'Feyenoord Rotterdam': 'Feyenoord', 'Internazionale': 'Inter Milan', 'LASK Linz': 'LASK', 'Lens': 'RC Lens',
              'Lille': 'LOSC Lille', 'Napoli': 'SSC Napoli', 'Villarreal': 'Villarreal CF'}
 ESPN_NAME.update(dom.ESPN)
-OLD, NEW, OUT = 'モデル30%+投票70%', 'オッズ50%+投票50%', 'data/overseas/predictions'
+# オッズの割合（残りが投票）。国内と海外で別々に決める（12/28 ユーザーの希望）。数字を変えるのはユーザーの承認後だけ
+ODDS_WEIGHT = {'Premier League': .5, 'Bundesliga': .5, 'FA Cup': .5, 'J1': .5, 'J2': .5, 'J3': .5}
+OLD, OUT = 'モデル30%+投票70%', 'data/overseas/predictions'
 
 
 def production_mix(rnd, competition, model, market, odds):
     """(確率, 使った配合, 注意) を返す。odds は勝・分・負の確率か None。"""
     target = int(rnd) >= ODDS_FROM.get(competition, 10 ** 9)
     if target and odds:
-        p, how, note = [.5 * o + .5 * v for o, v in zip(odds, market)], NEW, None
+        w = ODDS_WEIGHT[competition]
+        p, how, note = [w * o + (1 - w) * v for o, v in zip(odds, market)], f'オッズ{w:.0%}+投票{1 - w:.0%}', None
     else:
         p, how, note = [.3 * m + .7 * v for m, v in zip(model, market)], OLD, 'オッズが取れず従来の配合' if target else None
     return [round(x / sum(p), 4) for x in p], how, note

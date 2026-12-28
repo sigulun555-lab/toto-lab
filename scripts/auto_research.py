@@ -220,7 +220,8 @@ def run(root, now=None, limit=PER_RUN):
     step('payouts', lambda: collect_payouts(d, limit))
     step('payout_study', lambda: payout_study(d))
     last = st.get('oddsRunAt')
-    if not last or now - dt.datetime.fromisoformat(last) > dt.timedelta(days=7):
+    # football-data は週2回までの決まり。自動収集が取りに行った回にだけ、4週に1度
+    if a.fd_just_fetched(root, now) and (not last or now - dt.datetime.fromisoformat(last) > dt.timedelta(days=28)):
         n = len(bad); step('odds', odds_study)
         if len(bad) == n:
             st['oddsRunAt'] = now.isoformat(timespec='seconds')

@@ -133,11 +133,8 @@ def main():
             f = os.path.join(t, 'm.json')
             subprocess.run([sys.executable, 'scripts/overseas_predict_round.py', rnd, f], check=True, stdout=subprocess.DEVNULL)
             M = {(a.key(m['home_jp']), a.key(m['away_jp'])): m for m in json.load(open(f, encoding='utf-8'))['matches']}
-    odds, ostat = {}, 'ok'
-    try:
-        odds = a.load_odds(a.get(a.ODDS + 'fixtures.csv').lstrip('\ufeff'), now)
-    except RuntimeError as e:
-        ostat = f'取得失敗: {e}'
+    odds = a.fd_saved_odds('data/auto', now)  # football-data は週2回までの決まり。自動収集が保存した値だけを使い、ここでは取りに行かない
+    ostat = f'保存済み {len(odds)}試合'
     single, bad = espn({'J1'} if domestic else {c for c, r0 in ODDS_FROM.items() if int(rnd) >= r0 and c not in ('J1', 'J2', 'J3')} | {'UCL'}, now)  # CLは記録だけで、配合には使わない
     if '--jodds' in sys.argv:
         for f in sys.argv[sys.argv.index('--jodds') + 1].split(','):

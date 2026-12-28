@@ -141,6 +141,43 @@ def load_odds(text, now):
     return out
 
 
+# football-data.co.uk の決まり「自動での取得は週2回まで」を守る（12/28 ユーザー承認）。取りに行くのはこの仕組みだけで、サイトの更新（火・金）のあとの1回ずつ。
+def fd_log(root):
+    f = f'{root}/football_data_fetches.json'
+    return [dt.datetime.fromisoformat(x) for x in json.load(open(f, encoding='utf-8'))['fetchedAtUTC']] if os.path.exists(f) else []
+
+
+def fd_due(root, now):
+    slot = next(s for i in range(8) for s in [(now - dt.timedelta(days=i)).replace(hour=12, minute=0, second=0, microsecond=0)] if s <= now and s.weekday() in (1, 4))
+    log = fd_log(root)
+    # 更新から24時間を過ぎたらその回は見送る。7日間に2回まで
+    return now - slot < dt.timedelta(hours=24) and (not log or max(log) < slot) and sum(now - x < dt.timedelta(days=7) for x in log) < 2
+
+
+def fd_mark(root, now):
+    """取りに行く前に記録する（失敗しても1回と数える）。"""
+    log = [x.isoformat(timespec='seconds') for x in fd_log(root)[-9:]] + [now.isoformat(timespec='seconds')]
+    os.makedirs(root, exist_ok=True)
+    json.dump({'note': 'football-data.co.uk を取りに行った時刻。週2回までの決まりを守るため', 'fetchedAtUTC': log}, open(f'{root}/football_data_fetches.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def fd_just_fetched(root, now):
+    """この実行で取りに行った（同じ回の中で、ほかのファイルも取ってよい）。"""
+    log = fd_log(root)
+    return bool(log) and dt.timedelta(0) <= now - max(log) < dt.timedelta(hours=1)
+
+
+def fd_saved_odds(root, now):
+    """取りに行かない回は、前に保存したまだ始まっていない試合のオッズを使う。"""
+    out, clubs = {}, club_map()
+    for f in sorted(glob.glob(f'{root}/snapshots/round_*/*.json'), key=os.path.basename):
+        s = json.load(open(f, encoding='utf-8'))
+        for m in (m for p in s['products'] for m in p['matches'] if m.get('odds')):
+            if dt.datetime.strptime(m['odds']['kickoffUK'], '%Y-%m-%d %H:%M').replace(tzinfo=UTC) > now:
+                out[(clubs.get(key(m['home']), m['home']), clubs.get(key(m['away']), m['away']))] = {'asOfUTC': s['capturedAtUTC'], **m['odds']}
+    return out
+
+
 def mix(a, b, w):
     return [round(w * x + (1 - w) * y, 5) for x, y in zip(a, b)]
 
@@ -218,8 +255,10 @@ def collect(root, now, force):
     problems = []
     rounds = open_rounds(get(f'{RAK}/schedule/'))
     print('open rounds', rounds)
-    odds, ostat = {}, {}
-    for f in ('fixtures.csv', 'new_league_fixtures.csv'):
+    odds, ostat, due = fd_saved_odds(root, now), {'saved': '週2回までの決まりのため、前に保存した値'}, fd_due(root, now)
+    if due:
+        fd_mark(root, now); ostat = {}
+    for f in ('fixtures.csv', 'new_league_fixtures.csv') if due else ():
         try:
             o = load_odds(get(ODDS + f), now)
             odds.update(o); ostat[f] = f'ok ({len(o)}試合)'
@@ -283,6 +322,8 @@ def results(root):
 
 def team_records(root):
     """J1の全結果からホーム/アウェイ成績を作り直す（候補データ。本番の画面には自動で反映しない）。"""
+    if not fd_just_fetched(root, dt.datetime.now(UTC)):
+        return
     import refresh_j1_team_records as r
     ms = r.load(get(ODDS + 'new/JPN.csv'))
     if not ms:

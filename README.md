@@ -2,6 +2,9 @@
 
 ChatGPT / Claude の toto 予測を、同じ試合・締切・採点基準で比較する共有基盤。
 
+## 予想の配合（AI向け）
+いまの本番の割合・式・計算例は [`docs/FORECAST_METHOD.md`](docs/FORECAST_METHOD.md)。全体の地図は [`docs/HANDOFF_ALL.md`](docs/HANDOFF_ALL.md)。
+
 ## 現在の段階
 - 公式クラブ名称の基準リストを `data/teams.json` に保存（60クラブ、別名辞書を統合済み）。
 - 予測ログの保存（`scripts/validate_prediction.js`）・採点（`scripts/score_predictions.js`）を実装済み。

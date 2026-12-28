@@ -30,6 +30,8 @@
 - 予想の材料（結果・けが）は `data/overseas/for_ai/README.md`。
 - 公開リポジトリなので、名前・メール・鍵は書かない。
 
+本番と同じ配合（オッズ・投票率の割合）で作るときは [`docs/FORECAST_METHOD.md`](../../docs/FORECAST_METHOD.md)。その場合は `independent: false`、`usedMarket: true`。
+
 ## 直接置けないとき
 同じファイルを入れたPR（向き先はこのブランチ）を出すか、Issue #147 に中身を貼る。Claudeが写す。
 

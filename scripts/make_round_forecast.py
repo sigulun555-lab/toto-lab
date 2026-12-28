@@ -6,7 +6,8 @@
     80% + 20% … プレミア（第1685回から）、ブンデス（第1688回から）
     70% + 30% … J1のリーグ戦（第1693回以降）
     50% + 50% … FA杯（第1688回から）、J2・J3のリーグ戦（第1693回以降）
-  それ以外（上より前の回、CL・国内のカップ戦、オッズが取れない試合、GOAL3） = モデル30% + 公式投票率70%
+  それ以外（上より前の回、CL・国内のカップ戦、オッズが取れない試合） = モデル30% + 公式投票率70%
+  GOAL3 = モデル + 公式投票率。海外 60% + 40%、国内 50% + 50%（第1685回のv2から。12/28 ユーザー承認）
 オッズ: football-data.co.uk の各社平均。無ければ ESPN（1社）。FA杯とJ1は ESPN だけ。
   J2・J3は FootyStats（1社。自動では取れないので、scripts/footystats_odds.py の説明どおりに取ったJSONを --jodds で渡す。渡さなければ従来の配合になり、注意が出る）。
 国内の回（全試合がJリーグのクラブ）は自動で見分け、計算は scripts/domestic_model.py（単純ポアソン）を使う。
@@ -31,6 +32,7 @@ ESPN_NAME = {'AFC Bournemouth': 'Bournemouth', 'Brighton & Hove Albion': 'Bright
 ESPN_NAME.update(dom.ESPN)
 # オッズの割合（残りが投票）。国内と海外で別々（12/28 ユーザー承認）。数字を変えるのはユーザーの承認後だけ
 ODDS_WEIGHT = {'Premier League': .8, 'Bundesliga': .8, 'FA Cup': .5, 'J1': .7, 'J2': .5, 'J3': .5}
+GOAL3_MODEL_WEIGHT = {'海外': .6, '国内': .5}  # GOAL3の計算の割合（残りが投票）
 OLD, OUT = 'モデル30%+投票70%', 'data/overseas/predictions'
 
 
@@ -99,6 +101,7 @@ def main():
     assert now < dl, f'締切後（{dl}）なので作らない'
     M, warn = dom.predict_round([(m['home'], m['away'], m['date']) for p in sched for m in p['matches']], now.astimezone(a.JST).date())
     domestic = M is not None
+    gw = GOAL3_MODEL_WEIGHT['国内' if domestic else '海外']; gmix = f'モデル{gw:.0%}+投票{1 - gw:.0%}'
     if not domestic:
         with tempfile.TemporaryDirectory() as t:
             f = os.path.join(t, 'm.json')
@@ -126,8 +129,9 @@ def main():
             k = (a.key(m['home']), a.key(m['away'])); q = M[k]
             r = {'no': m['no'], 'home_jp': m['home'], 'away_jp': m['away'], 'competition': q.get('competition') or ('Premier League' if int(rnd) == 1685 else None)}  # 1685回の対戦表には大会名が無い（全部プレミア）
             if w == 4:
+                r['mix'] = gmix
                 for j, s in enumerate(('home', 'away')):
-                    v = rows[2 * i + j]['votes']; mk = [x / sum(v) for x in v]; b = [.3 * x + .7 * y for x, y in zip(q['goal3'][s], mk)]
+                    v = rows[2 * i + j]['votes']; mk = [x / sum(v) for x in v]; b = [gw * x + (1 - gw) * y for x, y in zip(q['goal3'][s], mk)]
                     r[s] = {'model': q['goal3'][s], 'votes': v, 'market': [round(x, 4) for x in mk], 'claude': [round(x / sum(b), 4) for x in b]}
             else:
                 v = rows[i]['votes']; mk = [x / sum(v) for x in v]; mo = [q['model'][z] for z in ('home', 'draw', 'away')]
@@ -142,12 +146,12 @@ def main():
     main_p = prods.get('toto') or [dict(x) for n in ('mini toto A組', 'mini toto B組') for x in prods.get(n, [])]
     doc = {'round': int(rnd), 'version': ver, 'deadlineJST': dl.astimezone(a.JST).strftime('%Y-%m-%d %H:%M'), 'author': 'Claude',
            'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': [a.ODDS, 'site.api.espn.com', 'footystats.org（J2・J3）'], 'oddsStatus': {'football-data': ostat, 'ESPN': bad or 'ok'},
-           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）がオッズ＋投票（割合は mix）、それ以外とGOAL3は{OLD}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦がオッズ＋投票（割合は mix）、カップ戦・オッズの無い試合・GOAL3は{OLD}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
+           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）がオッズ＋投票（割合は mix）、それ以外は{OLD}。GOAL3は{gmix}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦がオッズ＋投票（割合は mix）、カップ戦・オッズの無い試合は{OLD}。GOAL3は{gmix}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
            'matches': [{'matchNumber': i + 1, **x} for i, x in enumerate(main_p)], 'products': prods}
     for n, ms in prods.items():
         print('##', n)
         for m in ms:
-            print(m['no'], m['home_jp'], m['away_jp'], *([m['claude'], m['mix'], (m['bookmakerOdds'] or {}).get('source', 'オッズなし'), '従来なら', m['previousMix_recordOnly'], m.get('note', '')] if 'claude' in m else [m['home']['claude'], m['away']['claude']]))
+            print(m['no'], m['home_jp'], m['away_jp'], *([m['claude'], m['mix'], (m['bookmakerOdds'] or {}).get('source', 'オッズなし'), '従来なら', m['previousMix_recordOnly'], m.get('note', '')] if 'claude' in m else [m['home']['claude'], m['away']['claude'], m['mix']]))
     print('注意', warn or 'なし')
     if not dry:
         out, mk = (f'data/domestic/round_{rnd}',) * 2 if domestic else (OUT, 'data/overseas/market')

@@ -1,0 +1,351 @@
+{
+"source": "https://fantasy.premierleague.com/api/bootstrap-static/",
+"fetchedAtUTC": "2026-12-28T17:56:53+00:00",
+"scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
+"players": [
+{
+"team": "Arsenal",
+"player": "Saka",
+"status": "i",
+"chance_next_round": 0,
+"news": "Thigh injury - Expected back 2 Jan",
+"minutes": 596
+},
+{
+"team": "Aston Villa",
+"player": "Lindelöf",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hamstring injury - Expected back 2 Jan",
+"minutes": 1226
+},
+{
+"team": "Aston Villa",
+"player": "Alysson",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 663
+},
+{
+"team": "Aston Villa",
+"player": "Gomes",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 748
+},
+{
+"team": "Bournemouth",
+"player": "Truffert",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 1513
+},
+{
+"team": "Brighton",
+"player": "Dunk",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hip injury - Unknown return date",
+"minutes": 839
+},
+{
+"team": "Chelsea",
+"player": "João Pedro",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knee injury - 75% chance of playing",
+"minutes": 614
+},
+{
+"team": "Coventry City",
+"player": "Awoniyi",
+"status": "i",
+"chance_next_round": 0,
+"news": "Ankle injury - Unknown return date",
+"minutes": 487
+},
+{
+"team": "Coventry City",
+"player": "Yirenkyi",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 725
+},
+{
+"team": "Crystal Palace",
+"player": "Mateta",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hamstring injury - Unknown return date",
+"minutes": 489
+},
+{
+"team": "Crystal Palace",
+"player": "Timber",
+"status": "i",
+"chance_next_round": 0,
+"news": "Ankle injury - Expected back 2 Jan",
+"minutes": 598
+},
+{
+"team": "Fulham",
+"player": "Bobb",
+"status": "i",
+"chance_next_round": 0,
+"news": "Groin injury - Expected back 16 Jan",
+"minutes": 805
+},
+{
+"team": "Fulham",
+"player": "King",
+"status": "i",
+"chance_next_round": 0,
+"news": "Ankle injury - Expected back 16 Jan",
+"minutes": 1063
+},
+{
+"team": "Hull City",
+"player": "Coyle",
+"status": "d",
+"chance_next_round": 25,
+"news": "Concussion - 25% chance of playing",
+"minutes": 1027
+},
+{
+"team": "Hull City",
+"player": "Giles",
+"status": "d",
+"chance_next_round": 50,
+"news": "Calf injury - 50% chance of playing",
+"minutes": 934
+},
+{
+"team": "Hull City",
+"player": "McBurnie",
+"status": "i",
+"chance_next_round": 0,
+"news": "Thigh injury - Unknown return date",
+"minutes": 1204
+},
+{
+"team": "Hull City",
+"player": "Stroud",
+"status": "i",
+"chance_next_round": 0,
+"news": "Calf injury - Unknown return date",
+"minutes": 700
+},
+{
+"team": "Hull City",
+"player": "Mendy",
+"status": "d",
+"chance_next_round": 75,
+"news": "Thigh injury - 75% chance of playing",
+"minutes": 1112
+},
+{
+"team": "Hull City",
+"player": "Gourna-Douath",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 702
+},
+{
+"team": "Hull City",
+"player": "Norton-Cuffy",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 541
+},
+{
+"team": "Ipswich Town",
+"player": "Emersonn",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 930
+},
+{
+"team": "Ipswich Town",
+"player": "Palacios",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hamstring injury - Unknown return date",
+"minutes": 868
+},
+{
+"team": "Leeds",
+"player": "Gudmundsson",
+"status": "d",
+"chance_next_round": 50,
+"news": "Groin injury - 50% chance of playing",
+"minutes": 1044
+},
+{
+"team": "Leeds",
+"player": "Stach",
+"status": "d",
+"chance_next_round": 50,
+"news": "Knock - 50% chance of playing",
+"minutes": 799
+},
+{
+"team": "Liverpool",
+"player": "Virgil",
+"status": "d",
+"chance_next_round": 25,
+"news": "Knee injury - 25% chance of playing",
+"minutes": 1260
+},
+{
+"team": "Liverpool",
+"player": "Kerkez",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 1381
+},
+{
+"team": "Liverpool",
+"player": "Gakpo",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 778
+},
+{
+"team": "Liverpool",
+"player": "Barcola",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 897
+},
+{
+"team": "Man Utd",
+"player": "Dorgu",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knock - 75% chance of playing",
+"minutes": 534
+},
+{
+"team": "Man Utd",
+"player": "Martinez",
+"status": "d",
+"chance_next_round": 50,
+"news": "Unspecified injury - 50% chance of playing",
+"minutes": 791
+},
+{
+"team": "Man Utd",
+"player": "Yoro",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hamstring injury - Unknown return date",
+"minutes": 630
+},
+{
+"team": "Man Utd",
+"player": "Cunha",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 883
+},
+{
+"team": "Newcastle",
+"player": "Thiaw",
+"status": "d",
+"chance_next_round": 75,
+"news": "Head injury - 75% chance of playing",
+"minutes": 1326
+},
+{
+"team": "Nott'm Forest",
+"player": "Muñoz",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knee injury - 75% chance of playing",
+"minutes": 1212
+},
+{
+"team": "Nott'm Forest",
+"player": "Jair Cunha",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knee injury - 75% chance of playing",
+"minutes": 1319
+},
+{
+"team": "Nott'm Forest",
+"player": "Schlager",
+"status": "d",
+"chance_next_round": 75,
+"news": "Knee injury - 75% chance of playing",
+"minutes": 1296
+},
+{
+"team": "Sunderland",
+"player": "Meunier",
+"status": "d",
+"chance_next_round": 25,
+"news": "Muscular injury - 25% chance of playing",
+"minutes": 724
+},
+{
+"team": "Sunderland",
+"player": "E.Le Fée",
+"status": "d",
+"chance_next_round": 50,
+"news": "Knee injury - 50% chance of playing",
+"minutes": 1021
+},
+{
+"team": "Sunderland",
+"player": "Xhaka",
+"status": "i",
+"chance_next_round": 0,
+"news": "Calf injury - Unknown return date",
+"minutes": 813
+},
+{
+"team": "Sunderland",
+"player": "Rigg",
+"status": "d",
+"chance_next_round": 75,
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 520
+},
+{
+"team": "Sunderland",
+"player": "Talbi",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hamstring injury - Expected back 16 Jan",
+"minutes": 501
+},
+{
+"team": "Sunderland",
+"player": "N.Angulo",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 2 Jan",
+"minutes": 847
+},
+{
+"team": "Sunderland",
+"player": "Brobbey",
+"status": "i",
+"chance_next_round": 0,
+"news": "Unspecified injury - Unknown return date",
+"minutes": 664
+}
+]
+}

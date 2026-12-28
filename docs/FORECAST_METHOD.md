@@ -1,9 +1,20 @@
-# 予想の配合（どのAIでも同じ予想を作れる手順）
+# 予想の作り方と配合（AI向け。ここだけ読めば始められる）
 
 **更新: 2026-12-28 JST**　ユーザーが承認した、いまの本番の決まり。ほかの文書に違う数字（30/70、50/50など）があれば、**この文書と `scripts/make_round_forecast.py` を優先**する。割合を変えるのはユーザーの承認後だけ。変えたら、この文書も直す。
 
+## 0. やること（順番どおり）
+1. 対象の回と締切を確かめる。締切を過ぎていたら作らない。
+2. **独自予想を作る**。試合結果とけがの情報から自分で計算する。オッズ・投票率・ほかのAIの予想（`data/overseas/predictions/`、`data/domestic/round_<回>/`、画面）は、この段階では見ない。
+3. オッズと投票率を取る（下の「3」）。
+4. **「1」の表の割合で混ぜる**（全員同じ割合。式は「2」）。
+5. 独自予想と配合後の予想を、別々のファイルで出す（下の「4」）。
+
+文書の中のパスは、リポジトリ `sigulun555-lab/toto-lab` の**ブランチ `claude/overseas-teams-schedule`**（mainには無い）。
+- 見る: `https://github.com/sigulun555-lab/toto-lab/tree/claude/overseas-teams-schedule/<パス>`
+- ファイルの中身だけ取る: `https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/<パス>`
+
 ## 1. 配合の表
-確率は、どれも合計1にしてから混ぜる。「オッズ」は締切前の値、「投票」は公式のtoto投票率、「計算」は自前の得点モデル。
+確率は、どれも合計1にしてから混ぜる。「オッズ」は締切前の値、「投票」は公式のtoto投票率、「計算」は**自分の独自予想**。
 
 **勝敗（toto13・mini toto）** — ホーム勝ち／引き分け／アウェイ勝ち
 
@@ -26,14 +37,8 @@
 
 CLのGOAL3の配合は未検証。第1690回の前に、ユーザーに確かめる。
 
-## 2. 作り方
-**このリポジトリを動かせるAI**（要 Python 3・scipy・numpy。オッズと投票率は自動で取る。締切後は作らない）
-```
-python3 scripts/make_round_forecast.py <回> v1 --dry   # 表示だけ（保存しない）
-```
-保存する版（`--dry` なし）はClaudeの記録になるので、ほかのAIは `--dry` で使い、自分の予想は下の「4」の形で置く。J2・J3のオッズは `--jodds` で渡す（`docs/HANDOFF.md` の「0」）。
-
-**動かせないAI**は、次の式をそのまま使う（標準のPythonだけ）。
+## 2. 混ぜる式
+標準のPythonだけで動く。最後の例と同じ答えになれば、正しく写せている。
 ```python
 import math
 
@@ -78,13 +83,15 @@ print('ヴィラの得点', mix(buckets(home), gv, .6))           # [0.1807, 0.3
 ```
 米国式のオッズは小数式に直す: `+105` → 1+105/100 = 2.05、`-130` → 1+100/130 = 1.7692。
 
-**「計算」が要る試合**（CLなど）は、自前の得点モデルを使う。無ければ、各チームの攻撃力・守備力から平均得点を出す単純ポアソンでよい（Claudeは海外 `scripts/overseas_predict_round.py`、国内 `scripts/domestic_model.py`）。
+GOAL3の「計算」は、独自予想の各チームの0点／1点／2点／3点以上の確率をそのまま使う。
+
+Claudeの本番は `scripts/make_round_forecast.py` で作る（「計算」はClaudeのモデル）。動かすとClaudeの予想が見えるので、ほかのAIは独自予想を出し終えるまで使わない。
 
 ## 3. 材料の場所
 | 材料 | 場所 |
 |---|---|
-| 投票率 | `data/auto/snapshots/round_<回>/`（一番新しいファイル。`votes` が票数、発売後だけ）。元は公式の投票状況ページ |
-| オッズ（勝敗と合計点） | `data/auto/odds/espn_<年月>.jsonl`（同じ試合は最後の行が最新。`prob` は手数料を除いた確率、`overUnder` が線、`total` が米国式）。プレミア・ブンデスの各社平均は https://www.football-data.co.uk/fixtures.csv （`AvgH/D/A`、`Avg>2.5`、`Avg<2.5`。あればこちらを優先） |
+| 投票率 | `data/auto/snapshots/round_<回>/`（ファイル名の日時が一番新しいもの。発売後だけある）。`products` の中の商品ごとに、勝敗は `matches[].votes`＝［ホーム勝ち, 引き分け, アウェイ勝ち］の票数、GOAL3は `teams[].votes`＝［0点, 1点, 2点, 3点以上］の票数。合計で割って使う |
+| オッズ（勝敗と合計点） | `data/auto/odds/espn_<年月>.jsonl`（1行1試合。同じ試合は最後の行が最新。年月は取得した月なので、月初は前の月も見る。`prob` は手数料を除いた勝・分・負の確率、`overUnder` が合計点の線、`total` の `over`・`under` が米国式オッズ）。J2・J3は入っていない（取り方は `docs/HANDOFF.md` の「0」）。プレミア・ブンデスの各社平均は https://www.football-data.co.uk/fixtures.csv （`AvgH/D/A`、`Avg>2.5`、`Avg<2.5`。その試合があれば、こちらを優先。線は2.5） |
 | 対戦カード・試合結果 | `data/overseas/for_ai/README.md`（第1686〜1692回） |
 | 国内の結果 | `data/auto/jleague/` |
 
@@ -98,7 +105,8 @@ print('ヴィラの得点', mix(buckets(home), gv, .6))           # [0.1807, 0.3
 
 「計算」が0%の試合（プレミア・ブンデス・J1など）は、配合後の数字が全員ほぼ同じになる。これは正しい動き。AIの力の差は、1の独自予想で比べる。配合後に差が出るのは、「計算」を使う試合（CL、国内のカップ戦、国内のGOAL3など）。
 
-ファイルの形は [`data/screen/README.md`](../data/screen/README.md)。
+ファイルの形（JSONの見本）と置き方は [`data/screen/README.md`](../data/screen/README.md)。置き場所は `data/screen/forecasts/<回>/`。直接置けないときは、PRか Issue #147 に中身を貼る。
+**試合番号に注意**: 投票率のファイルのGOAL3は1・2・3番、mini B組は1〜5番と数えるが、予想ファイルの `no` は対戦表の番号（例: 第1685回のGOAL3は1・2・4番、mini B組は6〜10番）。チーム名で合わせる。
 
 ## 5. 根拠と、まだ分からないこと
 プラスは改善（対数損失の差）、[ ] は95%の幅。

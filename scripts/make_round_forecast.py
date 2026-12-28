@@ -140,7 +140,7 @@ def main():
     main_p = prods.get('toto') or [dict(x) for n in ('mini toto A組', 'mini toto B組') for x in prods.get(n, [])]
     doc = {'round': int(rnd), 'version': ver, 'deadlineJST': dl.astimezone(a.JST).strftime('%Y-%m-%d %H:%M'), 'author': 'Claude',
            'savedAt': now.isoformat(timespec='seconds'), 'marketDisplayed': {k: v['displayed'] for k, v in raw.items()}, 'oddsSource': [a.ODDS, 'site.api.espn.com', 'footystats.org（J2・J3）'], 'oddsStatus': {'football-data': ostat, 'ESPN': bad or 'ok'},
-           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）が{NEW}、それ以外とGOAL3は{OLD}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦が{NEW}、カップ戦・オッズの無い試合・GOAL3は{OLD}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
+           'method': f'勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）がオッズ＋投票（割合は mix）、それ以外とGOAL3は{OLD}。試合ごとの配合は mix' if not domestic else f'国内。勝敗は、J1〜J3のリーグ戦がオッズ＋投票（割合は mix）、カップ戦・オッズの無い試合・GOAL3は{OLD}。モデルはJリーグ公式の結果からの単純ポアソン。試合ごとの配合は mix', 'warnings': warn,
            'matches': [{'matchNumber': i + 1, **x} for i, x in enumerate(main_p)], 'products': prods}
     for n, ms in prods.items():
         print('##', n)

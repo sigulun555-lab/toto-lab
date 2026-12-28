@@ -1,0 +1,1401 @@
+{
+ "round": 1685,
+ "version": "v1_update_20261228_2",
+ "deadlineJST": "2026-12-29 19:00",
+ "author": "Claude",
+ "savedAt": "2026-12-28T04:55:12+00:00",
+ "marketDisplayed": {
+  "mini toto A組": "2026年12月28日(月) 13時55分時点",
+  "mini toto B組": "2026年12月28日(月) 13時55分時点",
+  "totoGOAL3": "2026年12月28日(月) 13時55分時点"
+ },
+ "oddsSource": [
+  "https://football-data.co.uk/",
+  "site.api.espn.com",
+  "footystats.org（J2・J3）"
+ ],
+ "oddsStatus": {
+  "football-data": "ok",
+  "ESPN": "ok"
+ },
+ "method": "勝敗は、プレミア（1685回〜）・ブンデスとFA杯（1688回〜）がオッズ＋投票（割合は mix）、それ以外はモデル30%+投票70%。GOAL3は、プレミア・ブンデスがオッズから出した得点60%＋投票40%、ほかはモデル60%+投票40%。試合ごとの配合は mix",
+ "warnings": [],
+ "matches": [
+  {
+   "matchNumber": 1,
+   "no": 1,
+   "home_jp": "ハル シティ",
+   "away_jp": "リーズ ユナイテッド",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.3565,
+    "draw": 0.3279,
+    "away": 0.3156
+   },
+   "votes": [
+    7664,
+    9425,
+    13619
+   ],
+   "market": [
+    0.2496,
+    0.3069,
+    0.4435
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-29T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     4.5,
+     3.6,
+     1.8333
+    ],
+    "prob": [
+     0.21256,
+     0.2657,
+     0.52174
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      2.05,
+      1.7692
+     ],
+     "over": 0.46324
+    }
+   },
+   "claude": [
+    0.22,
+    0.2739,
+    0.5061
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.2817,
+    0.3132,
+    0.4051
+   ]
+  },
+  {
+   "matchNumber": 2,
+   "no": 2,
+   "home_jp": "トテナム ホットスパー",
+   "away_jp": "ブライトンアンドホーヴアルビオ",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.2036,
+    "draw": 0.2667,
+    "away": 0.5297
+   },
+   "votes": [
+    7182,
+    8130,
+    15396
+   ],
+   "market": [
+    0.2339,
+    0.2648,
+    0.5014
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-29T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     2.8,
+     3.4,
+     2.55
+    ],
+    "prob": [
+     0.34228,
+     0.28188,
+     0.37584
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.8333,
+      1.9524
+     ],
+     "over": 0.51573
+    }
+   },
+   "claude": [
+    0.3206,
+    0.2785,
+    0.4009
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.2248,
+    0.2653,
+    0.5099
+   ]
+  },
+  {
+   "matchNumber": 3,
+   "no": 3,
+   "home_jp": "コヴェントリー シティ",
+   "away_jp": "ブレントフォード",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.1305,
+    "draw": 0.1762,
+    "away": 0.6932
+   },
+   "votes": [
+    7195,
+    8493,
+    15020
+   ],
+   "market": [
+    0.2343,
+    0.2766,
+    0.4891
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     3.95,
+     4.1,
+     1.8333
+    ],
+    "prob": [
+     0.24284,
+     0.23395,
+     0.52321
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.6061,
+      2.35
+     ],
+     "over": 0.59402
+    }
+   },
+   "claude": [
+    0.2411,
+    0.2425,
+    0.5164
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.2032,
+    0.2465,
+    0.5504
+   ]
+  },
+  {
+   "matchNumber": 4,
+   "no": 4,
+   "home_jp": "アストン ヴィラ",
+   "away_jp": "リヴァプール",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.4241,
+    "draw": 0.2494,
+    "away": 0.3265
+   },
+   "votes": [
+    9989,
+    9120,
+    11599
+   ],
+   "market": [
+    0.3253,
+    0.297,
+    0.3777
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T20:15:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     2.65,
+     3.95,
+     2.45
+    ],
+    "prob": [
+     0.3633,
+     0.24374,
+     0.39296
+    ],
+    "total": {
+     "line": 3.5,
+     "odds": [
+      2.05,
+      1.7692
+     ],
+     "over": 0.46324
+    }
+   },
+   "claude": [
+    0.3557,
+    0.2544,
+    0.3899
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.3549,
+    0.2827,
+    0.3624
+   ]
+  },
+  {
+   "matchNumber": 5,
+   "no": 5,
+   "home_jp": "イプスウィッチ タウン",
+   "away_jp": "チェルシー",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.2266,
+    "draw": 0.1969,
+    "away": 0.5766
+   },
+   "votes": [
+    3714,
+    5107,
+    21887
+   ],
+   "market": [
+    0.1209,
+    0.1663,
+    0.7127
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T20:15:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     5.0,
+     4.5,
+     1.5882
+    ],
+    "prob": [
+     0.19014,
+     0.21126,
+     0.5986
+    ],
+    "total": {
+     "line": 3.5,
+     "odds": [
+      2.4,
+      1.5882
+     ],
+     "over": 0.39822
+    }
+   },
+   "claude": [
+    0.1763,
+    0.2023,
+    0.6214
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.1526,
+    0.1755,
+    0.6719
+   ]
+  },
+  {
+   "matchNumber": 6,
+   "no": 1,
+   "home_jp": "エヴァートン",
+   "away_jp": "マンチェスター シティ",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.2179,
+    "draw": 0.2321,
+    "away": 0.55
+   },
+   "votes": [
+    2459,
+    4108,
+    15482
+   ],
+   "market": [
+    0.1115,
+    0.1863,
+    0.7022
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-29T20:15:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     5.0,
+     4.3,
+     1.6452
+    ],
+    "prob": [
+     0.19224,
+     0.22353,
+     0.58423
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.625,
+      2.3
+     ],
+     "over": 0.58599
+    }
+   },
+   "claude": [
+    0.1761,
+    0.2161,
+    0.6078
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.1434,
+    0.2,
+    0.6565
+   ]
+  },
+  {
+   "matchNumber": 7,
+   "no": 2,
+   "home_jp": "クリスタル パレス",
+   "away_jp": "ＡＦＣボーンマウス",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.3106,
+    "draw": 0.2251,
+    "away": 0.4644
+   },
+   "votes": [
+    7981,
+    7061,
+    7007
+   ],
+   "market": [
+    0.362,
+    0.3202,
+    0.3178
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     3.6,
+     3.75,
+     2.0
+    ],
+    "prob": [
+     0.26596,
+     0.25532,
+     0.47872
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.6667,
+      2.2
+     ],
+     "over": 0.56896
+    }
+   },
+   "claude": [
+    0.2852,
+    0.2683,
+    0.4465
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.3465,
+    0.2917,
+    0.3618
+   ]
+  },
+  {
+   "matchNumber": 8,
+   "no": 3,
+   "home_jp": "フラム",
+   "away_jp": "アーセナル",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.1188,
+    "draw": 0.2236,
+    "away": 0.6576
+   },
+   "votes": [
+    1847,
+    3556,
+    16646
+   ],
+   "market": [
+    0.0838,
+    0.1613,
+    0.755
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     6.5,
+     4.5,
+     1.4878
+    ],
+    "prob": [
+     0.14677,
+     0.212,
+     0.64123
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.7407,
+      2.1
+     ],
+     "over": 0.54678
+    }
+   },
+   "claude": [
+    0.1342,
+    0.2019,
+    0.664
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.0943,
+    0.18,
+    0.7257
+   ]
+  },
+  {
+   "matchNumber": 9,
+   "no": 4,
+   "home_jp": "ニューカッスル ユナイテッド",
+   "away_jp": "ノッティンガム フォレスト",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.5828,
+    "draw": 0.2328,
+    "away": 0.1844
+   },
+   "votes": [
+    12484,
+    6040,
+    3525
+   ],
+   "market": [
+    0.5662,
+    0.2739,
+    0.1599
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     2.1,
+     3.6,
+     3.45
+    ],
+    "prob": [
+     0.4562,
+     0.26612,
+     0.27769
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.8,
+      2.0
+     ],
+     "over": 0.52632
+    }
+   },
+   "claude": [
+    0.4782,
+    0.2677,
+    0.2541
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.5712,
+    0.2616,
+    0.1672
+   ]
+  },
+  {
+   "matchNumber": 10,
+   "no": 5,
+   "home_jp": "マンチェスター ユナイテッド",
+   "away_jp": "サンダーランド",
+   "competition": "Premier League",
+   "model": {
+    "home": 0.455,
+    "draw": 0.2497,
+    "away": 0.2954
+   },
+   "votes": [
+    10633,
+    6182,
+    5234
+   ],
+   "market": [
+    0.4822,
+    0.2804,
+    0.2374
+   ],
+   "bookmakerOdds": {
+    "source": "ESPN",
+    "kickoffUTC": "2026-12-30T19:30:00+00:00",
+    "provider": "DraftKings",
+    "odds": [
+     1.5882,
+     4.4,
+     5.25
+    ],
+    "prob": [
+     0.60115,
+     0.21699,
+     0.18186
+    ],
+    "total": {
+     "line": 2.5,
+     "odds": [
+      1.6452,
+      2.25
+     ],
+     "over": 0.57763
+    }
+   },
+   "claude": [
+    0.5774,
+    0.2297,
+    0.193
+   ],
+   "mix": "オッズ80%+投票20%",
+   "previousMix_recordOnly": [
+    0.4741,
+    0.2712,
+    0.2548
+   ]
+  }
+ ],
+ "products": {
+  "mini toto A組": [
+   {
+    "no": 1,
+    "home_jp": "ハル シティ",
+    "away_jp": "リーズ ユナイテッド",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.3565,
+     "draw": 0.3279,
+     "away": 0.3156
+    },
+    "votes": [
+     7664,
+     9425,
+     13619
+    ],
+    "market": [
+     0.2496,
+     0.3069,
+     0.4435
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-29T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      4.5,
+      3.6,
+      1.8333
+     ],
+     "prob": [
+      0.21256,
+      0.2657,
+      0.52174
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       2.05,
+       1.7692
+      ],
+      "over": 0.46324
+     }
+    },
+    "claude": [
+     0.22,
+     0.2739,
+     0.5061
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.2817,
+     0.3132,
+     0.4051
+    ]
+   },
+   {
+    "no": 2,
+    "home_jp": "トテナム ホットスパー",
+    "away_jp": "ブライトンアンドホーヴアルビオ",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.2036,
+     "draw": 0.2667,
+     "away": 0.5297
+    },
+    "votes": [
+     7182,
+     8130,
+     15396
+    ],
+    "market": [
+     0.2339,
+     0.2648,
+     0.5014
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-29T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      2.8,
+      3.4,
+      2.55
+     ],
+     "prob": [
+      0.34228,
+      0.28188,
+      0.37584
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.8333,
+       1.9524
+      ],
+      "over": 0.51573
+     }
+    },
+    "claude": [
+     0.3206,
+     0.2785,
+     0.4009
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.2248,
+     0.2653,
+     0.5099
+    ]
+   },
+   {
+    "no": 3,
+    "home_jp": "コヴェントリー シティ",
+    "away_jp": "ブレントフォード",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.1305,
+     "draw": 0.1762,
+     "away": 0.6932
+    },
+    "votes": [
+     7195,
+     8493,
+     15020
+    ],
+    "market": [
+     0.2343,
+     0.2766,
+     0.4891
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      3.95,
+      4.1,
+      1.8333
+     ],
+     "prob": [
+      0.24284,
+      0.23395,
+      0.52321
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.6061,
+       2.35
+      ],
+      "over": 0.59402
+     }
+    },
+    "claude": [
+     0.2411,
+     0.2425,
+     0.5164
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.2032,
+     0.2465,
+     0.5504
+    ]
+   },
+   {
+    "no": 4,
+    "home_jp": "アストン ヴィラ",
+    "away_jp": "リヴァプール",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.4241,
+     "draw": 0.2494,
+     "away": 0.3265
+    },
+    "votes": [
+     9989,
+     9120,
+     11599
+    ],
+    "market": [
+     0.3253,
+     0.297,
+     0.3777
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T20:15:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      2.65,
+      3.95,
+      2.45
+     ],
+     "prob": [
+      0.3633,
+      0.24374,
+      0.39296
+     ],
+     "total": {
+      "line": 3.5,
+      "odds": [
+       2.05,
+       1.7692
+      ],
+      "over": 0.46324
+     }
+    },
+    "claude": [
+     0.3557,
+     0.2544,
+     0.3899
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.3549,
+     0.2827,
+     0.3624
+    ]
+   },
+   {
+    "no": 5,
+    "home_jp": "イプスウィッチ タウン",
+    "away_jp": "チェルシー",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.2266,
+     "draw": 0.1969,
+     "away": 0.5766
+    },
+    "votes": [
+     3714,
+     5107,
+     21887
+    ],
+    "market": [
+     0.1209,
+     0.1663,
+     0.7127
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T20:15:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      5.0,
+      4.5,
+      1.5882
+     ],
+     "prob": [
+      0.19014,
+      0.21126,
+      0.5986
+     ],
+     "total": {
+      "line": 3.5,
+      "odds": [
+       2.4,
+       1.5882
+      ],
+      "over": 0.39822
+     }
+    },
+    "claude": [
+     0.1763,
+     0.2023,
+     0.6214
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.1526,
+     0.1755,
+     0.6719
+    ]
+   }
+  ],
+  "mini toto B組": [
+   {
+    "no": 1,
+    "home_jp": "エヴァートン",
+    "away_jp": "マンチェスター シティ",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.2179,
+     "draw": 0.2321,
+     "away": 0.55
+    },
+    "votes": [
+     2459,
+     4108,
+     15482
+    ],
+    "market": [
+     0.1115,
+     0.1863,
+     0.7022
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-29T20:15:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      5.0,
+      4.3,
+      1.6452
+     ],
+     "prob": [
+      0.19224,
+      0.22353,
+      0.58423
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.625,
+       2.3
+      ],
+      "over": 0.58599
+     }
+    },
+    "claude": [
+     0.1761,
+     0.2161,
+     0.6078
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.1434,
+     0.2,
+     0.6565
+    ]
+   },
+   {
+    "no": 2,
+    "home_jp": "クリスタル パレス",
+    "away_jp": "ＡＦＣボーンマウス",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.3106,
+     "draw": 0.2251,
+     "away": 0.4644
+    },
+    "votes": [
+     7981,
+     7061,
+     7007
+    ],
+    "market": [
+     0.362,
+     0.3202,
+     0.3178
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      3.6,
+      3.75,
+      2.0
+     ],
+     "prob": [
+      0.26596,
+      0.25532,
+      0.47872
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.6667,
+       2.2
+      ],
+      "over": 0.56896
+     }
+    },
+    "claude": [
+     0.2852,
+     0.2683,
+     0.4465
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.3465,
+     0.2917,
+     0.3618
+    ]
+   },
+   {
+    "no": 3,
+    "home_jp": "フラム",
+    "away_jp": "アーセナル",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.1188,
+     "draw": 0.2236,
+     "away": 0.6576
+    },
+    "votes": [
+     1847,
+     3556,
+     16646
+    ],
+    "market": [
+     0.0838,
+     0.1613,
+     0.755
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      6.5,
+      4.5,
+      1.4878
+     ],
+     "prob": [
+      0.14677,
+      0.212,
+      0.64123
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.7407,
+       2.1
+      ],
+      "over": 0.54678
+     }
+    },
+    "claude": [
+     0.1342,
+     0.2019,
+     0.664
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.0943,
+     0.18,
+     0.7257
+    ]
+   },
+   {
+    "no": 4,
+    "home_jp": "ニューカッスル ユナイテッド",
+    "away_jp": "ノッティンガム フォレスト",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.5828,
+     "draw": 0.2328,
+     "away": 0.1844
+    },
+    "votes": [
+     12484,
+     6040,
+     3525
+    ],
+    "market": [
+     0.5662,
+     0.2739,
+     0.1599
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      2.1,
+      3.6,
+      3.45
+     ],
+     "prob": [
+      0.4562,
+      0.26612,
+      0.27769
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.8,
+       2.0
+      ],
+      "over": 0.52632
+     }
+    },
+    "claude": [
+     0.4782,
+     0.2677,
+     0.2541
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.5712,
+     0.2616,
+     0.1672
+    ]
+   },
+   {
+    "no": 5,
+    "home_jp": "マンチェスター ユナイテッド",
+    "away_jp": "サンダーランド",
+    "competition": "Premier League",
+    "model": {
+     "home": 0.455,
+     "draw": 0.2497,
+     "away": 0.2954
+    },
+    "votes": [
+     10633,
+     6182,
+     5234
+    ],
+    "market": [
+     0.4822,
+     0.2804,
+     0.2374
+    ],
+    "bookmakerOdds": {
+     "source": "ESPN",
+     "kickoffUTC": "2026-12-30T19:30:00+00:00",
+     "provider": "DraftKings",
+     "odds": [
+      1.5882,
+      4.4,
+      5.25
+     ],
+     "prob": [
+      0.60115,
+      0.21699,
+      0.18186
+     ],
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.6452,
+       2.25
+      ],
+      "over": 0.57763
+     }
+    },
+    "claude": [
+     0.5774,
+     0.2297,
+     0.193
+    ],
+    "mix": "オッズ80%+投票20%",
+    "previousMix_recordOnly": [
+     0.4741,
+     0.2712,
+     0.2548
+    ]
+   }
+  ],
+  "totoGOAL3": [
+   {
+    "no": 1,
+    "home_jp": "ハル シティ",
+    "away_jp": "リーズ ユナイテッド",
+    "competition": "Premier League",
+    "oddsGoals": {
+     "source": "DraftKings",
+     "total": {
+      "line": 2.5,
+      "odds": [
+       2.05,
+       1.7692
+      ],
+      "over": 0.46324
+     },
+     "lambda": [
+      0.932,
+      1.596
+     ],
+     "home": [
+      0.3939,
+      0.367,
+      0.1709,
+      0.0682
+     ],
+     "away": [
+      0.2027,
+      0.3235,
+      0.2582,
+      0.2156
+     ]
+    },
+    "mix": "オッズの得点60%+投票40%",
+    "home": {
+     "model": [
+      0.3904,
+      0.3672,
+      0.1727,
+      0.0697
+     ],
+     "votes": [
+      11877,
+      17384,
+      10926,
+      5285
+     ],
+     "market": [
+      0.2612,
+      0.3823,
+      0.2403,
+      0.1162
+     ],
+     "claude": [
+      0.3408,
+      0.3731,
+      0.1987,
+      0.0874
+     ]
+    },
+    "away": {
+     "model": [
+      0.4209,
+      0.3642,
+      0.1576,
+      0.0573
+     ],
+     "votes": [
+      9755,
+      15330,
+      13244,
+      7143
+     ],
+     "market": [
+      0.2145,
+      0.3371,
+      0.2913,
+      0.1571
+     ],
+     "claude": [
+      0.2074,
+      0.329,
+      0.2714,
+      0.1922
+     ]
+    }
+   },
+   {
+    "no": 2,
+    "home_jp": "トテナム ホットスパー",
+    "away_jp": "ブライトンアンドホーヴアルビオ",
+    "competition": "Premier League",
+    "oddsGoals": {
+     "source": "DraftKings",
+     "total": {
+      "line": 2.5,
+      "odds": [
+       1.8333,
+       1.9524
+      ],
+      "over": 0.51573
+     },
+     "lambda": [
+      1.333,
+      1.406
+     ],
+     "home": [
+      0.2638,
+      0.3515,
+      0.2342,
+      0.1504
+     ],
+     "away": [
+      0.2452,
+      0.3447,
+      0.2423,
+      0.1679
+     ]
+    },
+    "mix": "オッズの得点60%+投票40%",
+    "home": {
+     "model": [
+      0.4525,
+      0.3588,
+      0.1423,
+      0.0464
+     ],
+     "votes": [
+      12217,
+      18125,
+      10403,
+      4727
+     ],
+     "market": [
+      0.2687,
+      0.3986,
+      0.2288,
+      0.104
+     ],
+     "claude": [
+      0.2658,
+      0.3704,
+      0.232,
+      0.1318
+     ]
+    },
+    "away": {
+     "model": [
+      0.2319,
+      0.3389,
+      0.2476,
+      0.1815
+     ],
+     "votes": [
+      6461,
+      11661,
+      15714,
+      11636
+     ],
+     "market": [
+      0.1421,
+      0.2564,
+      0.3456,
+      0.2559
+     ],
+     "claude": [
+      0.2039,
+      0.3094,
+      0.2836,
+      0.2031
+     ]
+    }
+   },
+   {
+    "no": 3,
+    "home_jp": "アストン ヴィラ",
+    "away_jp": "リヴァプール",
+    "competition": "Premier League",
+    "oddsGoals": {
+     "source": "DraftKings",
+     "total": {
+      "line": 3.5,
+      "odds": [
+       2.05,
+       1.7692
+      ],
+      "over": 0.46324
+     },
+     "lambda": [
+      1.714,
+      1.786
+     ],
+     "home": [
+      0.1802,
+      0.3088,
+      0.2646,
+      0.2464
+     ],
+     "away": [
+      0.1677,
+      0.2994,
+      0.2673,
+      0.2656
+     ]
+    },
+    "mix": "オッズの得点60%+投票40%",
+    "home": {
+     "model": [
+      0.2175,
+      0.3318,
+      0.2531,
+      0.1976
+     ],
+     "votes": [
+      8254,
+      15107,
+      13679,
+      8432
+     ],
+     "market": [
+      0.1815,
+      0.3322,
+      0.3008,
+      0.1854
+     ],
+     "claude": [
+      0.1807,
+      0.3182,
+      0.2791,
+      0.222
+     ]
+    },
+    "away": {
+     "model": [
+      0.2702,
+      0.3536,
+      0.2313,
+      0.1449
+     ],
+     "votes": [
+      8675,
+      13631,
+      14739,
+      8427
+     ],
+     "market": [
+      0.1908,
+      0.2998,
+      0.3241,
+      0.1853
+     ],
+     "claude": [
+      0.1769,
+      0.2995,
+      0.29,
+      0.2335
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -132,6 +132,12 @@ def load_odds(text, now):
         s = sum(1 / x for x in o)
         out[(r.get('HomeTeam') or r.get('Home'), r.get('AwayTeam') or r.get('Away'))] = {
             'kickoffUK': d.strftime('%Y-%m-%d %H:%M'), 'avgOdds': o, 'prob': [round(1 / x / s, 5) for x in o]}
+        try:  # 合計2.5点より多い／少ない（GOAL3の得点の計算に使う）
+            ov = [float(r['Avg>2.5']), float(r['Avg<2.5'])]
+            if min(ov) > 1:
+                out[(r.get('HomeTeam') or r.get('Home'), r.get('AwayTeam') or r.get('Away'))]['total'] = {'line': 2.5, 'odds': ov, 'over': round(1 / ov[0] / (1 / ov[0] + 1 / ov[1]), 5)}
+        except (KeyError, ValueError, TypeError):
+            pass
     return out
 
 

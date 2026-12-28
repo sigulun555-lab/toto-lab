@@ -25,7 +25,7 @@ def latest(rnd, pred=PRED, dom='data/domestic'):
     """締切前に保存した最後の版（v2 → v1の取り直し → v1）。投票率込みの新しい形式だけ。"""
     c = []
     for f in glob.glob(f'{pred}/round_{rnd}_Claude_v*.json') + glob.glob(f'{dom}/round_{rnd}/round_{rnd}_Claude_v*.json'):
-        v = re.fullmatch(rf'round_{rnd}_Claude_(v[12](?:_update_\d{{8}})?)\.json', os.path.basename(f))
+        v = re.fullmatch(rf'round_{rnd}_Claude_(v[12](?:_update_\d{{8}}(?:_\d)?)?)\.json', os.path.basename(f))
         if not v:
             continue
         d = json.load(open(f, encoding='utf-8'))

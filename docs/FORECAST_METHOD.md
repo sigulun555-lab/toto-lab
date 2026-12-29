@@ -95,6 +95,7 @@ Claudeの本番は `scripts/make_round_forecast.py` で作る（「計算」はC
 | オッズ（勝敗と合計点） | `data/auto/odds/espn_<年月>.jsonl`（1行1試合。同じ試合は最後の行が最新。年月は取得した月なので、月初は前の月も見る。`prob` は手数料を除いた勝・分・負の確率、`overUnder` が合計点の線、`total` の `over`・`under` が米国式オッズ）。J2・J3は入っていない（取り方は `docs/HANDOFF.md` の「0」）。プレミア・ブンデスの各社平均は https://www.football-data.co.uk/fixtures.csv （**自動での取得は週2回まで**の決まり。まず投票率のファイルの `odds` を見る。`AvgH/D/A`、`Avg>2.5`、`Avg<2.5`。その試合があれば、こちらを優先。線は2.5） |
 | 対戦カード・試合結果 | `data/overseas/for_ai/README.md`（第1686〜1692回） |
 | プレミアのけが・出場停止 | `data/auto/injuries/`（日付が新しいもの） |
+| その回の全チームのけが・出場停止 | `data/absences/round_<回>_<版>.json`（12/29から、v1・v2を作るときに保存。`checked` に無い項目は未確認で、「欠場なし」ではない。足す形は `docs/HANDOFF.md`）。配合の割合は変えない |
 | 国内の結果 | `data/auto/jleague/` |
 
 **予想に使う海外のデータは、全部このリポジトリにある。** 置いていないのは、検証だけに使った過去のオッズの元データ（配布元の決まりを守るため。公開の場所に載せ直さない）。元の場所は下のとおり。予想を作るだけなら要らない。football-dataは週2回まで、ESPNは自動での収集・配布を規約で禁じているので、取りに行く前に決まりを確かめる。

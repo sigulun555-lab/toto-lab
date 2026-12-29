@@ -56,7 +56,7 @@ round,deadline_jst,no,date_jst,competition,home,away,home_jp,away_jp,home_matche
 1690,2027-01-19T19:00,9,01/21,UCL,RC Lens,Manchester City,ランス,マンチェスター シティ,20,86,B,
 1690,2027-01-19T19:00,10,01/20,UCL,Real Madrid,LASK,レアル マドリード,LASK,38,23,B,
 1690,2027-01-19T19:00,11,01/21,UCL,Como 1907,Paris Saint-Germain,コモ,パリ サンジェルマン,22,37,,
-1690,2027-01-19T19:00,12,01/20,UCL,FC Porto,Slavia Prague,ポルト,スラヴィアプラハ,21,14,,
+1690,2027-01-19T19:00,12,01/20,UCL,FC Porto,Slavia Prague,ポルト,スラヴィアプラハ,22,14,,
 1690,2027-01-19T19:00,13,01/20,UCL,VfB Stuttgart,Club Brugge,シュツットガルト,クルブ ブルッヘ,54,32,,
 1691,2027-01-23T19:00,1,01/23,Bundesliga,VfB Stuttgart,Bayern Munich,シュツットガルト,バイエルン ミュンヘン,54,68,A,yes
 1691,2027-01-23T19:00,2,01/23,Bundesliga,SC Paderborn 07,1. FSV Mainz 05,ＳＣパーダーボルン,ＦＳＶマインツ０５,14,48,A,yes
@@ -81,6 +81,6 @@ round,deadline_jst,no,date_jst,competition,home,away,home_jp,away_jp,home_matche
 1692,2027-01-27T19:00,8,01/28,UCL,Feyenoord,RB Leipzig,フェイエノールト,ＲＢライプツィヒ,23,54,B,
 1692,2027-01-27T19:00,9,01/28,UCL,Slovan Bratislava,Inter Milan,スロヴァン ブラティスラヴァ,インテル ミラノ,11,32,B,
 1692,2027-01-27T19:00,10,01/28,UCL,Villarreal CF,Manchester United,ビジャレアル,マンチェスター ユナイテッド,23,64,B,
-1692,2027-01-27T19:00,11,01/28,UCL,LASK,FC Porto,LASK,ポルト,23,21,,
+1692,2027-01-27T19:00,11,01/28,UCL,LASK,FC Porto,LASK,ポルト,23,22,,
 1692,2027-01-27T19:00,12,01/28,UCL,Club Brugge,Bodø/Glimt,クルブ ブルッヘ,ボデ グリムト,32,51,,
 1692,2027-01-27T19:00,13,01/28,UCL,SSC Napoli,Viking FK,ナポリ,バイキングFK,30,38,,

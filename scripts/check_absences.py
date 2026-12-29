@@ -27,7 +27,7 @@ def clubs():
 def fpl():
     d = json.loads(a.get(x.FPL)); t = {q['id']: FPL_NAME.get(q['name'], q['name']) for q in d['teams']}; out = {n: [] for n in t.values()}
     for e in d['elements']:
-        if e['status'] in 'dis' and e['minutes'] > 0:
+        if e['status'] in 'disn' and e['minutes'] > 0:
             out[t[e['team']]].append({'player': e['web_name'], 'kind': KIND[e['status']], 'detail': e['news'], 'minutes': e['minutes'], 'chance': e['chance_of_playing_next_round'], 'sourceUrl': x.FPL})
     return out
 

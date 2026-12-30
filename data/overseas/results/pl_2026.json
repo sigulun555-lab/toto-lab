@@ -1710,9 +1710,9 @@
    "matchday": "18. Spieltag",
    "home": "Hull City",
    "away": "Leeds United",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 5
   },
   {
    "matchID": 86708,
@@ -1720,9 +1720,9 @@
    "matchday": "18. Spieltag",
    "home": "Tottenham Hotspur FC",
    "away": "Brighton & Hove Albion",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 86702,
@@ -1730,9 +1730,9 @@
    "matchday": "18. Spieltag",
    "home": "Everton FC",
    "away": "Manchester City",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 86700,

@@ -1390,9 +1390,9 @@
    "matchday": 16,
    "home": "Casa Pia AC",
    "away": "FC Famalicão",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 567397,
@@ -1400,9 +1400,9 @@
    "matchday": 16,
    "home": "Sport Lisboa e Benfica",
    "away": "Sporting Clube de Portugal",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "matchID": 567400,

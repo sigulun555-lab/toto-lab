@@ -2492,108 +2492,108 @@
    "kickoffUTC": "2026-12-29T18:00:00Z",
    "home": "Wrexham AFC",
    "away": "Blackburn Rovers FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 1
   },
   {
    "matchID": 562037,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "West Bromwich Albion FC",
    "away": "Preston North End FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 6
   },
   {
    "matchID": 562038,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Derby County FC",
    "away": "Sheffield United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 562039,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Swansea City AFC",
    "away": "Queens Park Rangers FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 562040,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Watford FC",
    "away": "Wolverhampton Wanderers FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   {
    "matchID": 562042,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Norwich City FC",
    "away": "Charlton Athletic FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 562043,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Burnley FC",
    "away": "Lincoln City FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "matchID": 562046,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Middlesbrough FC",
    "away": "Bolton Wanderers FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 2
   },
   {
    "matchID": 562047,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Bristol City FC",
    "away": "Stoke City FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 562048,
    "kickoffUTC": "2026-12-29T19:45:00Z",
    "home": "Millwall FC",
    "away": "Portsmouth FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 4,
+   "awayGoals": 2
   },
   {
    "matchID": 562045,
    "kickoffUTC": "2026-12-29T20:00:00Z",
    "home": "Birmingham City FC",
    "away": "Cardiff City FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 3,
+   "awayGoals": 4
   },
   {
    "matchID": 562041,
    "kickoffUTC": "2026-12-29T20:15:00Z",
    "home": "Southampton FC",
    "away": "West Ham United FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "matchID": 562059,

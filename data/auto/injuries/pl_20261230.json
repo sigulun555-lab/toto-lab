@@ -1,6 +1,6 @@
 {
 "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-"fetchedAtUTC": "2026-12-30T06:51:58+00:00",
+"fetchedAtUTC": "2026-12-30T23:48:08+00:00",
 "scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
 "players": [
 {
@@ -13,6 +13,14 @@
 },
 {
 "team": "Aston Villa",
+"player": "Mings",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 16 Jan",
+"minutes": 656
+},
+{
+"team": "Aston Villa",
 "player": "Lindelöf",
 "status": "d",
 "chance_next_round": 50,
@@ -20,36 +28,20 @@
 "minutes": 1226
 },
 {
-"team": "Aston Villa",
-"player": "Alysson",
+"team": "Bournemouth",
+"player": "Hill",
 "status": "d",
 "chance_next_round": 75,
-"news": "Unspecified injury - 75% chance of playing",
-"minutes": 663
-},
-{
-"team": "Aston Villa",
-"player": "Gomes",
-"status": "s",
-"chance_next_round": 0,
-"news": "Suspended until 2 Jan",
-"minutes": 748
+"news": "Head injury - 75% chance of playing",
+"minutes": 1574
 },
 {
 "team": "Bournemouth",
-"player": "Truffert",
+"player": "Christie",
 "status": "s",
 "chance_next_round": 0,
-"news": "Suspended until 2 Jan",
-"minutes": 1513
-},
-{
-"team": "Brighton",
-"player": "Boscagli",
-"status": "d",
-"chance_next_round": 75,
-"news": "Unspecified injury - 75% chance of playing",
-"minutes": 1125
+"news": "Suspended until 5 Jan",
+"minutes": 684
 },
 {
 "team": "Brighton",
@@ -60,12 +52,12 @@
 "minutes": 839
 },
 {
-"team": "Chelsea",
-"player": "João Pedro",
-"status": "d",
-"chance_next_round": 75,
-"news": "Knee injury - 75% chance of playing",
-"minutes": 614
+"team": "Coventry City",
+"player": "Onyeka",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 6 Jan",
+"minutes": 583
 },
 {
 "team": "Coventry City",
@@ -76,12 +68,12 @@
 "minutes": 487
 },
 {
-"team": "Coventry City",
-"player": "Yirenkyi",
+"team": "Crystal Palace",
+"player": "Kamada",
 "status": "s",
 "chance_next_round": 0,
-"news": "Suspended until 2 Jan",
-"minutes": 725
+"news": "Suspended until 6 Jan",
+"minutes": 1578
 },
 {
 "team": "Crystal Palace",
@@ -142,10 +134,18 @@
 {
 "team": "Hull City",
 "player": "Mendy",
+"status": "i",
+"chance_next_round": 0,
+"news": "Hamstring injury - Expected back 31 Jan",
+"minutes": 1112
+},
+{
+"team": "Ipswich Town",
+"player": "Lukić",
 "status": "d",
 "chance_next_round": 75,
-"news": "Thigh injury - 75% chance of playing",
-"minutes": 1112
+"news": "Unspecified injury - 75% chance of playing",
+"minutes": 1037
 },
 {
 "team": "Ipswich Town",
@@ -165,14 +165,6 @@
 },
 {
 "team": "Liverpool",
-"player": "Kerkez",
-"status": "s",
-"chance_next_round": 0,
-"news": "Suspended until 2 Jan",
-"minutes": 1381
-},
-{
-"team": "Liverpool",
 "player": "Gakpo",
 "status": "d",
 "chance_next_round": 75,
@@ -181,19 +173,27 @@
 },
 {
 "team": "Liverpool",
+"player": "Munoz",
+"status": "d",
+"chance_next_round": 75,
+"news": "Illness - 75% chance of playing",
+"minutes": 818
+},
+{
+"team": "Liverpool",
 "player": "Barcola",
 "status": "d",
 "chance_next_round": 75,
-"news": "Unspecified injury - 75% chance of playing",
-"minutes": 897
+"news": "Leg injury - 75% chance of playing",
+"minutes": 965
 },
 {
 "team": "Man Utd",
-"player": "Dorgu",
-"status": "d",
-"chance_next_round": 75,
-"news": "Knock - 75% chance of playing",
-"minutes": 534
+"player": "Andrey Santos",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 7 Jan",
+"minutes": 672
 },
 {
 "team": "Man Utd",
@@ -222,18 +222,18 @@
 {
 "team": "Man Utd",
 "player": "Mount",
-"status": "d",
-"chance_next_round": 75,
-"news": "Unspecified injury - 75% chance of playing",
+"status": "i",
+"chance_next_round": 0,
+"news": "Unspecified injury - Unknown return date",
 "minutes": 511
 },
 {
 "team": "Newcastle",
-"player": "Thiaw",
-"status": "d",
-"chance_next_round": 75,
-"news": "Head injury - 75% chance of playing",
-"minutes": 1326
+"player": "Burn",
+"status": "s",
+"chance_next_round": 0,
+"news": "Suspended until 16 Jan",
+"minutes": 957
 },
 {
 "team": "Nott'm Forest",
@@ -245,19 +245,19 @@
 },
 {
 "team": "Nott'm Forest",
-"player": "Jair Cunha",
+"player": "Ndoye",
 "status": "d",
 "chance_next_round": 75,
-"news": "Knee injury - 75% chance of playing",
-"minutes": 1319
+"news": "Thigh injury - 75% chance of playing",
+"minutes": 961
 },
 {
 "team": "Nott'm Forest",
-"player": "Schlager",
+"player": "Diomande",
 "status": "d",
 "chance_next_round": 75,
-"news": "Knee injury - 75% chance of playing",
-"minutes": 1296
+"news": "Illness - 75% chance of playing",
+"minutes": 793
 },
 {
 "team": "Spurs",
@@ -285,14 +285,6 @@
 },
 {
 "team": "Sunderland",
-"player": "E.Le Fée",
-"status": "d",
-"chance_next_round": 50,
-"news": "Knee injury - 50% chance of playing",
-"minutes": 1021
-},
-{
-"team": "Sunderland",
 "player": "Xhaka",
 "status": "i",
 "chance_next_round": 0,
@@ -314,14 +306,6 @@
 "chance_next_round": 0,
 "news": "Hamstring injury - Expected back 16 Jan",
 "minutes": 501
-},
-{
-"team": "Sunderland",
-"player": "N.Angulo",
-"status": "s",
-"chance_next_round": 0,
-"news": "Suspended until 2 Jan",
-"minutes": 847
 },
 {
 "team": "Sunderland",

@@ -209,16 +209,16 @@
 - 市場ページ: `https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=<id>&fromId=SSIN026&gameAssortment=1&holdCntId=<回>`（発売前はエラー画面になる）
 
 ## 6. 予約（重要）
-12/30 2:14ごろ、新しいセッション「toto予想（12/29夜〜）」（session_012J3UcbBHVuNpdxmkJeY3tj）へ移した。前の会話（session_012J3UcbQS2MkRbhUvz7gQ9L）あての2つは停止した。次に移すときも、新しいものを作ってから古いものを止める（両方残すと二重に動く）。
+12/30 14:44ごろ、新しいセッション「toto予想（12/30昼〜）」（session_012J3UcaUMQ1Yyk4ciS1fDVC）へ移した。前の会話（session_012J3UcbBHVuNpdxmkJeY3tj）あての2つは停止した。次に移すときも、新しいものを作ってから古いものを止める（両方残すと二重に動く）。
 
 | 時刻（JST） | 内容 | ID |
 |---|---|---|
-| 毎週月曜 9:04 | 結果の照合と、新しい回の確認 | trig_01MMMPtAgYHPxg2UtpaKwrFY |
+| 毎週月曜 9:04 | 結果の照合と、新しい回の確認 | trig_018DzriHiiGKvzaqsd8C72x8 |
 | 12/29 17:30 | 1685 v2（最終）と画面（**実行済み**） | trig_01KMsULA4jc7BZCuSjwRrtAU |
-| 毎日 13:41 | 予想精度の研究 | trig_01Q6XvckC6zau7hyxVX25F2h |
+| 毎日 13:41 | 予想精度の研究 | trig_01PBv9BvqmU8H9n3x7WTCtfy |
 
 前のセッション宛ての同じ予約は、どれも12/27〜29に停止した。
-**引き継ぎの注意**: 会話から新しい会話を作れる段数には上限がある（`get_session` の `lineage`）。今の会話は 2/8 のはず（前の会話が 1/8）。
+**引き継ぎの注意**: 会話から新しい会話を作れる段数には上限がある（`get_session` の `lineage`）。今の会話は 4/8 のはず（前の会話が 3/8）。
 止めてある予約（削除していない）: 毎時#147確認、週次確認、21:37件数確認、22:00配信、0:14新しい回の確認、1684・1685の古い自動実行4本。新しい回（1693〜）の日程は、月曜の結果確認のときに手で見る。
 
 画面の更新手順と確認道具: `tools/screen/README.md`

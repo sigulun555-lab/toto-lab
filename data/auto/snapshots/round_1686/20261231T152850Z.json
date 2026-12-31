@@ -1,0 +1,126 @@
+{
+ "round": 1686,
+ "kind": "研究用の並行記録（本番・買い目には使わない）",
+ "capturedAtUTC": "2026-12-31T15:28:50+00:00",
+ "oddsSource": "https://football-data.co.uk/",
+ "oddsStatus": {
+  "saved": "週2回までの決まりのため、前に保存した値"
+ },
+ "modelFile": "round_1686_Claude_v1.json",
+ "products": [
+  {
+   "product": "mini toto A組",
+   "deadline": "2027-01-01T19:00:00+09:00",
+   "fetchedAtUTC": "2026-12-31T15:28:52+00:00",
+   "status": "problem",
+   "pageDisplayAt": null,
+   "issues": [
+    "票の数が想定と違う: 0"
+   ],
+   "matches": [
+    {
+     "no": 1,
+     "date": "01/02",
+     "home": "リーズ ユナイテッド",
+     "away": "エヴァートン"
+    },
+    {
+     "no": 2,
+     "date": "01/02",
+     "home": "ブライトンアンドホーヴアルビオ",
+     "away": "マンチェスター ユナイテッド"
+    },
+    {
+     "no": 3,
+     "date": "01/03",
+     "home": "リヴァプール",
+     "away": "コヴェントリー シティ"
+    },
+    {
+     "no": 4,
+     "date": "01/03",
+     "home": "サンダーランド",
+     "away": "ハル シティ"
+    },
+    {
+     "no": 5,
+     "date": "01/04",
+     "home": "マンチェスター シティ",
+     "away": "トテナム ホットスパー"
+    }
+   ]
+  },
+  {
+   "product": "mini toto B組",
+   "deadline": "2027-01-01T19:00:00+09:00",
+   "fetchedAtUTC": "2026-12-31T15:28:53+00:00",
+   "status": "problem",
+   "pageDisplayAt": null,
+   "issues": [
+    "票の数が想定と違う: 0"
+   ],
+   "matches": [
+    {
+     "no": 1,
+     "date": "01/03",
+     "home": "アーセナル",
+     "away": "イプスウィッチ タウン"
+    },
+    {
+     "no": 2,
+     "date": "01/03",
+     "home": "ブレントフォード",
+     "away": "クリスタル パレス"
+    },
+    {
+     "no": 3,
+     "date": "01/03",
+     "home": "ＡＦＣボーンマウス",
+     "away": "アストン ヴィラ"
+    },
+    {
+     "no": 4,
+     "date": "01/03",
+     "home": "チェルシー",
+     "away": "ニューカッスル ユナイテッド"
+    },
+    {
+     "no": 5,
+     "date": "01/03",
+     "home": "ノッティンガム フォレスト",
+     "away": "フラム"
+    }
+   ]
+  },
+  {
+   "product": "totoGOAL3",
+   "deadline": "2027-01-01T19:00:00+09:00",
+   "fetchedAtUTC": "2026-12-31T15:28:53+00:00",
+   "status": "problem",
+   "pageDisplayAt": null,
+   "issues": [
+    "票の数が想定と違う: 0"
+   ],
+   "matches": [
+    {
+     "no": 1,
+     "date": "01/02",
+     "home": "ブライトンアンドホーヴアルビオ",
+     "away": "マンチェスター ユナイテッド"
+    },
+    {
+     "no": 2,
+     "date": "01/03",
+     "home": "リヴァプール",
+     "away": "コヴェントリー シティ"
+    },
+    {
+     "no": 3,
+     "date": "01/04",
+     "home": "マンチェスター シティ",
+     "away": "トテナム ホットスパー"
+    }
+   ]
+  }
+ ]
+}

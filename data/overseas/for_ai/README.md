@@ -3,7 +3,7 @@
 この3つだけで予想できます。チーム名は results.csv と fixtures.csv で同じ表記です。
 
 1. 対戦カード: https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/overseas/for_ai/fixtures.csv
-2. 試合結果（2025-08-05〜2026-12-29、3537試合）: https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/overseas/for_ai/results.csv
+2. 試合結果（2025-08-05〜2026-12-30、3545試合）: https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/overseas/for_ai/results.csv
 3. プレミアのけが・出場停止（FPL公式）: https://raw.githubusercontent.com/sigulun555-lab/toto-lab/claude/overseas-teams-schedule/data/overseas/injuries/pl_fpl_all20_20261226.json
 
 ## 混ぜる割合は全員同じ

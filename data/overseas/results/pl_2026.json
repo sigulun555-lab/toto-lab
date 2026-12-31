@@ -1740,9 +1740,9 @@
    "matchday": "18. Spieltag",
    "home": "Coventry City",
    "away": "Brentford F.C.",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 3
   },
   {
    "matchID": 86701,
@@ -1750,9 +1750,9 @@
    "matchday": "18. Spieltag",
    "home": "Crystal Palace FC",
    "away": "AFC Bournemouth",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 2
   },
   {
    "matchID": 86703,
@@ -1760,9 +1760,9 @@
    "matchday": "18. Spieltag",
    "home": "Fulham FC",
    "away": "FC Arsenal",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 2
   },
   {
    "matchID": 86706,
@@ -1770,9 +1770,9 @@
    "matchday": "18. Spieltag",
    "home": "Manchester United FC",
    "away": "Sunderland",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "matchID": 86707,
@@ -1780,9 +1780,9 @@
    "matchday": "18. Spieltag",
    "home": "Newcastle United FC",
    "away": "Nottingham Forest",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 2
   },
   {
    "matchID": 86699,
@@ -1790,9 +1790,9 @@
    "matchday": "18. Spieltag",
    "home": "Aston Villa",
    "away": "FC Liverpool",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 2,
+   "awayGoals": 5
   },
   {
    "matchID": 86705,
@@ -1800,9 +1800,9 @@
    "matchday": "18. Spieltag",
    "home": "Ipswich Town",
    "away": "Chelsea FC",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 0,
+   "awayGoals": 4
   },
   {
    "matchID": 86714,

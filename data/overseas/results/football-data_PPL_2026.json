@@ -1410,9 +1410,9 @@
    "matchday": 16,
    "home": "GD Estoril Praia",
    "away": "FC Alverca",
-   "finished": false,
-   "homeGoals": null,
-   "awayGoals": null
+   "finished": true,
+   "homeGoals": 1,
+   "awayGoals": 1
   },
   {
    "matchID": 567409,

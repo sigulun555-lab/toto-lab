@@ -1,0 +1,343 @@
+date_utc,competition,home,away,home_goals,away_goals
+2025-08-01,bl2_2025,FC Schalke 04,Hertha BSC,2,1
+2025-08-02,bl2_2025,DSC Arminia Bielefeld,Fortuna Düsseldorf,5,1
+2025-08-02,bl2_2025,Karlsruher SC,Preußen Münster,3,2
+2025-08-02,bl2_2025,SC Paderborn 07,Holstein Kiel,2,1
+2025-08-02,bl2_2025,SV Darmstadt 98,VfL Bochum,4,1
+2025-08-02,bl2_2025,SV Elversberg,1. FC Nürnberg,1,0
+2025-08-03,bl2_2025,1. FC Magdeburg,Eintracht Braunschweig,0,1
+2025-08-03,bl2_2025,Hannover 96,1. FC Kaiserslautern,1,0
+2025-08-03,bl2_2025,SpVgg Greuther Fürth,Dynamo Dresden,3,2
+2025-08-08,bl2_2025,1. FC Nürnberg,SV Darmstadt 98,0,1
+2025-08-08,bl2_2025,Preußen Münster,SC Paderborn 07,1,1
+2025-08-09,bl2_2025,1. FC Kaiserslautern,FC Schalke 04,1,0
+2025-08-09,bl2_2025,Dynamo Dresden,1. FC Magdeburg,1,2
+2025-08-09,bl2_2025,Eintracht Braunschweig,SpVgg Greuther Fürth,3,2
+2025-08-09,bl2_2025,Fortuna Düsseldorf,Hannover 96,0,2
+2025-08-10,bl2_2025,Hertha BSC,Karlsruher SC,0,0
+2025-08-10,bl2_2025,Holstein Kiel,DSC Arminia Bielefeld,0,2
+2025-08-10,bl2_2025,VfL Bochum,SV Elversberg,2,0
+2025-08-22,bl2_2025,Preußen Münster,1. FC Nürnberg,2,1
+2025-08-22,bl2_2025,SV Elversberg,1. FC Kaiserslautern,2,1
+2025-08-23,bl2_2025,FC Schalke 04,VfL Bochum,2,1
+2025-08-23,bl2_2025,Hannover 96,1. FC Magdeburg,3,1
+2025-08-23,bl2_2025,Karlsruher SC,Eintracht Braunschweig,2,0
+2025-08-23,bl2_2025,SC Paderborn 07,Fortuna Düsseldorf,1,2
+2025-08-24,bl2_2025,DSC Arminia Bielefeld,Dynamo Dresden,1,2
+2025-08-24,bl2_2025,SV Darmstadt 98,Hertha BSC,0,0
+2025-08-24,bl2_2025,SpVgg Greuther Fürth,Holstein Kiel,0,2
+2025-08-29,bl2_2025,1. FC Nürnberg,SC Paderborn 07,0,0
+2025-08-29,bl2_2025,Hertha BSC,SV Elversberg,0,2
+2025-08-30,bl2_2025,Eintracht Braunschweig,DSC Arminia Bielefeld,1,1
+2025-08-30,bl2_2025,Fortuna Düsseldorf,Karlsruher SC,0,0
+2025-08-30,bl2_2025,Holstein Kiel,Hannover 96,1,2
+2025-08-30,bl2_2025,VfL Bochum,Preußen Münster,1,2
+2025-08-31,bl2_2025,1. FC Kaiserslautern,SV Darmstadt 98,3,1
+2025-08-31,bl2_2025,1. FC Magdeburg,SpVgg Greuther Fürth,4,5
+2025-08-31,bl2_2025,Dynamo Dresden,FC Schalke 04,0,1
+2025-09-12,bl2_2025,DSC Arminia Bielefeld,1. FC Magdeburg,2,0
+2025-09-12,bl2_2025,SC Paderborn 07,VfL Bochum,1,0
+2025-09-13,bl2_2025,FC Schalke 04,Holstein Kiel,0,1
+2025-09-13,bl2_2025,Hannover 96,Hertha BSC,0,3
+2025-09-13,bl2_2025,Karlsruher SC,1. FC Nürnberg,2,1
+2025-09-13,bl2_2025,SV Darmstadt 98,Eintracht Braunschweig,2,1
+2025-09-14,bl2_2025,Preußen Münster,Fortuna Düsseldorf,1,2
+2025-09-14,bl2_2025,SV Elversberg,Dynamo Dresden,2,2
+2025-09-14,bl2_2025,SpVgg Greuther Fürth,1. FC Kaiserslautern,0,3
+2025-09-19,bl2_2025,1. FC Kaiserslautern,Preußen Münster,4,1
+2025-09-19,bl2_2025,DSC Arminia Bielefeld,SpVgg Greuther Fürth,1,3
+2025-09-20,bl2_2025,1. FC Magdeburg,FC Schalke 04,0,2
+2025-09-20,bl2_2025,1. FC Nürnberg,VfL Bochum,2,1
+2025-09-20,bl2_2025,Eintracht Braunschweig,SV Elversberg,1,4
+2025-09-20,bl2_2025,Hertha BSC,SC Paderborn 07,0,2
+2025-09-21,bl2_2025,Dynamo Dresden,Hannover 96,2,2
+2025-09-21,bl2_2025,Fortuna Düsseldorf,SV Darmstadt 98,0,3
+2025-09-21,bl2_2025,Holstein Kiel,Karlsruher SC,3,0
+2025-09-26,bl2_2025,FC Schalke 04,SpVgg Greuther Fürth,1,0
+2025-09-26,bl2_2025,SV Darmstadt 98,Dynamo Dresden,2,0
+2025-09-27,bl2_2025,Karlsruher SC,1. FC Magdeburg,1,0
+2025-09-27,bl2_2025,SC Paderborn 07,1. FC Kaiserslautern,2,0
+2025-09-27,bl2_2025,SV Elversberg,Holstein Kiel,1,0
+2025-09-27,bl2_2025,VfL Bochum,Fortuna Düsseldorf,0,1
+2025-09-28,bl2_2025,1. FC Nürnberg,Hertha BSC,0,3
+2025-09-28,bl2_2025,Hannover 96,DSC Arminia Bielefeld,3,1
+2025-09-28,bl2_2025,Preußen Münster,Eintracht Braunschweig,3,1
+2025-10-03,bl2_2025,Eintracht Braunschweig,SC Paderborn 07,1,2
+2025-10-03,bl2_2025,Fortuna Düsseldorf,1. FC Nürnberg,2,3
+2025-10-04,bl2_2025,1. FC Kaiserslautern,VfL Bochum,3,2
+2025-10-04,bl2_2025,Dynamo Dresden,Karlsruher SC,3,3
+2025-10-04,bl2_2025,Hertha BSC,Preußen Münster,2,1
+2025-10-04,bl2_2025,Holstein Kiel,SV Darmstadt 98,1,1
+2025-10-05,bl2_2025,1. FC Magdeburg,SV Elversberg,0,4
+2025-10-05,bl2_2025,DSC Arminia Bielefeld,FC Schalke 04,1,2
+2025-10-05,bl2_2025,SpVgg Greuther Fürth,Hannover 96,2,2
+2025-10-17,bl2_2025,Fortuna Düsseldorf,Eintracht Braunschweig,1,2
+2025-10-17,bl2_2025,Hannover 96,FC Schalke 04,0,3
+2025-10-18,bl2_2025,Karlsruher SC,1. FC Kaiserslautern,2,3
+2025-10-18,bl2_2025,Preußen Münster,Dynamo Dresden,2,2
+2025-10-18,bl2_2025,SC Paderborn 07,DSC Arminia Bielefeld,4,3
+2025-10-18,bl2_2025,VfL Bochum,Hertha BSC,3,2
+2025-10-19,bl2_2025,1. FC Nürnberg,Holstein Kiel,1,1
+2025-10-19,bl2_2025,SV Darmstadt 98,1. FC Magdeburg,0,0
+2025-10-19,bl2_2025,SV Elversberg,SpVgg Greuther Fürth,6,0
+2025-10-24,bl2_2025,FC Schalke 04,SV Darmstadt 98,1,0
+2025-10-24,bl2_2025,SpVgg Greuther Fürth,Karlsruher SC,1,4
+2025-10-25,bl2_2025,DSC Arminia Bielefeld,SV Elversberg,2,0
+2025-10-25,bl2_2025,Dynamo Dresden,SC Paderborn 07,1,2
+2025-10-25,bl2_2025,Hertha BSC,Fortuna Düsseldorf,1,0
+2025-10-25,bl2_2025,Holstein Kiel,VfL Bochum,1,1
+2025-10-26,bl2_2025,1. FC Kaiserslautern,1. FC Nürnberg,1,1
+2025-10-26,bl2_2025,1. FC Magdeburg,Preußen Münster,2,0
+2025-10-26,bl2_2025,Eintracht Braunschweig,Hannover 96,0,3
+2025-10-31,bl2_2025,Preußen Münster,Holstein Kiel,2,1
+2025-10-31,bl2_2025,SV Elversberg,Hannover 96,2,2
+2025-11-01,bl2_2025,1. FC Nürnberg,Eintracht Braunschweig,2,1
+2025-11-01,bl2_2025,Hertha BSC,Dynamo Dresden,2,0
+2025-11-01,bl2_2025,Karlsruher SC,FC Schalke 04,2,1
+2025-11-01,bl2_2025,SV Darmstadt 98,DSC Arminia Bielefeld,2,2
+2025-11-02,bl2_2025,Fortuna Düsseldorf,1. FC Kaiserslautern,1,1
+2025-11-02,bl2_2025,SC Paderborn 07,SpVgg Greuther Fürth,2,1
+2025-11-02,bl2_2025,VfL Bochum,1. FC Magdeburg,2,0
+2025-11-07,bl2_2025,Dynamo Dresden,1. FC Nürnberg,1,2
+2025-11-07,bl2_2025,SpVgg Greuther Fürth,Preußen Münster,1,0
+2025-11-08,bl2_2025,1. FC Kaiserslautern,Hertha BSC,0,1
+2025-11-08,bl2_2025,DSC Arminia Bielefeld,Karlsruher SC,4,0
+2025-11-08,bl2_2025,FC Schalke 04,SV Elversberg,1,0
+2025-11-08,bl2_2025,Hannover 96,SV Darmstadt 98,2,3
+2025-11-09,bl2_2025,1. FC Magdeburg,SC Paderborn 07,0,1
+2025-11-09,bl2_2025,Eintracht Braunschweig,VfL Bochum,0,2
+2025-11-09,bl2_2025,Holstein Kiel,Fortuna Düsseldorf,1,0
+2025-11-21,bl2_2025,Hertha BSC,Eintracht Braunschweig,1,0
+2025-11-21,bl2_2025,VfL Bochum,Dynamo Dresden,1,2
+2025-11-22,bl2_2025,Fortuna Düsseldorf,1. FC Magdeburg,2,1
+2025-11-22,bl2_2025,Preußen Münster,FC Schalke 04,0,0
+2025-11-22,bl2_2025,SC Paderborn 07,Hannover 96,0,2
+2025-11-22,bl2_2025,SV Darmstadt 98,SpVgg Greuther Fürth,4,2
+2025-11-23,bl2_2025,1. FC Kaiserslautern,Holstein Kiel,4,1
+2025-11-23,bl2_2025,1. FC Nürnberg,DSC Arminia Bielefeld,2,0
+2025-11-23,bl2_2025,Karlsruher SC,SV Elversberg,2,3
+2025-11-28,bl2_2025,FC Schalke 04,SC Paderborn 07,2,1
+2025-11-28,bl2_2025,Hannover 96,Karlsruher SC,3,0
+2025-11-29,bl2_2025,1. FC Magdeburg,1. FC Nürnberg,3,0
+2025-11-29,bl2_2025,Eintracht Braunschweig,1. FC Kaiserslautern,2,0
+2025-11-29,bl2_2025,Holstein Kiel,Hertha BSC,0,1
+2025-11-29,bl2_2025,SpVgg Greuther Fürth,VfL Bochum,0,3
+2025-11-30,bl2_2025,DSC Arminia Bielefeld,Preußen Münster,1,2
+2025-11-30,bl2_2025,Dynamo Dresden,Fortuna Düsseldorf,2,1
+2025-11-30,bl2_2025,SV Elversberg,SV Darmstadt 98,0,0
+2025-12-05,bl2_2025,Fortuna Düsseldorf,FC Schalke 04,0,2
+2025-12-05,bl2_2025,Preußen Münster,Hannover 96,2,2
+2025-12-06,bl2_2025,1. FC Kaiserslautern,Dynamo Dresden,3,1
+2025-12-06,bl2_2025,SC Paderborn 07,SV Elversberg,1,2
+2025-12-06,bl2_2025,SV Darmstadt 98,Karlsruher SC,3,2
+2025-12-06,bl2_2025,VfL Bochum,DSC Arminia Bielefeld,1,0
+2025-12-07,bl2_2025,1. FC Nürnberg,SpVgg Greuther Fürth,2,2
+2025-12-07,bl2_2025,Eintracht Braunschweig,Holstein Kiel,1,1
+2025-12-07,bl2_2025,Hertha BSC,1. FC Magdeburg,0,2
+2025-12-12,bl2_2025,Dynamo Dresden,Eintracht Braunschweig,2,3
+2025-12-12,bl2_2025,SpVgg Greuther Fürth,Hertha BSC,3,3
+2025-12-13,bl2_2025,1. FC Magdeburg,Holstein Kiel,3,3
+2025-12-13,bl2_2025,DSC Arminia Bielefeld,1. FC Kaiserslautern,0,0
+2025-12-13,bl2_2025,Hannover 96,VfL Bochum,0,0
+2025-12-13,bl2_2025,Karlsruher SC,SC Paderborn 07,0,4
+2025-12-14,bl2_2025,FC Schalke 04,1. FC Nürnberg,1,0
+2025-12-14,bl2_2025,SV Darmstadt 98,Preußen Münster,1,0
+2025-12-14,bl2_2025,SV Elversberg,Fortuna Düsseldorf,1,0
+2025-12-19,bl2_2025,Hertha BSC,DSC Arminia Bielefeld,1,1
+2025-12-19,bl2_2025,SC Paderborn 07,SV Darmstadt 98,2,2
+2025-12-20,bl2_2025,1. FC Kaiserslautern,1. FC Magdeburg,2,3
+2025-12-20,bl2_2025,Fortuna Düsseldorf,SpVgg Greuther Fürth,2,1
+2025-12-20,bl2_2025,Holstein Kiel,Dynamo Dresden,2,1
+2025-12-20,bl2_2025,VfL Bochum,Karlsruher SC,2,2
+2025-12-21,bl2_2025,1. FC Nürnberg,Hannover 96,2,1
+2025-12-21,bl2_2025,Eintracht Braunschweig,FC Schalke 04,2,1
+2025-12-21,bl2_2025,Preußen Münster,SV Elversberg,1,1
+2026-01-16,bl2_2025,Eintracht Braunschweig,1. FC Magdeburg,0,3
+2026-01-16,bl2_2025,Fortuna Düsseldorf,DSC Arminia Bielefeld,1,0
+2026-01-17,bl2_2025,1. FC Nürnberg,SV Elversberg,3,2
+2026-01-17,bl2_2025,Dynamo Dresden,SpVgg Greuther Fürth,2,0
+2026-01-17,bl2_2025,Hertha BSC,FC Schalke 04,0,0
+2026-01-17,bl2_2025,Preußen Münster,Karlsruher SC,0,2
+2026-01-18,bl2_2025,1. FC Kaiserslautern,Hannover 96,3,1
+2026-01-18,bl2_2025,Holstein Kiel,SC Paderborn 07,2,0
+2026-01-18,bl2_2025,VfL Bochum,SV Darmstadt 98,3,3
+2026-01-23,bl2_2025,DSC Arminia Bielefeld,Holstein Kiel,2,2
+2026-01-23,bl2_2025,SV Darmstadt 98,1. FC Nürnberg,2,0
+2026-01-24,bl2_2025,1. FC Magdeburg,Dynamo Dresden,1,2
+2026-01-24,bl2_2025,Hannover 96,Fortuna Düsseldorf,2,1
+2026-01-24,bl2_2025,Karlsruher SC,Hertha BSC,2,2
+2026-01-24,bl2_2025,SpVgg Greuther Fürth,Eintracht Braunschweig,0,0
+2026-01-25,bl2_2025,FC Schalke 04,1. FC Kaiserslautern,2,2
+2026-01-25,bl2_2025,SC Paderborn 07,Preußen Münster,2,1
+2026-01-25,bl2_2025,SV Elversberg,VfL Bochum,1,1
+2026-01-30,bl2_2025,1. FC Magdeburg,Hannover 96,1,2
+2026-01-30,bl2_2025,1. FC Nürnberg,Preußen Münster,1,1
+2026-01-31,bl2_2025,1. FC Kaiserslautern,SV Elversberg,1,3
+2026-01-31,bl2_2025,Eintracht Braunschweig,Karlsruher SC,1,0
+2026-01-31,bl2_2025,Holstein Kiel,SpVgg Greuther Fürth,1,2
+2026-01-31,bl2_2025,VfL Bochum,FC Schalke 04,2,0
+2026-02-01,bl2_2025,Dynamo Dresden,DSC Arminia Bielefeld,1,1
+2026-02-01,bl2_2025,Fortuna Düsseldorf,SC Paderborn 07,2,1
+2026-02-01,bl2_2025,Hertha BSC,SV Darmstadt 98,2,2
+2026-02-06,bl2_2025,Preußen Münster,VfL Bochum,1,1
+2026-02-06,bl2_2025,SpVgg Greuther Fürth,1. FC Magdeburg,4,5
+2026-02-07,bl2_2025,FC Schalke 04,Dynamo Dresden,2,2
+2026-02-07,bl2_2025,SC Paderborn 07,1. FC Nürnberg,2,1
+2026-02-07,bl2_2025,SV Darmstadt 98,1. FC Kaiserslautern,4,0
+2026-02-07,bl2_2025,SV Elversberg,Hertha BSC,0,3
+2026-02-08,bl2_2025,DSC Arminia Bielefeld,Eintracht Braunschweig,3,2
+2026-02-08,bl2_2025,Hannover 96,Holstein Kiel,3,1
+2026-02-08,bl2_2025,Karlsruher SC,Fortuna Düsseldorf,1,1
+2026-02-13,bl2_2025,1. FC Nürnberg,Karlsruher SC,5,1
+2026-02-13,bl2_2025,Fortuna Düsseldorf,Preußen Münster,0,0
+2026-02-14,bl2_2025,1. FC Kaiserslautern,SpVgg Greuther Fürth,1,0
+2026-02-14,bl2_2025,Dynamo Dresden,SV Elversberg,1,2
+2026-02-14,bl2_2025,Eintracht Braunschweig,SV Darmstadt 98,2,2
+2026-02-14,bl2_2025,Hertha BSC,Hannover 96,2,3
+2026-02-15,bl2_2025,1. FC Magdeburg,DSC Arminia Bielefeld,0,2
+2026-02-15,bl2_2025,Holstein Kiel,FC Schalke 04,1,2
+2026-02-15,bl2_2025,VfL Bochum,SC Paderborn 07,0,0
+2026-02-20,bl2_2025,SpVgg Greuther Fürth,DSC Arminia Bielefeld,2,1
+2026-02-20,bl2_2025,VfL Bochum,1. FC Nürnberg,1,1
+2026-02-21,bl2_2025,FC Schalke 04,1. FC Magdeburg,5,3
+2026-02-21,bl2_2025,Karlsruher SC,Holstein Kiel,3,1
+2026-02-21,bl2_2025,SV Darmstadt 98,Fortuna Düsseldorf,2,1
+2026-02-21,bl2_2025,SV Elversberg,Eintracht Braunschweig,3,1
+2026-02-22,bl2_2025,Hannover 96,Dynamo Dresden,0,0
+2026-02-22,bl2_2025,Preußen Münster,1. FC Kaiserslautern,2,3
+2026-02-22,bl2_2025,SC Paderborn 07,Hertha BSC,5,2
+2026-02-27,bl2_2025,Dynamo Dresden,SV Darmstadt 98,3,1
+2026-02-27,bl2_2025,Fortuna Düsseldorf,VfL Bochum,2,1
+2026-02-28,bl2_2025,1. FC Kaiserslautern,SC Paderborn 07,1,2
+2026-02-28,bl2_2025,DSC Arminia Bielefeld,Hannover 96,0,1
+2026-02-28,bl2_2025,Holstein Kiel,SV Elversberg,1,1
+2026-02-28,bl2_2025,SpVgg Greuther Fürth,FC Schalke 04,1,1
+2026-03-01,bl2_2025,1. FC Magdeburg,Karlsruher SC,1,3
+2026-03-01,bl2_2025,Eintracht Braunschweig,Preußen Münster,1,2
+2026-03-01,bl2_2025,Hertha BSC,1. FC Nürnberg,2,1
+2026-03-06,bl2_2025,FC Schalke 04,DSC Arminia Bielefeld,1,0
+2026-03-06,bl2_2025,SV Elversberg,1. FC Magdeburg,1,0
+2026-03-07,bl2_2025,1. FC Nürnberg,Fortuna Düsseldorf,0,1
+2026-03-07,bl2_2025,SC Paderborn 07,Eintracht Braunschweig,1,1
+2026-03-07,bl2_2025,SV Darmstadt 98,Holstein Kiel,2,0
+2026-03-07,bl2_2025,VfL Bochum,1. FC Kaiserslautern,3,2
+2026-03-08,bl2_2025,Hannover 96,SpVgg Greuther Fürth,1,2
+2026-03-08,bl2_2025,Karlsruher SC,Dynamo Dresden,3,3
+2026-03-08,bl2_2025,Preußen Münster,Hertha BSC,1,2
+2026-03-13,bl2_2025,1. FC Magdeburg,SV Darmstadt 98,1,1
+2026-03-13,bl2_2025,SpVgg Greuther Fürth,SV Elversberg,2,0
+2026-03-14,bl2_2025,DSC Arminia Bielefeld,SC Paderborn 07,2,2
+2026-03-14,bl2_2025,Eintracht Braunschweig,Fortuna Düsseldorf,1,0
+2026-03-14,bl2_2025,Hertha BSC,VfL Bochum,1,1
+2026-03-14,bl2_2025,Holstein Kiel,1. FC Nürnberg,2,3
+2026-03-15,bl2_2025,1. FC Kaiserslautern,Karlsruher SC,3,0
+2026-03-15,bl2_2025,Dynamo Dresden,Preußen Münster,6,0
+2026-03-15,bl2_2025,FC Schalke 04,Hannover 96,2,2
+2026-03-20,bl2_2025,Hannover 96,Eintracht Braunschweig,1,0
+2026-03-20,bl2_2025,Karlsruher SC,SpVgg Greuther Fürth,3,1
+2026-03-21,bl2_2025,1. FC Nürnberg,1. FC Kaiserslautern,3,0
+2026-03-21,bl2_2025,SC Paderborn 07,Dynamo Dresden,2,1
+2026-03-21,bl2_2025,SV Darmstadt 98,FC Schalke 04,1,1
+2026-03-21,bl2_2025,SV Elversberg,DSC Arminia Bielefeld,3,1
+2026-03-22,bl2_2025,Fortuna Düsseldorf,Hertha BSC,2,5
+2026-03-22,bl2_2025,Preußen Münster,1. FC Magdeburg,1,3
+2026-03-22,bl2_2025,VfL Bochum,Holstein Kiel,2,3
+2026-04-04,bl2_2025,1. FC Kaiserslautern,Fortuna Düsseldorf,3,0
+2026-04-04,bl2_2025,1. FC Magdeburg,VfL Bochum,4,1
+2026-04-04,bl2_2025,DSC Arminia Bielefeld,SV Darmstadt 98,2,1
+2026-04-04,bl2_2025,Dynamo Dresden,Hertha BSC,0,1
+2026-04-05,bl2_2025,Eintracht Braunschweig,1. FC Nürnberg,1,1
+2026-04-05,bl2_2025,FC Schalke 04,Karlsruher SC,1,0
+2026-04-05,bl2_2025,Hannover 96,SV Elversberg,1,1
+2026-04-05,bl2_2025,Holstein Kiel,Preußen Münster,0,0
+2026-04-05,bl2_2025,SpVgg Greuther Fürth,SC Paderborn 07,0,2
+2026-04-10,bl2_2025,Fortuna Düsseldorf,Holstein Kiel,1,2
+2026-04-10,bl2_2025,Karlsruher SC,DSC Arminia Bielefeld,4,1
+2026-04-11,bl2_2025,1. FC Nürnberg,Dynamo Dresden,0,2
+2026-04-11,bl2_2025,Hertha BSC,1. FC Kaiserslautern,0,1
+2026-04-11,bl2_2025,Preußen Münster,SpVgg Greuther Fürth,0,0
+2026-04-11,bl2_2025,SV Darmstadt 98,Hannover 96,0,2
+2026-04-12,bl2_2025,SC Paderborn 07,1. FC Magdeburg,4,3
+2026-04-12,bl2_2025,SV Elversberg,FC Schalke 04,1,2
+2026-04-12,bl2_2025,VfL Bochum,Eintracht Braunschweig,4,1
+2026-04-17,bl2_2025,Holstein Kiel,1. FC Kaiserslautern,3,0
+2026-04-17,bl2_2025,SV Elversberg,Karlsruher SC,3,0
+2026-04-18,bl2_2025,1. FC Magdeburg,Fortuna Düsseldorf,2,0
+2026-04-18,bl2_2025,DSC Arminia Bielefeld,1. FC Nürnberg,1,1
+2026-04-18,bl2_2025,Dynamo Dresden,VfL Bochum,2,0
+2026-04-18,bl2_2025,Hannover 96,SC Paderborn 07,1,1
+2026-04-19,bl2_2025,Eintracht Braunschweig,Hertha BSC,1,1
+2026-04-19,bl2_2025,FC Schalke 04,Preußen Münster,4,1
+2026-04-19,bl2_2025,SpVgg Greuther Fürth,SV Darmstadt 98,3,2
+2026-04-24,bl2_2025,1. FC Kaiserslautern,Eintracht Braunschweig,0,2
+2026-04-24,bl2_2025,Fortuna Düsseldorf,Dynamo Dresden,3,1
+2026-04-25,bl2_2025,Hertha BSC,Holstein Kiel,0,1
+2026-04-25,bl2_2025,Karlsruher SC,Hannover 96,1,3
+2026-04-25,bl2_2025,Preußen Münster,DSC Arminia Bielefeld,2,3
+2026-04-25,bl2_2025,SV Darmstadt 98,SV Elversberg,3,3
+2026-04-26,bl2_2025,1. FC Nürnberg,1. FC Magdeburg,1,0
+2026-04-26,bl2_2025,SC Paderborn 07,FC Schalke 04,2,3
+2026-04-26,bl2_2025,VfL Bochum,SpVgg Greuther Fürth,2,1
+2026-05-02,bl2_2025,DSC Arminia Bielefeld,VfL Bochum,1,1
+2026-05-02,bl2_2025,Dynamo Dresden,1. FC Kaiserslautern,1,0
+2026-05-02,bl2_2025,FC Schalke 04,Fortuna Düsseldorf,1,0
+2026-05-02,bl2_2025,Holstein Kiel,Eintracht Braunschweig,2,0
+2026-05-03,bl2_2025,1. FC Magdeburg,Hertha BSC,1,0
+2026-05-03,bl2_2025,Hannover 96,Preußen Münster,3,3
+2026-05-03,bl2_2025,Karlsruher SC,SV Darmstadt 98,2,1
+2026-05-03,bl2_2025,SV Elversberg,SC Paderborn 07,5,1
+2026-05-03,bl2_2025,SpVgg Greuther Fürth,1. FC Nürnberg,1,1
+2026-05-08,bl2_2025,1. FC Kaiserslautern,DSC Arminia Bielefeld,2,0
+2026-05-08,bl2_2025,SC Paderborn 07,Karlsruher SC,2,2
+2026-05-09,bl2_2025,1. FC Nürnberg,FC Schalke 04,3,0
+2026-05-09,bl2_2025,Eintracht Braunschweig,Dynamo Dresden,2,1
+2026-05-09,bl2_2025,Holstein Kiel,1. FC Magdeburg,1,3
+2026-05-09,bl2_2025,VfL Bochum,Hannover 96,1,1
+2026-05-10,bl2_2025,Fortuna Düsseldorf,SV Elversberg,3,1
+2026-05-10,bl2_2025,Hertha BSC,SpVgg Greuther Fürth,2,1
+2026-05-10,bl2_2025,Preußen Münster,SV Darmstadt 98,1,1
+2026-05-17,bl2_2025,1. FC Magdeburg,1. FC Kaiserslautern,0,1
+2026-05-17,bl2_2025,DSC Arminia Bielefeld,Hertha BSC,6,1
+2026-05-17,bl2_2025,Dynamo Dresden,Holstein Kiel,2,1
+2026-05-17,bl2_2025,FC Schalke 04,Eintracht Braunschweig,1,0
+2026-05-17,bl2_2025,Hannover 96,1. FC Nürnberg,3,3
+2026-05-17,bl2_2025,Karlsruher SC,VfL Bochum,1,2
+2026-05-17,bl2_2025,SV Darmstadt 98,SC Paderborn 07,0,2
+2026-05-17,bl2_2025,SV Elversberg,Preußen Münster,3,0
+2026-05-17,bl2_2025,SpVgg Greuther Fürth,Fortuna Düsseldorf,3,0
+2026-07-26,CZE_2026,Slavia Prague,1.FC Slovácko,5,1
+2026-07-26,SVK_2026,MFK Dukla Banská Bystrica,Slovan Bratislava,0,4
+2026-08-01,CZE_2026,FC Baník Ostrava,Slavia Prague,0,4
+2026-08-01,SVK_2026,Slovan Bratislava,FK Železiarne Podbrezová,3,0
+2026-08-09,CZE_2026,Slavia Prague,FK Pardubice,2,1
+2026-08-15,SVK_2026,Slovan Bratislava,MFK Ružomberok,5,0
+2026-08-16,CZE_2026,FC Slovan Liberec,Slavia Prague,1,1
+2026-08-22,CZE_2026,Slavia Prague,Bohemians Praha 1905,2,2
+2026-08-22,SVK_2026,FC Košice,Slovan Bratislava,1,2
+2026-08-30,CZE_2026,AC Sparta Praha,Slavia Prague,0,3
+2026-08-30,SVK_2026,Slovan Bratislava,MFK Zemplín Michalovce,1,2
+2026-09-05,CZE_2026,Slavia Prague,FC Zbrojovka Brno,4,0
+2026-09-05,SVK_2026,FC DAC 1904 Dunajská Streda,Slovan Bratislava,2,0
+2026-09-13,CZE_2026,FK Teplice,Slavia Prague,0,2
+2026-09-13,SVK_2026,Slovan Bratislava,MŠK Žilina,3,3
+2026-09-19,SVK_2026,KFC Komárno,Slovan Bratislava,1,2
+2026-09-20,CZE_2026,Slavia Prague,FC Viktoria Plzeň,2,1
+2026-10-09,CZE_2026,FC Zlín,Slavia Prague,0,1
+2026-10-10,SVK_2026,MFK Skalica,Slovan Bratislava,1,1
+2026-10-17,CZE_2026,Slavia Prague,FC Hradec Králové,0,0
+2026-10-17,SVK_2026,FC Spartak Trnava,Slovan Bratislava,0,3
+2026-10-24,CZE_2026,Slavia Prague,FK Mladá Boleslav,1,1
+2026-10-24,SVK_2026,Slovan Bratislava,MFK Dukla Banská Bystrica,2,2
+2026-10-28,SVK_2026,AS Trenčín,Slovan Bratislava,0,2
+2026-10-31,CZE_2026,FK Jablonec,Slavia Prague,0,5
+2026-10-31,SVK_2026,FK Železiarne Podbrezová,Slovan Bratislava,1,2
+2026-11-07,SVK_2026,Slovan Bratislava,AS Trenčín,2,2
+2026-11-08,CZE_2026,Slavia Prague,SK Artis Brno,4,1
+2026-11-21,CZE_2026,SK Sigma Olomouc,Slavia Prague,0,2
+2026-11-21,SVK_2026,MFK Ružomberok,Slovan Bratislava,0,1
+2026-11-28,SVK_2026,Slovan Bratislava,FC Košice,3,0
+2026-11-29,CZE_2026,Slavia Prague,FC Baník Ostrava,3,2
+2026-12-04,CZE_2026,FK Pardubice,Slavia Prague,0,1
+2026-12-05,SVK_2026,MFK Zemplín Michalovce,Slovan Bratislava,1,1
+2026-12-13,CZE_2026,Slavia Prague,FC Slovan Liberec,1,2
+2026-12-13,SVK_2026,Slovan Bratislava,FC DAC 1904 Dunajská Streda,3,0

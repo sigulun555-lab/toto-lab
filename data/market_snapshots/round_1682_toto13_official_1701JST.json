@@ -1,0 +1,146 @@
+{
+  "round": 1682,
+  "product": "toto13",
+  "capturedAt": "2026-12-19T17:01:00+09:00",
+  "sourceUrl": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=01&holdCntId=1682",
+  "source": "Sports Promotion official toto vote situation",
+  "type": "vote_share_pct",
+  "outcomes": [
+    "1",
+    "0",
+    "2"
+  ],
+  "fixtures": [
+    {
+      "matchNumber": 1,
+      "homeTeam": "バイヤー・レヴァークーゼン",
+      "awayTeam": "アイントラハト・フランクフルト",
+      "voteSharePct": {
+        "0": 14.71,
+        "1": 73.66,
+        "2": 11.63
+      }
+    },
+    {
+      "matchNumber": 2,
+      "homeTeam": "ＦＳＶマインツ０５",
+      "awayTeam": "１．ＦＣケルン",
+      "voteSharePct": {
+        "0": 30.57,
+        "1": 37.36,
+        "2": 32.07
+      }
+    },
+    {
+      "matchNumber": 3,
+      "homeTeam": "ＳＣフライブルク",
+      "awayTeam": "シュツットガルト",
+      "voteSharePct": {
+        "0": 18.41,
+        "1": 62.71,
+        "2": 18.88
+      }
+    },
+    {
+      "matchNumber": 4,
+      "homeTeam": "ウニオン・ベルリン",
+      "awayTeam": "ホッフェンハイム",
+      "voteSharePct": {
+        "0": 21.45,
+        "1": 16.3,
+        "2": 62.25
+      }
+    },
+    {
+      "matchNumber": 5,
+      "homeTeam": "シャルケ０４",
+      "awayTeam": "ボルシア・メンヘングラードバッハ",
+      "voteSharePct": {
+        "0": 33.02,
+        "1": 40.84,
+        "2": 26.14
+      }
+    },
+    {
+      "matchNumber": 6,
+      "homeTeam": "ＦＣアウグスブルク",
+      "awayTeam": "ＳＣパーダーボルン",
+      "voteSharePct": {
+        "0": 14.93,
+        "1": 75.61,
+        "2": 9.46
+      }
+    },
+    {
+      "matchNumber": 7,
+      "homeTeam": "エルフェアスベルク",
+      "awayTeam": "ハンブルガー",
+      "voteSharePct": {
+        "0": 18.54,
+        "1": 59.39,
+        "2": 22.07
+      }
+    },
+    {
+      "matchNumber": 8,
+      "homeTeam": "ＲＢライプツィヒ",
+      "awayTeam": "ボルシア・ドルトムント",
+      "voteSharePct": {
+        "0": 24.94,
+        "1": 27.95,
+        "2": 47.11
+      }
+    },
+    {
+      "matchNumber": 9,
+      "homeTeam": "ブライトンアンドホーヴアルビオン",
+      "awayTeam": "イプスウィッチ・タウン",
+      "voteSharePct": {
+        "0": 13.21,
+        "1": 78.93,
+        "2": 7.86
+      }
+    },
+    {
+      "matchNumber": 10,
+      "homeTeam": "マンチェスター・シティ",
+      "awayTeam": "ハル・シティ",
+      "voteSharePct": {
+        "0": 17.04,
+        "1": 71.87,
+        "2": 11.09
+      }
+    },
+    {
+      "matchNumber": 11,
+      "homeTeam": "リヴァプール",
+      "awayTeam": "トテナム・ホットスパー",
+      "voteSharePct": {
+        "0": 24.23,
+        "1": 61.9,
+        "2": 13.87
+      }
+    },
+    {
+      "matchNumber": 12,
+      "homeTeam": "リーズ・ユナイテッド",
+      "awayTeam": "フラム",
+      "voteSharePct": {
+        "0": 24.67,
+        "1": 63.33,
+        "2": 12
+      }
+    },
+    {
+      "matchNumber": 13,
+      "homeTeam": "ＡＦＣボーンマウス",
+      "awayTeam": "コヴェントリー・シティ",
+      "voteSharePct": {
+        "0": 16.56,
+        "1": 68.35,
+        "2": 15.09
+      }
+    }
+  ],
+  "note": "Official page display timestamp 17:01 JST. Vote share is not outcome probability."
+}

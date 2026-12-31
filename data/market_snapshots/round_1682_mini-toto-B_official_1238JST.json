@@ -1,0 +1,66 @@
+{
+  "round": 1682,
+  "product": "mini-toto-B",
+  "capturedAt": "2026-12-19T12:38:00+09:00",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=07&fromId=SSIN026&gameAssortment=B&holdCntId=1682",
+  "source": "Sports Promotion official mini toto-B vote situation",
+  "type": "vote_share_pct",
+  "outcomes": [
+    "1",
+    "0",
+    "2"
+  ],
+  "matches": [
+    {
+      "matchNumber": 9,
+      "homeTeam": "ブライトンアンドホーヴアルビオン",
+      "awayTeam": "イプスウィッチ・タウン",
+      "voteSharePct": {
+        "0": 20.5,
+        "1": 67.91,
+        "2": 11.59
+      }
+    },
+    {
+      "matchNumber": 10,
+      "homeTeam": "マンチェスター・シティ",
+      "awayTeam": "ハル・シティ",
+      "voteSharePct": {
+        "0": 23.52,
+        "1": 63.13,
+        "2": 13.35
+      }
+    },
+    {
+      "matchNumber": 11,
+      "homeTeam": "リヴァプール",
+      "awayTeam": "トテナム・ホットスパー",
+      "voteSharePct": {
+        "0": 29.73,
+        "1": 52.53,
+        "2": 17.74
+      }
+    },
+    {
+      "matchNumber": 12,
+      "homeTeam": "リーズ・ユナイテッド",
+      "awayTeam": "フラム",
+      "voteSharePct": {
+        "0": 30.58,
+        "1": 51.68,
+        "2": 17.74
+      }
+    },
+    {
+      "matchNumber": 13,
+      "homeTeam": "ＡＦＣボーンマウス",
+      "awayTeam": "コヴェントリー・シティ",
+      "voteSharePct": {
+        "0": 24.96,
+        "1": 53.82,
+        "2": 21.22
+      }
+    }
+  ],
+  "note": "Official page display timestamp 12:38 JST. Vote share is not outcome probability."
+}

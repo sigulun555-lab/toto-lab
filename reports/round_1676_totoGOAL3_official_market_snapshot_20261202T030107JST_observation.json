@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 totoGOAL3 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-02T03:01:00+09:00",
+  "retrievedAt": "2026-12-02T03:05:07+09:00",
+  "displayAgeSeconds": 247,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": false,
+  "eligibleForResearchMarketObservation": true,
+  "categoryOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "summary": {
+    "fixtureCount": 3,
+    "teamSideCount": 6,
+    "votesPerTeamSide": 37402,
+    "totalVoteCounts": 224412,
+    "salesYen": 3740200,
+    "voteUnits": 37402,
+    "ticketCount": 7283,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerTeamSideConsistent": true
+  },
+  "fixtures": [
+    {
+      "goal3MatchNumber": 1,
+      "toto13MatchNumber": 1,
+      "date": "2026-12-05",
+      "venue": "フクアリ",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "teamSides": [
+        {
+          "team": "ジェフユナイテッド千葉",
+          "side": "home",
+          "votes": [
+            12739,
+            15184,
+            5991,
+            3488
+          ],
+          "voteSharePct": [
+            34.06,
+            40.6,
+            16.02,
+            9.32
+          ]
+        },
+        {
+          "team": "鹿島アントラーズ",
+          "side": "away",
+          "votes": [
+            4273,
+            8780,
+            13724,
+            10625
+          ],
+          "voteSharePct": [
+            11.42,
+            23.48,
+            36.69,
+            28.41
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 2,
+      "toto13MatchNumber": 4,
+      "date": "2026-12-05",
+      "venue": "ハナサカ",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "teamSides": [
+        {
+          "team": "セレッソ大阪",
+          "side": "home",
+          "votes": [
+            6258,
+            12902,
+            11617,
+            6625
+          ],
+          "voteSharePct": [
+            16.73,
+            34.5,
+            31.06,
+            17.71
+          ]
+        },
+        {
+          "team": "水戸ホーリーホック",
+          "side": "away",
+          "votes": [
+            10440,
+            14714,
+            8118,
+            4130
+          ],
+          "voteSharePct": [
+            27.91,
+            39.34,
+            21.71,
+            11.04
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 3,
+      "toto13MatchNumber": 5,
+      "date": "2026-12-05",
+      "venue": "ピースタ",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "teamSides": [
+        {
+          "team": "Ｖ・ファーレン長崎",
+          "side": "home",
+          "votes": [
+            9602,
+            14107,
+            8695,
+            4998
+          ],
+          "voteSharePct": [
+            25.67,
+            37.72,
+            23.25,
+            13.36
+          ]
+        },
+        {
+          "team": "清水エスパルス",
+          "side": "away",
+          "votes": [
+            9939,
+            14423,
+            8573,
+            4467
+          ],
+          "voteSharePct": [
+            26.58,
+            38.56,
+            22.92,
+            11.94
+          ]
+        }
+      ]
+    }
+  ],
+  "observationHandling": {
+    "forecastGenerated": false,
+    "probabilityModelChanged": false,
+    "existingShadowChanged": false,
+    "officialVotesRecordedOnly": true
+  },
+  "productSeparation": {
+    "product": "totoGOAL3",
+    "round": 1676,
+    "fixtures": 3,
+    "teamSides": 6,
+    "categories": [
+      "0",
+      "1",
+      "2",
+      "3+"
+    ],
+    "toto13PredictionsIncluded": false,
+    "miniTotoAIncluded": false,
+    "miniTotoBIncluded": false
+  },
+  "limitations": [
+    "Official vote shares are buyer selections, not calibrated true goal-count probabilities.",
+    "This is a market observation only; no GPT or Claude forecast was generated.",
+    "The six team-side values are not toto13 1/X/2 probabilities."
+  ]
+}

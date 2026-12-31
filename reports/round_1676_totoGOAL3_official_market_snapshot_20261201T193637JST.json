@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "source": "スポーツくじ公式・第1676回 totoGOAL3 投票状況",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-01T19:36:00+09:00",
+  "retrievedAt": "2026-12-01T19:36:37+09:00",
+  "displayAgeSeconds": 37,
+  "pageRefreshStatement": "※5分毎に最新情報を表示しています。",
+  "freshnessGateSeconds": 300,
+  "stale": false,
+  "eligibleForResearchMarketObservation": true,
+  "categoryOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "summary": {
+    "fixtureCount": 3,
+    "teamSideCount": 6,
+    "votesPerTeamSide": 33829,
+    "totalVoteCounts": 202974,
+    "salesYen": 3382900,
+    "voteUnits": 33829,
+    "ticketCount": 6647,
+    "percentageRowsReconcileTo100": true,
+    "voteCountsPerTeamSideConsistent": true
+  },
+  "fixtures": [
+    {
+      "goal3MatchNumber": 1,
+      "toto13MatchNumber": 1,
+      "date": "2026-12-05",
+      "venue": "フクアリ",
+      "home": "ジェフユナイテッド千葉",
+      "away": "鹿島アントラーズ",
+      "teamSides": [
+        {
+          "team": "ジェフユナイテッド千葉",
+          "side": "home",
+          "votes": [
+            11384,
+            13671,
+            5579,
+            3195
+          ],
+          "voteSharePct": [
+            33.65,
+            40.41,
+            16.49,
+            9.45
+          ]
+        },
+        {
+          "team": "鹿島アントラーズ",
+          "side": "away",
+          "votes": [
+            3907,
+            7946,
+            12342,
+            9634
+          ],
+          "voteSharePct": [
+            11.55,
+            23.49,
+            36.48,
+            28.48
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 2,
+      "toto13MatchNumber": 4,
+      "date": "2026-12-05",
+      "venue": "ハナサカ",
+      "home": "セレッソ大阪",
+      "away": "水戸ホーリーホック",
+      "teamSides": [
+        {
+          "team": "セレッソ大阪",
+          "side": "home",
+          "votes": [
+            5755,
+            11551,
+            10543,
+            5980
+          ],
+          "voteSharePct": [
+            17.01,
+            34.14,
+            31.17,
+            17.68
+          ]
+        },
+        {
+          "team": "水戸ホーリーホック",
+          "side": "away",
+          "votes": [
+            9469,
+            13223,
+            7303,
+            3834
+          ],
+          "voteSharePct": [
+            27.99,
+            39.09,
+            21.59,
+            11.33
+          ]
+        }
+      ]
+    },
+    {
+      "goal3MatchNumber": 3,
+      "toto13MatchNumber": 5,
+      "date": "2026-12-05",
+      "venue": "ピースタ",
+      "home": "Ｖ・ファーレン長崎",
+      "away": "清水エスパルス",
+      "teamSides": [
+        {
+          "team": "Ｖ・ファーレン長崎",
+          "side": "home",
+          "votes": [
+            8671,
+            12585,
+            7928,
+            4645
+          ],
+          "voteSharePct": [
+            25.63,
+            37.2,
+            23.44,
+            13.73
+          ]
+        },
+        {
+          "team": "清水エスパルス",
+          "side": "away",
+          "votes": [
+            8960,
+            12950,
+            7822,
+            4097
+          ],
+          "voteSharePct": [
+            26.49,
+            38.28,
+            23.12,
+            12.11
+          ]
+        }
+      ]
+    }
+  ],
+  "predictionHandling": {
+    "independentForecastGenerated": false,
+    "shadowGenerated": false,
+    "marketBlendApplied": false,
+    "reason": "No Claude round-1676 GOAL3 prediction artifact or completion trigger was present. This file records official market observations only; no retrospective k=6/k=10 research result was converted into a prospective forecast."
+  },
+  "limitations": [
+    "This is a GOAL3 3-fixture / 6-team-side / four-category market observation, not toto13 1/X/2.",
+    "Official vote shares are market choices, not calibrated true outcome probabilities.",
+    "No independent GOAL3 forecast or prospective shadow was generated."
+  ]
+}

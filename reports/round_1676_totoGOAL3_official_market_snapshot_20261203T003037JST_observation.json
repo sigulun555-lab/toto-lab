@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "product": "totoGOAL3",
+  "round": 1676,
+  "reportType": "official_market_observation",
+  "sourceType": "sports-lottery-official-vote-status",
+  "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=02&fromId=SSIN026&gameAssortment=1&holdCntId=1676",
+  "pageDisplayAt": "2026-12-02T23:44:00+09:00",
+  "pageDisplayPrecision": "minute",
+  "retrievedAtUpperBound": "2026-12-03T00:30:37+09:00",
+  "retrievalTimePrecision": "Time checkpoint obtained after opening the official page; exact HTTP fetch instant is not exposed.",
+  "displayAgeSecondsRange": [
+    2738,
+    2797
+  ],
+  "pageRefreshStatement": "The official page states that vote status is refreshed every five minutes.",
+  "freshnessGateSeconds": 300,
+  "freshness": "stale",
+  "eligibleForResearchMarketObservation": false,
+  "goal3MatchOrder": [
+    1,
+    2,
+    3
+  ],
+  "correspondingToto13MatchNumbers": [
+    1,
+    4,
+    5
+  ],
+  "categoryOrder": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "teamSides": [
+    {
+      "matchNumber": 1,
+      "team": "ジェフユナイテッド千葉",
+      "opponent": "鹿島アントラーズ",
+      "isHome": true,
+      "voteCounts": [
+        17075,
+        20533,
+        8171,
+        4287
+      ],
+      "voteSharePct": [
+        34.11,
+        41.01,
+        16.32,
+        8.56
+      ]
+    },
+    {
+      "matchNumber": 1,
+      "team": "鹿島アントラーズ",
+      "opponent": "ジェフユナイテッド千葉",
+      "isHome": false,
+      "voteCounts": [
+        5635,
+        11832,
+        18489,
+        14110
+      ],
+      "voteSharePct": [
+        11.26,
+        23.63,
+        36.93,
+        28.18
+      ]
+    },
+    {
+      "matchNumber": 2,
+      "team": "セレッソ大阪",
+      "opponent": "水戸ホーリーホック",
+      "isHome": true,
+      "voteCounts": [
+        8510,
+        17225,
+        15567,
+        8764
+      ],
+      "voteSharePct": [
+        17,
+        34.4,
+        31.09,
+        17.51
+      ]
+    },
+    {
+      "matchNumber": 2,
+      "team": "水戸ホーリーホック",
+      "opponent": "セレッソ大阪",
+      "isHome": false,
+      "voteCounts": [
+        14306,
+        19817,
+        10820,
+        5123
+      ],
+      "voteSharePct": [
+        28.58,
+        39.58,
+        21.61,
+        10.23
+      ]
+    },
+    {
+      "matchNumber": 3,
+      "team": "Ｖ・ファーレン長崎",
+      "opponent": "清水エスパルス",
+      "isHome": true,
+      "voteCounts": [
+        12527,
+        19086,
+        12001,
+        6452
+      ],
+      "voteSharePct": [
+        25.02,
+        38.12,
+        23.97,
+        12.89
+      ]
+    },
+    {
+      "matchNumber": 3,
+      "team": "清水エスパルス",
+      "opponent": "Ｖ・ファーレン長崎",
+      "isHome": false,
+      "voteCounts": [
+        13536,
+        19609,
+        11278,
+        5643
+      ],
+      "voteSharePct": [
+        27.04,
+        39.17,
+        22.52,
+        11.27
+      ]
+    }
+  ],
+  "totals": {
+    "voteUnitsPerTeamSide": 50066,
+    "salesYen": 5006600,
+    "ticketCount": 9358,
+    "sumOfDisplayedVoteCountsAcross6TeamSides": 300396
+  },
+  "handling": {
+    "marketObservationOnly": true,
+    "forecastGenerated": false,
+    "independentGoal3PredictionGenerated": false,
+    "marketWeightChanged": false,
+    "existingShadowArtifactChanged": false,
+    "reason": "The displayed official timestamp is at least 2,738 seconds older than the 300-second freshness gate. Preserve as stale observation only; no forecast or shadow was generated."
+  }
+}

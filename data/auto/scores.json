@@ -2,24 +2,24 @@
  "note": "締切前の最後の記録だけで採点。小さいほど良い。採用の判定はここでは行わない。母集団が方式ごとに違う場合があるので、比較は samePairs を見る。",
  "summary": {
   "vote": {
-   "n": 10,
-   "logloss": 1.0174,
-   "hits": 6
+   "n": 20,
+   "logloss": 0.9747,
+   "hits": 12
   },
   "vote_pow090": {
-   "n": 10,
-   "logloss": 1.0141,
-   "hits": 6
+   "n": 20,
+   "logloss": 0.975,
+   "hits": 12
   },
   "vote_fix": {
-   "n": 10,
-   "logloss": 1.0223,
-   "hits": 6
+   "n": 20,
+   "logloss": 1.0069,
+   "hits": 11
   },
   "current_model30_vote70": {
-   "n": 10,
-   "logloss": 1.0396,
-   "hits": 6
+   "n": 20,
+   "logloss": 0.9757,
+   "hits": 12
   },
   "odds": {
    "n": 10,
@@ -290,6 +290,196 @@
     "odds": 1,
     "odds30_vote70": 1,
     "odds50_vote50": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1685,
+   "home": "ハル シティ",
+   "away": "リーズ ユナイテッド",
+   "outcome": "A",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 0.90362,
+    "vote_pow090": 0.92191,
+    "current_model30_vote70": 0.96927,
+    "vote_fix": 1.01132
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1685,
+   "home": "トテナム ホットスパー",
+   "away": "ブライトンアンドホーヴアルビオ",
+   "outcome": "D",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 1.31602,
+    "vote_pow090": 1.28841,
+    "current_model30_vote70": 1.29697,
+    "vote_fix": 1.25397
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1685,
+   "home": "コヴェントリー シティ",
+   "away": "ブレントフォード",
+   "outcome": "A",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 0.67334,
+    "vote_pow090": 0.70956,
+    "current_model30_vote70": 0.53835,
+    "vote_fix": 0.86538
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1685,
+   "home": "アストン ヴィラ",
+   "away": "リヴァプール",
+   "outcome": "A",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 1.05097,
+    "vote_pow090": 1.05558,
+    "current_model30_vote70": 1.04421,
+    "vote_fix": 1.10139
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1685,
+   "home": "イプスウィッチ タウン",
+   "away": "チェルシー",
+   "outcome": "A",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 0.3007,
+    "vote_pow090": 0.34852,
+    "current_model30_vote70": 0.36592,
+    "vote_fix": 0.57727
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1685,
+   "home": "エヴァートン",
+   "away": "マンチェスター シティ",
+   "outcome": "D",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 1.65758,
+    "vote_pow090": 1.57291,
+    "current_model30_vote70": 1.57253,
+    "vote_fix": 1.36916
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1685,
+   "home": "クリスタル パレス",
+   "away": "ＡＦＣボーンマウス",
+   "outcome": "A",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 1.20731,
+    "vote_pow090": 1.19607,
+    "current_model30_vote70": 0.98583,
+    "vote_fix": 1.18951
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 1,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1685,
+   "home": "フラム",
+   "away": "アーセナル",
+   "outcome": "A",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 0.2747,
+    "vote_pow090": 0.31998,
+    "current_model30_vote70": 0.33954,
+    "vote_fix": 0.53977
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
+    "vote_fix": 1
+   }
+  },
+  {
+   "round": 1685,
+   "home": "ニューカッスル ユナイテッド",
+   "away": "ノッティンガム フォレスト",
+   "outcome": "D",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 1.22452,
+    "vote_pow090": 1.20108,
+    "current_model30_vote70": 1.27165,
+    "vote_fix": 1.20788
+   },
+   "hit": {
+    "vote": 0,
+    "vote_pow090": 0,
+    "current_model30_vote70": 0,
+    "vote_fix": 0
+   }
+  },
+  {
+   "round": 1685,
+   "home": "マンチェスター ユナイテッド",
+   "away": "サンダーランド",
+   "outcome": "H",
+   "snapshot": "20261229T020015Z.json",
+   "logloss": {
+    "vote": 0.71151,
+    "vote_pow090": 0.74537,
+    "current_model30_vote70": 0.73245,
+    "vote_fix": 0.8
+   },
+   "hit": {
+    "vote": 1,
+    "vote_pow090": 1,
+    "current_model30_vote70": 1,
     "vote_fix": 1
    }
   }

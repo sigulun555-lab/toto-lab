@@ -1,4 +1,491 @@
 {
- "matches": [],
- "groups": {}
+ "matches": [
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "ハル シティ",
+   "away": "リーズ ユナイテッド",
+   "outcome": "A",
+   "ll": {
+    "production": 0.69055,
+    "old": 1.01583,
+    "vote": 0.96207,
+    "model": 1.15391,
+    "model30_votefix70": 1.07593,
+    "odds": 0.63286,
+    "odds50_vote50": 0.78397,
+    "odds50_votefix50": 0.81755,
+    "odds70_vote30": 0.72077,
+    "odds80_vote20": 0.69059,
+    "espn50_vote50": 0.78397
+   },
+   "hit": {
+    "production": 1,
+    "old": 1,
+    "vote": 1,
+    "model": 0,
+    "model30_votefix70": 1,
+    "odds": 1,
+    "odds50_vote50": 1,
+    "odds50_votefix50": 1,
+    "odds70_vote30": 1,
+    "odds80_vote20": 1,
+    "espn50_vote50": 1
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "トテナム ホットスパー",
+   "away": "ブライトンアンドホーヴアルビオ",
+   "outcome": "D",
+   "ll": {
+    "production": 1.28518,
+    "old": 1.29828,
+    "vote": 1.2888,
+    "model": 1.32126,
+    "model30_votefix70": 1.26044,
+    "odds": 1.2841,
+    "odds50_vote50": 1.28645,
+    "odds50_votefix50": 1.25949,
+    "odds70_vote30": 1.28551,
+    "odds80_vote20": 1.28504,
+    "espn50_vote50": 1.28645
+   },
+   "hit": {
+    "production": 0,
+    "old": 0,
+    "vote": 0,
+    "model": 0,
+    "model30_votefix70": 0,
+    "odds": 0,
+    "odds50_vote50": 0,
+    "odds50_votefix50": 0,
+    "odds70_vote30": 0,
+    "odds80_vote20": 0,
+    "espn50_vote50": 0
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "コヴェントリー シティ",
+   "away": "ブレントフォード",
+   "outcome": "A",
+   "ll": {
+    "production": 0.62905,
+    "old": 0.56072,
+    "vote": 0.65701,
+    "model": 0.36687,
+    "model30_votefix70": 0.68072,
+    "odds": 0.6222,
+    "odds50_vote50": 0.63945,
+    "odds50_votefix50": 0.73083,
+    "odds70_vote30": 0.63252,
+    "odds80_vote20": 0.62907,
+    "espn50_vote50": 0.63945
+   },
+   "hit": {
+    "production": 1,
+    "old": 1,
+    "vote": 1,
+    "model": 1,
+    "model30_votefix70": 1,
+    "odds": 1,
+    "odds50_vote50": 1,
+    "odds50_votefix50": 1,
+    "odds70_vote30": 1,
+    "odds80_vote20": 1,
+    "espn50_vote50": 1
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "アストン ヴィラ",
+   "away": "リヴァプール",
+   "outcome": "A",
+   "ll": {
+    "production": 0.98832,
+    "old": 1.10142,
+    "vote": 1.09333,
+    "model": 1.12055,
+    "model30_votefix70": 1.12418,
+    "odds": 0.96372,
+    "odds50_vote50": 1.02644,
+    "odds50_votefix50": 1.04146,
+    "odds70_vote30": 1.00087,
+    "odds80_vote20": 0.98832,
+    "espn50_vote50": 1.02644
+   },
+   "hit": {
+    "production": 1,
+    "old": 0,
+    "vote": 0,
+    "model": 0,
+    "model30_votefix70": 0,
+    "odds": 1,
+    "odds50_vote50": 0,
+    "odds50_votefix50": 0,
+    "odds70_vote30": 0,
+    "odds80_vote20": 1,
+    "espn50_vote50": 0
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "イプスウィッチ タウン",
+   "away": "チェルシー",
+   "outcome": "A",
+   "ll": {
+    "production": 0.485,
+    "old": 0.37092,
+    "vote": 0.30259,
+    "model": 0.5513,
+    "model30_votefix70": 0.568,
+    "odds": 0.53623,
+    "odds50_vote50": 0.41261,
+    "odds50_votefix50": 0.55554,
+    "odds70_vote30": 0.46023,
+    "odds80_vote20": 0.48493,
+    "espn50_vote50": 0.41261
+   },
+   "hit": {
+    "production": 1,
+    "old": 1,
+    "vote": 1,
+    "model": 1,
+    "model30_votefix70": 1,
+    "odds": 1,
+    "odds50_vote50": 1,
+    "odds50_votefix50": 1,
+    "odds70_vote30": 1,
+    "odds80_vote20": 1,
+    "espn50_vote50": 1
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "エヴァートン",
+   "away": "マンチェスター シティ",
+   "outcome": "D",
+   "ll": {
+    "production": 1.52832,
+    "old": 1.55306,
+    "vote": 1.59554,
+    "model": 1.46016,
+    "model30_votefix70": 1.36845,
+    "odds": 1.51231,
+    "odds50_vote50": 1.55306,
+    "odds50_votefix50": 1.41787,
+    "odds70_vote30": 1.53656,
+    "odds80_vote20": 1.52841,
+    "espn50_vote50": 1.55306
+   },
+   "hit": {
+    "production": 0,
+    "old": 0,
+    "vote": 0,
+    "model": 0,
+    "model30_votefix70": 0,
+    "odds": 0,
+    "odds50_vote50": 0,
+    "odds50_votefix50": 0,
+    "odds70_vote30": 0,
+    "odds80_vote20": 0,
+    "espn50_vote50": 0
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "クリスタル パレス",
+   "away": "ＡＦＣボーンマウス",
+   "outcome": "A",
+   "ll": {
+    "production": 0.82053,
+    "old": 1.04868,
+    "vote": 1.19832,
+    "model": 0.76766,
+    "model30_votefix70": 1.04007,
+    "odds": 0.7448,
+    "odds50_vote50": 0.94608,
+    "odds50_votefix50": 0.94056,
+    "odds70_vote30": 0.86064,
+    "odds80_vote20": 0.82053,
+    "espn50_vote50": 0.94608
+   },
+   "hit": {
+    "production": 1,
+    "old": 1,
+    "vote": 0,
+    "model": 1,
+    "model30_votefix70": 0,
+    "odds": 1,
+    "odds50_vote50": 1,
+    "odds50_votefix50": 1,
+    "odds70_vote30": 1,
+    "odds80_vote20": 1,
+    "espn50_vote50": 1
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "フラム",
+   "away": "アーセナル",
+   "outcome": "A",
+   "ll": {
+    "production": 0.40767,
+    "old": 0.31498,
+    "vote": 0.27325,
+    "model": 0.41961,
+    "model30_votefix70": 0.49896,
+    "odds": 0.44437,
+    "odds50_vote50": 0.35515,
+    "odds50_votefix50": 0.48866,
+    "odds70_vote30": 0.38989,
+    "odds80_vote20": 0.40773,
+    "espn50_vote50": 0.35515
+   },
+   "hit": {
+    "production": 1,
+    "old": 1,
+    "vote": 1,
+    "model": 1,
+    "model30_votefix70": 1,
+    "odds": 1,
+    "odds50_vote50": 1,
+    "odds50_votefix50": 1,
+    "odds70_vote30": 1,
+    "odds80_vote20": 1,
+    "espn50_vote50": 1
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "ニューカッスル ユナイテッド",
+   "away": "ノッティンガム フォレスト",
+   "outcome": "D",
+   "ll": {
+    "production": 1.29536,
+    "old": 1.26266,
+    "vote": 1.18908,
+    "model": 1.45801,
+    "model30_votefix70": 1.26107,
+    "odds": 1.32381,
+    "odds50_vote50": 1.25418,
+    "odds50_votefix50": 1.2532,
+    "odds70_vote30": 1.28147,
+    "odds80_vote20": 1.29536,
+    "espn50_vote50": 1.25418
+   },
+   "hit": {
+    "production": 0,
+    "old": 0,
+    "vote": 0,
+    "model": 0,
+    "model30_votefix70": 0,
+    "odds": 0,
+    "odds50_vote50": 0,
+    "odds50_votefix50": 0,
+    "odds70_vote30": 0,
+    "odds80_vote20": 0,
+    "espn50_vote50": 0
+   }
+  },
+  {
+   "round": 1685,
+   "version": "v2",
+   "competition": "Premier League",
+   "home": "マンチェスター ユナイテッド",
+   "away": "サンダーランド",
+   "outcome": "H",
+   "ll": {
+    "production": 0.53546,
+    "old": 0.7197,
+    "vote": 0.69215,
+    "model": 0.78724,
+    "model30_votefix70": 0.7875,
+    "odds": 0.49987,
+    "odds50_vote50": 0.59139,
+    "odds50_votefix50": 0.63343,
+    "odds70_vote30": 0.55377,
+    "odds80_vote20": 0.53548,
+    "espn50_vote50": 0.59139
+   },
+   "hit": {
+    "production": 1,
+    "old": 1,
+    "vote": 1,
+    "model": 1,
+    "model30_votefix70": 1,
+    "odds": 1,
+    "odds50_vote50": 1,
+    "odds50_votefix50": 1,
+    "odds70_vote30": 1,
+    "odds80_vote20": 1,
+    "espn50_vote50": 1
+   }
+  }
+ ],
+ "groups": {
+  "プレミア・ブンデス・FA杯": {
+   "production": {
+    "n": 10,
+    "logloss": 0.8665,
+    "hits": 7,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0581,
+     "ci95": [
+      -0.0255,
+      0.1483
+     ]
+    }
+   },
+   "old": {
+    "n": 10,
+    "logloss": 0.9246,
+    "hits": 6,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "odds50_vote50": {
+    "n": 10,
+    "logloss": 0.8849,
+    "hits": 6,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0397,
+     "ci95": [
+      -0.0121,
+      0.0982
+     ]
+    }
+   },
+   "odds50_votefix50": {
+    "n": 10,
+    "logloss": 0.9139,
+    "hits": 6,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0108,
+     "ci95": [
+      -0.0745,
+      0.0867
+     ]
+    }
+   },
+   "odds70_vote30": {
+    "n": 10,
+    "logloss": 0.8722,
+    "hits": 6,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0524,
+     "ci95": [
+      -0.0207,
+      0.1313
+     ]
+    }
+   },
+   "odds80_vote20": {
+    "n": 10,
+    "logloss": 0.8665,
+    "hits": 7,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0581,
+     "ci95": [
+      -0.0254,
+      0.1483
+     ]
+    }
+   },
+   "odds": {
+    "n": 10,
+    "logloss": 0.8564,
+    "hits": 7,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0682,
+     "ci95": [
+      -0.0353,
+      0.1818
+     ]
+    }
+   },
+   "vote": {
+    "n": 10,
+    "logloss": 0.9252,
+    "hits": 5,
+    "vsOld": {
+     "n": 10,
+     "gain": -0.0006,
+     "ci95": [
+      -0.0469,
+      0.0392
+     ]
+    }
+   },
+   "model": {
+    "n": 10,
+    "logloss": 0.9407,
+    "hits": 5,
+    "vsOld": {
+     "n": 10,
+     "gain": -0.016,
+     "ci95": [
+      -0.1036,
+      0.0825
+     ]
+    }
+   },
+   "model30_votefix70": {
+    "n": 10,
+    "logloss": 0.9665,
+    "hits": 5,
+    "vsOld": {
+     "n": 10,
+     "gain": -0.0419,
+     "ci95": [
+      -0.1051,
+      0.0247
+     ]
+    }
+   },
+   "espn50_vote50": {
+    "n": 10,
+    "logloss": 0.8849,
+    "hits": 6,
+    "vsOld": {
+     "n": 10,
+     "gain": 0.0397,
+     "ci95": [
+      -0.0121,
+      0.0982
+     ]
+    }
+   }
+  }
+ }
 }

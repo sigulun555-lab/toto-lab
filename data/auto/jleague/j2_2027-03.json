@@ -1,0 +1,806 @@
+{
+"source": "https://www.jleague.jp/",
+"fetchedAtUTC": "2026-12-31T06:53:00+00:00",
+"matches": [
+{
+"id": "2027030614",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-06",
+"time": "14:00",
+"section": "第25節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "北海道コンサドーレ札幌",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2027030615",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-06",
+"time": "14:00",
+"section": "第25節",
+"home": "湘南ベルマーレ",
+"away": "徳島ヴォルティス",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2027030617",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-06",
+"time": "14:00",
+"section": "第25節",
+"home": "アルビレックス新潟",
+"away": "栃木シティ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2027030619",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-06",
+"time": "14:30",
+"section": "第25節",
+"home": "ジュビロ磐田",
+"away": "藤枝ＭＹＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2027030620",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-06",
+"time": "14:00",
+"section": "第25節",
+"home": "サガン鳥栖",
+"away": "モンテディオ山形",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2027030707",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-07",
+"time": "13:00",
+"section": "第25節",
+"home": "ヴァンラーレ八戸",
+"away": "ＦＣ今治",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2027030708",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-07",
+"time": "13:00",
+"section": "第25節",
+"home": "ヴァンフォーレ甲府",
+"away": "大分トリニータ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2027030709",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-07",
+"time": "14:00",
+"section": "第25節",
+"home": "ベガルタ仙台",
+"away": "横浜ＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2027030710",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-07",
+"time": "14:00",
+"section": "第25節",
+"home": "カターレ富山",
+"away": "ブラウブリッツ秋田",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "富山"
+},
+{
+"id": "2027030711",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-07",
+"time": "15:00",
+"section": "第25節",
+"home": "いわきＦＣ",
+"away": "テゲバジャーロ宮崎",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2027031311",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "ベガルタ仙台",
+"away": "ヴァンラーレ八戸",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2027031312",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "ブラウブリッツ秋田",
+"away": "いわきＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2027031313",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "モンテディオ山形",
+"away": "アルビレックス新潟",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＮＤスタ"
+},
+{
+"id": "2027031314",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "栃木シティ",
+"away": "徳島ヴォルティス",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2027031315",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "湘南ベルマーレ",
+"away": "ＲＢ大宮アルディージャ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2027031316",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "藤枝ＭＹＦＣ",
+"away": "カターレ富山",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2027031317",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "サガン鳥栖",
+"away": "ＦＣ今治",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2027031318",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "13:00",
+"section": "第26節",
+"home": "大分トリニータ",
+"away": "ジュビロ磐田",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "クラド"
+},
+{
+"id": "2027031319",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-13",
+"time": "14:00",
+"section": "第26節",
+"home": "テゲバジャーロ宮崎",
+"away": "ヴァンフォーレ甲府",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "いちご"
+},
+{
+"id": "2027031404",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-14",
+"time": "13:05",
+"section": "第26節",
+"home": "北海道コンサドーレ札幌",
+"away": "横浜ＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "プレド"
+},
+{
+"id": "2027031701",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "18:30",
+"section": "第27節",
+"home": "ヴァンラーレ八戸",
+"away": "栃木シティ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2027031702",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "ブラウブリッツ秋田",
+"away": "ジュビロ磐田",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2027031703",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "横浜ＦＣ",
+"away": "テゲバジャーロ宮崎",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2027031704",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "ヴァンフォーレ甲府",
+"away": "モンテディオ山形",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2027031705",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "アルビレックス新潟",
+"away": "湘南ベルマーレ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2027031706",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "カターレ富山",
+"away": "いわきＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "富山"
+},
+{
+"id": "2027031707",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "藤枝ＭＹＦＣ",
+"away": "サガン鳥栖",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2027031708",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "徳島ヴォルティス",
+"away": "ＲＢ大宮アルディージャ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2027031709",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "18:30",
+"section": "第27節",
+"home": "ＦＣ今治",
+"away": "ベガルタ仙台",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "アシさと"
+},
+{
+"id": "2027031710",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-17",
+"time": "19:00",
+"section": "第27節",
+"home": "大分トリニータ",
+"away": "北海道コンサドーレ札幌",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "クラド"
+},
+{
+"id": "2027032010",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-20",
+"time": "14:00",
+"section": "第28節",
+"home": "北海道コンサドーレ札幌",
+"away": "モンテディオ山形",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "プレド"
+},
+{
+"id": "2027032102",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "13:00",
+"section": "第28節",
+"home": "ヴァンラーレ八戸",
+"away": "ヴァンフォーレ甲府",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2027032103",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "ベガルタ仙台",
+"away": "藤枝ＭＹＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ユアスタ"
+},
+{
+"id": "2027032104",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "ＲＢ大宮アルディージャ",
+"away": "ブラウブリッツ秋田",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＮＡＣＫ"
+},
+{
+"id": "2027032105",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "横浜ＦＣ",
+"away": "湘南ベルマーレ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ニッパツ"
+},
+{
+"id": "2027032106",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "カターレ富山",
+"away": "サガン鳥栖",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "富山"
+},
+{
+"id": "2027032107",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "ジュビロ磐田",
+"away": "テゲバジャーロ宮崎",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ヤマハ"
+},
+{
+"id": "2027032108",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "徳島ヴォルティス",
+"away": "アルビレックス新潟",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "鳴門大塚"
+},
+{
+"id": "2027032109",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "14:00",
+"section": "第28節",
+"home": "ＦＣ今治",
+"away": "栃木シティ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "アシさと"
+},
+{
+"id": "2027032110",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-21",
+"time": "15:00",
+"section": "第28節",
+"home": "いわきＦＣ",
+"away": "大分トリニータ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ハワスタ"
+},
+{
+"id": "2027032705",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-27",
+"time": "14:00",
+"section": "第29節",
+"home": "湘南ベルマーレ",
+"away": "北海道コンサドーレ札幌",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "レモンＳ"
+},
+{
+"id": "2027032707",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-27",
+"time": "14:00",
+"section": "第29節",
+"home": "アルビレックス新潟",
+"away": "いわきＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "デンカＳ"
+},
+{
+"id": "2027032708",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-27",
+"time": "14:00",
+"section": "第29節",
+"home": "藤枝ＭＹＦＣ",
+"away": "横浜ＦＣ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "藤枝サ"
+},
+{
+"id": "2027032709",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-27",
+"time": "14:00",
+"section": "第29節",
+"home": "サガン鳥栖",
+"away": "ジュビロ磐田",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "駅スタ"
+},
+{
+"id": "2027032727",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-27",
+"time": "14:00",
+"section": "第29節",
+"home": "栃木シティ",
+"away": "カターレ富山",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＣＦＳ"
+},
+{
+"id": "2027032803",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-28",
+"time": "13:00",
+"section": "第29節",
+"home": "ヴァンラーレ八戸",
+"away": "大分トリニータ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "プラスタ"
+},
+{
+"id": "2027032804",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-28",
+"time": "13:00",
+"section": "第29節",
+"home": "ブラウブリッツ秋田",
+"away": "ベガルタ仙台",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ソユスタ"
+},
+{
+"id": "2027032805",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-28",
+"time": "13:00",
+"section": "第29節",
+"home": "モンテディオ山形",
+"away": "ＦＣ今治",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＮＤスタ"
+},
+{
+"id": "2027032807",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-28",
+"time": "14:00",
+"section": "第29節",
+"home": "ヴァンフォーレ甲府",
+"away": "ＲＢ大宮アルディージャ",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "ＪＩＴス"
+},
+{
+"id": "2027032808",
+"league": "j2",
+"leagueName": "明治安田Ｊ２リーグ",
+"date": "2027-03-28",
+"time": "14:00",
+"section": "第29節",
+"home": "テゲバジャーロ宮崎",
+"away": "徳島ヴォルティス",
+"state": "ticket",
+"score": [
+null,
+null
+],
+"stadium": "いちご"
+}
+]
+}

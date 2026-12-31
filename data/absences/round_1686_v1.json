@@ -1,0 +1,899 @@
+{
+ "round": 1686,
+ "version": "v1",
+ "savedAt": "2026-12-31T06:39:28+00:00",
+ "note": "参考の記録。予想の数字と配合には使っていない",
+ "warnings": [],
+ "matches": [
+  {
+   "no": 1,
+   "date": "01/02",
+   "competition": "Premier League",
+   "home": {
+    "team": "リーズ ユナイテッド",
+    "team_en": "Leeds United",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Aaronson",
+      "kind": "けが",
+      "detail": "Foot injury - Unknown return date",
+      "minutes": 379,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "エヴァートン",
+    "team_en": "Everton",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Nørgaard",
+      "kind": "けが",
+      "detail": "Achilles injury - Unknown return date",
+      "minutes": 10,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "date": "01/02",
+   "competition": "Premier League",
+   "home": {
+    "team": "ブライトンアンドホーヴアルビオ",
+    "team_en": "Brighton & Hove Albion",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Dunk",
+      "kind": "けが",
+      "detail": "Hip injury - Unknown return date",
+      "minutes": 839,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Yohanna",
+      "kind": "けが",
+      "detail": "Unspecified injury - Unknown return date",
+      "minutes": 12,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Yalcouyé",
+      "kind": "けが",
+      "detail": "Knee injury - Unknown return date",
+      "minutes": 322,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "マンチェスター ユナイテッド",
+    "team_en": "Manchester United",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Baleba",
+      "kind": "けが",
+      "detail": "Hamstring injury - Expected back 1 Feb",
+      "minutes": 232,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Andrey Santos",
+      "kind": "出場停止",
+      "detail": "Suspended until 7 Jan",
+      "minutes": 672,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "De Ligt",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 25% chance of playing",
+      "minutes": 256,
+      "chance": 25,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Martinez",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 75% chance of playing",
+      "minutes": 791,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Yoro",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 630,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Cunha",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 50% chance of playing",
+      "minutes": 883,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Mount",
+      "kind": "けが",
+      "detail": "Unspecified injury - Unknown return date",
+      "minutes": 511,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Šeško",
+      "kind": "けが",
+      "detail": "Shin injury - Unknown return date",
+      "minutes": 76,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "リヴァプール",
+    "team_en": "Liverpool",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Virgil",
+      "kind": "出場微妙",
+      "detail": "Knee injury - 50% chance of playing",
+      "minutes": 1260,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Gakpo",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 75% chance of playing",
+      "minutes": 778,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Gravenberch",
+      "kind": "けが",
+      "detail": "Foot injury - Unknown return date",
+      "minutes": 341,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Munoz",
+      "kind": "出場微妙",
+      "detail": "Illness - 75% chance of playing",
+      "minutes": 818,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Barcola",
+      "kind": "出場微妙",
+      "detail": "Leg injury - 75% chance of playing",
+      "minutes": 965,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "コヴェントリー シティ",
+    "team_en": "Coventry City",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Onyeka",
+      "kind": "出場停止",
+      "detail": "Suspended until 6 Jan",
+      "minutes": 583,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Awoniyi",
+      "kind": "けが",
+      "detail": "Ankle injury - Unknown return date",
+      "minutes": 487,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "サンダーランド",
+    "team_en": "Sunderland",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Alderete",
+      "kind": "出場微妙",
+      "detail": "Illness - 75% chance of playing",
+      "minutes": 209,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Meunier",
+      "kind": "出場微妙",
+      "detail": "Muscular injury - 25% chance of playing",
+      "minutes": 724,
+      "chance": 25,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Diarra",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 50% chance of playing",
+      "minutes": 240,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Xhaka",
+      "kind": "けが",
+      "detail": "Calf injury - Unknown return date",
+      "minutes": 813,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Mundle",
+      "kind": "けが",
+      "detail": "Knee injury - Expected back 2 Jan",
+      "minutes": 1,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Rigg",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 50% chance of playing",
+      "minutes": 520,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Talbi",
+      "kind": "けが",
+      "detail": "Hamstring injury - Expected back 16 Jan",
+      "minutes": 501,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Brobbey",
+      "kind": "けが",
+      "detail": "Unspecified injury - Unknown return date",
+      "minutes": 664,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Methalie",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 50% chance of playing",
+      "minutes": 108,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "ハル シティ",
+    "team_en": "Hull City",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Iroegbunam",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 405,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Coyle",
+      "kind": "けが",
+      "detail": "Concussion - Expected back 2 Jan",
+      "minutes": 1027,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "McBurnie",
+      "kind": "けが",
+      "detail": "Thigh injury - Unknown return date",
+      "minutes": 1204,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Targett",
+      "kind": "けが",
+      "detail": "Ankle injury - Unknown return date",
+      "minutes": 5,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Morita",
+      "kind": "けが",
+      "detail": "Groin injury - Unknown return date",
+      "minutes": 106,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Stroud",
+      "kind": "けが",
+      "detail": "Calf injury - Unknown return date",
+      "minutes": 700,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Mendy",
+      "kind": "けが",
+      "detail": "Hamstring injury - Expected back 31 Jan",
+      "minutes": 1112,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 5,
+   "date": "01/04",
+   "competition": "Premier League",
+   "home": {
+    "team": "マンチェスター シティ",
+    "team_en": "Manchester City",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Kovačić",
+      "kind": "けが",
+      "detail": "Unspecified injury - Unknown return date",
+      "minutes": 173,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "トテナム ホットスパー",
+    "team_en": "Tottenham Hotspur",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Tosin",
+      "kind": "けが",
+      "detail": "Calf injury - Expected back 6 Jan",
+      "minutes": 120,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Marmoush",
+      "kind": "出場不可",
+      "detail": "Ineligible to face parent club - Expected back 6 Jan",
+      "minutes": 934,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Sávio",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 355,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Tonali",
+      "kind": "出場微妙",
+      "detail": "Illness - 75% chance of playing",
+      "minutes": 1327,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Kudus",
+      "kind": "出場微妙",
+      "detail": "Knee injury - 75% chance of playing",
+      "minutes": 1092,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Mudryk",
+      "kind": "けが",
+      "detail": "Ankle injury - Unknown return date",
+      "minutes": 16,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 6,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "アーセナル",
+    "team_en": "Arsenal",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Saka",
+      "kind": "けが",
+      "detail": "Thigh injury - Expected back 2 Jan",
+      "minutes": 596,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "イプスウィッチ タウン",
+    "team_en": "Ipswich Town",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Lukić",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 75% chance of playing",
+      "minutes": 1037,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Furlong",
+      "kind": "けが",
+      "detail": "Knee injury - Unknown return date",
+      "minutes": 107,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Palacios",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 868,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 7,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "ブレントフォード",
+    "team_en": "Brentford",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Collins",
+      "kind": "けが",
+      "detail": "Knee injury - Unknown return date",
+      "minutes": 241,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Henry",
+      "kind": "けが",
+      "detail": "Hip injury - Unknown return date",
+      "minutes": 2,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Hickey",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 350,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Schuster",
+      "kind": "けが",
+      "detail": "Ankle injury - Unknown return date",
+      "minutes": 298,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Jensen",
+      "kind": "けが",
+      "detail": "Knock - Unknown return date",
+      "minutes": 445,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Wilson",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 199,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "クリスタル パレス",
+    "team_en": "Crystal Palace",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Chadi Riad",
+      "kind": "けが",
+      "detail": "Knee injury - Unknown return date",
+      "minutes": 72,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Sarr",
+      "kind": "けが",
+      "detail": "Groin injury - Unknown return date",
+      "minutes": 15,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Kamada",
+      "kind": "出場停止",
+      "detail": "Suspended until 6 Jan",
+      "minutes": 1578,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Mateta",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 489,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Ahanor",
+      "kind": "けが",
+      "detail": "Hamstring injury - Expected back 6 Jan",
+      "minutes": 160,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Chilwell",
+      "kind": "出場微妙",
+      "detail": "Calf injury - 50% chance of playing",
+      "minutes": 314,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Timber",
+      "kind": "けが",
+      "detail": "Ankle injury - Expected back 2 Jan",
+      "minutes": 598,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 8,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "ＡＦＣボーンマウス",
+    "team_en": "AFC Bournemouth",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Hill",
+      "kind": "出場微妙",
+      "detail": "Head injury - 75% chance of playing",
+      "minutes": 1574,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Christie",
+      "kind": "出場停止",
+      "detail": "Suspended until 5 Jan",
+      "minutes": 684,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Tóth.A",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 17,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Sanchez",
+      "kind": "けが",
+      "detail": "Ankle injury - Unknown return date",
+      "minutes": 18,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "アストン ヴィラ",
+    "team_en": "Aston Villa",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Mings",
+      "kind": "出場停止",
+      "detail": "Suspended until 16 Jan",
+      "minutes": 656,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Lindelöf",
+      "kind": "出場微妙",
+      "detail": "Hamstring injury - 50% chance of playing",
+      "minutes": 1226,
+      "chance": 50,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Goretzka",
+      "kind": "けが",
+      "detail": "Unspecified injury - Expected back 16 Jan",
+      "minutes": 304,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 9,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "チェルシー",
+    "team_en": "Chelsea",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Welbeck",
+      "kind": "出場微妙",
+      "detail": "Unspecified injury - 75% chance of playing",
+      "minutes": 424,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "James",
+      "kind": "けが",
+      "detail": "Knee injury - Unknown return date",
+      "minutes": 292,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Hato",
+      "kind": "けが",
+      "detail": "Back injury - Unknown return date",
+      "minutes": 412,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Palestra",
+      "kind": "けが",
+      "detail": "Unspecified injury - Unknown return date",
+      "minutes": 330,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Emegha",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 255,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "ニューカッスル ユナイテッド",
+    "team_en": "Newcastle United",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Burn",
+      "kind": "出場停止",
+      "detail": "Suspended until 16 Jan",
+      "minutes": 957,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Livramento",
+      "kind": "けが",
+      "detail": "Hamstring injury - Unknown return date",
+      "minutes": 183,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  },
+  {
+   "no": 10,
+   "date": "01/03",
+   "competition": "Premier League",
+   "home": {
+    "team": "ノッティンガム フォレスト",
+    "team_en": "Nottingham Forest",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Muñoz",
+      "kind": "出場微妙",
+      "detail": "Knee injury - 75% chance of playing",
+      "minutes": 1212,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Ndoye",
+      "kind": "出場微妙",
+      "detail": "Thigh injury - 75% chance of playing",
+      "minutes": 961,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Diomande",
+      "kind": "出場微妙",
+      "detail": "Illness - 75% chance of playing",
+      "minutes": 793,
+      "chance": 75,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   },
+   "away": {
+    "team": "フラム",
+    "team_en": "Fulham",
+    "checked": [
+     "けが",
+     "出場停止"
+    ],
+    "absences": [
+     {
+      "player": "Bobb",
+      "kind": "けが",
+      "detail": "Groin injury - Expected back 16 Jan",
+      "minutes": 805,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "King",
+      "kind": "けが",
+      "detail": "Ankle injury - Expected back 16 Jan",
+      "minutes": 1063,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     },
+     {
+      "player": "Sessegnon",
+      "kind": "けが",
+      "detail": "Thigh injury - Unknown return date",
+      "minutes": 402,
+      "chance": 0,
+      "sourceUrl": "https://fantasy.premierleague.com/api/bootstrap-static/"
+     }
+    ]
+   }
+  }
+ ]
+}

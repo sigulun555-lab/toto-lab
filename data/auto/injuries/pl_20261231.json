@@ -1,6 +1,6 @@
 {
 "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-"fetchedAtUTC": "2026-12-31T15:28:55+00:00",
+"fetchedAtUTC": "2026-12-31T23:44:28+00:00",
 "scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
 "players": [
 {
@@ -86,9 +86,9 @@
 {
 "team": "Crystal Palace",
 "player": "Timber",
-"status": "i",
-"chance_next_round": 0,
-"news": "Ankle injury - Expected back 2 Jan",
+"status": "d",
+"chance_next_round": 50,
+"news": "Ankle injury - 50% chance of playing",
 "minutes": 598
 },
 {
@@ -110,9 +110,9 @@
 {
 "team": "Hull City",
 "player": "Coyle",
-"status": "i",
-"chance_next_round": 0,
-"news": "Concussion - Expected back 2 Jan",
+"status": "d",
+"chance_next_round": 75,
+"news": "Concussion - 75% chance of playing",
 "minutes": 1027
 },
 {
@@ -242,6 +242,14 @@
 "chance_next_round": 75,
 "news": "Knee injury - 75% chance of playing",
 "minutes": 1212
+},
+{
+"team": "Nott'm Forest",
+"player": "Milenković",
+"status": "d",
+"chance_next_round": 75,
+"news": "Ankle injury - 75% chance of playing",
+"minutes": 924
 },
 {
 "team": "Nott'm Forest",

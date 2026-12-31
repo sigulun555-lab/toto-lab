@@ -1,0 +1,371 @@
+{
+  "round": 1682,
+  "product": "mini toto A/B",
+  "generatedAtJST": "2026-12-19T17:20:12+09:00",
+  "deadlineJST": "2026-12-19 19:00",
+  "status": "pre-deadline research archive; PR pending review; not merged",
+  "groups": {
+    "A": {
+      "round": 1682,
+      "product": "mini toto-A",
+      "group": "A",
+      "generatedAtJST": "2026-12-19T17:20:12+09:00",
+      "deadlineJST": "2026-12-19 19:00",
+      "status": "pre-deadline research archive; PR pending review; not merged",
+      "marketSnapshot": {
+        "source": "Sports Promotion official round 1682 mini toto-A vote situation",
+        "observedAtJST": "2026-12-19 15:14 JST",
+        "url": "https://store.toto-dream.com/dcs/subos/screen/pi09/spin003/PGSPIN00301InitVoteRate.form?commodityId=06&holdCntId=1682",
+        "note": "Official vote shares represent purchaser selections, not outcome probabilities."
+      },
+      "method": {
+        "v1": "GPT provisional overseas Poisson baseline probabilities; not canonical predictor output",
+        "v2": "GPT V1 50% + Claude V1 20% + official mini-toto product-specific market 30%",
+        "caveats": [
+          "GPT V1 is provisional, not canonical predictor output.",
+          "Claude V1 source has 12/13 records; group matches are drawn only where records exist.",
+          "Injury/suspension/confirmed lineup review not completed.",
+          "Weights carried forward from round 1679; not independently calibrated for mini toto."
+        ]
+      },
+      "matches": [
+        {
+          "matchNumber": 1,
+          "home": "バイヤー レヴァークーゼン",
+          "away": "アイントラハト フランクフルト",
+          "v1": {
+            "home": 68.8,
+            "draw": 15.6,
+            "away": 15.6
+          },
+          "claudeV1": {
+            "home": 75.1,
+            "draw": 13.6,
+            "away": 11.3
+          },
+          "officialMarket": {
+            "home": 63.6,
+            "draw": 20.3,
+            "away": 16.1
+          },
+          "v2": {
+            "home": 68.5,
+            "draw": 16.6,
+            "away": 14.9
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 2,
+          "home": "ＦＳＶマインツ０５",
+          "away": "１．ＦＣケルン",
+          "v1": {
+            "home": 47.1,
+            "draw": 22.6,
+            "away": 30.3
+          },
+          "claudeV1": {
+            "home": 32,
+            "draw": 42.8,
+            "away": 25.2
+          },
+          "officialMarket": {
+            "home": 38.1,
+            "draw": 31.9,
+            "away": 30
+          },
+          "v2": {
+            "home": 41.4,
+            "draw": 29.4,
+            "away": 29.2
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 3,
+          "home": "ＳＣフライブルク",
+          "away": "シュツットガルト",
+          "v1": {
+            "home": 46.4,
+            "draw": 21.9,
+            "away": 31.7
+          },
+          "claudeV1": {
+            "home": 67.6,
+            "draw": 18.5,
+            "away": 13.9
+          },
+          "officialMarket": {
+            "home": 56,
+            "draw": 22.3,
+            "away": 21.7
+          },
+          "v2": {
+            "home": 53.6,
+            "draw": 21.3,
+            "away": 25.1
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 4,
+          "home": "ウニオン ベルリン",
+          "away": "ホッフェンハイム",
+          "v1": {
+            "home": 29.7,
+            "draw": 22.6,
+            "away": 47.7
+          },
+          "claudeV1": {
+            "home": 29.4,
+            "draw": 48.1,
+            "away": 22.5
+          },
+          "officialMarket": {
+            "home": 20.9,
+            "draw": 26.2,
+            "away": 52.9
+          },
+          "v2": {
+            "home": 27,
+            "draw": 28.8,
+            "away": 44.2
+          },
+          "pick": "2",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 5,
+          "home": "シャルケ０４",
+          "away": "ボルシア メンヘングラードバッ",
+          "v1": {
+            "home": 37.6,
+            "draw": 28.3,
+            "away": 34.1
+          },
+          "claudeV1": {
+            "home": 17,
+            "draw": 35.5,
+            "away": 47.5
+          },
+          "officialMarket": {
+            "home": 39.1,
+            "draw": 32.9,
+            "away": 28
+          },
+          "v2": {
+            "home": 33.9,
+            "draw": 31.1,
+            "away": 35
+          },
+          "pick": "2",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        }
+      ]
+    },
+    "B": {
+      "round": 1682,
+      "product": "mini toto-B",
+      "group": "B",
+      "generatedAtJST": "2026-12-19T17:20:12+09:00",
+      "deadlineJST": "2026-12-19 19:00",
+      "status": "pre-deadline research archive; PR pending review; not merged",
+      "marketSnapshot": {
+        "source": "Sports Promotion official round 1682 mini toto-B vote situation",
+        "observedAtJST": "2026-12-19 12:38 JST",
+        "url": "https://sp.toto-dream.com/dcs/subos/screen/si01/ssin025/PGSSIN02501ForwardVotetotoSP.form?commodityId=07&fromId=SSIN026&gameAssortment=B&holdCntId=1682",
+        "note": "Official vote shares represent purchaser selections, not outcome probabilities."
+      },
+      "method": {
+        "v1": "GPT provisional overseas Poisson baseline probabilities; not canonical predictor output",
+        "v2": "GPT V1 50% + Claude V1 20% + official mini-toto product-specific market 30%",
+        "caveats": [
+          "GPT V1 is provisional, not canonical predictor output.",
+          "Claude V1 source has 12/13 records; group matches are drawn only where records exist.",
+          "Injury/suspension/confirmed lineup review not completed.",
+          "Weights carried forward from round 1679; not independently calibrated for mini toto."
+        ]
+      },
+      "matches": [
+        {
+          "matchNumber": 9,
+          "home": "ブライトンアンドホーヴアルビオ",
+          "away": "イプスウィッチ タウン",
+          "v1": {
+            "home": 88.6,
+            "draw": 7.5,
+            "away": 3.9
+          },
+          "claudeV1": {
+            "home": 71.1,
+            "draw": 16.6,
+            "away": 12.3
+          },
+          "officialMarket": {
+            "home": 67.9,
+            "draw": 20.5,
+            "away": 11.6
+          },
+          "v2": {
+            "home": 78.9,
+            "draw": 13.2,
+            "away": 7.9
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 10,
+          "home": "マンチェスター シティ",
+          "away": "ハル シティ",
+          "v1": {
+            "home": 51.1,
+            "draw": 22.1,
+            "away": 26.8
+          },
+          "claudeV1": {
+            "home": 62.5,
+            "draw": 19.7,
+            "away": 17.8
+          },
+          "officialMarket": {
+            "home": 63.1,
+            "draw": 23.5,
+            "away": 13.4
+          },
+          "v2": {
+            "home": 57,
+            "draw": 22,
+            "away": 21
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 11,
+          "home": "リヴァプール",
+          "away": "トテナム ホットスパー",
+          "v1": {
+            "home": 49.9,
+            "draw": 26.7,
+            "away": 23.4
+          },
+          "claudeV1": {
+            "home": 40.2,
+            "draw": 35.7,
+            "away": 24.1
+          },
+          "officialMarket": {
+            "home": 52.6,
+            "draw": 29.7,
+            "away": 17.7
+          },
+          "v2": {
+            "home": 48.8,
+            "draw": 29.4,
+            "away": 21.8
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 12,
+          "home": "リーズ ユナイテッド",
+          "away": "フラム",
+          "v1": {
+            "home": 60.2,
+            "draw": 24.2,
+            "away": 15.6
+          },
+          "claudeV1": {
+            "home": 54.4,
+            "draw": 24.1,
+            "away": 21.5
+          },
+          "officialMarket": {
+            "home": 51.7,
+            "draw": 30.6,
+            "away": 17.7
+          },
+          "v2": {
+            "home": 56.5,
+            "draw": 26.1,
+            "away": 17.4
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        },
+        {
+          "matchNumber": 13,
+          "home": "ＡＦＣボーンマウス",
+          "away": "コヴェントリー シティ",
+          "v1": {
+            "home": 78.3,
+            "draw": 12.1,
+            "away": 9.6
+          },
+          "claudeV1": {
+            "home": 52.5,
+            "draw": 27.1,
+            "away": 20.4
+          },
+          "officialMarket": {
+            "home": 53.8,
+            "draw": 25,
+            "away": 21.2
+          },
+          "v2": {
+            "home": 65.8,
+            "draw": 19,
+            "away": 15.2
+          },
+          "pick": "1",
+          "weights": {
+            "gpt": 0.5,
+            "claude": 0.2,
+            "market": 0.3
+          }
+        }
+      ]
+    }
+  }
+}

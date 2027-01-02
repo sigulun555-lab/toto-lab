@@ -1,16 +1,8 @@
 {
 "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
-"fetchedAtUTC": "2027-01-02T06:48:24+00:00",
+"fetchedAtUTC": "2027-01-02T14:40:50+00:00",
 "scope": "今季450分以上出場した選手。d=出場微妙 i=けが s=出場停止",
 "players": [
-{
-"team": "Arsenal",
-"player": "Saka",
-"status": "d",
-"chance_next_round": 50,
-"news": "Thigh injury - 50% chance of playing",
-"minutes": 596
-},
 {
 "team": "Aston Villa",
 "player": "Mings",
@@ -189,14 +181,6 @@
 },
 {
 "team": "Liverpool",
-"player": "Kerkez",
-"status": "d",
-"chance_next_round": 75,
-"news": "Illness - 75% chance of playing",
-"minutes": 1381
-},
-{
-"team": "Liverpool",
 "player": "Gakpo",
 "status": "d",
 "chance_next_round": 75,
@@ -204,36 +188,12 @@
 "minutes": 778
 },
 {
-"team": "Liverpool",
-"player": "Munoz",
-"status": "d",
-"chance_next_round": 75,
-"news": "Illness - 75% chance of playing",
-"minutes": 818
-},
-{
-"team": "Liverpool",
-"player": "Barcola",
-"status": "d",
-"chance_next_round": 75,
-"news": "Leg injury - 75% chance of playing",
-"minutes": 965
-},
-{
 "team": "Man Utd",
-"player": "Andrey Santos",
-"status": "s",
-"chance_next_round": 0,
-"news": "Suspended until 7 Jan",
-"minutes": 672
-},
-{
-"team": "Man Utd",
-"player": "Martinez",
+"player": "Tielemans",
 "status": "d",
 "chance_next_round": 75,
-"news": "Unspecified injury - 75% chance of playing",
-"minutes": 791
+"news": "Knee injury - 75% chance of playing",
+"minutes": 1302
 },
 {
 "team": "Man Utd",
@@ -242,6 +202,14 @@
 "chance_next_round": 0,
 "news": "Hamstring injury - Unknown return date",
 "minutes": 630
+},
+{
+"team": "Man Utd",
+"player": "Shaw",
+"status": "d",
+"chance_next_round": 75,
+"news": "Illness - 75% chance of playing",
+"minutes": 965
 },
 {
 "team": "Man Utd",
@@ -269,14 +237,6 @@
 },
 {
 "team": "Nott'm Forest",
-"player": "Muñoz",
-"status": "d",
-"chance_next_round": 75,
-"news": "Knee injury - 75% chance of playing",
-"minutes": 1212
-},
-{
-"team": "Nott'm Forest",
 "player": "Milenković",
 "status": "d",
 "chance_next_round": 75,
@@ -290,14 +250,6 @@
 "chance_next_round": 25,
 "news": "Hip injury - 25% chance of playing",
 "minutes": 961
-},
-{
-"team": "Nott'm Forest",
-"player": "Diomande",
-"status": "d",
-"chance_next_round": 75,
-"news": "Illness - 75% chance of playing",
-"minutes": 793
 },
 {
 "team": "Spurs",
@@ -317,27 +269,11 @@
 },
 {
 "team": "Sunderland",
-"player": "Meunier",
-"status": "d",
-"chance_next_round": 50,
-"news": "Muscular injury - 50% chance of playing",
-"minutes": 724
-},
-{
-"team": "Sunderland",
 "player": "Xhaka",
 "status": "i",
 "chance_next_round": 0,
 "news": "Calf injury - Unknown return date",
 "minutes": 813
-},
-{
-"team": "Sunderland",
-"player": "Rigg",
-"status": "d",
-"chance_next_round": 75,
-"news": "Unspecified injury - 75% chance of playing",
-"minutes": 520
 },
 {
 "team": "Sunderland",
